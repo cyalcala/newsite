@@ -21,3 +21,7 @@ Field Kit source lives in src/freebies/toolkit. The ordinary site build generate
 See [the market review](../freebies/public-offer-research.md) and [library verification](../freebies/library-verification.md). For recurring review use Node 22 and run `npm run river:public-intake` from the repository root with outbound HTTPS available. Retain .river-local/public-intake/history.sqlite between runs. The command prints review candidates and reserves at most one attempt per seven days. On failure inspect the recorded reason. Re-review changed source terms before editing their fingerprint. For approved new candidates add editorial records, use the documented ingest/refine/publish/export sequence and compare the last known good snapshot before proposing publication. A weekly editorial task was registered separately. The database-backed production scheduler needs the existing provider rehearsal.
 
 Continue from catalog version 3 and the live deployment in DEPLOYMENT_STATUS.md. The public evidence export is at /freebies/data/usefulness.json. Use the 28 November library evidence as the baseline for future source and accessibility reviews.
+
+## Dedicated environment handoff
+
+Use the [dedicated environment guide](DEDICATED_ENVIRONMENT.md) for the GitHub checkout, offline backup restore, verification baseline and restart commands.
