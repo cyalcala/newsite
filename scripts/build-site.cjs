@@ -157,10 +157,18 @@ const defaultRiverHeaderHtml = `
         </div>
       </header>`;
 
+function escapeHtml(value) {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
 function escapeAttr(value) {
   return String(value)
     .replace(/&/g, '&amp;')
     .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;');
 }
@@ -248,11 +256,18 @@ for (const page of pages) {
     `;
   }
 
+  const isRiver = page.layout === 'river';
   const titleSuffix = page.titleSuffix !== undefined ? page.titleSuffix : ' — Cyrus Alcala';
   const fullTitle = `${page.title}${titleSuffix}`;
+  const canonicalUrl = `https://cyrusalcala.com${page.path}`;
   const ogImageUrl = page.ogImage
     ? (page.ogImage.startsWith('/') ? `https://cyrusalcala.com${page.ogImage}` : page.ogImage)
     : 'https://cyrusalcala.com/assets/social-card.png';
+  const renderedTitle = isRiver ? escapeHtml(fullTitle) : fullTitle;
+  const renderedOgTitle = isRiver ? escapeAttr(fullTitle) : fullTitle;
+  const renderedDescription = isRiver ? escapeAttr(page.description) : page.description;
+  const renderedCanonical = isRiver ? escapeAttr(canonicalUrl) : canonicalUrl;
+  const renderedOgImage = isRiver ? escapeAttr(ogImageUrl) : ogImageUrl;
   const robotsTag = page.robots ? `\n  <meta name="robots" content="${escapeAttr(page.robots)}">` : '';
   const includeSiteCss = page.includeSiteCss !== false;
   const siteCssTag = includeSiteCss ? `\n  <link rel="stylesheet" href="/site.css?v=${version}">` : '';
@@ -277,7 +292,7 @@ for (const page of pages) {
     : `\n  <script type="application/ld+json">${JSON.stringify(page.jsonLd !== undefined ? page.jsonLd : defaultJsonLd).replace(/</g, '\\u003c')}</script>`;
   const bodyClass = page.bodyClass !== undefined
     ? page.bodyClass
-    : (page.layout === 'river' ? 'river-layout' : '');
+    : (isRiver ? 'river-layout' : '');
   const bodyOpenTag = bodyClass ? `<body class="${escapeAttr(bodyClass)}">` : '<body>';
 
   const html = `<!doctype html>
@@ -285,14 +300,14 @@ for (const page of pages) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>${fullTitle}</title>
-  <meta name="description" content="${page.description}">${robotsTag}
-  <link rel="canonical" href="https://cyrusalcala.com${page.path}">
+  <title>${renderedTitle}</title>
+  <meta name="description" content="${renderedDescription}">${robotsTag}
+  <link rel="canonical" href="${renderedCanonical}">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="${fullTitle}">
-  <meta property="og:description" content="${page.description}">
-  <meta property="og:url" content="https://cyrusalcala.com${page.path}">
-  <meta property="og:image" content="${ogImageUrl}">
+  <meta property="og:title" content="${renderedOgTitle}">
+  <meta property="og:description" content="${renderedDescription}">
+  <meta property="og:url" content="${renderedCanonical}">
+  <meta property="og:image" content="${renderedOgImage}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#ece7de">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">${siteCssTag}${extraCssTags}

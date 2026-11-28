@@ -169,11 +169,31 @@ test('SSRF URL guard: accepts safe public HTTPS URLs and blocks private/internal
     'https://2130706433/',
     'https://0x7f000001/',
     'https://0177.0.0.1/',
-    'https://127.1/'
+    'https://127.1/',
+    'https://localhost../',
+    'https://foo.internal../',
+    'https://foo.local../',
+    'https://127.0.0.1../',
+    'https://.localhost/',
+    'https://[::ffff:0:127.0.0.1]/',
+    'https://[::ffff:0:a9fe:a9fe]/',
+    'https://[64:ff9b::127.0.0.1]/',
+    'https://[64:ff9b::169.254.169.254]/',
+    'https://[64:ff9b:1::10.0.0.1]/',
+    'https://[64:ff9b:1::198.51.100.1]/',
+    'https://[2001:0000:4136:e378::127.0.0.1]/',
+    'https://[2001:0000:4136:e378::80ff:fffe]/',
+    'https://[2001::1]/',
+    'HTTPS://github.com/x/y',
+    'HtTpS://github.com/x/y'
   ];
   for (const u of unsafeUrls) {
     assert.equal(isSafePublicHttpsUrl(u), false, `expected unsafe URL rejected: ${String(u)}`);
   }
+
+  // Public IPv6 and public NAT64 controls remain allowed
+  assert.equal(isSafePublicHttpsUrl('https://[2606:4700:4700::1111]/'), true);
+  assert.equal(isSafePublicHttpsUrl('https://[64:ff9b::1.1.1.1]/'), true);
 });
 
 test('JSON schemas: all 6 schemas load cleanly and validate positive and negative fixtures', () => {
@@ -381,6 +401,180 @@ test('build-site.cjs: supports layout:river, optional fields, noindex sitemap ex
     assert.ok(headers.includes('/freebies/*'));
     assert.ok(headers.includes("Content-Security-Policy: default-src 'self'; script-src 'self';"));
     assert.ok(headers.includes('/freebies/data/version.json'));
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('regression (Challenger 1): contributor.url SSRF, inverted event range, calendar-strict dates, prose placeholders, and unavailable collisions', () => {
+  const now = new Date('2026-11-28T12:00:00Z');
+
+  // 1. contributor.url SSRF rejected by explainEligibility
+  const badContributorRes = makeSyntheticResource({
+    contributor: { name: 'Metadata', url: 'https://169.254.169.254/latest/meta-data/' }
+  });
+  const contribEval = explainEligibility(badContributorRes, now);
+  assert.equal(contribEval.eligible, false);
+  assert.ok(contribEval.reasons.includes('unsafe_contributor_url'));
+
+  // 2. Inverted event range (ends_at <= starts_at) rejected
+  const invertedEventRes = makeSyntheticResource({
+    access: { class: 'time_limited_event' },
+    event: { starts_at: '2026-12-20T00:00:00Z', ends_at: '2026-12-10T00:00:00Z' }
+  });
+  const eventEval = explainEligibility(invertedEventRes, now);
+  assert.equal(eventEval.eligible, false);
+  assert.ok(eventEval.reasons.includes('invalid_event_range'));
+
+  // 3. Calendar-strict ISO-8601 date-time validation (reject rollover dates, accept valid leap day)
+  const { index } = loadSchemas(SCHEMAS_DIR);
+  const snapEntry = index.byFile.get('catalog.snapshot.schema.json');
+  for (const badDate of [
+    '2026-02-30T00:00:00Z',
+    '2026-02-29T00:00:00Z',
+    '2026-04-31T00:00:00Z',
+    '2026-11-28T25:00:00Z'
+  ]) {
+    const errs = validateAgainstSchema(
+      makeSyntheticSnapshot({ generated_at: badDate }),
+      snapEntry.schema,
+      index,
+      'snapshot',
+      snapEntry.dir
+    );
+    assert.ok(errs.length > 0, `expected invalid calendar date rejected: ${badDate}`);
+  }
+  assert.deepEqual(
+    validateAgainstSchema(
+      makeSyntheticSnapshot({ generated_at: '2024-02-29T00:00:00Z' }),
+      snapEntry.schema,
+      index,
+      'snapshot',
+      snapEntry.dir
+    ),
+    []
+  );
+
+  // 4. validateFreebies: prose example.com, unavailable/changes placeholder scan, contributor.url, and unavailable slug/ID collision
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'river-reg-'));
+  try {
+    fs.mkdirSync(path.join(tmpDir, 'docs', 'freebies', 'schemas'), { recursive: true });
+    fs.mkdirSync(path.join(tmpDir, 'data', 'freebies'), { recursive: true });
+    for (const f of SCHEMA_FILES) {
+      fs.copyFileSync(path.join(SCHEMAS_DIR, f), path.join(tmpDir, 'docs', 'freebies', 'schemas', f));
+    }
+
+    const activeRes = makeSyntheticResource({
+      stable_id: 'github:repo:900001',
+      slug: 'shared-slug',
+      summary: 'See https://example.com for more info.',
+      contributor: { name: 'Bad', url: 'https://169.254.169.254/latest/meta-data/' }
+    });
+    const snap = makeSyntheticSnapshot({
+      resources: [activeRes],
+      unavailable: [
+        {
+          stable_id: 'github:repo:900001',
+          slug: 'shared-slug',
+          title: 'Visit example.org for details.',
+          reason: 'withdrawn',
+          alternative_stable_id: null,
+          at: '2026-11-28T00:00:00Z'
+        },
+        {
+          stable_id: 'github:repo:900002',
+          slug: 'unavail-dup',
+          title: 'Valid title',
+          reason: 'expired',
+          alternative_stable_id: null,
+          at: '2026-11-28T00:00:00Z'
+        },
+        {
+          stable_id: 'github:repo:900002',
+          slug: 'unavail-dup',
+          title: 'Another valid title',
+          reason: 'expired',
+          alternative_stable_id: null,
+          at: '2026-11-28T00:00:00Z'
+        }
+      ],
+      changes: [
+        {
+          stable_id: 'github:repo:todo-change',
+          action: 'published',
+          at: '2026-11-28T00:00:00Z',
+          catalog_version: 1
+        }
+      ]
+    });
+    fs.writeFileSync(path.join(tmpDir, 'data', 'freebies', 'catalog.snapshot.json'), JSON.stringify(snap));
+    fs.writeFileSync(
+      path.join(tmpDir, 'data', 'freebies', 'version.json'),
+      JSON.stringify({
+        catalog_version: 1,
+        generated_at: '2026-11-28T00:00:00Z',
+        last_success_at: '2026-11-28T00:00:00Z',
+        pipeline_status: 'ok'
+      })
+    );
+
+    const res = validateFreebies(tmpDir);
+    assert.equal(res.ok, false);
+    assert.ok(res.issues.some((i) => i.includes('unsafe_contributor_url') || i.includes('contributor.url is not a safe')));
+    assert.ok(res.issues.some((i) => i.includes('snapshot.resources[0].summary: placeholder text detected')));
+    assert.ok(res.issues.some((i) => i.includes('snapshot.unavailable[0].title: placeholder text detected')));
+    assert.ok(res.issues.some((i) => i.includes('snapshot.changes[0].stable_id: placeholder text detected')));
+    assert.ok(res.issues.some((i) => i.includes('snapshot.unavailable[0]: duplicate or colliding slug "shared-slug"')));
+    assert.ok(res.issues.some((i) => i.includes('snapshot.unavailable[0]: duplicate or colliding stable_id "github:repo:900001"')));
+    assert.ok(res.issues.some((i) => i.includes('snapshot.unavailable[2]: duplicate or colliding slug "unavail-dup"')));
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('regression (Challenger 2 F-CHAL2-01): escapes river head metadata while leaving non-river portfolio pages untouched', () => {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'river-esc-'));
+  try {
+    fs.mkdirSync(path.join(tmpDir, 'scripts'), { recursive: true });
+    fs.mkdirSync(path.join(tmpDir, 'src'), { recursive: true });
+    fs.mkdirSync(path.join(tmpDir, 'build'), { recursive: true });
+
+    fs.copyFileSync(path.join(ROOT, 'scripts', 'build-site.cjs'), path.join(tmpDir, 'scripts', 'build-site.cjs'));
+    fs.copyFileSync(path.join(ROOT, 'src', 'contact.cjs'), path.join(tmpDir, 'src', 'contact.cjs'));
+    fs.copyFileSync(path.join(ROOT, 'src', 'fonts.css'), path.join(tmpDir, 'src', 'fonts.css'));
+    fs.copyFileSync(path.join(ROOT, 'src', 'site.css'), path.join(tmpDir, 'src', 'site.css'));
+    fs.copyFileSync(path.join(ROOT, 'src', 'site.js'), path.join(tmpDir, 'src', 'site.js'));
+
+    const mockPages = [
+      { path: '/', title: 'Portfolio & Systems', description: 'Design & Code', body: '<h1>Home</h1>' },
+      { path: '/404/', title: 'Not Found', description: '404', body: '<h1>404</h1>' },
+      {
+        path: '/freebies/edge/',
+        title: 'Edge "Title" <Test> & \'Single\'',
+        titleSuffix: ' | Custom',
+        description: 'Desc with "quotes" & <tag> \'single\'',
+        layout: 'river',
+        ogImage: '/freebies/og/test"img.png',
+        body: '<h1>Edge</h1>'
+      }
+    ];
+    fs.writeFileSync(path.join(tmpDir, 'src', 'pages.cjs'), `module.exports = ${JSON.stringify(mockPages)};\n`);
+
+    execFileSync(process.execPath, [path.join(tmpDir, 'scripts', 'build-site.cjs')], {
+      cwd: tmpDir,
+      stdio: 'pipe'
+    });
+
+    const portfolioHtml = fs.readFileSync(path.join(tmpDir, 'build', 'index.html'), 'utf8');
+    assert.ok(portfolioHtml.includes('<title>Portfolio & Systems — Cyrus Alcala</title>'));
+    assert.ok(portfolioHtml.includes('<meta name="description" content="Design & Code">'));
+
+    const riverHtml = fs.readFileSync(path.join(tmpDir, 'build', 'freebies', 'edge', 'index.html'), 'utf8');
+    assert.ok(riverHtml.includes('<title>Edge "Title" &lt;Test&gt; &amp; \'Single\' | Custom</title>'));
+    assert.ok(riverHtml.includes('<meta name="description" content="Desc with &quot;quotes&quot; &amp; &lt;tag&gt; &#39;single&#39;">'));
+    assert.ok(riverHtml.includes('<meta property="og:title" content="Edge &quot;Title&quot; &lt;Test&gt; &amp; &#39;Single&#39; | Custom">'));
+    assert.ok(riverHtml.includes('<meta property="og:description" content="Desc with &quot;quotes&quot; &amp; &lt;tag&gt; &#39;single&#39;">'));
+    assert.ok(riverHtml.includes('<meta property="og:image" content="https://cyrusalcala.com/freebies/og/test&quot;img.png">'));
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }

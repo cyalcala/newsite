@@ -14,10 +14,38 @@ const SCHEMA_FILES = [
 ];
 
 const ISO_DATE_TIME_RE =
-  /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/;
+  /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):(\d{2})(?:\.\d+)?(?:Z|([+-])(\d{2}):(\d{2}))$/;
 
 const PLACEHOLDER_TEXT_RE = /\b(?:TODO|TBD|FIXME|lorem\s+ipsum)\b/i;
-const PLACEHOLDER_HOST_RE = /(?:^|\/\/)(?:[a-z0-9-]+\.)?example\.(?:com|org|net)(?:[:/?#]|$)/i;
+const PLACEHOLDER_HOST_RE =
+  /(?:^|[^a-z0-9.-])(?:[a-z0-9-]+\.)*example\.(?:com|org|net)(?=$|[^a-z0-9.-]|\.(?:$|[^a-z0-9-]))/i;
+
+function isValidIsoDateTime(value) {
+  const m = ISO_DATE_TIME_RE.exec(value);
+  if (!m) return false;
+  const year = Number(m[1]);
+  const month = Number(m[2]);
+  const day = Number(m[3]);
+  const hour = Number(m[4]);
+  const minute = Number(m[5]);
+  const second = Number(m[6]);
+
+  if (month < 1 || month > 12) return false;
+  const isLeap = (year % 4 === 0 && year % 100 !== 0) || year % 400 === 0;
+  const daysInMonth = [31, isLeap ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][month - 1];
+  if (day < 1 || day > daysInMonth) return false;
+  if (hour < 0 || hour > 23) return false;
+  if (minute < 0 || minute > 59) return false;
+  if (second < 0 || second > 59) return false;
+
+  if (m[7]) {
+    const tzHour = Number(m[8]);
+    const tzMin = Number(m[9]);
+    if (tzHour < 0 || tzHour > 23 || tzMin < 0 || tzMin > 59) return false;
+  }
+
+  return Number.isFinite(Date.parse(value));
+}
 
 function getJsonType(value) {
   if (value === null) return 'null';
@@ -123,7 +151,7 @@ function validateAgainstSchema(value, schema, schemaIndex, loc = '$', currentSch
       }
     }
     if (schema.format === 'date-time') {
-      if (!ISO_DATE_TIME_RE.test(value) || !Number.isFinite(Date.parse(value))) {
+      if (!isValidIsoDateTime(value)) {
         errors.push(`${loc}: "${value}" is not a valid ISO-8601 date-time`);
       }
     } else if (schema.format === 'uri') {
@@ -340,6 +368,8 @@ function validateFreebies(rootDir = path.resolve(__dirname, '..')) {
 
   const eligibleSlugs = new Set();
   const eligibleIds = new Set();
+  const seenIds = new Set();
+  const seenSlugs = new Set();
 
   if (snapshot && Array.isArray(snapshot.resources)) {
     if (snapshot.counts && snapshot.counts.active !== snapshot.resources.length) {
@@ -348,8 +378,6 @@ function validateFreebies(rootDir = path.resolve(__dirname, '..')) {
       );
     }
 
-    const seenIds = new Set();
-    const seenSlugs = new Set();
     const evalNow = snapshot.generated_at || new Date();
 
     snapshot.resources.forEach((res, idx) => {
@@ -373,6 +401,9 @@ function validateFreebies(rootDir = path.resolve(__dirname, '..')) {
         if (!isSafePublicHttpsUrl(res.canonical_url)) {
           issues.push(`${loc}: canonical_url is not a safe https:// URL`);
         }
+        if (!res.contributor || !isSafePublicHttpsUrl(res.contributor.url)) {
+          issues.push(`${loc}: contributor.url is not a safe https:// URL`);
+        }
         if (!res.access || !isSafePublicHttpsUrl(res.access.evidence_url)) {
           issues.push(`${loc}: access.evidence_url is not a safe https:// URL`);
         }
@@ -390,6 +421,30 @@ function validateFreebies(rootDir = path.resolve(__dirname, '..')) {
         findPlaceholderStrings(res, loc, issues);
       }
     });
+  }
+
+  if (snapshot && Array.isArray(snapshot.unavailable)) {
+    const seenUnavailIds = new Set();
+    const seenUnavailSlugs = new Set();
+    snapshot.unavailable.forEach((item, idx) => {
+      const loc = `snapshot.unavailable[${idx}]`;
+      if (item && typeof item === 'object') {
+        if (seenIds.has(item.stable_id) || seenUnavailIds.has(item.stable_id)) {
+          issues.push(`${loc}: duplicate or colliding stable_id "${item.stable_id}"`);
+        }
+        seenUnavailIds.add(item.stable_id);
+
+        if (seenSlugs.has(item.slug) || seenUnavailSlugs.has(item.slug)) {
+          issues.push(`${loc}: duplicate or colliding slug "${item.slug}"`);
+        }
+        seenUnavailSlugs.add(item.slug);
+      }
+    });
+    findPlaceholderStrings(snapshot.unavailable, 'snapshot.unavailable', issues);
+  }
+
+  if (snapshot && Array.isArray(snapshot.changes)) {
+    findPlaceholderStrings(snapshot.changes, 'snapshot.changes', issues);
   }
 
   // Validate built /freebies/ HTML & endpoints when present

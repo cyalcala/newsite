@@ -161,10 +161,55 @@ function isBlockedIpv6(rawBracketHost) {
     if (isBlockedIpv4Uint32(ipv4)) return true;
   }
 
+  // IPv4-translated ::ffff:0:0/96 (RFC 2765)
+  const isV4Translated =
+    groups[0] === 0 &&
+    groups[1] === 0 &&
+    groups[2] === 0 &&
+    groups[3] === 0 &&
+    groups[4] === 0xffff &&
+    groups[5] === 0;
+  if (isV4Translated) {
+    const ipv4 = (((groups[6] << 16) | groups[7]) >>> 0);
+    if (isBlockedIpv4Uint32(ipv4)) return true;
+  }
+
+  // NAT64 well-known prefix 64:ff9b::/96 (RFC 6052)
+  const isNat64WellKnown =
+    groups[0] === 0x0064 &&
+    groups[1] === 0xff9b &&
+    groups[2] === 0 &&
+    groups[3] === 0 &&
+    groups[4] === 0 &&
+    groups[5] === 0;
+  if (isNat64WellKnown) {
+    const ipv4 = (((groups[6] << 16) | groups[7]) >>> 0);
+    if (isBlockedIpv4Uint32(ipv4)) return true;
+  }
+
+  // NAT64 local-use prefix 64:ff9b:1::/48 (RFC 8215 — non-globally-routable)
+  if (groups[0] === 0x0064 && groups[1] === 0xff9b && groups[2] === 0x0001) {
+    return true;
+  }
+
   // 6to4 2002::/16 embedding a private IPv4 address
   if (groups[0] === 0x2002) {
     const ipv4 = (((groups[1] << 16) | groups[2]) >>> 0);
     if (isBlockedIpv4Uint32(ipv4)) return true;
+  }
+
+  // Teredo 2001:0000::/32 (RFC 4380): validate server IPv4, XORed client IPv4, and raw tail IPv4
+  if (groups[0] === 0x2001 && groups[1] === 0x0000) {
+    const serverIpv4 = (((groups[2] << 16) | groups[3]) >>> 0);
+    const xorClientIpv4 = ((((groups[6] ^ 0xffff) << 16) | (groups[7] ^ 0xffff)) >>> 0);
+    const rawTailIpv4 = (((groups[6] << 16) | groups[7]) >>> 0);
+    if (
+      isBlockedIpv4Uint32(serverIpv4) ||
+      isBlockedIpv4Uint32(xorClientIpv4) ||
+      isBlockedIpv4Uint32(rawTailIpv4)
+    ) {
+      return true;
+    }
   }
 
   return false;
@@ -209,7 +254,7 @@ function isSafePublicHttpsUrl(rawUrl) {
   if (rawUrl.trim() !== rawUrl) return false;
   // eslint-disable-next-line no-control-regex
   if (/[\s\u0000-\u001f\u007f]/.test(rawUrl)) return false;
-  if (!rawUrl.toLowerCase().startsWith('https://')) return false;
+  if (!rawUrl.startsWith('https://')) return false;
   if (rawUrl.includes('#')) return false;
 
   const rawHost = extractRawAuthorityHost(rawUrl);
@@ -229,8 +274,9 @@ function isSafePublicHttpsUrl(rawUrl) {
 
   let host = parsed.hostname.toLowerCase();
   if (!host) return false;
+  if (host.startsWith('.') || host.includes('..')) return false;
   if (host.endsWith('.')) host = host.slice(0, -1);
-  if (!host) return false;
+  if (!host || host.endsWith('.')) return false;
 
   if (BLOCKED_HOSTNAMES.has(host)) return false;
   for (const suffix of BLOCKED_HOST_SUFFIXES) {
@@ -290,6 +336,12 @@ function explainEligibility(resource, now = new Date()) {
     reasons.push('unsafe_canonical_url');
   }
 
+  if (!resource.contributor || typeof resource.contributor !== 'object' || Array.isArray(resource.contributor)) {
+    reasons.push('missing_contributor');
+  } else if (!isSafePublicHttpsUrl(resource.contributor.url)) {
+    reasons.push('unsafe_contributor_url');
+  }
+
   if (!resource.access || typeof resource.access !== 'object' || Array.isArray(resource.access)) {
     reasons.push('missing_access');
   } else {
@@ -314,16 +366,30 @@ function explainEligibility(resource, now = new Date()) {
     if (typeof resource.event !== 'object' || Array.isArray(resource.event)) {
       reasons.push('invalid_event_object');
     } else {
-      if (resource.event.starts_at != null && !Number.isFinite(Date.parse(resource.event.starts_at))) {
-        reasons.push('invalid_event_starts_at');
+      let startsMs = null;
+      let endsMs = null;
+      if (resource.event.starts_at != null) {
+        startsMs = Date.parse(resource.event.starts_at);
+        if (!Number.isFinite(startsMs)) {
+          reasons.push('invalid_event_starts_at');
+        }
       }
       if (resource.event.ends_at != null) {
-        const endsMs = Date.parse(resource.event.ends_at);
+        endsMs = Date.parse(resource.event.ends_at);
         if (!Number.isFinite(endsMs)) {
           reasons.push('invalid_event_ends_at');
         } else if (endsMs <= nowMs) {
           reasons.push('event_expired');
         }
+      }
+      if (
+        startsMs !== null &&
+        endsMs !== null &&
+        Number.isFinite(startsMs) &&
+        Number.isFinite(endsMs) &&
+        endsMs <= startsMs
+      ) {
+        reasons.push('invalid_event_range');
       }
     }
   }
