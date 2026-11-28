@@ -1,0 +1,19 @@
+# Template Cloudflare Worker config for AI Freebies River scheduled refresh.
+# Placeholder IDs ONLY — do NOT commit real Cloudflare account/database IDs or tokens.
+name = "ai-freebies-river-cron"
+main = "index.ts"
+compatibility_date = "2026-11-01"
+workers_dev = false
+
+[triggers]
+crons = ["0 */6 * * *"]
+
+[vars]
+RIVER_PUBLISH_ENABLED = "true"
+
+# Replace database_id with your provisioned Cloudflare D1 database UUID before deploying.
+[[d1_databases]]
+binding = "RIVER_CATALOG_DB"
+database_name = "ai-freebies-river-catalog"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "../migrations/catalog"
