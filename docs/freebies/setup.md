@@ -44,4 +44,20 @@ npm run river:export -- --remote-d1 --d1-config river/worker/wrangler.owner.toml
 Review the JSON diff, record the version and SHA-256, and use a review branch to copy both files to `data/freebies/` and rebuild. Check a second run republishes zero unchanged entries. Test changed access, pause and interrupted writes on isolated data. Measure usage before activating a cadence. If authorized, schedule the same commands on an existing trusted runner with one active job, an elapsed-time cap and a review branch for updated artifacts. The included optional Worker exposes a health probe and authenticated trigger endpoint. Its checked-in configuration has no Lake binding, so it does not perform the ingest-to-snapshot sequence. The runner is the publishing path.
 
 6. After explicit preview approval, deploy the verified `build/` to an isolated Pages preview branch and run the release checks against the returned URL. Confirm the portfolio project’s target branch in Pages before sending any build. Do not use `main` or the live hostname for rehearsal.
-7. After explicit production approval, use the verified current portfolio as the base for the reviewed static bundle. Pages direct uploads replace the production bundle. The live FRAME / FORM build observed on 2026-11-28 differs from this branch's portfolio, so first obtain the current source or complete deployed artifact. Use the existing `cyrusalcala` Pages project. Keep the last-good deploy available for rollback. Check the current studio routes, downloads and interactions, then verify the River canonical route, version/index cache headers, RSS, OG assets, case-study link and QR arrival on the custom domain.
+7. After explicit production approval, publish any reviewed snapshot using the scoped route below. If integrating into the studio’s Pages build in the future, obtain the current FRAME / FORM source or complete deployed artifact first. A Pages direct upload replaces the production bundle.
+
+## Publish the static River
+
+The first live snapshot uses a dedicated static-assets Worker named `ai-freebies-river-static` on `cyrusalcala.com`. Its four routes are the exact River and case study URLs and their slash-delimited subpaths. The existing portfolio and its assets continue to come from the studio's Pages project. See the [deployment record](../handoff/DEPLOYMENT_STATUS.md).
+
+For an approved update, use Cloudflare access for the account and zone that own `cyrusalcala.com`. Wrangler device login can request `account:read`, `user:read`, `zone:read`, `workers_scripts:write` and `workers_routes:write`. Reuse the existing Worker name and route patterns. Keep the authentication in a protected runner or local profile.
+
+```sh
+npm run build
+npm run validate
+river_config=$(node scripts/prepare-river-route.cjs)
+npx wrangler deploy --dry-run --config "$river_config"
+npx wrangler deploy --config "$river_config"
+```
+
+Save the previously serving Worker version before publishing an update. Check the `/freebies` redirect, homepage, catalog search, data/cache headers, RSS, sitemap, preview image, QR download, case study and a missing River route. Confirm the FRAME / FORM homepage, Work, Lab, Useful Stuff, contact and media still serve. Roll back a later upload by selecting the prior Worker version in Cloudflare. To revert the first River launch, remove the four River Worker routes through the Cloudflare dashboard. The Pages project stays in place.

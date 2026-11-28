@@ -7,6 +7,6 @@ Continuation began from `b90ca43eec629474bad70b8ae03feb104de3f4a2` on `feat/free
 | M1–M5 | Existing foundations, curation, pipeline, frontend and six deterministic Lab tools were found on the branch. The M5 fixes and M2b work were already present. Integration defects discovered later are recorded separately. |
 | M6 | The real catalog published 162 qualified entries from 27 registered sources. Version 1 became the committed snapshot. The portfolio case study, work and footer paths, sharing assets, QR round-trip and role-to-evidence record are present. |
 | M7 | The 206-page build, static validation, CSS lint, 110 tests, eight Jev offline checks and dependency audits passed. All 774 local browser cases passed. After the initial hosted run surfaced timing issues, 48 affected cases passed across the six profiles. Lighthouse and Impeccable evidence is recorded in [verification](VERIFICATION_STATUS.md). |
-| Release | The review build is local. Remote rehearsal, owner visual/content approval and production release remain separate gates. |
+| Release | Snapshot version 1 is live at `https://cyrusalcala.com/freebies/` via approved static-only routes. The FRAME / FORM studio stays on its existing Pages deployment. Remote content refresh rehearsal remains separate. |
 
 See the [benchmark](../freebies/benchmark.md), [role evidence](../freebies/role-evidence.md), [actual screenshots](../freebies/evidence/) and [deployment status](DEPLOYMENT_STATUS.md).

@@ -35,6 +35,8 @@ The Google AI Professional Certificate is documented from Cyrus's supplied PDF, 
 
 ## Deploy
 
+The live FRAME / FORM portfolio is a separate Pages build. Use its current source or full deployment bundle when updating that Pages project. For River-only updates, use the [scoped static deployment](docs/freebies/setup.md#publish-the-static-river).
+
 ```sh
 npx wrangler pages deploy build --project-name=cyrusalcala --branch=main
 node scripts/check-deployment.cjs https://cyrusalcala.com

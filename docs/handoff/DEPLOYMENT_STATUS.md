@@ -1,21 +1,23 @@
 # Deployment status
 
-The production portfolio is documented at `https://cyrusalcala.com`, on Pages project `cyrusalcala`. The River review branch is `feat/freebies-river`. Review HTML, CSS, assets and static endpoints are generated in `build/`.
+The production portfolio at `https://cyrusalcala.com` uses Pages project `cyrusalcala`. The River is live at `https://cyrusalcala.com/freebies/`. Its source remains on `feat/freebies-river`.
 
 | Surface | Verification |
 | --- | --- |
 | Local platform | Node SQLite and Wrangler’s emulated D1 binding completed the 162-record pipeline. Worker bundle and D1 migration local dry runs were exercised. |
-| Credentials | No configured Cloudflare or Turso credentials for the River were present in the selected environment. GitHub branch access was available. |
+| Credentials | The owner authorized temporary Cloudflare device sessions for Pages inspection and the scoped static launch. Turso and D1 refresh credentials were outside that launch. |
 | Target setup | The constrained D1 binding path requires explicit `--remote-d1` and a private Wrangler config. [Exact setup and owner controls](../freebies/setup.md) describe permissions, migrations, dry run, seed, export and preview. |
-| Runtime design | Pages serves validated static files. Browsing requires zero D1/Turso reads and zero paid inference. |
-| Release | Current verification applies to a local build. Cloudflare preview, production release, remote cost/headroom and device-level QR checks remain owner-controlled. |
+| Runtime design | Pages serves the FRAME / FORM studio. A static-assets Worker serves River and its case study. Browsing requires zero D1/Turso reads and zero paid inference. |
+| Release | The first static snapshot is live. Remote ingestion quotas, scheduled refresh and device-level QR checks remain separate. |
 
 The deployment and rollback procedures live in [setup](../freebies/setup.md) and [runbook](../freebies/runbook.md).
 
-## Production launch check, 2026-11-28
+## Production launch, 2026-11-28
 
-The owner approved publishing River on the existing domain. Both `https://cyrusalcala.com/` and `https://cyrusalcala.pages.dev/` serve FRAME / FORM. The corresponding home page in `newsite` at `main` (`3ec9986`) and in the reviewed River revision (`65629fa`) is the September website studio. The deployed sitemap includes film studies and Useful Stuff routes absent from these Git builds. `/freebies/` and `/work/ai-freebies-river/` returned HTTP 404 on the custom domain.
+Cloudflare showed that FRAME / FORM was deployed from `6bbf335`, which was unavailable in GitHub. A full Pages direct upload of the reviewed River revision (`65629fa`) would have replaced the studio. The owner approved a static-assets Worker scoped to the River and its case study.
 
-Build and static validation passed again for `65629fa` with 206 HTML pages and 162 catalog entries. Use the current FRAME / FORM source or its complete deployment bundle as the base for a combined Pages upload. A direct upload of the reviewed River branch's entire `build/` would replace the current site. Verify the existing homepage, Work, Lab, Useful Stuff, contact and media alongside the River routes before promotion, and record the previous production deployment ID for rollback.
+- Worker `ai-freebies-river-static`, version `9c407545-13d6-4914-b4bb-159246718f7b`. Its four route patterns are `cyrusalcala.com/freebies`, `cyrusalcala.com/freebies/*`, `cyrusalcala.com/work/ai-freebies-river`, and `cyrusalcala.com/work/ai-freebies-river/*`.
+- FRAME / FORM remained on Pages deployment `b5fde482-e2d3-4fa5-b4bc-fd42eb7c2525`. Its homepage, Work, Lab, Useful Stuff and contact routes passed HTTP checks, and the studio stylesheet and featured image matched their prior hashes.
+- The live River checks covered the canonical redirect, HTML, catalog with 162 entries, RSS, sitemap, QR, OG image, cache and security headers, case study, and expected 404. Production DNS and billing settings stayed in place. The PR remains a draft.
 
-Wrangler reported no active Cloudflare authentication. The first device authorization expired before sign-in completed. A new device authorization and the current studio source or full bundle are pending. No upload was attempted.
+The [static release procedure](../freebies/setup.md#publish-the-static-river) records how to update and roll back the scoped routes.
