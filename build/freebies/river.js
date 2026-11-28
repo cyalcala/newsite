@@ -1143,6 +1143,7 @@
     }
 
     if (!updateSlot || typeof window.fetch !== 'function') return;
+    document.body.appendChild(updateSlot);
 
     let pollTimer = null;
     let errorCount = 0;
@@ -1173,21 +1174,14 @@
 
     function renderUpdateBanner(remoteVersion) {
       if (updateSlot.querySelector('[data-river-refresh-notice]')) return;
-      const box = makeEl('div', 'river-live-notice');
-      box.setAttribute('data-river-refresh-notice', String(remoteVersion));
-      box.appendChild(makeEl('span', '', 'New discoveries available (Snapshot v' + remoteVersion + ').'));
-      const actions = makeEl('div', 'river-live-notice-actions');
-      const refreshBtn = makeEl('button', 'river-btn river-btn-primary', 'Refresh page');
+      const refreshBtn = makeEl('button', 'river-btn river-btn-primary river-refresh-button', 'New discoveries available');
       refreshBtn.type = 'button';
+      refreshBtn.setAttribute('data-river-refresh-notice', String(remoteVersion));
+      refreshBtn.setAttribute('aria-label', 'New discoveries available. Refresh page');
       refreshBtn.addEventListener('click', function () {
         window.location.reload();
       });
-      actions.appendChild(refreshBtn);
-      const latestLink = makeEl('a', 'river-btn river-btn-secondary', 'See latest');
-      latestLink.href = '/freebies/latest/';
-      actions.appendChild(latestLink);
-      box.appendChild(actions);
-      updateSlot.appendChild(box);
+      updateSlot.appendChild(refreshBtn);
     }
 
     function checkVersion() {

@@ -48,6 +48,13 @@ export interface ExportSnapshotResult {
   snapshotSha256: string;
 }
 
+export function createResourceSchemaCheck(schemasDir: string): (resource: unknown) => boolean {
+  const { index, issues } = loadSchemas(schemasDir);
+  const entry = index.byFile.get('resource.schema.json');
+  if (!entry || issues.length) throw new Error('Cannot load the publication resource schema');
+  return (resource) => validateAgainstSchema(resource, entry.schema, index, 'resource', entry.dir).length === 0;
+}
+
 function writeFileAtomic(targetPath: string, content: string): void {
   fs.mkdirSync(path.dirname(targetPath), { recursive: true });
   const tmpPath = `${targetPath}.tmp-${process.pid}-${Date.now()}`;

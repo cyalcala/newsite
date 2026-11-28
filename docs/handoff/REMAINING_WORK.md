@@ -2,8 +2,7 @@
 
 ## Review branch
 
-- Reconcile the final 774-test Playwright matrix, Impeccable report and Lighthouse metrics with the screenshots and case study.
-- Record the review results in [final review](../freebies/final-review.md) and the draft PR against `main`.
+The local delivery and verification are recorded in [final review](../freebies/final-review.md). [Draft PR #1](https://github.com/cyalcala/newsite/pull/1) carries the build and evidence for review. Use its Checks tab for the hosted rerun.
 
 ## Owner release gate
 

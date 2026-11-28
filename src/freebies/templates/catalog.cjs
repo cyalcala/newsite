@@ -153,6 +153,7 @@ function renderCatalogPage(data) {
 
     ${renderFreshnessSlots(data.snapshot)}
 
+    <h2 class="river-sr-only">Catalog results</h2>
     <div class="river-catalog-status-bar">
       <p id="river-catalog-count" class="river-results-count" data-river-results-count>Showing ${escapeHtml(String(firstPage.length))} of ${escapeHtml(String(totalDefault))} verified resources</p>
       <div id="river-catalog-live" class="river-sr-only" aria-live="polite"></div>

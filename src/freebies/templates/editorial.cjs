@@ -66,6 +66,7 @@ function renderLatestPage(data) {
 
 <section class="river-section" aria-label="Chronological catalog changes">
   <div class="river-container">
+    <h2 class="river-sr-only">Publication history</h2>
     ${listHtml}
   </div>
 </section>`;

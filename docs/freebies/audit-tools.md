@@ -13,7 +13,7 @@ All packages below are pinned to exact versions (`--save-dev --save-exact`) so r
 |---|---|---|---|---|
 | `impeccable` (`pbakaus/impeccable`) | `4.11.1` (`2fc5e1459efbbf06d92c7306517c286bf12490cf`, CLI `@impeccable/cli-linux-x64@0.1.31`) | `Apache-2.0` | 62 deterministic anti-slop, typography, contrast, layout, and motion checks (`detect` mode only; zero LLM/API key). | `npx impeccable detect src/freebies/ build/freebies/ --json` |
 | `heydamir/unslop` | Commit `620163eedb3529d9cd23a3994ed8d287d06f760d` (2026-11-15) | `CC-BY-4.0` (attribution required) | Offline UI/UX refinement checklist (4px grid, neutral ramp, contrast, 1.5-stroke line icons, factual copy, weight discipline). Not an npm dependency. | Manual/reviewer pass using `docs/freebies/design-system.md` |
-| `@playwright/test` | `1.65.1` | `Apache-2.0` | Cross-engine functional & visual regression testing (Chromium, Firefox, WebKit via `/opt/ms-playwright`). | `npm run test:e2e` |
+| `@playwright/test` | `1.65.1` | `Apache-2.0` | Cross-engine functional & visual regression testing (Chromium, Firefox and WebKit using Playwright’s browser cache or a configured installation). | `npm run test:e2e` |
 | `@axe-core/playwright` | `4.14.1` | `MPL-2.0` | Automated WCAG 2.2 AA accessibility scans inside Playwright tests (paired with manual keyboard/zoom/SR checks). | Executed via `npm run test:e2e` |
 | `@lhci/cli` (`lighthouse`) | `0.16.1` (`lighthouse@13.6.0`) | `Apache-2.0` | Representative mobile performance (`>=90`) and accessibility (`>=95`) lab proxy budgets. | `npm run lighthouse` |
 | `stylelint` + `stylelint-config-standard` | `18.1.0` + `41.1.0` | `MIT` | Deterministic CSS linting scoped strictly to `src/freebies/**/*.css`. | `npm run lint:css` |
@@ -45,7 +45,8 @@ All packages below are pinned to exact versions (`--save-dev --save-exact`) so r
 
 ---
 
-## 4. Vulnerability Audit Caveat (`npm audit --omit=dev` vs Full `npm audit`)
+## 4. Dependency audit
 
-- `npm audit --omit=dev` reports **0 vulnerabilities** (required CI and release gate).
-- Full `npm audit` (including `devDependencies`) reports **4 dev-only advisories** (`1 moderate, 3 high`) inside `wrangler@4.136.3` → `miniflare@5.20260921.0-alpha`, which pins exact `sharp@0.35.4` and `undici@7.29.0` internally (`npm` nests `sharp@0.35.4` inside `miniflare` even with top-level `sharp@0.35.5`). Do not force-downgrade `wrangler` without re-verifying local D1.
+On November 28, 2026, both `npm audit --omit=dev` and full `npm audit` returned zero known vulnerabilities with Wrangler 4.169.0. The previous Wrangler tree resolved vulnerable versions of Miniflare, sharp and Undici. The replacement passed local D1 migrations, publication and export, the Worker dry run, and the local Pages route and header checks.
+
+The full audit covers tooling dependencies as well as the production dependency tree. Re-run it when changing the lockfile.

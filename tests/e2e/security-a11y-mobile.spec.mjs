@@ -134,8 +134,9 @@ test.describe('Tier 1 — Security, CSP, WCAG 2.2 AA & 8-Breakpoint Matrix (S2, 
 
     await page.setViewportSize({ width: 1280, height: 800 });
     for (const route of routes) {
-      const res = await page.goto(route);
-      expect(res?.status()).toBe(200);
+      expect((await request.get(route)).status()).toBe(200);
+      const navigation = await page.goto(route);
+      expect([200, 304]).toContain(navigation?.status());
       await assertSingleH1AndMainLandmark(page);
       await runAxeScan(page, { tags: ['wcag2a', 'wcag2aa', 'wcag22aa'] });
     }

@@ -1,7 +1,7 @@
 # Project: AI Freebies River (cyrusalcala.com/freebies)
 
 Owner: root Project Orchestrator (`.agents/teamwork/teamwork_preview_orchestrator_root`).
-Spec: `/home/antigravity/AI_Freebies_River_—_Teamwork_Master_Prompt_v8_—_Living_Portfolio_and_Career_Evidence.txt` (read fully) + `.agents/teamwork/ORIGINAL_REQUEST.md` + approved mockup `/home/antigravity/file_00000000ed8482099006c30bb0e6ce33.png`.
+Spec and authorized amendments: [Master Prompt v8](docs/handoff/ORIGINAL_REQUIREMENTS.md). The repo-only continuation starts with the [current project state](docs/handoff/PROJECT_STATE.md).
 User approval: "all approved, all proceed and all act in this." → execute autonomously; stop at reviewable PR (no merge / live deploy / DNS / billing / provisioning).
 
 Survey inputs (authoritative evidence — every sub-orchestrator should read the parts relevant to its scope):
@@ -57,7 +57,10 @@ Feature IDs refer to `.agents/teamwork/survey_specminer_reqs/handoff.md §1` (fu
 | Q16, D12–D15, D19–D21, all §4 gates | E2E 100% pass (Tiers 1–4), Tier-5 adversarial hardening, final quality wave (Creative Director / UX / Technical Auditor, Lighthouse, axe, screenshots, rubric, scenario reviews), NEXT_STEPS.md, PR opened, stop at owner gate | M7 (Final) |
 | Opaque-box E2E suite (Tiers 1–4), TEST_INFRA.md, TEST_READY.md | E2E Testing Track | E2E |
 
-## Milestones
+## Original milestone plan
+
+The table below preserves the initial Teamwork work plan. The [handoff state](docs/handoff/PROJECT_STATE.md) records implementation and verification after resumption.
+
 | # | Name | Scope | Dependencies | Status |
 |---|------|-------|--------------|--------|
 | M1 | Foundation & frozen contracts | Feature branch `feat/freebies-river` from 3ec9986; `.agents/` gitignored; build-site.cjs optional page fields + river layout + `rm -rf build/freebies` only; `src/freebies/pages.cjs` stub wired into `src/pages.cjs`; `scripts/validate-freebies.cjs` chained into validate; JSON Schemas + empty-but-valid snapshot; pinned devDeps + npm scripts; CI workflow (mocks only); scoped `/freebies/*` headers/CSP; Phase-A docs (ADR/reference-architecture, data contract, threat model, source/license policy, design system/component map/wireframes/art plan, audit-tool manifest, workstream ownership) | none | DONE (`59bc7802`, `f77c20db`) |

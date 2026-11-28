@@ -292,7 +292,9 @@ export async function safeFetch(rawUrl: string, options: SafeFetchOptions = {}):
 
   let currentUrl = rawUrl;
   let method = options.method ?? 'GET';
-  let body = typeof options.body === 'string' || !options.body ? options.body : new Uint8Array(options.body);
+  let body: BodyInit | undefined = undefined;
+  if (typeof options.body === 'string') body = options.body;
+  else if (options.body) body = new Uint8Array(options.body).buffer;
   let currentHeaders = options.headers;
 
   for (let hop = 0; hop <= maxRedirects; hop += 1) {

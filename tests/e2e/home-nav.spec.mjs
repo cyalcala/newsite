@@ -240,6 +240,7 @@ test.describe('Home & Navigation — Tier 2 (Boundary / Negative / Error / Mobil
     // 1. Reduced motion emulation
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto(`${BASE_URL}/freebies/`, { waitUntil: 'domcontentloaded' });
+    await page.evaluate(() => document.fonts.ready);
 
     const activeInfiniteAnimations = await page.evaluate(() => {
       const running = [];
@@ -264,6 +265,7 @@ test.describe('Home & Navigation — Tier 2 (Boundary / Negative / Error / Mobil
     // 2. User-controlled pause toggle under normal motion
     await page.emulateMedia({ reducedMotion: 'no-preference' });
     await page.goto(`${BASE_URL}/freebies/`, { waitUntil: 'domcontentloaded' });
+    await page.evaluate(() => document.fonts.ready);
 
     const pauseBtn = page.getByRole('button', { name: /pause|play|resume|motion|river/i }).first();
     await expect(pauseBtn, 'Living river must expose a user-controlled pause button').toBeVisible();

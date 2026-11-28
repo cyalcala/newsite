@@ -14,7 +14,7 @@ import type { SourceEntry } from './shared/types.ts';
 import { openCatalogDb, type CatalogDb, type D1DatabaseLike } from './publish/catalog-db.ts';
 import { GATEWAY_AUTHORITY, publishResources } from './publish/gateway.ts';
 import { migrateCatalogDb } from './publish/migrator.ts';
-import { exportCatalogSnapshot } from './publish/snapshot-export.ts';
+import { createResourceSchemaCheck, exportCatalogSnapshot } from './publish/snapshot-export.ts';
 
 export interface ParsedCliArgs {
   command: string;
@@ -240,6 +240,7 @@ export async function runRiverCli(argv: readonly string[]): Promise<{ ok: boolea
         authority: GATEWAY_AUTHORITY,
         dryRun: args.dryRun,
         sourceRegistry: loadSourceRegistryMap(cfg.contentDir),
+        validateResource: createResourceSchemaCheck(cfg.schemasDir),
         now: nowIso
       });
       return { ok: result.status !== 'skipped_not_configured', data: result };

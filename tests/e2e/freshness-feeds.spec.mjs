@@ -292,6 +292,8 @@ test.describe('Tier 2 — Simulated Polling, Degradation, Error Recovery & Mobil
     await expect(searchBox).toBeVisible();
     await searchBox.focus();
     await searchBox.fill('video');
+    await expect(page).toHaveURL(/[?&]q=video/);
+    await page.evaluate(() => document.fonts.ready);
 
     await page.evaluate(() => window.scrollTo(0, 400));
     const canScroll = await page.evaluate(() => document.documentElement.scrollHeight > window.innerHeight);

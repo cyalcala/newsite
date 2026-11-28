@@ -464,7 +464,7 @@ function renderTrackDetailPage(track, data) {
 
 function renderKitsIndexPage(data) {
   const list = data.kits.length > 0
-    ? `<div class="river-editorial-grid">${data.kits
+    ? `<h2 class="river-sr-only">Browse outcome kits</h2><div class="river-editorial-grid">${data.kits
         .map((kit) => `<article class="river-editorial-panel"><h3><a href="/freebies/kits/${escapeAttr(kit.slug)}/">${escapeHtml(kit.title)}</a></h3><p>${escapeHtml(kit.summary)}</p><a class="river-btn river-btn-primary" href="/freebies/kits/${escapeAttr(kit.slug)}/">Open kit</a></article>`)
         .join('')}</div>`
     : renderEmptyOrQuietBanner('Outcome Kits index', 'No outcome kits are mounted in this build environment yet.', [{ label: 'Collections', href: '/freebies/collections/' }]);
@@ -481,7 +481,7 @@ function renderKitsIndexPage(data) {
 
 function renderTracksIndexPage(data) {
   const list = data.tracks.length > 0
-    ? `<div class="river-editorial-grid">${data.tracks
+    ? `<h2 class="river-sr-only">Browse learning tracks</h2><div class="river-editorial-grid">${data.tracks
         .map((track) => `<article class="river-editorial-panel"><h3><a href="/freebies/tracks/${escapeAttr(track.slug)}/">${escapeHtml(track.title)}</a></h3><p>${escapeHtml(track.summary)}</p><a class="river-btn river-btn-primary" href="/freebies/tracks/${escapeAttr(track.slug)}/">Open track</a></article>`)
         .join('')}</div>`
     : renderEmptyOrQuietBanner('Learning Tracks index', 'No learning tracks are mounted in this build environment yet.', [{ label: 'Collections', href: '/freebies/collections/' }]);

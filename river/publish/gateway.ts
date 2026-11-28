@@ -33,6 +33,7 @@ export interface PublishGatewayOptions {
   pipelineStatusOverride?: PipelineStatus;
   extraSecrets?: readonly string[];
   sourceRegistry?: ReadonlyMap<string, SourceEntry>;
+  validateResource?: (resource: unknown) => boolean;
 }
 
 export interface ReconcileResult {
@@ -391,7 +392,7 @@ async function publishUnderLease(
         eligible && source.allowed_hosts.includes(new URL(String(payload.canonical_url)).hostname);
       if (rawRow.candidate_state !== 'qualified' || rawRow.candidate_pending_observation !== null ||
           Number(rawRow.candidate_version) !== Number(row.content_version) || payload.source_id !== sourceId ||
-          !sourceAllowed || suppressedSet.has(row.stable_id) || !eligible) {
+          !sourceAllowed || suppressedSet.has(row.stable_id) || !eligible || !options.validateResource?.(payload)) {
         blocked += 1;
         if (!dryRun) {
           await lakeDb.execute(

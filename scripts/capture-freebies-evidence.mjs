@@ -48,6 +48,22 @@ try {
   await mobile.goto(base + '/freebies/catalog/', { waitUntil: 'networkidle' });
   await mobile.getByText('Catalog snapshot is stale.', { exact: false }).scrollIntoViewIfNeeded();
   await capture(mobile, 'catalog-stale-mobile');
+
+  await mobile.unroute('**/freebies/data/version.json');
+  await mobile.route('**/freebies/data/version.json', (route) => route.fulfill({ status: 503, body: 'Unavailable' }));
+  await mobile.goto(base + '/freebies/catalog/', { waitUntil: 'networkidle' });
+  await mobile.getByRole('button', { name: 'Retry update check' }).scrollIntoViewIfNeeded();
+  await capture(mobile, 'catalog-error-mobile');
+
+  await mobile.unroute('**/freebies/data/version.json');
+  await mobile.route('**/freebies/data/version.json', async (route) => {
+    const original = await route.fetch();
+    const metadata = await original.json();
+    await route.fulfill({ json: { ...metadata, catalog_version: metadata.catalog_version + 1 } });
+  });
+  await mobile.goto(base + '/freebies/catalog/?q=video', { waitUntil: 'networkidle' });
+  await mobile.getByRole('button', { name: /new discoveries available/i }).waitFor();
+  await capture(mobile, 'catalog-update-mobile');
 } finally {
   await browser?.close();
   await new Promise((resolve) => server.close(resolve));

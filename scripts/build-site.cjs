@@ -320,7 +320,8 @@ ${bodyOpenTag}
 
   const out = isHome ? 'build/index.html' : `build${page.path}index.html`;
   fs.mkdirSync(path.dirname(out), { recursive: true });
-  fs.writeFileSync(out, html);
+  const isNewRiverPage = isRiver || page.bodyClass === 'river-case';
+  fs.writeFileSync(out, isNewRiverPage ? html.replace(/^[\t ]+$/gm, '') : html);
 }
 
 fs.writeFileSync('build/site.css', fs.readFileSync('src/fonts.css', 'utf8') + '\n' + fs.readFileSync('src/site.css', 'utf8'));

@@ -16,7 +16,7 @@ import {
   setCatalogPaused
 } from '../../../river/publish/gateway.ts';
 import { migrateCatalogDb } from '../../../river/publish/migrator.ts';
-import { exportCatalogSnapshot } from '../../../river/publish/snapshot-export.ts';
+import { createResourceSchemaCheck, exportCatalogSnapshot } from '../../../river/publish/snapshot-export.ts';
 import { computeCanonicalUrlHash } from '../../../river/shared/hash.ts';
 import workerModule, { handleScheduled } from '../../../river/worker/index.ts';
 
@@ -24,6 +24,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '.
 const SCHEMAS_DIR = path.join(ROOT, 'docs', 'freebies', 'schemas');
 const sourceRegistry = new Map(JSON.parse(fs.readFileSync(path.join(ROOT, 'content/freebies/sources.registry.json'), 'utf8'))
   .sources.map((source) => [source.source_id, source]));
+const validateResource = createResourceSchemaCheck(SCHEMAS_DIR);
 
 function makeValidResource(overrides = {}) {
   const id = overrides.stable_id ?? 'curated:test-tool-1';
@@ -157,6 +158,7 @@ test('gateway: enforces authority, dry-run, pause, budget, anti-resurrection, st
     const dryRes = await publishResources(lakeDb, catalogDb, {
       authority: GATEWAY_AUTHORITY,
       sourceRegistry,
+      validateResource,
       dryRun: true
     });
     assert.equal(dryRes.status, 'dry_run');
@@ -174,6 +176,7 @@ test('gateway: enforces authority, dry-run, pause, budget, anti-resurrection, st
     const pubRes = await publishResources(lakeDb, catalogDb, {
       authority: GATEWAY_AUTHORITY,
       sourceRegistry,
+      validateResource,
       now: '2026-11-28T01:00:00Z'
     });
     assert.equal(pubRes.status, 'ok');
@@ -203,6 +206,7 @@ test('gateway: enforces authority, dry-run, pause, budget, anti-resurrection, st
     const resurrectRes = await publishResources(lakeDb, catalogDb, {
       authority: GATEWAY_AUTHORITY,
       sourceRegistry,
+      validateResource,
       now: '2026-11-28T03:00:00Z'
     });
     assert.equal(resurrectRes.blocked, 1);
@@ -372,7 +376,7 @@ test('publication overlaps and a failed catalog batch preserve the prior validat
   const lake = await openLakeDb({ driver: 'node-sqlite', url: ':memory:' });
   const catalog = await openCatalogDb({ url: ':memory:' });
   const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'river-failed-batch-'));
-  const options = { authority: GATEWAY_AUTHORITY, sourceRegistry, now: '2026-11-28T08:00:00Z' };
+  const options = { authority: GATEWAY_AUTHORITY, sourceRegistry, validateResource, now: '2026-11-28T08:00:00Z' };
   try {
     await migrateLake(lake);
     await migrateCatalogDb(catalog);
@@ -380,6 +384,11 @@ test('publication overlaps and a failed catalog batch preserve the prior validat
     await publishResources(lake, catalog, options);
     const before = await exportCatalogSnapshot(catalog, lake, { outDir, schemasDir: SCHEMAS_DIR, now: options.now });
     const prior = fs.readFileSync(before.snapshotPath);
+
+    await seedQualifiedCandidate(lake, makeValidResource({ stable_id: 'curated:incomplete', slug: 'incomplete', summary: '' }));
+    const invalid = await publishResources(lake, catalog, options);
+    assert.equal(invalid.blocked, 1);
+    assert.equal(invalid.confirmed, 0);
 
     await seedQualifiedCandidate(lake, makeValidResource({ stable_id: 'curated:second-tool', slug: 'second-tool' }));
     const lease = await acquireLease(lake, 'catalog-publication', 'overlap-test', 30);
