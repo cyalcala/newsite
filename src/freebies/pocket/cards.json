@@ -1,0 +1,50 @@
+[
+  {
+    "id": "write", "verb": "Write", "title": "Turn rough notes into a message", "example": "Moving the workshop",
+    "notes": "Saturday repair café. Old venue has a leak. Library offered the side room. Same time, 10 am–noon. Entrance on Pine St. Need volunteers there 15 min early. No idea about parking.",
+    "ask": "Write a sendable message for the people affected. Lead with what changes, keep the details they need to act, and separate anything meant only for a smaller group. Leave unresolved logistics out of the public announcement.",
+    "answer": "The repair café is moving to the library side room this Saturday. We’re still meeting from 10 am to noon. Please use the Pine Street entrance.\n\nFor volunteers only — please arrive at 9:45 am to help set up.",
+    "check": "Underline every time and place in the draft. Can you trace each one to the notes or a simple calculation? Parking is unknown. The message makes no promise about it.",
+    "stretch": "Give me a second version that fits on a door sign and can be understood by someone arriving at the old venue."
+  },
+  {
+    "id": "plan", "verb": "Plan", "title": "Find the first workable step", "example": "A bake sale with one oven",
+    "notes": "Need 24 muffins ready by 9 am. One tin holds 12. Each batch bakes 20 min. Preheat 10 min, mix 10 min, cool in the tin 5 min and pack both batches together in 5 min. One person. Oven can preheat while I mix.",
+    "ask": "Work backward from the deadline. Respect shared equipment, show which steps can overlap, and give me the latest start plus a sensible buffer. State any timing assumption.",
+    "answer": "Latest start 7:55 am. For 10 minutes of slack, start at 7:45.\n\n7:55–8:05  Preheat and mix.\n8:05–8:25  Bake batch one.\n8:25–8:30  Cool and free the tin.\n8:30–8:50  Bake batch two.\n8:50–8:55  Cool and free the tin.\n8:55–9:00  Pack both batches.\n\nAssumption to check — the stated times include loading, unloading and refilling the tin.",
+    "check": "Trace the one tin through the schedule. If the draft starts batch two at 8:25, it has used the tin twice.",
+    "stretch": "The oven now takes 20 minutes to preheat. Recalculate the latest start and show exactly which steps moved."
+  },
+  {
+    "id": "learn", "verb": "Learn", "title": "Understand an idea well enough to use it", "example": "When the average is misleading",
+    "notes": "I see mean and median on reports. Our five wait times in minutes were 2, 3, 3, 4, 18. I need to tell a teammate what a typical visitor experienced.",
+    "ask": "Explain the idea using my example. Show the arithmetic, give me one decision it supports, then ask one transfer question. Keep the answer to that question separate so I can try first.",
+    "answer": "Mean wait = (2 + 3 + 3 + 4 + 18) ÷ 5 = 6 minutes. Median wait = the middle value in order, 3 minutes.\n\nTell the team the median was 3 minutes and one person waited 18. Both details matter for staffing.\n\nTry this — if 18 became 28, which measure changes?\nAnswer after you try — the mean rises to 8. The median stays 3.",
+    "check": "Change one number and redo the arithmetic yourself. Could you explain why the middle value stayed put?",
+    "stretch": "Give me a different example where the median hides a problem. Let me diagnose it before showing the answer."
+  },
+  {
+    "id": "choose", "verb": "Compare", "title": "See what would change your decision", "example": "Choosing a print shop",
+    "notes": "Need 80 event programs. Shop A charges ₱12 each, pickup free. Shop B charges ₱9 each plus ₱200 delivery. Both can print the same paper. Arrival before Friday matters. Neither has confirmed timing.",
+    "ask": "Compare both options against my priorities. Show totals and the break-even point. Name the missing fact most likely to change the choice and give me one question to ask before committing.",
+    "answer": "At 80 copies, A costs ₱960 and B costs ₱920. B saves ₱40 if it arrives on time.\n\nB becomes cheaper at 67 copies (₱200 ÷ ₱3 = 66⅔).\n\nAsk each shop, “Can you confirm when all 80 copies will be ready for pickup or delivered before Friday?” Choose after a shop confirms the deadline.",
+    "check": "Reprice at 66 and 67 copies. Make sure the cheaper option changes sides and that delivery is counted exactly once.",
+    "stretch": "I might need only 60 copies. Give me the cheapest option at each quantity and a rule I can reuse."
+  },
+  {
+    "id": "review", "verb": "Review", "title": "Catch a mistake before it travels", "example": "A chart about support tickets",
+    "notes": "Draft headline — Our response time halved for all customers. Table shows median first response 8 hours in May, 4 in June. Email tickets only. May n=90, June n=120. Nothing about chat or call tickets.",
+    "ask": "Check each material claim against the source I supplied. Mark what is supported, overstated or unknown. Give me a correction I can publish and tell me what evidence would justify the stronger wording.",
+    "answer": "Supported — median first response for email tickets fell from 8 hours in May to 4 in June.\nOverstated — “all customers” includes channels absent from the table. A median also says nothing about every individual wait.\n\nRevised headline — Median first response time for email tickets fell from 8 hours to 4.\n\nTo assess the other channels, get comparable first-response records for chat and calls.",
+    "check": "Read the correction without the table. Can you still tell which channel and measure it covers?",
+    "stretch": "Give me a one-sentence footnote with the month and sample size for each group. Keep causal explanations out."
+  },
+  {
+    "id": "practice", "verb": "Practice", "title": "Rehearse an awkward conversation", "example": "A client asks for one more thing",
+    "notes": "I agreed to deliver three edited photos by Friday. Client just asked for a fourth and a caption. I can keep Friday for the original three, or quote the additions separately. I want a warm reply without making a new promise.",
+    "ask": "Play the other person for one turn using the facts I give you. Wait for my reply. Then give one specific observation about my reply and let me try again. Keep unagreed prices and deadlines open.",
+    "answer": "Client’s opening — Could you squeeze in a fourth photo and a caption by Friday?\n\nTry your reply aloud before reading on.\n\nOne possible reply — I can have the three agreed photos ready Friday. I’m happy to quote the fourth photo and caption separately. Would you like me to send that estimate?\n\nFeedback — The reply protects the original delivery and gives the client a clear next step.",
+    "check": "Circle each commitment in your reply. Which ones were already agreed? Which would need a new conversation?",
+    "stretch": "Play a client who pushes back once. After my response, identify the exact phrase that made my boundary clear."
+  }
+]

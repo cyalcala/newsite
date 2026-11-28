@@ -27,3 +27,7 @@ The [static release procedure](../freebies/setup.md#publish-the-static-river) re
 The live `ai-freebies-river-static` Worker serves version `4d279320-3672-4e07-b0fe-478c04b066c6` from source/build commit `ee40058`. The prior version `9c407545-13d6-4914-b4bb-159246718f7b` is the rollback target. The same four River and case study routes remain active.
 
 Public checks verified the new homepage, exact desktop/mobile artwork and CSS, catalog version 1 with 162 resources, RSS, sitemap, QR, case study and key FRAME / FORM routes. Two studio assets matched their pre-launch hashes. [Design and verification evidence](../freebies/final-review.md#reference-aligned-homepage-revision).
+
+## AI Pocket Guide · November 28, 2026
+
+The Pocket Guide is available as review-branch files and standalone downloads. The guide awaits owner visual review before release to the production domain.

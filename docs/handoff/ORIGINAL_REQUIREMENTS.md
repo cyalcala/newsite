@@ -233,3 +233,7 @@ Do not merge, deploy to the live domain, modify production DNS or provision bill
 The continuation begins at `b90ca43eec629474bad70b8ae03feb104de3f4a2`. Repository reality supersedes the earlier work order. The M5 security and accessibility changes and the M2b gateway, CLI and migration work were already present.
 
 Evidence for M6 and M7 is tracked in [project state](PROJECT_STATE.md), [verification](VERIFICATION_STATUS.md) and the [final review](../freebies/final-review.md). The repository’s printed canonical URLs are production targets. Local evidence does not authorize release or assert production deployment, paid-service usage, user adoption or employment outcomes.
+
+## AI Pocket Guide · November 28, 2026
+
+The owner supplied the original v8 document again and clarified that this freebie should serve general AI use across skills. The normalized text of the attachment matches the master prompt preserved above. The guide implements that direction inside the existing Prompt Builder.

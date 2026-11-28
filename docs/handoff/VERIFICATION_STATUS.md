@@ -22,3 +22,9 @@ These checks ran locally on November 28, 2026 with Node 22.23.5.
 Evidence and reproducible instructions are in [the browser setup](../../TEST_READY.md), [the benchmark](../freebies/benchmark.md), [the sharing pack](../freebies/sharing/README.md), and [the audit summary](../freebies/final-review.md).
 
 The later homepage layout revision passed 24 final affected tests across six browser profiles and a separate contrast recheck on the homepage. All three Lighthouse mobile runs scored 90 for performance and 100 for accessibility. The [release review](../freebies/final-review.md#reference-aligned-homepage-revision) distinguishes those results from the initial site audit.
+
+## AI Pocket Guide · November 28, 2026
+
+The 207-page build, static validation, CSS lint and all 110 repository tests passed. Local Playwright checks exercised all six cards and personalized prompt preparation at 360 and 1280 pixels in Chromium, Firefox and WebKit. Fragment links reopened the selected example. The six profiles had no horizontal overflow or page exceptions, and Axe reported zero WCAG A/AA findings on the sampled comparison view. Chromium also opened the extracted HTML offline and prepared a prompt. With JavaScript disabled the six examples remained readable.
+
+The tagged PDF contains six pages. Text extraction found an example, a check and a follow-up on each page. The ZIP passed its integrity check. [Phone capture](../freebies/evidence/pocket-guide-mobile.webp) · [Desktop capture](../freebies/evidence/pocket-guide-desktop.webp). These are browser and file checks. Owner visual review and feedback from actual visitors remain open.

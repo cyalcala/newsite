@@ -887,3 +887,5 @@
     animation: none;
   }
 }
+
+.river-pocket-link { color: inherit; text-decoration: underline; text-underline-offset: 0.18em; }

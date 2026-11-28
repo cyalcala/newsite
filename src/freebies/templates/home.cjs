@@ -132,7 +132,7 @@ function renderHomePage(data) {
         <div class="river-reference-intro">
           <p class="river-reference-kicker"><strong>${escapeHtml(String(data.activeResources.length))}</strong> verified AI resources</p>
           <h1 id="river-hero-heading">AI Freebies <em>River</em></h1>
-          <p class="river-reference-lead">Free tools, open models, and practical guides.<br> Find your next step in AI.</p>
+          <p class="river-reference-lead">Free tools, open models, and practical guides.<br> <a class="river-pocket-link" href="/freebies/lab/prompt-builder/pocket-guide/">Get the free AI Pocket Guide →</a></p>
           <form class="river-reference-search" role="search" action="${catalog}" method="get">
             <label class="river-sr-only" for="river-hero-search">Search free AI tools, courses, prompts, and guides</label>
             <span class="river-reference-search-icon">${renderIcon('search')}</span>

@@ -242,6 +242,7 @@ function buildPromptBuilderPage() {
         <section class="lab-hero">
           <span class="lab-eyebrow">L1 · DETERMINISTIC PROMPT BUILDER</span>
           <h1>Structured Prompt Builder</h1>
+          <p><a href="/freebies/lab/prompt-builder/pocket-guide/">Start with a worked example in the AI Pocket Guide</a></p>
           <p>Organize role, context, task, constraints, and output schema with safe single-pass <code>{{variable}}</code> substitution. Substituted values are never re-expanded.</p>
         </section>
 

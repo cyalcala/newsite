@@ -10,3 +10,7 @@ Continuation began from `b90ca43eec629474bad70b8ae03feb104de3f4a2` on `feat/free
 | Release | Snapshot version 1 is live at `https://cyrusalcala.com/freebies/` via approved static-only routes. The FRAME / FORM studio stays on its existing Pages deployment. Remote content refresh rehearsal remains separate. |
 
 See the [benchmark](../freebies/benchmark.md), [role evidence](../freebies/role-evidence.md), [actual screenshots](../freebies/evidence/) and [deployment status](DEPLOYMENT_STATUS.md).
+
+## AI Pocket Guide · November 28, 2026
+
+The review branch adds the AI Pocket Guide under the existing Prompt Builder. Six original worked examples cover writing, planning, learning, comparing options, reviewing evidence and practicing conversations. The same material is available as printable cards and an offline HTML editor.

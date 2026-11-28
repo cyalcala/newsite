@@ -49,6 +49,7 @@ function buildFreebiesPages(options = {}) {
   const data = options.data || loadFreebiesData(options);
   const pages = [
     renderHomePage(data),
+    require('./pocket/page.cjs').page,
     renderCatalogPage(data),
     renderStartHerePage(data),
     renderCollectionsIndexPage(data),

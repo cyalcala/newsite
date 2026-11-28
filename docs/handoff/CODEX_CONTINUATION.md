@@ -7,3 +7,7 @@ Resume `cyalcala/newsite` on `feat/freebies-river`. The incoming checkpoint was 
 3. [Local and production setup](../freebies/setup.md) describes the tested local D1 binding and the separate credentialed rehearsal. Keep proof from local tests separate from provider measurements. [The next steps](../freebies/NEXT_STEPS.md) record the owner’s review gate.
 4. Keep an ordinary fast-forward feature branch checkpoint and a draft PR. Treat preview, merge, production deployment, DNS, billing and third-party changes as separate owner decisions.
 5. The static River is live. Use the [scoped static release](../freebies/setup.md#publish-the-static-river) for an approved update. The current studio Pages build comes from `6bbf335` and is unavailable in this checkout.
+
+## AI Pocket Guide · November 28, 2026
+
+The AI Pocket Guide is built and checked on the review branch. Review the downloadable PDF or open the HTML inside the ZIP. For editorial updates, edit src/freebies/pocket/cards.json and run node scripts/export-pocket-guide.cjs with Playwright Chromium and zip available, then rebuild and validate.

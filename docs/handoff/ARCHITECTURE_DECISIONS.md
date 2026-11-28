@@ -53,3 +53,7 @@ Canonical architecture details also live in `docs/freebies/adr/0001-architecture
 - The publication CLI uses either local SQLite or a Wrangler D1 binding. Remote bindings require explicit configuration and a separate flag. The Worker template remains a health entry point, with content refresh performed by an approved external runner.
 - Keep the case study on the portfolio’s existing template. The River’s semantic footer offers methodology and source pathways without embedding the portfolio’s inquiry modal. Its methodology page links to the existing contact flow and optional case study.
 - The owner approved a static-assets Worker for the first live snapshot because the existing studio uses a newer Pages bundle. The Worker serves the River and case study within four explicit route patterns. It has no ingestion bindings and shares no route with the existing studio. See the [deployment record](DEPLOYMENT_STATUS.md).
+
+## AI Pocket Guide · November 28, 2026
+
+The Pocket Guide is a companion to the existing Prompt Builder. HTML, six printable pages and the offline ZIP derive from one set of original editorial examples. Prompt preparation and private notes stay in the browser. Share URLs contain only the selected example ID. Running a prompt in an outside chat is optional.
