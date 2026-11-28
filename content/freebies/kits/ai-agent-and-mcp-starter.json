@@ -145,8 +145,8 @@
     }
   ],
   "related_lab_tools": [
-    "prompt-json-validator",
-    "structured-prompt-builder",
-    "ai-stack-matcher"
+    "template-validator",
+    "prompt-builder",
+    "stack-matcher"
   ]
 }

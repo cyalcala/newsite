@@ -101,8 +101,8 @@
       "ai-filmmaking"
     ],
     "lab": [
-      "shot-list-composer",
-      "ai-stack-matcher"
+      "shot-list",
+      "stack-matcher"
     ]
   },
   "status": "active",

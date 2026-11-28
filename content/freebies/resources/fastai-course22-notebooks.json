@@ -39,7 +39,7 @@
     "account_required": false,
     "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
     "region": null,
-    "free_portion": "Public repository under No explicit LICENSE file in repository (link only, do not redistribute) license.",
+    "free_portion": "Public course notebook repository with no explicit LICENSE file (link-only; do not redistribute).",
     "upsell": null,
     "evidence_url": "https://github.com/fastai/course22/blob/master/README.md"
   },
@@ -84,7 +84,7 @@
   "rank": {
     "score": 82,
     "reasons": [
-      "Verified upstream license file",
+      "Verified upstream repository and official course terms",
       "Active non-archived GitHub repository",
       "Clear documentation and setup guidance"
     ]

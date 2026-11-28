@@ -93,7 +93,9 @@
     ]
   },
   "related": {
-    "kits": [],
+    "kits": [
+      "no-code-automation-starter"
+    ],
     "tracks": [],
     "lab": []
   },

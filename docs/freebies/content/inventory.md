@@ -12,7 +12,7 @@
 | Lane | Count | Notes |
 |---|---|---|
 | GitHub Repositories (`github_api`) | **102** | All verified `archived: false` via `gh api` on `2026-11-28T03:16Z`; exact stars, forks, `pushed_at`, and license evidence URLs recorded. |
-| Curated Web Sources (26 allowlisted hosts/sources) | **60** | All verified `HTTP 200` via live `curl` on `2026-11-28T03:16Z`; free portions, account/registration requirements, and upsells disclosed. |
+| Curated Web Sources (26 allowlisted sources, 57 distinct canonical hosts) | **60** | All verified `HTTP 200` via live `curl` on `2026-11-28T03:16Z`; free portions, account/registration requirements, and upsells disclosed. |
 | **Total Active Public-Eligible Resources** | **162** | 100% unique `stable_id`, `slug`, and `canonical_url`. |
 
 ### 1.2 By Journey (Multi-Journey Overlap: 102 Resources Span ≥2 Journeys)

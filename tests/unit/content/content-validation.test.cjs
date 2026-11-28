@@ -24,12 +24,12 @@ const PLACEHOLDER_RE = /\b(?:TODO|TBD|FIXME|lorem\s+ipsum)\b/i;
 const PLACEHOLDER_HOST_RE = /(?:^|[^a-z0-9.-])(?:[a-z0-9-]+\.)*example\.(?:com|org|net)(?=$|[^a-z0-9.-])/i;
 
 const VALID_LAB_SLUGS = new Set([
-  'structured-prompt-builder',
-  'shot-list-composer',
-  'prompt-json-validator',
-  'ai-stack-matcher',
-  'caption-srt-formatter',
-  'production-budget-planner'
+  'prompt-builder',
+  'shot-list',
+  'template-validator',
+  'stack-matcher',
+  'caption-validator',
+  'budget-planner'
 ]);
 
 function scanNoPlaceholders(value, loc, errors = []) {
@@ -176,6 +176,10 @@ test('kits/*.json: exactly 6 schema-valid kits with valid resource_stable_ids an
 
     for (const rc of kit.resource_choices) {
       assert.ok(resourceById.has(rc.stable_id), `${filename} resource_choice ${rc.stable_id} missing`);
+      assert.ok(
+        resourceById.get(rc.stable_id).related.kits.includes(kit.slug),
+        `${filename} resource_choice ${rc.stable_id} missing reciprocal related.kits entry "${kit.slug}"`
+      );
       if (rc.fallback_alternative) {
         assert.ok(resourceById.has(rc.fallback_alternative), `${filename} fallback ${rc.fallback_alternative} missing`);
       }
@@ -184,16 +188,28 @@ test('kits/*.json: exactly 6 schema-valid kits with valid resource_stable_ids an
       assert.ok(step.resource_stable_ids.length >= 1, `${filename} step ${step.step_number} needs >=1 resource`);
       for (const sid of step.resource_stable_ids) {
         assert.ok(resourceById.has(sid), `${filename} step ${step.step_number} unknown stable_id ${sid}`);
+        assert.ok(
+          resourceById.get(sid).related.kits.includes(kit.slug),
+          `${filename} step ${step.step_number} ${sid} missing reciprocal related.kits entry "${kit.slug}"`
+        );
       }
     }
     for (const alt of kit.alternatives) {
       if (alt.stable_id) {
         assert.ok(resourceById.has(alt.stable_id), `${filename} alt unknown stable_id ${alt.stable_id}`);
+        assert.ok(
+          resourceById.get(alt.stable_id).related.kits.includes(kit.slug),
+          `${filename} alt ${alt.stable_id} missing reciprocal related.kits entry "${kit.slug}"`
+        );
       }
     }
     for (const ph of kit.phone_no_gpu_options) {
       if (ph.stable_id) {
         assert.ok(resourceById.has(ph.stable_id), `${filename} phone option unknown stable_id ${ph.stable_id}`);
+        assert.ok(
+          resourceById.get(ph.stable_id).related.kits.includes(kit.slug),
+          `${filename} phone option ${ph.stable_id} missing reciprocal related.kits entry "${kit.slug}"`
+        );
       }
     }
     if (Array.isArray(kit.related_lab_tools)) {
@@ -230,6 +246,10 @@ test('tracks/*.json: exactly 3 schema-valid learning tracks referencing real act
       assert.ok(lesson.resource_stable_ids.length >= 1);
       for (const sid of lesson.resource_stable_ids) {
         assert.ok(resourceById.has(sid), `${filename} lesson ${lesson.lesson_number} unknown stable_id ${sid}`);
+        assert.ok(
+          resourceById.get(sid).related.tracks.includes(track.slug),
+          `${filename} lesson ${lesson.lesson_number} ${sid} missing reciprocal related.tracks entry "${track.slug}"`
+        );
       }
       for (const src of lesson.official_sources) {
         assert.equal(isSafePublicHttpsUrl(src.url), true);
@@ -239,6 +259,17 @@ test('tracks/*.json: exactly 3 schema-valid learning tracks referencing real act
       assert.equal(isSafePublicHttpsUrl(src.url), true);
     }
   }
+});
+
+test('VALID_LAB_SLUGS matches canonical M5 routes in src/freebies/lab/pages.cjs', () => {
+  const labPages = require('../../../src/freebies/lab/pages.cjs');
+  const m5ToolSlugs = new Set(
+    labPages
+      .map((p) => p.path)
+      .filter((p) => p.startsWith('/freebies/lab/') && p !== '/freebies/lab/')
+      .map((p) => p.slice('/freebies/lab/'.length, -1))
+  );
+  assert.deepEqual([...VALID_LAB_SLUGS].sort(), [...m5ToolSlugs].sort());
 });
 
 test('journeys.json, synonyms.json, and templates/: complete guidance, intent coverage, and owner-approval-pending notices', () => {

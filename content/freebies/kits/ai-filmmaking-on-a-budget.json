@@ -177,8 +177,8 @@
     }
   ],
   "related_lab_tools": [
-    "shot-list-composer",
-    "caption-srt-formatter",
-    "production-budget-planner"
+    "shot-list",
+    "caption-validator",
+    "budget-planner"
   ]
 }

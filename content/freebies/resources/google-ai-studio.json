@@ -93,10 +93,12 @@
       "cinematic-video-prompt-toolkit",
       "ai-powered-va-workflow"
     ],
-    "tracks": [],
+    "tracks": [
+      "ai-filmmaking"
+    ],
     "lab": [
-      "structured-prompt-builder",
-      "prompt-json-validator"
+      "prompt-builder",
+      "template-validator"
     ]
   },
   "status": "active",

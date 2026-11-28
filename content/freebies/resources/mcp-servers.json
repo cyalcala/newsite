@@ -98,8 +98,8 @@
       "ai-agents-and-mcp"
     ],
     "lab": [
-      "prompt-json-validator",
-      "ai-stack-matcher"
+      "template-validator",
+      "stack-matcher"
     ]
   },
   "status": "active",

@@ -87,7 +87,9 @@
     ]
   },
   "related": {
-    "kits": [],
+    "kits": [
+      "ai-agent-and-mcp-starter"
+    ],
     "tracks": [
       "ai-agents-and-mcp"
     ],

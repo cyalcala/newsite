@@ -96,7 +96,7 @@
     ],
     "tracks": [],
     "lab": [
-      "structured-prompt-builder"
+      "prompt-builder"
     ]
   },
   "status": "active",

@@ -91,7 +91,8 @@
   },
   "related": {
     "kits": [
-      "ai-powered-va-workflow"
+      "ai-powered-va-workflow",
+      "filipino-starter-path"
     ],
     "tracks": [
       "practical-ai-for-va"

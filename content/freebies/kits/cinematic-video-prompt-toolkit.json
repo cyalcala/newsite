@@ -153,8 +153,8 @@
     }
   ],
   "related_lab_tools": [
-    "shot-list-composer",
-    "structured-prompt-builder",
-    "production-budget-planner"
+    "shot-list",
+    "prompt-builder",
+    "budget-planner"
   ]
 }

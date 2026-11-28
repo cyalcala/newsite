@@ -96,7 +96,7 @@
       "ai-agents-and-mcp"
     ],
     "lab": [
-      "prompt-json-validator"
+      "template-validator"
     ]
   },
   "status": "active",
