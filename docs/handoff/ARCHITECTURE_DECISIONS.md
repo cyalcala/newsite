@@ -1,0 +1,46 @@
+# Architecture Decisions — AI Freebies River
+
+Canonical architecture details also live in `docs/freebies/adr/0001-architecture.md`, `docs/freebies/reference-architecture.md`, `docs/freebies/data-contract.md`, `docs/freebies/threat-model.md`, and `docs/freebies/design-system.md`. This document summarizes the binding decisions, rationale, rejected alternatives, and non-negotiable constraints.
+
+---
+
+## 1. Core Architectural Decisions
+
+### D-1: Static-First Delivery via Last-Known-Good (LKG) Snapshot
+- **Decision:** Prerender all `/freebies/**` HTML pages and public JSON/RSS artifacts at build time (`scripts/build-site.cjs`) from a committed `data/freebies/catalog.snapshot.json`.
+- **Rationale:** Zero per-visitor DB reads, instant CDN edge speed on Cloudflare Pages, deterministic builds, full no-JS usability, and zero paid runtime compute.
+- **Rejected Alternative:** Dynamic SSR querying D1/Turso per page load — rejected due to latency, free-tier D1 read-unit exhaustion risk under traffic spikes, and failure-domain coupling.
+
+### D-2: Two-Tier Data Pipeline ("Turso Remembers, D1 Publishes")
+- **Decision:** Separate the private ingestion/refinery **Lake** (`river/lake/` using `@libsql/client` + `node:sqlite` for local tests) from the public **Catalog** (`river/publish/` using Cloudflare D1 / `node:sqlite` D1-compatible adapter).
+- **Rationale:** Matches proven VA Freelance Hub separation while avoiding VAFH's blocked publisher; prevents unverified/quarantined/raw upstream payloads from ever leaking into the public site.
+- **Non-Negotiable Constraint:** Only `river/publish/gateway.ts` (`publishResources()`) may write to `catalog_resources`, enforced by SQL `BEFORE INSERT`/`BEFORE UPDATE` receipt triggers and static contract tests.
+
+### D-3: Single Eligibility Predicate (`river/shared/eligibility.cjs`)
+- **Decision:** Freeze `isPublicEligible(resource, now)` in `river/shared/eligibility.cjs` and invoke it in BOTH `export-snapshot` (M2b) AND the static build (`src/freebies/data.cjs`, M4) + AI Lab Stack Matcher (`L4`, M5, 13-class allowlist parity).
+- **Rationale:** Prevents `free_trial` or `withdrawn`/`expired` leaks across UI cards, `/freebies/data/catalog.json`, `/freebies/feed.xml`, `/freebies/latest/`, and sitemap (parity check `Q12`).
+
+### D-4: Honest Unknowns & Anti-Slop Editorial Integrity
+- **Decision:** Unknown metadata MUST remain `null` and render as `"Unknown"` — never fabricated or defaulted to optimistic strings (`"Free"`, `"Global"`, `"★4.9"`). Mockup decorative hype (`"5m ago"`, `"Hot"`, `"Trending"`, notification bell, `"OPEN SOURCE"` blanket claims, invented tools) is strictly prohibited.
+- **Rationale:** Master Prompt v5–v8 credibility requirement for founders, engineers, and recruiters.
+
+### D-5: Scoped Strict CSP & Security Defenses
+- **Decision:** Apply strict `/freebies/*` headers in `build/_headers` (`script-src 'self'`, `object-src 'none'`, `frame-ancestors 'none'`, `X-Content-Type-Options: nosniff`). Zero inline `<script>` tags (except `type="application/ld+json"`), zero `innerHTML` sinks, `http:`/`https:`-only URL validation + SSRF IP/DNS/redirect guards (`river/adapters/ssrf.ts`), ReDoS & prototype-pollution guards (`L3`), CSV formula neutralization (`L6`).
+- **Rejected Alternative:** `unsafe-inline` scripts or client-side LLM calls.
+
+### D-6: Digital Paradise Visual Direction & Scoped Unslop/Impeccable
+- **Decision:** Original in-repo layered SVG/WebP/AVIF Digital Paradise hero art (`assets/freebies/` with `assets/freebies/provenance.md`), natural sky/water gradients limited to the hero, and quiet readable surfaces below governed by Unslop (CC-BY-4.0 attributed in `docs/freebies/audit-tools.md`) and deterministic `impeccable detect`.
+- **Rejected Alternative:** Paid image generation APIs (fal/Replicate/OpenAI), unattributed stock scraping, or `impeccable` live/agent-apply modes.
+
+### D-7: Jev 1.13 Remains Advisory Only
+- **Decision:** `scripts/judge.cjs` is an optional developer/agent tool. Never import it into `river/` or `src/freebies/`, never block builds on it, and never call `npm run test:jev` in CI or automated verification.
+
+---
+
+## 2. Non-Negotiable Constraints
+
+1. **Zero new paid services or recurring billing.**
+2. **Existing portfolio pages (`/`, `/work/`, `/services/`, `/about/`, `/hire/`, `/lab/`, `/work/hvac-ad-crew/`, `/work/va-freelance-hub/`, `/work/techwriter-bot/`, `/work/cyrusalcala/`, `/work/video/`, `/404/`) remain byte-identical** except intentional M6 additions (`/work/ai-freebies-river/`, Work entry, footer link).
+3. **Never commit secrets, `.env*`, `.agents/`, `node_modules/`, `test-results/`, or `playwright-report/`.**
+4. **Honest shortfall allowed on resource counts** — never pad `content/freebies/resources/` with unverified or low-value links (currently 162 verified resources already curated).
+5. **No automatic merge to `main`, no live Cloudflare deploy, and no billing/DNS changes without explicit owner approval.**
