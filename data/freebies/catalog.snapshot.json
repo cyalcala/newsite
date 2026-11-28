@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_version": 0,
+  "generated_at": "2026-11-28T00:00:00Z",
+  "last_success_at": null,
+  "last_attempt_at": null,
+  "pipeline_status": "ok",
+  "counts": {
+    "active": 0,
+    "fetched": null,
+    "observed": null,
+    "qualified": null,
+    "held": null,
+    "quarantined": null,
+    "withdrawn": 0,
+    "expired": 0,
+    "first_published": null,
+    "updated": null,
+    "replayed": null
+  },
+  "resources": [],
+  "unavailable": [],
+  "changes": []
+}

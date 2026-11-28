@@ -1,0 +1,441 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cyrusalcala.com/freebies/schemas/resource.schema.json",
+  "title": "AI Freebies River Resource",
+  "description": "Frozen Contract C-1/C-2 schema for a catalog or curated seed resource record.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "stable_id",
+    "slug",
+    "title",
+    "summary",
+    "canonical_url",
+    "source_id",
+    "contributor",
+    "resource_type",
+    "journeys",
+    "categories",
+    "tags",
+    "use_cases",
+    "skill_level",
+    "audience",
+    "access",
+    "license",
+    "requirements",
+    "event",
+    "verification",
+    "first_discovered_at",
+    "upstream_updated_at",
+    "first_published_at",
+    "updated_at",
+    "metrics",
+    "rank",
+    "related"
+  ],
+  "properties": {
+    "stable_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+:[a-zA-Z0-9._:/-]+$",
+      "minLength": 3,
+      "maxLength": 200
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "minLength": 2,
+      "maxLength": 120
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 600
+    },
+    "canonical_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "source_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_-]*$"
+    },
+    "contributor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "url"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      }
+    },
+    "resource_type": {
+      "type": "string",
+      "enum": [
+        "public_course",
+        "free_guide",
+        "public_creator_resource",
+        "free_community",
+        "public_webinar_event",
+        "professional_pathway",
+        "free_certification_opportunity",
+        "repo",
+        "model",
+        "tool",
+        "prompt",
+        "workflow",
+        "template",
+        "tutorial"
+      ]
+    },
+    "journeys": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": ["learn", "create", "build", "earn", "connect"]
+      }
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    },
+    "tags": {
+      "type": "array",
+      "maxItems": 20,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 50
+      }
+    },
+    "use_cases": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 160
+      }
+    },
+    "skill_level": {
+      "type": ["string", "null"],
+      "enum": ["beginner", "intermediate", "advanced", "all_levels", null]
+    },
+    "audience": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 60
+      }
+    },
+    "access": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "class",
+        "limits",
+        "registration_required",
+        "account_required",
+        "cost_notes",
+        "region",
+        "free_portion",
+        "upsell",
+        "evidence_url"
+      ],
+      "properties": {
+        "class": {
+          "type": "string",
+          "enum": [
+            "osi_open_source",
+            "source_available",
+            "free_hosted_no_expiry",
+            "free_tier_limited",
+            "free_credits_expiring",
+            "free_trial",
+            "self_hosted_compute_cost",
+            "personal_noncommercial",
+            "genuinely_free_membership",
+            "free_public_with_optional_paid",
+            "application_gated_free",
+            "freemium",
+            "time_limited_event",
+            "paid_only",
+            "expired",
+            "unknown"
+          ]
+        },
+        "limits": {
+          "type": ["string", "null"],
+          "maxLength": 400
+        },
+        "registration_required": {
+          "type": ["boolean", "null"]
+        },
+        "account_required": {
+          "type": ["boolean", "null"]
+        },
+        "cost_notes": {
+          "type": ["string", "null"],
+          "maxLength": 400
+        },
+        "region": {
+          "type": ["string", "null"],
+          "maxLength": 160
+        },
+        "free_portion": {
+          "type": ["string", "null"],
+          "maxLength": 400
+        },
+        "upsell": {
+          "type": ["string", "null"],
+          "maxLength": 400
+        },
+        "evidence_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      }
+    },
+    "license": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "spdx",
+        "code",
+        "weights",
+        "content",
+        "commercial_use",
+        "evidence_url"
+      ],
+      "properties": {
+        "spdx": { "type": ["string", "null"] },
+        "code": { "type": ["string", "null"] },
+        "weights": { "type": ["string", "null"] },
+        "content": { "type": ["string", "null"] },
+        "commercial_use": {
+          "type": "string",
+          "enum": ["allowed", "restricted", "noncommercial_only", "unknown"]
+        },
+        "evidence_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      }
+    },
+    "requirements": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "os",
+        "hardware",
+        "gpu_required",
+        "phone_friendly",
+        "setup"
+      ],
+      "properties": {
+        "os": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "linux",
+              "macos",
+              "windows",
+              "web",
+              "android",
+              "ios",
+              "cross_platform"
+            ]
+          }
+        },
+        "hardware": {
+          "type": ["string", "null"],
+          "maxLength": 240
+        },
+        "gpu_required": {
+          "type": ["boolean", "null"]
+        },
+        "phone_friendly": {
+          "type": ["boolean", "null"]
+        },
+        "setup": {
+          "type": ["string", "null"],
+          "maxLength": 120
+        }
+      }
+    },
+    "event": {
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["starts_at", "ends_at"],
+          "properties": {
+            "starts_at": {
+              "type": ["string", "null"],
+              "format": "date-time"
+            },
+            "ends_at": {
+              "type": ["string", "null"],
+              "format": "date-time"
+            },
+            "timezone": {
+              "type": ["string", "null"]
+            }
+          }
+        }
+      ]
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["level", "last_verified_at", "evidence_urls"],
+      "properties": {
+        "level": {
+          "type": "string",
+          "enum": [
+            "discovered",
+            "source_verified",
+            "editorially_curated",
+            "hands_on_tested"
+          ]
+        },
+        "last_verified_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "evidence_urls": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          }
+        }
+      }
+    },
+    "first_discovered_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "upstream_updated_at": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "first_published_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "metrics": {
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["github_stars", "forks", "archived", "last_push_at"],
+          "properties": {
+            "github_stars": { "type": ["integer", "null"], "minimum": 0 },
+            "forks": { "type": ["integer", "null"], "minimum": 0 },
+            "archived": { "type": ["boolean", "null"] },
+            "last_push_at": {
+              "type": ["string", "null"],
+              "format": "date-time"
+            },
+            "momentum_score": { "type": ["number", "null"], "minimum": 0 },
+            "momentum_window_days": { "type": ["integer", "null"], "minimum": 1 }
+          }
+        }
+      ]
+    },
+    "rank": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["score", "reasons"],
+      "properties": {
+        "score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "reasons": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "related": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kits", "tracks", "lab"],
+      "properties": {
+        "kits": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "tracks": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "lab": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": ["active", "withdrawn", "expired"]
+    },
+    "suppressed": {
+      "type": "boolean"
+    },
+    "content_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "safety_flags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

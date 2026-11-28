@@ -1,0 +1,54 @@
+name: AI Freebies River CI
+
+on:
+  push:
+    branches:
+      - main
+      - 'feat/**'
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: freebies-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Audit, Lint, Test, Build & Validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Audit production dependencies
+        run: npm audit --omit=dev
+
+      - name: Lint Freebies CSS
+        run: npm run lint:css
+
+      - name: Run unit, contract, and integration tests (mocks only)
+        run: npm test
+
+      - name: Run Jev offline regression tests
+        run: npm run test:jev:offline
+
+      - name: Build static site
+        run: npm run build
+
+      - name: Validate static site and Freebies contracts
+        run: npm run validate

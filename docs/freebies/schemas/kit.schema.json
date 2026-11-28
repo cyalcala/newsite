@@ -1,0 +1,237 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cyrusalcala.com/freebies/schemas/kit.schema.json",
+  "title": "AI Freebies River Outcome Kit",
+  "description": "Frozen Contract C-2 schema for content/freebies/kits/*.json including the Filipino Starter Path.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "slug",
+    "title",
+    "summary",
+    "goal",
+    "audience",
+    "journeys",
+    "prerequisites",
+    "editorial_origin",
+    "authored_by",
+    "update_policy",
+    "resource_choices",
+    "steps",
+    "free_limitations",
+    "alternatives",
+    "phone_no_gpu_options",
+    "prompts"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400
+    },
+    "goal": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400
+    },
+    "audience": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "journeys": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": ["learn", "create", "build", "earn", "connect"]
+      }
+    },
+    "prerequisites": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "editorial_origin": {
+      "type": "string",
+      "enum": ["editorial", "automated_assisted"]
+    },
+    "authored_by": {
+      "type": "string",
+      "minLength": 1
+    },
+    "update_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cadence", "last_reviewed_at"],
+      "properties": {
+        "cadence": { "type": "string", "minLength": 1 },
+        "last_reviewed_at": { "type": "string", "format": "date-time" },
+        "notes": { "type": "string" }
+      }
+    },
+    "resource_choices": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["stable_id", "role_in_kit", "why_chosen"],
+        "properties": {
+          "stable_id": { "type": "string", "minLength": 3 },
+          "role_in_kit": { "type": "string", "minLength": 1 },
+          "why_chosen": { "type": "string", "minLength": 1 },
+          "fallback_alternative": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "step_number",
+          "title",
+          "instruction",
+          "resource_stable_ids",
+          "actionable_output",
+          "next_action",
+          "phone_no_gpu_alternative"
+        ],
+        "properties": {
+          "step_number": { "type": "integer", "minimum": 1 },
+          "title": { "type": "string", "minLength": 1 },
+          "instruction": { "type": "string", "minLength": 1 },
+          "resource_stable_ids": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 3 }
+          },
+          "actionable_output": { "type": "string", "minLength": 1 },
+          "next_action": { "type": "string", "minLength": 1 },
+          "phone_no_gpu_alternative": { "type": ["string", "null"] },
+          "prerequisites": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    },
+    "free_limitations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "alternatives": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "when_to_use", "limitations"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "stable_id": { "type": ["string", "null"] },
+          "when_to_use": { "type": "string", "minLength": 1 },
+          "limitations": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "phone_no_gpu_options": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "notes"],
+        "properties": {
+          "title": { "type": "string", "minLength": 1 },
+          "stable_id": { "type": ["string", "null"] },
+          "notes": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "prompts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "prompt_text",
+          "placeholders",
+          "example_input",
+          "example_output",
+          "origin"
+        ],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "title": { "type": "string", "minLength": 1 },
+          "prompt_text": { "type": "string", "minLength": 1 },
+          "placeholders": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["name", "description", "example"],
+              "properties": {
+                "name": { "type": "string", "minLength": 1 },
+                "description": { "type": "string", "minLength": 1 },
+                "example": { "type": "string", "minLength": 1 }
+              }
+            }
+          },
+          "example_input": { "type": "string", "minLength": 1 },
+          "example_output": { "type": "string", "minLength": 1 },
+          "iteration_guidance": { "type": "string" },
+          "origin": { "type": "string", "const": "original_river" }
+        }
+      }
+    },
+    "external_links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "url"],
+        "properties": {
+          "label": { "type": "string", "minLength": 1 },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "related_lab_tools": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    }
+  }
+}

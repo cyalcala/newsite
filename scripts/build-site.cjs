@@ -128,7 +128,77 @@ const footerHtml = `
   </div>
 </footer>`;
 
+const defaultRiverHeaderHtml = `
+      <header class="river-header">
+        <div class="river-header-inner">
+          <a class="river-brand" href="/freebies/">
+            <span class="river-brand-title">AI Freebies River</span>
+            <span class="river-brand-byline">by Cyrus Alcala</span>
+          </a>
+          <nav class="river-nav" aria-label="AI Freebies River navigation">
+            <a href="/freebies/">Discover</a>
+            <a href="/freebies/learn/">Learn</a>
+            <a href="/freebies/create/">Create</a>
+            <a href="/freebies/build/">Build</a>
+            <a href="/freebies/earn/">Earn</a>
+            <a href="/freebies/connect/">Connect</a>
+          </nav>
+          <details class="river-mobile-nav">
+            <summary>Menu</summary>
+            <nav aria-label="Mobile River navigation">
+              <a href="/freebies/">Discover</a>
+              <a href="/freebies/learn/">Learn</a>
+              <a href="/freebies/create/">Create</a>
+              <a href="/freebies/build/">Build</a>
+              <a href="/freebies/earn/">Earn</a>
+              <a href="/freebies/connect/">Connect</a>
+            </nav>
+          </details>
+        </div>
+      </header>`;
+
+function escapeAttr(value) {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+function copyDirRecursive(srcDir, destDir) {
+  fs.mkdirSync(destDir, { recursive: true });
+  for (const entry of fs.readdirSync(srcDir, { withFileTypes: true })) {
+    const srcPath = path.join(srcDir, entry.name);
+    const destPath = path.join(destDir, entry.name);
+    if (entry.isDirectory()) {
+      copyDirRecursive(srcPath, destPath);
+    } else if (entry.isFile()) {
+      fs.copyFileSync(srcPath, destPath);
+    }
+  }
+}
+
+function copyLabStaticAssets(srcDir, destDir) {
+  for (const entry of fs.readdirSync(srcDir, { withFileTypes: true })) {
+    const srcPath = path.join(srcDir, entry.name);
+    const destPath = path.join(destDir, entry.name);
+    if (entry.isDirectory()) {
+      copyLabStaticAssets(srcPath, destPath);
+    } else if (
+      entry.isFile() &&
+      /\.(?:css|js|json|svg|png|webp|avif)$/i.test(entry.name) &&
+      !/\.test\./i.test(entry.name)
+    ) {
+      fs.mkdirSync(path.dirname(destPath), { recursive: true });
+      fs.copyFileSync(srcPath, destPath);
+    }
+  }
+}
+
 const version = '20260923';
+
+// Clean ONLY generated freebies output; NEVER clean build/ (media live only in build/).
+fs.rmSync('build/freebies', { recursive: true, force: true });
 
 for (const page of pages) {
   const isHome = page.path === '/';
@@ -142,6 +212,14 @@ for (const page of pages) {
     bodyContent = `
       <a class="skip" href="#main">Skip to content</a>
       ${page.body}
+      ${inquiryDialogHtml}
+    `;
+  } else if (page.layout === 'river') {
+    bodyContent = `
+      <a class="skip" href="#main">Skip to content</a>
+      ${page.headerHtml || defaultRiverHeaderHtml}
+      <main id="main">${page.body}</main>
+      ${footerHtml}
       ${inquiryDialogHtml}
     `;
   } else {
@@ -170,25 +248,22 @@ for (const page of pages) {
     `;
   }
 
-  const html = `<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>${page.title} — Cyrus Alcala</title>
-  <meta name="description" content="${page.description}">
-  <link rel="canonical" href="https://cyrusalcala.com${page.path}">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="${page.title} — Cyrus Alcala">
-  <meta property="og:description" content="${page.description}">
-  <meta property="og:url" content="https://cyrusalcala.com${page.path}">
-  <meta property="og:image" content="https://cyrusalcala.com/assets/social-card.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#ece7de">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/site.css?v=${version}">
-  <script src="/site.js?v=${version}" defer></script>
-  <script type="application/ld+json">${JSON.stringify({
+  const titleSuffix = page.titleSuffix !== undefined ? page.titleSuffix : ' — Cyrus Alcala';
+  const fullTitle = `${page.title}${titleSuffix}`;
+  const ogImageUrl = page.ogImage
+    ? (page.ogImage.startsWith('/') ? `https://cyrusalcala.com${page.ogImage}` : page.ogImage)
+    : 'https://cyrusalcala.com/assets/social-card.png';
+  const robotsTag = page.robots ? `\n  <meta name="robots" content="${escapeAttr(page.robots)}">` : '';
+  const includeSiteCss = page.includeSiteCss !== false;
+  const siteCssTag = includeSiteCss ? `\n  <link rel="stylesheet" href="/site.css?v=${version}">` : '';
+  const extraCssTags = Array.isArray(page.css)
+    ? page.css.map((href) => `\n  <link rel="stylesheet" href="${escapeAttr(href.includes('?') ? href : `${href}?v=${version}`)}">`).join('')
+    : '';
+  const extraJsTags = Array.isArray(page.js)
+    ? page.js.map((src) => `\n  <script src="${escapeAttr(src.includes('?') ? src : `${src}?v=${version}`)}" defer></script>`).join('')
+    : '';
+  const headExtraTag = page.headExtra ? `\n  ${page.headExtra}` : '';
+  const defaultJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: 'Cyrus Alcala',
@@ -196,9 +271,34 @@ for (const page of pages) {
     image: 'https://cyrusalcala.com/assets/headshot-dark.webp',
     sameAs: ['https://github.com/cyalcala', 'https://www.linkedin.com/in/cyrusalcala/'],
     knowsAbout: ['Web design', 'Technical writing', 'Knowledge management', 'AI automation']
-  })}</script>
+  };
+  const jsonLdTag = page.jsonLd === null
+    ? ''
+    : `\n  <script type="application/ld+json">${JSON.stringify(page.jsonLd !== undefined ? page.jsonLd : defaultJsonLd).replace(/</g, '\\u003c')}</script>`;
+  const bodyClass = page.bodyClass !== undefined
+    ? page.bodyClass
+    : (page.layout === 'river' ? 'river-layout' : '');
+  const bodyOpenTag = bodyClass ? `<body class="${escapeAttr(bodyClass)}">` : '<body>';
+
+  const html = `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>${fullTitle}</title>
+  <meta name="description" content="${page.description}">${robotsTag}
+  <link rel="canonical" href="https://cyrusalcala.com${page.path}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="${fullTitle}">
+  <meta property="og:description" content="${page.description}">
+  <meta property="og:url" content="https://cyrusalcala.com${page.path}">
+  <meta property="og:image" content="${ogImageUrl}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ece7de">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">${siteCssTag}${extraCssTags}
+  <script src="/site.js?v=${version}" defer></script>${extraJsTags}${headExtraTag}${jsonLdTag}
 </head>
-<body>
+${bodyOpenTag}
   ${bodyContent}
 </body>
 </html>`;
@@ -210,10 +310,62 @@ for (const page of pages) {
 
 fs.writeFileSync('build/site.css', fs.readFileSync('src/fonts.css', 'utf8') + '\n' + fs.readFileSync('src/site.css', 'utf8'));
 fs.copyFileSync('src/site.js', 'build/site.js');
+
+if (fs.existsSync('src/freebies/river.css')) {
+  fs.mkdirSync('build/freebies', { recursive: true });
+  fs.copyFileSync('src/freebies/river.css', 'build/freebies/river.css');
+}
+if (fs.existsSync('src/freebies/river.js')) {
+  fs.mkdirSync('build/freebies', { recursive: true });
+  fs.copyFileSync('src/freebies/river.js', 'build/freebies/river.js');
+}
+if (fs.existsSync('src/freebies/lab')) {
+  copyLabStaticAssets('src/freebies/lab', 'build/freebies/lab');
+}
+if (fs.existsSync('assets/freebies')) {
+  copyDirRecursive('assets/freebies', 'build/freebies/assets');
+}
+if (fs.existsSync('src/freebies/assets.cjs')) {
+  const freebiesAssets = require('../src/freebies/assets.cjs');
+  if (typeof freebiesAssets === 'function') {
+    freebiesAssets(root);
+  } else if (freebiesAssets && typeof freebiesAssets.emitStaticArtifacts === 'function') {
+    freebiesAssets.emitStaticArtifacts(root);
+  }
+}
+
 fs.writeFileSync('build/robots.txt', 'User-agent: *\nAllow: /\nSitemap: https://cyrusalcala.com/sitemap.xml\n');
-fs.writeFileSync('build/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + pages.filter(p => p.path != '/404/').map(p => `<url><loc>https://cyrusalcala.com${p.path}</loc></url>`).join('') + '</urlset>');
+fs.writeFileSync(
+  'build/sitemap.xml',
+  '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+    pages
+      .filter((p) => p.path != '/404/' && !(p.robots && /\bnoindex\b/i.test(p.robots)))
+      .map((p) => `<url><loc>https://cyrusalcala.com${p.path}</loc></url>`)
+      .join('') +
+    '</urlset>'
+);
 fs.writeFileSync('build/favicon.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#ece7de"/><text x="12" y="48" font-family="Georgia" font-size="55" fill="#141312">c</text><circle cx="50" cy="46" r="5" fill="#0c30ff"/></svg>');
-fs.writeFileSync('build/_headers', '/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n/site.css\n  Cache-Control: public, max-age=0, must-revalidate\n/site.js\n  Cache-Control: public, max-age=0, must-revalidate\n/assets/*\n  Cache-Control: public, max-age=86400\n/assets/Cyrus-Alcala-Resume-2026.pdf\n  Content-Type: application/pdf\n  Content-Disposition: inline; filename="Cyrus-Alcala-Resume-2026.pdf"\n  Cache-Control: public, max-age=3600\n');
+
+const baseHeaders = '/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n/site.css\n  Cache-Control: public, max-age=0, must-revalidate\n/site.js\n  Cache-Control: public, max-age=0, must-revalidate\n/assets/*\n  Cache-Control: public, max-age=86400\n/assets/Cyrus-Alcala-Resume-2026.pdf\n  Content-Type: application/pdf\n  Content-Disposition: inline; filename="Cyrus-Alcala-Resume-2026.pdf"\n  Cache-Control: public, max-age=3600\n';
+const freebiesHeaders = [
+  '/freebies/*',
+  "  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://docs.google.com; form-action 'self' https://docs.google.com; frame-src 'self' https://docs.google.com; object-src 'none'; base-uri 'self'; frame-ancestors 'self'",
+  '  Permissions-Policy: camera=(), microphone=(), geolocation=()',
+  '/freebies/data/version.json',
+  '  Cache-Control: public, max-age=60, must-revalidate',
+  '/freebies/data/catalog.json',
+  '  Cache-Control: public, max-age=300, must-revalidate',
+  '/freebies/feed.xml',
+  '  Content-Type: application/rss+xml; charset=utf-8',
+  '  Cache-Control: public, max-age=300',
+  '/freebies/assets/*',
+  '  Cache-Control: public, max-age=86400',
+  '/freebies/og/*',
+  '  Cache-Control: public, max-age=86400',
+  ''
+].join('\n');
+fs.writeFileSync('build/_headers', baseHeaders + freebiesHeaders);
+
 fs.writeFileSync('build/_redirects', `/resume ${contact.resumeUrl} 302\n/resume/ ${contact.resumeUrl} 302\n`);
 fs.mkdirSync('build/resume', { recursive: true });
 fs.writeFileSync('build/resume/index.html', `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cyrus Alcala — Résumé</title><meta http-equiv="refresh" content="0; url=${contact.resumeUrl}"><link rel="canonical" href="https://cyrusalcala.com${contact.resumeUrl}"><script>window.location.replace("${contact.resumeUrl}");</script></head><body><p>Opening Cyrus Alcala's résumé... If it does not open automatically, <a href="${contact.resumeUrl}">click here to view and download the PDF</a>.</p></body></html>`);

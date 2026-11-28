@@ -7,3 +7,9 @@ node_modules/
 !.env.example
 *jev777*
 jev777.txt
+.agents/
+.river-local/
+test-results/
+playwright-report/
+playwright/.cache/
+.lighthouseci/
