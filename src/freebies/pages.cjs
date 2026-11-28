@@ -50,6 +50,7 @@ function buildFreebiesPages(options = {}) {
   const pages = [
     renderHomePage(data),
     require('./pocket/page.cjs').page,
+    ...require('./toolkit/pages.cjs').pages,
     renderCatalogPage(data),
     renderStartHerePage(data),
     renderCollectionsIndexPage(data),

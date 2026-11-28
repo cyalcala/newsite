@@ -14,3 +14,7 @@ See the [benchmark](../freebies/benchmark.md), [role evidence](../freebies/role-
 ## AI Pocket Guide · November 28, 2026
 
 The approved release adds the live AI Pocket Guide under the existing Prompt Builder. Six original worked examples cover writing, planning, learning, comparing options, reviewing evidence and practicing conversations. The same material is available as printable cards and an offline HTML editor.
+
+## River Field Kit · November 28, 2026
+
+The five working Field Kit tools produce source-linked briefs, editable messages, practice decks, square PNG posters and price comparisons. The homepage and Lab link to the collection. Each tool also has an individual install page and standalone download.

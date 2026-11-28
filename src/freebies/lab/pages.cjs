@@ -199,6 +199,7 @@ function buildHubPage() {
         <section class="lab-hero">
           <span class="lab-eyebrow">AI LAB · DETERMINISTIC WORKBENCH</span>
           <h1>AI Lab: Practical Browser-First Tools</h1>
+          <p><a href="/freebies/toolkit/">Get the five installable River tools</a></p>
           <p>Turn AI Freebies River workflows into copy-ready prompts, shot lists, validated schemas, clean captions, and transparent budgets — directly in your browser.</p>
           <ul class="lab-promise-list">
             <li>Zero server uploads</li>

@@ -237,3 +237,7 @@ Evidence for M6 and M7 is tracked in [project state](PROJECT_STATE.md), [verific
 ## AI Pocket Guide · November 28, 2026
 
 The owner supplied the original v8 document again and clarified that this freebie should serve general AI use across skills. The normalized text of the attachment matches the master prompt preserved above. The guide implements that direction inside the existing Prompt Builder.
+
+## River Field Kit · November 28, 2026
+
+The owner requested the five ranked freebies in an installable, downloadable format and explicitly approved publication to the existing River route after verification.

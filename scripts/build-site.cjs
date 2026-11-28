@@ -348,6 +348,13 @@ if (fs.existsSync('src/freebies/lab')) {
 if (fs.existsSync('assets/freebies')) {
   copyDirRecursive('assets/freebies', 'build/freebies/assets');
 }
+const toolkitHeaders = [];
+if (fs.existsSync('src/freebies/toolkit/build.cjs')) {
+  require('../src/freebies/toolkit/build.cjs')(root);
+  for (const item of require('../src/freebies/toolkit/pages.cjs').items) {
+    toolkitHeaders.push(`/freebies/toolkit/downloads/${item.id}.txt`, `  Content-Disposition: attachment; filename="${item.id}.html"`);
+  }
+}
 if (fs.existsSync('assets/freebies-sharing')) {
   copyDirRecursive('assets/freebies-sharing', 'build/freebies/sharing');
 }
@@ -377,6 +384,11 @@ const freebiesHeaders = [
   '/freebies/*',
   "  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'",
   '  Permissions-Policy: camera=(), microphone=(), geolocation=()',
+  '/freebies/toolkit/sw.js',
+  '  Cache-Control: no-cache',
+  '/freebies/toolkit/*.webmanifest',
+  '  Content-Type: application/manifest+json',
+  ...toolkitHeaders,
   '/freebies/data/version.json',
   '  Cache-Control: public, max-age=60, must-revalidate',
   '/freebies/data/catalog.json',

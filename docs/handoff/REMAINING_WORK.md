@@ -15,3 +15,7 @@ The owner-approved static launch is live on its own routes. [The deployment reco
 ## AI Pocket Guide · November 28, 2026
 
 The owner approved the guide for release and the public downloads passed verification. First-time visitor usefulness and willingness to share require real feedback.
+
+## River Field Kit · November 28, 2026
+
+Native install and launch were verified using a clean Chromium desktop profile. Physical iPhone/Android home-screen installation and observation of real visitors remain open.

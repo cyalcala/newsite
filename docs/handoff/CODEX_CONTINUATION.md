@@ -11,3 +11,7 @@ Resume `cyalcala/newsite` on `feat/freebies-river`. The incoming checkpoint was 
 ## AI Pocket Guide · November 28, 2026
 
 The AI Pocket Guide is live from the reviewed branch. See DEPLOYMENT_STATUS.md for the verified release and rollback versions. Review the downloadable PDF or open the HTML inside the ZIP. For editorial updates, edit src/freebies/pocket/cards.json and run node scripts/export-pocket-guide.cjs with Playwright Chromium and zip available, then rebuild and validate.
+
+## River Field Kit · November 28, 2026
+
+Field Kit source lives in src/freebies/toolkit. The ordinary site build generates the manifests, worker and self-contained HTML files. The .txt download URLs serve an HTML filename via Content-Disposition. Run tests/e2e/field-kit.spec.mjs for editable inputs, exports, manifests and offline behavior.

@@ -57,3 +57,7 @@ Canonical architecture details also live in `docs/freebies/adr/0001-architecture
 ## AI Pocket Guide · November 28, 2026
 
 The Pocket Guide is a companion to the existing Prompt Builder. HTML, six printable pages and the offline ZIP derive from one set of original editorial examples. Prompt preparation and private notes stay in the browser. Share URLs contain only the selected example ID. Running a prompt in an outside chat is optional.
+
+## River Field Kit · November 28, 2026
+
+The Field Kit uses separate web app manifests for the collection and its five tools, sharing a versioned service worker scoped to /freebies/toolkit/. It caches only an explicit list of public assets. Single-file HTML editions embed the illustration, scripts and styles. The brief uses suggested categories and editable source-linked lines, the message and study tools use structured input, and AI prompts are optional.
