@@ -329,12 +329,17 @@ test.describe('Tier 2 — Simulated Polling, Degradation, Error Recovery & Mobil
       );
       await route.fulfill({ response: original, body: html });
     });
-    await page.route('**/freebies/data/catalog.json', async (route) => {
-      const original = await route.fetch();
-      const index = await original.json();
-      await route.fulfill({ json: { ...index, catalog_version: baseVersion.catalog_version + 1 } });
-    });
-    await page.getByRole('button', { name: 'Refresh page' }).click();
+    const nextVersion = baseVersion.catalog_version + 1;
+    const index = await fetchCatalogIndex(request);
+    await page.route('**/freebies/data/catalog.json', (route) =>
+      route.fulfill({ json: { ...index, catalog_version: nextVersion } })
+    );
+    const [reloadedIndex] = await Promise.all([
+      page.waitForResponse((response) => new URL(response.url()).pathname === '/freebies/data/catalog.json'),
+      page.getByRole('button', { name: 'Refresh page' }).click()
+    ]);
+    expect((await reloadedIndex.json()).catalog_version).toBe(nextVersion);
+    await expect(page.locator('[data-river-update-slot]')).toHaveAttribute('data-catalog-version', String(nextVersion));
     await expect(page.locator('[role="status"], [aria-live], .status-banner, [data-pipeline-status], button, a').filter({ hasText: /new discoveries available/i })).toHaveCount(0);
 
     await checkErrors();
