@@ -1,0 +1,140 @@
+[
+  {
+    "stable_id": "curated:huggingface:nlp-course",
+    "slug": "huggingface-llm-course",
+    "title": "Hugging Face LLM Course",
+    "summary": "Free open-access curriculum covering transformers, tokenization, and fine-tuning.",
+    "canonical_url": "https://huggingface.co/learn/llm-course",
+    "source_id": "huggingface_curated",
+    "contributor": {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co"
+    },
+    "resource_type": "public_course",
+    "journeys": ["learn", "build"],
+    "categories": ["llm-fundamentals"],
+    "tags": ["transformers", "nlp", "course"],
+    "use_cases": ["Learn transformer architectures from scratch"],
+    "skill_level": "beginner",
+    "audience": ["students", "developers"],
+    "access": {
+      "class": "free_hosted_no_expiry",
+      "limits": "Free web reading; optional Colab GPU notebooks",
+      "registration_required": false,
+      "account_required": false,
+      "cost_notes": "Zero cost for course chapters",
+      "region": null,
+      "free_portion": "All course modules and quizzes",
+      "upsell": null,
+      "evidence_url": "https://huggingface.co/learn/llm-course"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "code": "Apache-2.0",
+      "weights": null,
+      "content": "Apache-2.0",
+      "commercial_use": "allowed",
+      "evidence_url": "https://github.com/huggingface/course/blob/main/LICENSE"
+    },
+    "requirements": {
+      "os": ["web", "cross_platform"],
+      "hardware": "Any browser; optional Python environment",
+      "gpu_required": false,
+      "phone_friendly": true,
+      "setup": "browser"
+    },
+    "event": null,
+    "verification": {
+      "level": "editorially_curated",
+      "last_verified_at": "2026-11-28T00:00:00Z",
+      "evidence_urls": ["https://huggingface.co/learn/llm-course"]
+    },
+    "first_discovered_at": "2026-11-20T00:00:00Z",
+    "upstream_updated_at": "2026-11-25T00:00:00Z",
+    "first_published_at": "2026-11-21T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z",
+    "metrics": null,
+    "rank": {
+      "score": 91,
+      "reasons": ["Official open-access curriculum", "Phone-friendly browser reading"]
+    },
+    "related": {
+      "kits": [],
+      "tracks": [],
+      "lab": []
+    },
+    "status": "active",
+    "suppressed": false,
+    "content_version": 1,
+    "safety_flags": []
+  },
+  {
+    "stable_id": "curated:pytorch:quickstart-guide",
+    "slug": "pytorch-quickstart-tutorial",
+    "title": "PyTorch Quickstart Tutorial",
+    "summary": "Official hands-on tensor and neural network quickstart guide.",
+    "canonical_url": "https://pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html",
+    "source_id": "pytorch_shadow_docs",
+    "contributor": {
+      "name": "PyTorch",
+      "url": "https://pytorch.org"
+    },
+    "resource_type": "tutorial",
+    "journeys": ["learn", "build"],
+    "categories": ["deep-learning"],
+    "tags": ["pytorch", "tensors"],
+    "use_cases": ["Build your first neural network classifier"],
+    "skill_level": "beginner",
+    "audience": ["students", "developers"],
+    "access": {
+      "class": "free_hosted_no_expiry",
+      "limits": "Free web documentation",
+      "registration_required": false,
+      "account_required": false,
+      "cost_notes": "Free documentation",
+      "region": null,
+      "free_portion": "Complete tutorial series",
+      "upsell": null,
+      "evidence_url": "https://pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html"
+    },
+    "license": {
+      "spdx": "BSD-3-Clause",
+      "code": "BSD-3-Clause",
+      "weights": null,
+      "content": "BSD-3-Clause",
+      "commercial_use": "allowed",
+      "evidence_url": "https://github.com/pytorch/tutorials/blob/main/LICENSE"
+    },
+    "requirements": {
+      "os": ["linux", "macos", "windows", "web"],
+      "hardware": "Python 3.10+",
+      "gpu_required": false,
+      "phone_friendly": true,
+      "setup": "browser_or_python"
+    },
+    "event": null,
+    "verification": {
+      "level": "hands_on_tested",
+      "last_verified_at": "2026-11-28T00:00:00Z",
+      "evidence_urls": ["https://pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html"]
+    },
+    "first_discovered_at": "2026-11-22T00:00:00Z",
+    "upstream_updated_at": "2026-11-24T00:00:00Z",
+    "first_published_at": "2026-11-23T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z",
+    "metrics": null,
+    "rank": {
+      "score": 88,
+      "reasons": ["Official PyTorch beginner guide"]
+    },
+    "related": {
+      "kits": [],
+      "tracks": [],
+      "lab": []
+    },
+    "status": "active",
+    "suppressed": false,
+    "content_version": 1,
+    "safety_flags": []
+  }
+]

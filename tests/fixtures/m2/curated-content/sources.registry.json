@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-11-28T00:00:00Z",
+  "sources": [
+    {
+      "source_id": "huggingface_curated",
+      "name": "Hugging Face Open Courses & Spaces",
+      "kind": "curated_allowlist",
+      "allowed_hosts": ["huggingface.co"],
+      "terms_evidence": {
+        "url": "https://huggingface.co/terms-of-service",
+        "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+        "captured_at": "2026-11-28T00:00:00Z",
+        "robots_checked": true
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 60,
+        "requests_per_run": 20,
+        "min_interval_seconds": 1
+      },
+      "cadence": "daily",
+      "kill_switch": false,
+      "lease_expires_at": "2027-06-01T00:00:00Z"
+    },
+    {
+      "source_id": "pytorch_shadow_docs",
+      "name": "PyTorch Tutorials (Shadow / Unleased Pub)",
+      "kind": "official_docs",
+      "allowed_hosts": ["pytorch.org"],
+      "terms_evidence": {
+        "url": "https://pytorch.org/terms",
+        "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+        "captured_at": "2026-11-28T00:00:00Z",
+        "robots_checked": true
+      },
+      "collection_allowed": true,
+      "publication_allowed": false,
+      "compliance_state": "needs_review",
+      "operational_state": "shadow",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 30,
+        "requests_per_run": 10,
+        "min_interval_seconds": 2
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-06-01T00:00:00Z"
+    }
+  ]
+}
