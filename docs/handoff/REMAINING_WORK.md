@@ -14,4 +14,4 @@ The owner-approved static launch is live on its own routes. [The deployment reco
 
 ## AI Pocket Guide · November 28, 2026
 
-Owner review of the new [desktop](../freebies/evidence/pocket-guide-desktop.webp) and [phone](../freebies/evidence/pocket-guide-mobile.webp) captures is pending. First-time visitor usefulness and willingness to share require real feedback.
+The owner approved the guide for release and the public downloads passed verification. First-time visitor usefulness and willingness to share require real feedback.

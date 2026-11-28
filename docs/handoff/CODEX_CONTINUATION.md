@@ -10,4 +10,4 @@ Resume `cyalcala/newsite` on `feat/freebies-river`. The incoming checkpoint was 
 
 ## AI Pocket Guide · November 28, 2026
 
-The AI Pocket Guide is built and checked on the review branch. Review the downloadable PDF or open the HTML inside the ZIP. For editorial updates, edit src/freebies/pocket/cards.json and run node scripts/export-pocket-guide.cjs with Playwright Chromium and zip available, then rebuild and validate.
+The AI Pocket Guide is live from the reviewed branch. See DEPLOYMENT_STATUS.md for the verified release and rollback versions. Review the downloadable PDF or open the HTML inside the ZIP. For editorial updates, edit src/freebies/pocket/cards.json and run node scripts/export-pocket-guide.cjs with Playwright Chromium and zip available, then rebuild and validate.

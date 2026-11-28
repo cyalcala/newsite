@@ -30,4 +30,4 @@ Public checks verified the new homepage, exact desktop/mobile artwork and CSS, c
 
 ## AI Pocket Guide · November 28, 2026
 
-The Pocket Guide is available as review-branch files and standalone downloads. The guide awaits owner visual review before release to the production domain.
+The owner approved publication. Source revision `af3c102` is live on the existing River routes as Worker version `29c9d7eb-af3c-44f4-8a21-dcf1c203a8ce`. The prior version `4d279320-3672-4e07-b0fe-478c04b066c6` is the rollback target. The [interactive guide](https://cyrusalcala.com/freebies/lab/prompt-builder/pocket-guide/), PDF, offline ZIP, script, stylesheet, homepage and case study matched the release files over public HTTPS. The studio homepage also responded successfully.

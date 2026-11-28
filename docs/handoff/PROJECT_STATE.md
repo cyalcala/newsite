@@ -13,4 +13,4 @@ See the [benchmark](../freebies/benchmark.md), [role evidence](../freebies/role-
 
 ## AI Pocket Guide · November 28, 2026
 
-The review branch adds the AI Pocket Guide under the existing Prompt Builder. Six original worked examples cover writing, planning, learning, comparing options, reviewing evidence and practicing conversations. The same material is available as printable cards and an offline HTML editor.
+The approved release adds the live AI Pocket Guide under the existing Prompt Builder. Six original worked examples cover writing, planning, learning, comparing options, reviewing evidence and practicing conversations. The same material is available as printable cards and an offline HTML editor.
