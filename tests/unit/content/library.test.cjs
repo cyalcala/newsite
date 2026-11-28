@@ -53,3 +53,15 @@ test('Usefulness discloses the difference between unknown, limited and verified'
   assert.equal(value('Recency'),0);
   assert.equal(value('Advantage over a paid alternative'),0);
 });
+
+test('The tested n8n release earns reproduction credit only for its canonical catalog resource', () => {
+  const resource = require('../../../content/freebies/resources/n8n.json');
+  const kit = require('../../../content/freebies/kits/no-code-automation-starter.json');
+  const evidence = require('../../../docs/freebies/evidence/library-n8n.json');
+  assert.equal(evidence.status,'success');
+  assert.deepEqual(evidence.rows.map(row => row.status),['ready','needs email','duplicate']);
+  const reproduction = r => assessUsefulness(r,new Date('2026-11-28'),[kit]).find(item => item.label==='Reproducibility');
+  assert.equal(reproduction(resource).value,2);
+  assert.ok(reproduction(resource).evidence.includes(evidence.version));
+  assert.equal(reproduction({...resource,canonical_url:'https://example.org/'}).value,1);
+});

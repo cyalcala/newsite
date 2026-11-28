@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-28T14:39:36.045Z",
+  "as_of": "2026-11-28T15:00:55.438Z",
   "maximum": 20,
   "method": "Documented evidence in ten dimensions; ties ordered by slug.",
   "resources": [
@@ -1302,6 +1302,65 @@
       ]
     },
     {
+      "title": "n8n",
+      "slug": "n8n",
+      "source": "https://github.com/n8n-io/n8n",
+      "access": "source_available",
+      "score": 15,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 2,
+          "evidence": "Included in an original worked kit."
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "No software fee; user provides local hardware or cloud runtime."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "docker_self_hosted"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 1,
+          "evidence": "restricted"
+        },
+        {
+          "label": "Learning value",
+          "value": 2,
+          "evidence": "Worked exercise with sample input and output."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 2,
+          "evidence": "River supplies steps and an expected result."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:40.191Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 2,
+          "evidence": "River imported and executed the supplied enquiry workflow on a clean local n8n 2.49.8 instance. The three rows matched the expected result."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 1,
+          "evidence": "An importable local intake example is available without a course fee. The cited market review documents paid n8n training. Coaching and full-course outcomes were not compared."
+        }
+      ]
+    },
+    {
       "title": "n8n Community Forum",
       "slug": "n8n-community-forum",
       "source": "https://community.n8n.io/",
@@ -2006,65 +2065,6 @@
           "label": "Advantage over a paid alternative",
           "value": 0,
           "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "n8n",
-      "slug": "n8n",
-      "source": "https://github.com/n8n-io/n8n",
-      "access": "source_available",
-      "score": 14,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 2,
-          "evidence": "Included in an original worked kit."
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "No software fee; user provides local hardware or cloud runtime."
-        },
-        {
-          "label": "Accessibility",
-          "value": 1,
-          "evidence": "docker_self_hosted"
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 1,
-          "evidence": "restricted"
-        },
-        {
-          "label": "Learning value",
-          "value": 2,
-          "evidence": "Worked exercise with sample input and output."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 2,
-          "evidence": "River supplies steps and an expected result."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:40.191Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 1,
-          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 1,
-          "evidence": "An importable local intake example is available without a course fee. The cited market review documents paid n8n training. Coaching and full-course outcomes were not compared."
         }
       ]
     },
@@ -6641,7 +6641,7 @@
         {
           "label": "Commercial applicability",
           "value": 0,
-          "evidence": "unknown"
+          "evidence": "noncommercial_only"
         },
         {
           "label": "Learning value",
@@ -6656,7 +6656,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T14:28:20.596Z"
+          "evidence": "2026-11-28T15:00:53.340Z"
         },
         {
           "label": "Reproducibility",

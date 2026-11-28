@@ -40,3 +40,5 @@ Production verification confirmed six separate native Chromium installations/lau
 ## Public resource library
 
 The [library verification record](../freebies/library-verification.md) covers 85 new publications, parity of all 162 prior records, the second no-change publish, six downloadable practice assets, the live two-request discovery check and ten-factor assessment output. See the dated record for browser, performance and live release outcomes.
+
+All 794 applicable Playwright cases passed across the initial run and six unchanged single-worker reruns. The four Chromium-only service-worker skips are recorded individually in the test definition. The final v3 snapshot passed 30 additional cross-browser checks, all 117 repository tests and both static validators. Seven routes met the configured three-run Lighthouse gates, with median accessibility of 100 on each route. Production verification covered 30 paths and the bare-URL redirect. The fresh n8n installation successfully imported and ran the original example. Its [execution rows](../freebies/evidence/library-n8n.json) match the expected outcomes.

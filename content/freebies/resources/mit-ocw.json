@@ -45,9 +45,9 @@
     "spdx": null,
     "code": null,
     "weights": null,
-    "content": null,
-    "commercial_use": "unknown",
-    "evidence_url": "https://ocw.mit.edu/"
+    "content": "CC BY-NC-SA 4.0 for OCW materials unless separately identified. Credit the creator, identify changes and share adaptations under the same licence.",
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://ocw.mit.edu/pages/privacy-and-terms-of-use/"
   },
   "requirements": {
     "os": [
@@ -61,15 +61,16 @@
   "event": null,
   "verification": {
     "level": "source_verified",
-    "last_verified_at": "2026-11-28T14:28:20.596Z",
+    "last_verified_at": "2026-11-28T15:00:53.340Z",
     "evidence_urls": [
-      "https://ocw.mit.edu/"
+      "https://ocw.mit.edu/",
+      "https://ocw.mit.edu/pages/privacy-and-terms-of-use/"
     ]
   },
   "first_discovered_at": "2026-11-28T14:28:20.596Z",
   "upstream_updated_at": null,
   "first_published_at": "2026-11-28T14:28:20.596Z",
-  "updated_at": "2026-11-28T14:28:20.596Z",
+  "updated_at": "2026-11-28T15:00:53.340Z",
   "metrics": null,
   "rank": {
     "score": 0,
@@ -84,6 +85,6 @@
   },
   "status": "active",
   "suppressed": false,
-  "content_version": 1,
+  "content_version": 2,
   "safety_flags": []
 }

@@ -10,6 +10,7 @@ function assessUsefulness(resource, asOf, kits = []) {
   const sources = ver.evidence_urls?.length > 0;
   const practice = kits.find(k => k.steps?.some(step => step.resource_stable_ids?.includes(resource.stable_id)) &&
     k.prompts?.some(prompt => prompt.example_input && prompt.example_output));
+  const intakeExample = resource.slug === 'n8n' && resource.canonical_url === 'https://github.com/n8n-io/n8n' && practice;
   const lesson = ['tutorial','free_guide','public_course','free_certification_opportunity'].includes(resource.resource_type);
   const sourceLevel = ['editorially_curated','source_verified','hands_on_tested'].includes(ver.level) && sources;
   const result = [];
@@ -24,8 +25,9 @@ function assessUsefulness(resource, asOf, kits = []) {
   add('Learning value', practice ? 2 : lesson ? 1 : 0, practice ? 'Worked exercise with sample input and output.' : lesson ? 'Learning material listed.' : 'No worked lesson evidenced here.');
   add('Documentation quality', practice ? 2 : lesson && sources ? 1 : 0, practice ? 'River supplies steps and an expected result.' : lesson && sources ? 'Publisher learning material linked.' : 'Instructions unassessed.');
   add('Recency', age >= 0 && age <= 30 ? 2 : age > 30 && age <= 90 ? 1 : 0, ver.last_verified_at || 'Review date unknown.');
-  add('Reproducibility', practice ? 1 : 0, practice ? 'Worked example available. Independent reproduction of this external tool is unconfirmed.' : 'Independent result unconfirmed.');
-  const intakeExample = resource.slug === 'n8n' && practice;
+  add('Reproducibility', intakeExample ? 2 : practice ? 1 : 0, intakeExample
+    ? 'River imported and executed the supplied enquiry workflow on a clean local n8n 2.49.8 instance. The three rows matched the expected result.'
+    : practice ? 'Worked example available. Independent reproduction of this external tool is unconfirmed.' : 'Independent result unconfirmed.');
   add('Advantage over a paid alternative', intakeExample ? 1 : 0, intakeExample
     ? 'An importable local intake example is available without a course fee. The cited market review documents paid n8n training. Coaching and full-course outcomes were not compared.'
     : 'No controlled comparison for this individual resource.');

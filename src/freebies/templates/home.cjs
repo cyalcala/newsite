@@ -130,7 +130,7 @@ function renderHomePage(data) {
           <img class="river-hero-water" src="/freebies/assets/hero-water-layer.svg" alt="" width="1440" height="810" decoding="async">
         </div>
         <div class="river-reference-intro">
-          <p class="river-reference-kicker"><strong>${escapeHtml(String(data.activeResources.length))}</strong> verified AI resources</p>
+          <p class="river-reference-kicker"><strong>${escapeHtml(String(data.activeResources.length))}</strong> source-checked resources</p>
           <h1 id="river-hero-heading">AI Freebies <em>River</em></h1>
           <p class="river-reference-lead">Free tools, open models, and practical guides.<br> <a class="river-pocket-link" href="/freebies/toolkit/">Try five free tools →</a></p>
           <form class="river-reference-search" role="search" action="${catalog}" method="get">

@@ -1,0 +1,21 @@
+{
+  "version": "2.49.8",
+  "status": "success",
+  "rows": [
+    {
+      "name": "Ana",
+      "email": "ana@example.invalid",
+      "status": "ready"
+    },
+    {
+      "name": "Jo",
+      "email": "",
+      "status": "needs email"
+    },
+    {
+      "name": "Ana again",
+      "email": "ana@example.invalid",
+      "status": "duplicate"
+    }
+  ]
+}

@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": 2,
-  "generated_at": "2026-11-28T14:39:36.045Z",
-  "last_success_at": "2026-11-28T14:39:33.925Z",
-  "last_attempt_at": "2026-11-28T14:39:33.925Z",
+  "catalog_version": 3,
+  "generated_at": "2026-11-28T15:00:55.438Z",
+  "last_success_at": "2026-11-28T15:00:55.116Z",
+  "last_attempt_at": "2026-11-28T15:00:55.116Z",
   "pipeline_status": "ok",
   "counts": {
     "active": 247,
-    "fetched": 733,
+    "fetched": 980,
     "observed": 247,
     "qualified": 247,
     "held": 0,
@@ -15,8 +15,8 @@
     "withdrawn": 0,
     "expired": 0,
     "first_published": 247,
-    "updated": 0,
-    "replayed": 247
+    "updated": 1,
+    "replayed": 248
   },
   "resources": [
     {
@@ -14461,6 +14461,98 @@
       "safety_flags": []
     },
     {
+      "stable_id": "curated:mit-ocw",
+      "slug": "mit-ocw",
+      "title": "MIT OpenCourseWare",
+      "summary": "Select an open lesson and build an answer key from an included example.",
+      "canonical_url": "https://ocw.mit.edu/",
+      "source_id": "classic_mit_ocw",
+      "contributor": {
+        "name": "Massachusetts Institute of Technology",
+        "url": "https://ocw.mit.edu/"
+      },
+      "resource_type": "free_guide",
+      "journeys": [
+        "learn",
+        "earn"
+      ],
+      "categories": [
+        "learning-resources"
+      ],
+      "tags": [
+        "learning",
+        "free-classics"
+      ],
+      "use_cases": [
+        "Select an open lesson and build an answer key from an included example."
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "creators",
+        "educators",
+        "freelancers"
+      ],
+      "access": {
+        "class": "free_hosted_no_expiry",
+        "limits": "Course materials are free to read; this does not confer MIT credit or a credential.",
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "Course materials are free to read; this does not confer MIT credit or a credential.",
+        "region": null,
+        "free_portion": "Select an open lesson and build an answer key from an included example.",
+        "upsell": null,
+        "evidence_url": "https://ocw.mit.edu/"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "CC BY-NC-SA 4.0 for OCW materials unless separately identified. Credit the creat",
+        "commercial_use": "noncommercial_only",
+        "evidence_url": "https://ocw.mit.edu/pages/privacy-and-terms-of-use"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": null,
+        "gpu_required": null,
+        "phone_friendly": null,
+        "setup": "web browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-11-28T15:00:53.340Z",
+        "evidence_urls": [
+          "https://ocw.mit.edu/",
+          "https://ocw.mit.edu/pages/privacy-and-terms-of-use"
+        ]
+      },
+      "first_discovered_at": "2026-11-28T14:28:20.596Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-28T15:00:55.116Z",
+      "metrics": null,
+      "rank": {
+        "score": 63.1,
+        "reasons": [
+          "Quality rubric 73/100",
+          "Verification level: source_verified",
+          "Permanent/open access (free_hosted_no_expiry)"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 2,
+      "safety_flags": []
+    },
+    {
       "stable_id": "curated:handbrake",
       "slug": "handbrake",
       "title": "HandBrake",
@@ -22005,97 +22097,6 @@
       "safety_flags": []
     },
     {
-      "stable_id": "curated:mit-ocw",
-      "slug": "mit-ocw",
-      "title": "MIT OpenCourseWare",
-      "summary": "Select an open lesson and build an answer key from an included example.",
-      "canonical_url": "https://ocw.mit.edu/",
-      "source_id": "classic_mit_ocw",
-      "contributor": {
-        "name": "Massachusetts Institute of Technology",
-        "url": "https://ocw.mit.edu/"
-      },
-      "resource_type": "free_guide",
-      "journeys": [
-        "learn",
-        "earn"
-      ],
-      "categories": [
-        "learning-resources"
-      ],
-      "tags": [
-        "learning",
-        "free-classics"
-      ],
-      "use_cases": [
-        "Select an open lesson and build an answer key from an included example."
-      ],
-      "skill_level": "beginner",
-      "audience": [
-        "creators",
-        "educators",
-        "freelancers"
-      ],
-      "access": {
-        "class": "free_hosted_no_expiry",
-        "limits": "Course materials are free to read; this does not confer MIT credit or a credential.",
-        "registration_required": false,
-        "account_required": false,
-        "cost_notes": "Course materials are free to read; this does not confer MIT credit or a credential.",
-        "region": null,
-        "free_portion": "Select an open lesson and build an answer key from an included example.",
-        "upsell": null,
-        "evidence_url": "https://ocw.mit.edu/"
-      },
-      "license": {
-        "spdx": null,
-        "code": null,
-        "weights": null,
-        "content": null,
-        "commercial_use": "unknown",
-        "evidence_url": "https://ocw.mit.edu/"
-      },
-      "requirements": {
-        "os": [
-          "web"
-        ],
-        "hardware": null,
-        "gpu_required": null,
-        "phone_friendly": null,
-        "setup": "web browser"
-      },
-      "event": null,
-      "verification": {
-        "level": "source_verified",
-        "last_verified_at": "2026-11-28T14:28:20.596Z",
-        "evidence_urls": [
-          "https://ocw.mit.edu/"
-        ]
-      },
-      "first_discovered_at": "2026-11-28T14:28:20.596Z",
-      "upstream_updated_at": null,
-      "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
-      "metrics": null,
-      "rank": {
-        "score": 61,
-        "reasons": [
-          "Quality rubric 70/100",
-          "Verification level: source_verified",
-          "Permanent/open access (free_hosted_no_expiry)"
-        ]
-      },
-      "related": {
-        "kits": [],
-        "tracks": [],
-        "lab": []
-      },
-      "status": "active",
-      "suppressed": false,
-      "content_version": 1,
-      "safety_flags": []
-    },
-    {
       "stable_id": "curated:ai-stack-exchange",
       "slug": "ai-stack-exchange",
       "title": "Artificial Intelligence Stack Exchange",
@@ -24586,6 +24587,12 @@
   ],
   "unavailable": [],
   "changes": [
+    {
+      "stable_id": "curated:mit-ocw",
+      "action": "updated",
+      "at": "2026-11-28T15:00:55.116Z",
+      "catalog_version": 3
+    },
     {
       "stable_id": "curated:mcstumble-image-watermark",
       "action": "published",

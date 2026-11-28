@@ -21,4 +21,6 @@ The five working Field Kit tools produce source-linked briefs, editable messages
 
 ## Public resource library · 28 November 2026
 
-Snapshot v2 holds 247 resources. All 162 prior records match the previous snapshot field for field. Added 77 utilities from Matty McTech’s public toolbox plus eight established resources. Six original download-and-check exercises extend six existing kits. The library presents twelve skill areas, the Field Kit and an export of the ten-factor evidence for eligible resources. The [market review](../freebies/public-offer-research.md) maps advertised outcomes to the free exercises and records the limits of each comparison.
+Snapshot v3 holds 247 resources. The second version added the new records, and the third identified the noncommercial conditions on MIT OpenCourseWare materials. All 162 prior records match the previous snapshot field for field. Added 77 utilities from Matty McTech’s public toolbox plus eight established resources. Six original download-and-check exercises extend six existing kits. The library presents twelve skill areas, the Field Kit and an export of the ten-factor evidence for eligible resources. The [market review](../freebies/public-offer-research.md) maps advertised outcomes to the free exercises and records the limits of each comparison.
+
+The library, six practice downloads, 247-resource ranking and updated case study were published on the existing static routes. Release verification and rollback are in DEPLOYMENT_STATUS.md.

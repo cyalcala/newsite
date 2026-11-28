@@ -5,8 +5,15 @@
     <link>https://cyrusalcala.com/freebies/</link>
     <description>Verified free AI tools, open-source repositories, public courses, and practical workflows curated by Cyrus Alcala.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 14:39:36 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:00:55 GMT</lastBuildDate>
     <atom:link href="https://cyrusalcala.com/freebies/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>MIT OpenCourseWare</title>
+      <link>https://cyrusalcala.com/freebies/r/mit-ocw/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mit-ocw/</guid>
+      <pubDate>Sat, 28 Nov 2026 15:00:55 GMT</pubDate>
+      <description>Select an open lesson and build an answer key from an included example. (Access: free_hosted_no_expiry; Contributor: Massachusetts Institute of Technology; Source: https://ocw.mit.edu/)</description>
+    </item>
     <item>
       <title>Image Watermark Adder · McStumble</title>
       <link>https://cyrusalcala.com/freebies/r/mcstumble-image-watermark/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-hash-generator/</guid>
       <pubDate>Sat, 28 Nov 2026 14:39:33 GMT</pubDate>
       <description>Compare checksums of a file before and after transferring it. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/hash-generator)</description>
-    </item>
-    <item>
-      <title>Regex Tester · McStumble</title>
-      <link>https://cyrusalcala.com/freebies/r/mcstumble-regex-tester/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-regex-tester/</guid>
-      <pubDate>Sat, 28 Nov 2026 14:39:33 GMT</pubDate>
-      <description>Check a text-matching rule against sample product codes. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/regex-tester)</description>
     </item>
   </channel>
 </rss>

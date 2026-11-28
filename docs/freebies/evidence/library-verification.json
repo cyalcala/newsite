@@ -1,0 +1,370 @@
+{
+  "snapshot_sha256": "c407c439ef9f0d56852a59b581700196daf1a68b7d4ca3793dd303ca0c5ebf5b",
+  "snapshot_version": 3,
+  "active_resources": 247,
+  "public_intake": {
+    "listed": 77,
+    "new": 0,
+    "missing": 0,
+    "repeat": "weekly_budget_reserved"
+  },
+  "repository_tests": 117,
+  "offline_jev": 8,
+  "browser_matrix": {
+    "total": 798,
+    "first_pass": 788,
+    "separate_single_worker_pass": 6,
+    "chromium_only_install_case_skipped_on_other_profiles": 4,
+    "final_library_profile_pass": 6
+  },
+  "lighthouse_mobile_by_route": {
+    "/freebies/library/": [
+      {
+        "performance": 92,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 5.568367974279095e-05,
+        "LCP_ms": 3308.643229249771
+      },
+      {
+        "performance": 90,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 5.568367974279095e-05,
+        "LCP_ms": 3471.20295
+      },
+      {
+        "performance": 91,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 5.568367974279095e-05,
+        "LCP_ms": 3460.6238999999996
+      }
+    ],
+    "/freebies/": [
+      {
+        "performance": 91,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 0.008877542509314176,
+        "LCP_ms": 3307.1184000000003
+      },
+      {
+        "performance": 92,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 0.008877542509314176,
+        "LCP_ms": 3167.4663
+      },
+      {
+        "performance": 91,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 0.008877542509314176,
+        "LCP_ms": 3316.0314810174928
+      }
+    ],
+    "/work/ai-freebies-river/": [
+      {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 0.0006166640820331294,
+        "LCP_ms": 1509.7193
+      },
+      {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 0.0006166640820331294,
+        "LCP_ms": 1511.8678
+      },
+      {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 0.0006166640820331294,
+        "LCP_ms": 1504.5051
+      }
+    ],
+    "/freebies/r/elements-of-ai/": [
+      {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 0.0004940639049555116,
+        "LCP_ms": 1507.0642
+      },
+      {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 0.0004940639049555116,
+        "LCP_ms": 1503.7959
+      },
+      {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 0.0004940639049555116,
+        "LCP_ms": 1508.5547000000001
+      }
+    ],
+    "/freebies/lab/": [
+      {
+        "performance": 98,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 0.0768319086057575,
+        "LCP_ms": 1655.6854
+      },
+      {
+        "performance": 98,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 0.0768319086057575,
+        "LCP_ms": 1507.9958
+      },
+      {
+        "performance": 98,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 0.0768319086057575,
+        "LCP_ms": 1513.6587
+      }
+    ],
+    "/freebies/catalog/": [
+      {
+        "performance": 97,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 0,
+        "LCP_ms": 2109.4995
+      },
+      {
+        "performance": 92,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 0,
+        "LCP_ms": 1963.8862428987459
+      },
+      {
+        "performance": 98,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 0,
+        "LCP_ms": 1959.893098014323
+      }
+    ],
+    "/freebies/kits/filipino-starter-path/": [
+      {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 0.01438925770065391,
+        "LCP_ms": 1659.6118
+      },
+      {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 0.01438925770065391,
+        "LCP_ms": 1658.683536394587
+      },
+      {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "CLS": 0.01438925770065391,
+        "LCP_ms": 1658.360180444194
+      }
+    ]
+  },
+  "impeccable_library": {
+    "cramped-padding": 4,
+    "cream-palette": 1,
+    "dark-glow": 1
+  },
+  "npm_production_advisories": 0,
+  "final_snapshot_browser_checks": 30,
+  "production": {
+    "checked_at": "2026-11-28T15:05:38+00:00",
+    "version": "0786d2a1-1a89-4709-942d-db6c01acbb43",
+    "rollback": "b9548cbe-566d-43cc-a979-85103299594b",
+    "routes": [
+      {
+        "route": "/",
+        "status": 200,
+        "title": "Cinematic Product Films &amp; Campaign Creative \u2014 FRAME / FORM"
+      },
+      {
+        "route": "/freebies/",
+        "status": 200,
+        "sha256": "488c00e585e5d5e355f95256bb9917fb09e8ddf27ba8fd09edc622fa3aa6d0bc"
+      },
+      {
+        "route": "/freebies/library/",
+        "status": 200,
+        "sha256": "633259d8b0c5e01b63c180f0674cc31ffc53b7c789fe4aa84974e531fba5570b"
+      },
+      {
+        "route": "/freebies/library.css",
+        "status": 200,
+        "sha256": "0b3330264bba14396c766367a7502f080042f13ccd17c2c452244f6e3a213215"
+      },
+      {
+        "route": "/freebies/sharing/closing-slide-qr.png",
+        "status": 200,
+        "sha256": "0de918a960cc4b9bdeac3db387c462c49a03fc4e611713a0928ffde19eaa7556"
+      },
+      {
+        "route": "/freebies/og/home.png",
+        "status": 200,
+        "sha256": "0f23dbc147d5a8e69f13cb8a9eb0803db4cf9327e24fda06f952c6e948e3d0ab"
+      },
+      {
+        "route": "/freebies/toolkit/app.webmanifest",
+        "status": 200,
+        "sha256": "52469fd7ef46594b8c3fbbcc4860d636a312b50384d5679212532f67cdaf70b8"
+      },
+      {
+        "route": "/freebies/data/catalog.json",
+        "status": 200,
+        "sha256": "1c4c1a5c124ba757b828e6b685de9017f19ea2da2d03db9ecf01c2b5672e0505"
+      },
+      {
+        "route": "/freebies/data/usefulness.json",
+        "status": 200,
+        "sha256": "62fac7519455ab74d1663d8789f98f32032bfdf78416fd520268745526ccac80"
+      },
+      {
+        "route": "/freebies/data/version.json",
+        "status": 200,
+        "sha256": "0a748130e128ea3aac9fbfd2d9b9381bc26bcec72e82b94d00cdc617d52b0bbe"
+      },
+      {
+        "route": "/freebies/collections/",
+        "status": 200,
+        "sha256": "fff2fd61220177462bd847f3736c713976ac9d7426a6d7fc301c7dab2d8521f4"
+      },
+      {
+        "route": "/freebies/toolkit/",
+        "status": 200,
+        "sha256": "593c2b6dd2cabc903127091c7efb08a4cd60e4ad69d60627ab33bec646d32483"
+      },
+      {
+        "route": "/freebies/toolkit/compare/",
+        "status": 200,
+        "sha256": "0464f36c8ea2d0e1e2a9feda67ffcc816d02df248893a5fa1a99b5c5207af98f"
+      },
+      {
+        "route": "/freebies/feed.xml",
+        "status": 200,
+        "sha256": "ceddf932c060b2479303d7dd4e0f6d764b82e5f8fb5a71c7011d156ff30ad7a3"
+      },
+      {
+        "route": "/freebies/sitemap.xml",
+        "status": 200,
+        "sha256": "5f93f4ad8d79f2b05a74baa3f0dd2487d27514748fb93c0a4623db56ce6a4442"
+      },
+      {
+        "route": "/freebies/r/mcstumble-word-counter/",
+        "status": 200,
+        "sha256": "cfdc1ecf1fb918e1600b713cc239e2a49dddba51666776ddb22a63de5ca9c4f1"
+      },
+      {
+        "route": "/freebies/r/inkscape/",
+        "status": 200,
+        "sha256": "c8041ca72b4f9ea00279665c7b03a8cf42a601088d45f5b7a04c2d37f8ee9b41"
+      },
+      {
+        "route": "/work/ai-freebies-river/",
+        "status": 200,
+        "sha256": "328572f5e9b95597e5520c936ed65382e27e60e609c50f3cf8dff9855a02f5bf"
+      },
+      {
+        "route": "/freebies/kits/ai-agent-and-mcp-starter/",
+        "status": 200,
+        "sha256": "59f303203ae2f7d9287d82981899d20706028d66144cdba5944173cde6bf959b"
+      },
+      {
+        "route": "/freebies/kits/ai-powered-va-workflow/",
+        "status": 200,
+        "sha256": "8c61ac78caec8702e18cf65c77196a5d42c3ae7899dfb7eec64de254d2580272"
+      },
+      {
+        "route": "/freebies/kits/filipino-starter-path/",
+        "status": 200,
+        "sha256": "10986d095ae86e83c5563a7dc255e64e34292f28b4ccec7d4d0c65b4e7aa4614"
+      },
+      {
+        "route": "/freebies/kits/no-code-automation-starter/",
+        "status": 200,
+        "sha256": "faca01cc501842e55f0feaaf61c240bd68c2537bb418a075e8a27693bb18b770"
+      },
+      {
+        "route": "/freebies/kits/ai-filmmaking-on-a-budget/",
+        "status": 200,
+        "sha256": "21880f2ebe00b9399a0da1097f90e5342d66f85fd7bad5fb048529ae4b4258d3"
+      },
+      {
+        "route": "/freebies/kits/cinematic-video-prompt-toolkit/",
+        "status": 200,
+        "sha256": "1f9d9cc11ada1cb40a2fc9c836f6c702f82ce0101bda7ca8df89aed00ef2fd32"
+      },
+      {
+        "route": "/freebies/sharing/river-library/captions.srt",
+        "status": 200,
+        "sha256": "1b36165ed0a546071445383b36bf45a37c27de626e8b44fccf7aa05cd3728c52"
+      },
+      {
+        "route": "/freebies/sharing/river-library/enquiry-workflow.json",
+        "status": 200,
+        "sha256": "93ffde2ba6967b40c68cca710bc3eab065d52d6c14a2b731515ef8c2aa37bbf0"
+      },
+      {
+        "route": "/freebies/sharing/river-library/faq-checks.json",
+        "status": 200,
+        "sha256": "aa1a2bc1d0a3f6204e730dd7b0c5a4d12ac3db126075a7cbf2dcf195d0a9d4a6"
+      },
+      {
+        "route": "/freebies/sharing/river-library/work-sample.md",
+        "status": 200,
+        "sha256": "131208c7a872aa238459db1a51350d80e5fe9f34f6ac603b746cae7006957b58"
+      },
+      {
+        "route": "/freebies/sharing/river-library/storyboard.csv",
+        "status": 200,
+        "sha256": "ba9ab4fd30c3cd25ec33cc3de4fa3cfb09f8c172f0061d9de59da08563455bf0"
+      },
+      {
+        "route": "/freebies/sharing/river-library/client-handoff.md",
+        "status": 200,
+        "sha256": "720aa47f16ade9f9a59d708daa4884eea3e5e5f52fcee23ac0973138d87309b7"
+      }
+    ],
+    "bare_link": "200 after canonical redirect",
+    "studio_comparison": "Identical HTML after decoding per-request Cloudflare email protection on both responses."
+  }
+}
