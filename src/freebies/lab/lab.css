@@ -395,8 +395,8 @@ body.river-layout {
 }
 
 .lab-checkbox-row input[type="checkbox"] {
-  width: 20px;
-  height: 20px;
+  width: 24px;
+  height: 24px;
   accent-color: var(--river-ocean-accent);
   cursor: pointer;
 }

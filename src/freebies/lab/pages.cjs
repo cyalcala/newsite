@@ -796,7 +796,7 @@ function buildBudgetPlannerPage() {
               </div>
             </div>
 
-            <div class="lab-table-wrap">
+            <div class="lab-table-wrap" tabindex="0" role="region" aria-label="Editable budget assumptions table">
               <table class="lab-table">
                 <thead>
                   <tr>

@@ -116,8 +116,21 @@ test('template-validator: enforces recursion depth cap, input size cap, and safe
   assert.equal(example.schemaResult.valid, true);
 });
 
-test('template-validator: blocks nested and alternating ReDoS patterns in <50ms while allowing safe patterns', () => {
-  const evilPatterns = ['((a+))+$', '(?:(a+))+$', '(a|aa)+$', '(a|a?)+$', '((a|aa))+$', 'a++'];
+test('template-validator: blocks nested, alternating, sequential, and variable-bounded ReDoS patterns in <50ms while allowing safe patterns', () => {
+  const evilPatterns = [
+    '((a+))+$',
+    '(?:(a+))+$',
+    '(a|aa)+$',
+    '(a|a?)+$',
+    '((a|aa))+$',
+    'a++',
+    '.*.*=.*',
+    '.*.*.*=.*',
+    'a*a*a*a*a*b',
+    '((a{1,4}){1,4}){1,4}$',
+    '(a{1,4})+$',
+    '^(a{0,2})*$'
+  ];
   const probeInput = 'a'.repeat(28) + '!';
 
   for (const pat of evilPatterns) {
@@ -133,12 +146,14 @@ test('template-validator: blocks nested and alternating ReDoS patterns in <50ms 
   }
 
   const safeRegex = TV.validateJsonSchema(
-    { slug: 'my-tool_1', mode: 'foo' },
+    { slug: 'my-tool_1', mode: 'foo', code: 'ab-cd-12', short: 'abc' },
     {
       type: 'object',
       properties: {
         slug: { type: 'string', pattern: '^[a-z0-9_-]+$' },
-        mode: { type: 'string', pattern: '^(foo|bar)$' }
+        mode: { type: 'string', pattern: '^(foo|bar)$' },
+        code: { type: 'string', pattern: '^(?:[a-z]{2}-){1,3}[0-9]{2}$' },
+        short: { type: 'string', pattern: '^[a-z]{1,4}$' }
       }
     }
   );

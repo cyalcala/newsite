@@ -110,6 +110,13 @@ test('lab pages: L0 documents privacy + deferred L7, and L1-L6 render workspace 
       }
     }
   }
+
+  const l6Page = labPages[6];
+  assert.match(
+    l6Page.body,
+    /<div class="lab-table-wrap"[^>]*tabindex="0"[^>]*role="region"[^>]*aria-label="[^"]+"/,
+    'L6 .lab-table-wrap must remain keyboard-focusable when empty'
+  );
 });
 
 test('lab pages: build-site.cjs escaping rules produce valid canonical, og:title, https og:image, and meta description', () => {

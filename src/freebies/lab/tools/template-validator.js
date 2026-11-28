@@ -208,14 +208,14 @@
       if (nextIdx < pattern.length && pattern.charAt(nextIdx) === '?') {
         nextIdx += 1;
       }
-      return { unbounded: true, nextIndex: nextIdx };
+      return { unbounded: true, variable: true, canRepeatMultiple: true, nextIndex: nextIdx };
     }
     if (ch === '?') {
       var qNext = idx + 1;
       if (qNext < pattern.length && pattern.charAt(qNext) === '?') {
         qNext += 1;
       }
-      return { unbounded: false, nextIndex: qNext };
+      return { unbounded: false, variable: true, canRepeatMultiple: false, nextIndex: qNext };
     }
     if (ch === '{') {
       var m = /^\{(\d+)(?:,(\d*))?\}/.exec(pattern.slice(idx));
@@ -227,10 +227,32 @@
       if (bNext < pattern.length && pattern.charAt(bNext) === '?') {
         bNext += 1;
       }
-      var isUnbounded = hasComma && (maxStr === '' || (Number(maxStr) > min && Number(maxStr) >= 5));
-      return { unbounded: isUnbounded, nextIndex: bNext };
+      if (!hasComma) {
+        return { unbounded: false, variable: false, canRepeatMultiple: false, nextIndex: bNext };
+      }
+      if (maxStr === '') {
+        return { unbounded: true, variable: true, canRepeatMultiple: true, nextIndex: bNext };
+      }
+      var max = Number(maxStr);
+      var isVariable = max > min;
+      return {
+        unbounded: isVariable && max >= 5,
+        variable: isVariable,
+        canRepeatMultiple: isVariable && max >= 2,
+        nextIndex: bNext
+      };
     }
     return null;
+  }
+
+  function makeScannerFrame() {
+    return {
+      hasUnboundedQuantifier: false,
+      hasVariableQuantifier: false,
+      hasAlternation: false,
+      unboundedCount: 0,
+      wildcardUnboundedCount: 0
+    };
   }
 
   function isPotentiallyUnsafeRegex(pattern) {
@@ -238,20 +260,24 @@
       return 'Pattern exceeds ' + MAX_PATTERN_LENGTH + '-character safety cap.';
     }
 
-    var stack = [];
+    var stack = [makeScannerFrame()];
     var prevWasUnboundedQuantifier = false;
+    var lastAtomIsWildcard = false;
     var i = 0;
 
     while (i < pattern.length) {
       var ch = pattern.charAt(i);
 
       if (ch === '\\') {
+        var esc = pattern.charAt(i + 1);
+        lastAtomIsWildcard = esc === 's' || esc === 'S' || esc === 'w' || esc === 'W' || esc === 'd' || esc === 'D';
         i += 2;
         prevWasUnboundedQuantifier = false;
         continue;
       }
 
       if (ch === '[') {
+        var ccStart = i + 1;
         i += 1;
         while (i < pattern.length) {
           var cc = pattern.charAt(i);
@@ -265,12 +291,14 @@
           }
           i += 1;
         }
+        var ccBody = pattern.slice(ccStart, Math.max(ccStart, i - 1));
+        lastAtomIsWildcard = /\\s\\S|\\S\\s|\\w\\W|\\W\\w|\\d\\D|\\D\\d/.test(ccBody);
         prevWasUnboundedQuantifier = false;
         continue;
       }
 
       if (ch === '(') {
-        stack.push({ hasUnboundedQuantifier: false, hasAlternation: false });
+        stack.push(makeScannerFrame());
         if (pattern.charAt(i + 1) === '?') {
           if (pattern.slice(i, i + 4) === '(?<=' || pattern.slice(i, i + 4) === '(?<!') {
             i += 4;
@@ -285,54 +313,59 @@
         } else {
           i += 1;
         }
+        lastAtomIsWildcard = false;
         prevWasUnboundedQuantifier = false;
         continue;
       }
 
       if (ch === ')') {
-        var frame = stack.length > 0 ? stack.pop() : null;
+        var frame = stack.length > 1 ? stack.pop() : null;
+        var parentFrame = stack[stack.length - 1];
         var q = parseQuantifierAt(pattern, i + 1);
         if (q) {
-          if (q.unbounded) {
-            if (frame && frame.hasUnboundedQuantifier) {
+          if (q.canRepeatMultiple) {
+            if (frame && (frame.hasUnboundedQuantifier || frame.hasVariableQuantifier)) {
               return 'Pattern contains nested quantifiers blocked to prevent ReDoS.';
             }
             if (frame && frame.hasAlternation) {
               return 'Pattern contains quantified alternation blocked to prevent ReDoS.';
             }
-            for (var s = 0; s < stack.length; s++) {
-              stack[s].hasUnboundedQuantifier = true;
-            }
-          } else if (frame && stack.length > 0) {
-            if (frame.hasUnboundedQuantifier) {
-              stack[stack.length - 1].hasUnboundedQuantifier = true;
-            }
-            if (frame.hasAlternation) {
-              stack[stack.length - 1].hasAlternation = true;
+          }
+          if (q.unbounded) {
+            parentFrame.hasUnboundedQuantifier = true;
+            parentFrame.unboundedCount += 1;
+            if (parentFrame.unboundedCount >= 4) {
+              return 'Pattern contains excessive sequential quantifiers blocked to prevent ReDoS.';
             }
           }
+          if (q.variable) {
+            parentFrame.hasVariableQuantifier = true;
+          }
+          if (frame) {
+            if (frame.hasUnboundedQuantifier) parentFrame.hasUnboundedQuantifier = true;
+            if (frame.hasVariableQuantifier) parentFrame.hasVariableQuantifier = true;
+            if (!q.canRepeatMultiple && frame.hasAlternation) parentFrame.hasAlternation = true;
+          }
+          lastAtomIsWildcard = false;
           prevWasUnboundedQuantifier = q.unbounded;
           i = q.nextIndex;
           continue;
         }
 
-        if (frame && stack.length > 0) {
-          if (frame.hasUnboundedQuantifier) {
-            stack[stack.length - 1].hasUnboundedQuantifier = true;
-          }
-          if (frame.hasAlternation) {
-            stack[stack.length - 1].hasAlternation = true;
-          }
+        if (frame) {
+          if (frame.hasUnboundedQuantifier) parentFrame.hasUnboundedQuantifier = true;
+          if (frame.hasVariableQuantifier) parentFrame.hasVariableQuantifier = true;
+          if (frame.hasAlternation) parentFrame.hasAlternation = true;
         }
+        lastAtomIsWildcard = false;
         prevWasUnboundedQuantifier = false;
         i += 1;
         continue;
       }
 
       if (ch === '|') {
-        if (stack.length > 0) {
-          stack[stack.length - 1].hasAlternation = true;
-        }
+        stack[stack.length - 1].hasAlternation = true;
+        lastAtomIsWildcard = false;
         prevWasUnboundedQuantifier = false;
         i += 1;
         continue;
@@ -343,16 +376,30 @@
         if (prevWasUnboundedQuantifier) {
           return 'Pattern contains adjacent or chained quantifiers blocked to prevent ReDoS.';
         }
+        var cur = stack[stack.length - 1];
         if (atomQ.unbounded) {
-          for (var sf = 0; sf < stack.length; sf++) {
-            stack[sf].hasUnboundedQuantifier = true;
+          cur.hasUnboundedQuantifier = true;
+          cur.unboundedCount += 1;
+          if (lastAtomIsWildcard) {
+            cur.wildcardUnboundedCount += 1;
+            if (cur.wildcardUnboundedCount >= 2) {
+              return 'Pattern contains multiple wildcard quantifiers blocked to prevent ReDoS.';
+            }
+          }
+          if (cur.unboundedCount >= 4) {
+            return 'Pattern contains excessive sequential quantifiers blocked to prevent ReDoS.';
           }
         }
+        if (atomQ.variable) {
+          cur.hasVariableQuantifier = true;
+        }
+        lastAtomIsWildcard = false;
         prevWasUnboundedQuantifier = atomQ.unbounded;
         i = atomQ.nextIndex;
         continue;
       }
 
+      lastAtomIsWildcard = ch === '.';
       prevWasUnboundedQuantifier = false;
       i += 1;
     }
