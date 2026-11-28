@@ -1,0 +1,308 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Deterministic M5 AI Lab unit test fixtures (synthetic, zero placeholder hosts).",
+  "promptBuilder": {
+    "reexpansionProbe": {
+      "role": "Editorial assistant for {{team}}",
+      "context": "Preparing notes for {{topic}}",
+      "task": "Summarize {{topic}} with {{extra}}",
+      "constraints": "- Keep output concise\n- Cite {{source_name}}",
+      "outputFormat": "markdown",
+      "outputSchema": "## Summary\n- Key points",
+      "variables": {
+        "team": "Community Docs",
+        "topic": "literal {{extra}} token",
+        "extra": "SHOULD_NOT_REPLACE_INSIDE_TOPIC",
+        "unused_key": "ignored"
+      }
+    }
+  },
+  "shotList": {
+    "projectTitle": "Local Bakery Morning Reel",
+    "globalStyle": "Natural window daylight, 35mm documentary look",
+    "defaultAspectRatio": "9:16",
+    "shots": [
+      {
+        "id": "s1",
+        "title": "Oven Reveal",
+        "shotType": "Close-Up",
+        "cameraMovement": "Slow Push-In",
+        "lighting": "Warm Practical Interior",
+        "lensStyle": "50mm prime",
+        "subjectAction": "Baker opens cast-iron dutch oven revealing golden sourdough crust",
+        "negativeConstraints": "watermarks, text overlays",
+        "aspectRatio": "9:16",
+        "durationSeconds": 3.5
+      },
+      {
+        "id": "s2",
+        "title": "Counter Display",
+        "shotType": "Medium Shot",
+        "cameraMovement": "Lateral Dolly / Pan",
+        "lighting": "Soft Overcast Daylight",
+        "lensStyle": "35mm prime",
+        "subjectAction": "Loaves arranged on wooden rack behind glass counter",
+        "negativeConstraints": "blurry faces",
+        "aspectRatio": "9:16",
+        "durationSeconds": 4.5
+      }
+    ]
+  },
+  "templateValidator": {
+    "template": "Hello {{name}}, welcome to {{workspace}} ({{role}}).",
+    "variablesJson": "{\"name\":\"Ana\",\"workspace\":\"River Lab\",\"unused\":\"extra\"}",
+    "validDataJson": "{\"title\":\"Checklist\",\"count\":3,\"tags\":[\"alpha\",\"beta\"]}",
+    "invalidDataJson": "{\"title\":\"A\",\"count\":2.5,\"tags\":[\"dup\",\"dup\"],\"extraProp\":true}",
+    "schemaJson": "{\"type\":\"object\",\"required\":[\"title\",\"count\"],\"additionalProperties\":false,\"properties\":{\"title\":{\"type\":\"string\",\"minLength\":3,\"maxLength\":40,\"pattern\":\"^[A-Za-z0-9 ]+$\"},\"count\":{\"type\":\"integer\",\"minimum\":1,\"maximum\":10},\"tags\":{\"type\":\"array\",\"uniqueItems\":true,\"items\":{\"type\":\"string\"}}}}"
+  },
+  "stackMatcher": {
+    "resources": [
+      {
+        "stable_id": "m5:fixture:1",
+        "slug": "open-python-notes",
+        "title": "Open Python AI Notes",
+        "summary": "Beginner-friendly open-source Python AI study guide runnable without a GPU.",
+        "canonical_url": "https://github.com/microsoft/AI-For-Beginners",
+        "contributor": { "name": "Microsoft", "url": "https://github.com/microsoft" },
+        "journeys": ["learn", "build"],
+        "categories": ["foundations"],
+        "tags": ["python", "beginner", "open-source"],
+        "use_cases": ["Learn Python ML basics"],
+        "skill_level": "all_levels",
+        "access": {
+          "class": "osi_open_source",
+          "registration_required": false,
+          "account_required": false,
+          "cost_notes": "MIT repository",
+          "upsell": null,
+          "evidence_url": "https://github.com/microsoft/AI-For-Beginners/blob/main/LICENSE"
+        },
+        "license": {
+          "spdx": "MIT",
+          "commercial_use": "allowed",
+          "evidence_url": "https://github.com/microsoft/AI-For-Beginners/blob/main/LICENSE"
+        },
+        "requirements": {
+          "gpu_required": false,
+          "phone_friendly": true
+        },
+        "verification": { "level": "source_verified" },
+        "metrics": { "github_stars": 1200 },
+        "rank": { "score": 90 },
+        "status": "active",
+        "suppressed": false
+      },
+      {
+        "stable_id": "m5:fixture:2",
+        "slug": "gpu-render-node",
+        "title": "Desktop GPU Render Node",
+        "summary": "Local shader and diffusion pipeline requiring a dedicated GPU.",
+        "canonical_url": "https://github.com/comfyanonymous/ComfyUI",
+        "contributor": { "name": "ComfyUI", "url": "https://github.com/comfyanonymous" },
+        "journeys": ["create", "build"],
+        "categories": ["video"],
+        "tags": ["gpu", "workflow"],
+        "use_cases": ["Local video node graph"],
+        "skill_level": "advanced",
+        "access": {
+          "class": "osi_open_source",
+          "registration_required": false,
+          "account_required": false,
+          "cost_notes": "Requires workstation GPU",
+          "upsell": null,
+          "evidence_url": "https://github.com/comfyanonymous/ComfyUI/blob/master/LICENSE"
+        },
+        "license": {
+          "spdx": "GPL-3.0",
+          "commercial_use": "allowed",
+          "evidence_url": "https://github.com/comfyanonymous/ComfyUI/blob/master/LICENSE"
+        },
+        "requirements": {
+          "gpu_required": true,
+          "phone_friendly": false
+        },
+        "verification": { "level": "source_verified" },
+        "metrics": { "github_stars": 55000 },
+        "rank": { "score": 88 },
+        "status": "active",
+        "suppressed": false
+      },
+      {
+        "stable_id": "m5:fixture:3",
+        "slug": "nullable-metadata-course",
+        "title": "Community AI Workshop Notes",
+        "summary": "Free community notes with unknown hardware and unknown license terms.",
+        "canonical_url": "https://huggingface.co/learn",
+        "contributor": { "name": "Hugging Face", "url": "https://huggingface.co/" },
+        "journeys": ["learn", "connect"],
+        "categories": ["community"],
+        "tags": ["community"],
+        "use_cases": ["Community study"],
+        "skill_level": null,
+        "access": {
+          "class": "genuinely_free_membership",
+          "registration_required": true,
+          "account_required": true,
+          "cost_notes": "Free account needed for forum",
+          "upsell": "Optional Pro tier",
+          "evidence_url": "https://huggingface.co/learn"
+        },
+        "license": {
+          "spdx": null,
+          "commercial_use": "unknown",
+          "evidence_url": "https://huggingface.co/learn"
+        },
+        "requirements": {
+          "gpu_required": null,
+          "phone_friendly": null
+        },
+        "verification": { "level": "discovered" },
+        "metrics": null,
+        "rank": { "score": 70 },
+        "status": "active",
+        "suppressed": false
+      },
+      {
+        "stable_id": "m5:fixture:4",
+        "slug": "opt-in-trial-entry",
+        "title": "Sample Cloud Trial Tool",
+        "summary": "Trial tool hidden by default.",
+        "canonical_url": "https://modal.com/pricing",
+        "contributor": { "name": "Modal", "url": "https://modal.com/" },
+        "journeys": ["build"],
+        "categories": ["compute"],
+        "tags": ["trial"],
+        "use_cases": ["Cloud execution trial"],
+        "skill_level": "intermediate",
+        "access": {
+          "class": "free_trial",
+          "registration_required": true,
+          "account_required": true,
+          "cost_notes": "Trial expires",
+          "upsell": "Paid usage",
+          "evidence_url": "https://modal.com/pricing"
+        },
+        "license": {
+          "spdx": null,
+          "commercial_use": "unknown",
+          "evidence_url": "https://modal.com/pricing"
+        },
+        "requirements": {
+          "gpu_required": false,
+          "phone_friendly": true
+        },
+        "verification": { "level": "source_verified" },
+        "metrics": null,
+        "rank": { "score": 60 },
+        "status": "active",
+        "suppressed": false
+      },
+      {
+        "stable_id": "m5:fixture:5",
+        "slug": "excluded-paid-only",
+        "title": "Paid Only Entry",
+        "summary": "Must never be returned.",
+        "canonical_url": "https://openai.com/api/pricing/",
+        "contributor": { "name": "OpenAI", "url": "https://openai.com/" },
+        "journeys": ["build"],
+        "categories": ["api"],
+        "tags": ["paid"],
+        "use_cases": ["Paid API"],
+        "skill_level": "beginner",
+        "access": {
+          "class": "paid_only",
+          "registration_required": true,
+          "account_required": true,
+          "cost_notes": "Paid only",
+          "upsell": null,
+          "evidence_url": "https://openai.com/api/pricing/"
+        },
+        "license": {
+          "spdx": null,
+          "commercial_use": "allowed",
+          "evidence_url": "https://openai.com/api/pricing/"
+        },
+        "requirements": {
+          "gpu_required": false,
+          "phone_friendly": true
+        },
+        "verification": { "level": "source_verified" },
+        "metrics": null,
+        "rank": { "score": 99 },
+        "status": "active",
+        "suppressed": false
+      },
+      {
+        "stable_id": "m5:fixture:6",
+        "slug": "excluded-suppressed",
+        "title": "Suppressed Entry",
+        "summary": "Must never be returned.",
+        "canonical_url": "https://github.com/microsoft/AI-For-Beginners",
+        "contributor": { "name": "Microsoft", "url": "https://github.com/microsoft" },
+        "journeys": ["learn"],
+        "categories": ["foundations"],
+        "tags": ["suppressed"],
+        "use_cases": ["None"],
+        "skill_level": "beginner",
+        "access": {
+          "class": "osi_open_source",
+          "registration_required": false,
+          "account_required": false,
+          "cost_notes": null,
+          "upsell": null,
+          "evidence_url": "https://github.com/microsoft/AI-For-Beginners"
+        },
+        "license": {
+          "spdx": "MIT",
+          "commercial_use": "allowed",
+          "evidence_url": "https://github.com/microsoft/AI-For-Beginners"
+        },
+        "requirements": {
+          "gpu_required": false,
+          "phone_friendly": true
+        },
+        "verification": { "level": "source_verified" },
+        "metrics": null,
+        "rank": { "score": 99 },
+        "status": "active",
+        "suppressed": true
+      }
+    ]
+  },
+  "captions": {
+    "validSrt": "1\n00:00:00,000 --> 00:00:02,500\nFirst clean line.\n\n2\n00:00:02,600 --> 00:00:05,200\nSecond clean line.",
+    "validVtt": "WEBVTT\n\nNOTE comment block\n\n00:01.000 --> 00:03.500 align:start\nShort VTT cue.\n\n00:00:04.000 --> 00:00:06.500\nFull VTT cue.",
+    "plainBlocks": "Opening narration line.\n\nSecond narration paragraph.",
+    "badSrt": "1\n00:00:02,000 --> 00:00:01,000\nReversed time.\n\n4\n00:00:00,500 --> 00:00:03,000\nOverlapping and out of order with skipped index and way too many characters on one single line for comfortable viewing.\n\n3\n00:01:65,000 --> 00:02:00,000\nInvalid seconds."
+  },
+  "budget": {
+    "rows": [
+      {
+        "id": "r1",
+        "category": "LLM",
+        "label": "Drafting",
+        "unitName": "1K tokens",
+        "unitPriceUsd": 0.002,
+        "freeTierUnits": 100,
+        "unitsPerDeliverable": 10,
+        "deliverablesPerMonth": 25,
+        "referenceDate": "2026-11-28",
+        "sourceLabel": "OpenAI API Pricing",
+        "sourceUrl": "https://openai.com/api/pricing/"
+      },
+      {
+        "id": "r2",
+        "category": "Audio",
+        "label": "=CMD|'/C calc'!A0",
+        "unitName": "1K chars",
+        "unitPriceUsd": 0.2,
+        "freeTierUnits": 50,
+        "unitsPerDeliverable": 2,
+        "deliverablesPerMonth": 10,
+        "referenceDate": "2026-11-28",
+        "sourceLabel": "ElevenLabs Pricing",
+        "sourceUrl": "https://elevenlabs.io/pricing"
+      }
+    ]
+  }
+}
