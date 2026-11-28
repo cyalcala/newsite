@@ -475,7 +475,7 @@ test('GitHubAdapter regressions: multi-query ETag isolation, token trimming, top
   assert.equal(resQuotaLow.quotaHeadroom?.percentRemaining, 10);
 });
 
-test('CuratedAdapter regressions: per-source rate_budget.requests_per_run and unknown-source/kill_switch denial', async () => {
+test('CuratedAdapter imports local records without spending HTTP budget and enforces source and kill-switch policy', async () => {
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'river-curated-reg-'));
   try {
     const contentDir = path.join(tmpDir, 'content');
@@ -501,8 +501,8 @@ test('CuratedAdapter regressions: per-source rate_budget.requests_per_run and un
 
     const items = [
       { ...sampleRes[0], stable_id: 'curated:a1', slug: 'a1', source_id: 'curated_src_a' },
-      { ...sampleRes[0], stable_id: 'curated:a2', slug: 'a2', source_id: 'curated_src_a' }, // exceeds srcA budget=1
-      { ...sampleRes[1], stable_id: 'curated:b1', slug: 'b1', source_id: 'curated_src_b' }, // succeeds because budget is per-source
+      { ...sampleRes[0], stable_id: 'curated:a2', slug: 'a2', source_id: 'curated_src_a' },
+      { ...sampleRes[1], stable_id: 'curated:b1', slug: 'b1', source_id: 'curated_src_b' },
       { ...sampleRes[0], stable_id: 'curated:k1', slug: 'k1', source_id: 'curated_src_killed' }, // kill_switch denied
       { ...sampleRes[0], stable_id: 'curated:u1', slug: 'u1', source_id: 'curated_unknown' } // unknown source denied
     ];
@@ -514,9 +514,9 @@ test('CuratedAdapter regressions: per-source rate_budget.requests_per_run and un
       now: '2026-11-28T12:00:00Z'
     });
     assert.equal(res.status, 'partial');
-    assert.equal(res.observed, 2);
-    assert.deepEqual(res.candidates.map((c) => c.stable_id), ['curated:a1', 'curated:b1']);
-    assert.ok(res.errors.some((e) => e.includes('rate_budget.requests_per_run reached for "curated_src_a"')));
+    assert.equal(res.observed, 3);
+    assert.deepEqual(res.candidates.map((c) => c.stable_id), ['curated:a1', 'curated:a2', 'curated:b1']);
+    assert.equal(res.errors.length, 2);
     assert.ok(res.errors.some((e) => e.includes('kill_switch_active')));
     assert.ok(res.errors.some((e) => e.includes('unknown source_id "curated_unknown"')));
   } finally {

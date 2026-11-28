@@ -158,7 +158,7 @@ function renderJourneyPage(journey, data) {
           [{ label: 'Browse Full Catalog', href: `/freebies/catalog/?journey=${journey.id}` }]
         );
 
-    return `<section class="river-journey-step" aria-labelledby="step-${escapeAttr(journey.id)}-${escapeAttr(step.num)}">
+    return `<section class="river-journey-step" data-journey-step aria-labelledby="step-${escapeAttr(journey.id)}-${escapeAttr(step.num)}">
   <div class="river-step-header">
     <span class="river-step-number">${escapeHtml(step.num)}</span>
     <div>
@@ -217,6 +217,7 @@ function renderJourneyPage(journey, data) {
       <p class="river-lead">${escapeHtml(config.lead)}</p>
       <div class="river-hero-actions">
         <a class="river-btn river-btn-primary" href="/freebies/catalog/?journey=${escapeAttr(journey.id)}">Explore all ${escapeHtml(journey.title)} in catalog</a>
+        ${journey.id === 'earn' ? '<a class="river-btn river-btn-secondary" href="/freebies/catalog/?journey=earn&amp;device=phone">Phone-only Earn resources</a>' : ''}
         <a class="river-btn river-btn-secondary" href="/freebies/start/">Start Here guide</a>
       </div>
     </div>
@@ -246,6 +247,9 @@ ${relatedCollectionsHtml}`;
 
 function renderStartHerePage(data) {
   const starterKit = data.kitsBySlug.get('filipino-starter-path') || data.kits[0] || null;
+  const firstPicks = ['elements-of-ai', 'adobe-podcast-enhance', 'tesda-ph']
+    .map((slug) => data.defaultVisibleResources.find((resource) => resource.slug === slug))
+    .filter(Boolean);
   const body = `
 <section class="river-page-header" aria-labelledby="river-start-heading">
   <div class="river-container">
@@ -254,6 +258,13 @@ function renderStartHerePage(data) {
     <p class="river-lead">New to AI tools or working from a phone or basic laptop? Pick one calm path below — every resource shows access terms and device needs upfront.</p>
   </div>
 </section>
+
+${firstPicks.length ? `<section class="river-section" aria-labelledby="river-start-first-heading">
+  <div class="river-container">
+    <h2 id="river-start-first-heading">Try one resource today</h2>
+    <div class="river-card-grid">${firstPicks.map((resource) => renderResourceGlanceCard(resource)).join('')}</div>
+  </div>
+</section>` : ''}
 
 <section class="river-section" aria-labelledby="river-start-device-heading">
   <div class="river-container">

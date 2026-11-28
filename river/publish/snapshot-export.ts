@@ -72,6 +72,9 @@ export async function exportCatalogSnapshot(
   );
   const metaRow = metaRes.rows[0];
   const catalogVersion = metaRow ? Number(metaRow.catalog_version ?? 0) : 0;
+  if (!Number.isInteger(catalogVersion) || catalogVersion < 1) {
+    throw new Error('No confirmed catalog publication to export (LKG preserved)');
+  }
   const paused = metaRow ? Number(metaRow.paused ?? 0) === 1 : false;
   const pipelineStatus: PipelineStatus = paused
     ? 'paused'
@@ -147,6 +150,8 @@ export async function exportCatalogSnapshot(
 
   const lakeState = lakeDb ? await inspectLakeState(lakeDb, generatedAt) : null;
   const lakeCounts = lakeState?.ok && lakeState.counts ? lakeState.counts : null;
+  const receiptCounts = await catalogDb.executeRead('SELECT action, COUNT(*) AS count FROM catalog_receipts GROUP BY action');
+  const receiptCount = new Map(receiptCounts.rows.map((row) => [String(row.action), Number(row.count)]));
 
   const withdrawnCount = unavailable.filter((u) => u.reason === 'withdrawn').length;
   const expiredCount = unavailable.filter((u) => u.reason === 'expired').length;
@@ -154,14 +159,14 @@ export async function exportCatalogSnapshot(
   const counts: SnapshotCounts = {
     active: resources.length,
     fetched: lakeCounts ? lakeCounts.fetched : null,
-    observed: lakeCounts ? lakeCounts.observed : null,
-    qualified: lakeCounts ? lakeCounts.qualified : null,
+    observed: lakeCounts ? lakeCounts.observedTotal : null,
+    qualified: lakeCounts ? lakeCounts.qualifiedTotal : null,
     held: lakeCounts ? lakeCounts.held : null,
     quarantined: lakeCounts ? lakeCounts.quarantined : null,
     withdrawn: lakeCounts ? lakeCounts.withdrawn : withdrawnCount,
     expired: lakeCounts ? lakeCounts.expired : expiredCount,
-    first_published: lakeCounts ? lakeCounts.published : null,
-    updated: lakeCounts ? lakeCounts.updated : null,
+    first_published: receiptCount.get('publish') ?? 0,
+    updated: receiptCount.get('update') ?? 0,
     replayed: lakeCounts ? lakeCounts.replayed : null
   };
 

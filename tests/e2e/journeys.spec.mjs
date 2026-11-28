@@ -93,7 +93,7 @@ test.describe('Journeys — Tier 1 (Happy Path)', () => {
           const seenContainers = new Set();
           for (const a of recLinks) {
             const container =
-              a.closest('li, article, [data-card], [data-rec], [data-resource], .card, [class*="card"]') ||
+              a.closest('li, article, [data-card], [data-rec], [data-resource], .card') ||
               a.parentElement ||
               a;
             if (seenContainers.has(container)) continue;
@@ -259,7 +259,7 @@ test.describe('Journeys — Tier 2 (Boundary / Negative / Error / Mobile)', () =
   });
 
   test('F12: Unknown journey path returns HTTP 404 cleanly', async ({ page }) => {
-    const checkErrors = assertNoConsoleOrPageErrors(page);
+    const checkErrors = assertNoConsoleOrPageErrors(page, { expected404: ["/freebies/unknown-journey-xyz/"] });
     const res = await page.goto(`${BASE_URL}/freebies/unknown-journey-xyz/`, {
       waitUntil: 'domcontentloaded',
     });

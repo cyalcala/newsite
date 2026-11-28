@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Caption &amp; SRT Validator and Formatter (L5) — AI Freebies River · Cyrus Alcala</title>
+  <meta name="description" content="Validate .srt, .vtt, and double-newline caption blocks for timecode syntax, overlaps, CPS reading speed, and line length, then auto-format to SRT.">
+  <link rel="canonical" href="https://cyrusalcala.com/freebies/lab/caption-validator/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Caption &amp; SRT Validator and Formatter (L5) — AI Freebies River · Cyrus Alcala">
+  <meta property="og:description" content="Validate .srt, .vtt, and double-newline caption blocks for timecode syntax, overlaps, CPS reading speed, and line length, then auto-format to SRT.">
+  <meta property="og:url" content="https://cyrusalcala.com/freebies/lab/caption-validator/">
+  <meta property="og:image" content="https://cyrusalcala.com/assets/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ece7de">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/site.css?v=20260923">
+  <link rel="stylesheet" href="/freebies/river.css?v=20260923">
+  <link rel="stylesheet" href="/freebies/lab/lab.css?v=20260923">
+  <script src="/freebies/river.js?v=20260923" defer></script>
+  <script src="/freebies/lab/tools/common.js?v=20260923" defer></script>
+  <script src="/freebies/lab/tools/caption-validator.js?v=20260923" defer></script>
+  <script src="/freebies/lab/lab.js?v=20260923" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Cyrus Alcala","url":"https://cyrusalcala.com","image":"https://cyrusalcala.com/assets/headshot-dark.webp","sameAs":["https://github.com/cyalcala","https://www.linkedin.com/in/cyrusalcala/"],"knowsAbout":["Web design","Technical writing","Knowledge management","AI automation"]}</script>
+</head>
+<body class="river-layout">
+  
+      <a class="skip" href="#main">Skip to content</a>
+      <header class="river-header">
+  <div class="river-header-inner">
+    <a class="river-brand" href="/freebies/">
+      <svg class="river-brand-mark" viewBox="0 0 36 24" width="32" height="22" aria-hidden="true">
+        <path d="M2 15 C8 7, 14 21, 20 12 C25 5, 30 14, 34 9" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M4 20 C10 14, 16 23, 22 17 C27 12, 31 18, 34 15" fill="none" stroke="#0d8a94" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="river-brand-text">
+        <span class="river-brand-title">AI Freebies River</span>
+        <span class="river-brand-byline">by Cyrus Alcala</span>
+      </span>
+    </a>
+    <nav class="river-nav" aria-label="AI Freebies River navigation">
+      <div class="river-nav-primary"><a class="river-nav-link" href="/freebies/">Discover</a><a class="river-nav-link" href="/freebies/learn/">Learn</a><a class="river-nav-link" href="/freebies/create/">Create</a><a class="river-nav-link" href="/freebies/build/">Build</a><a class="river-nav-link" href="/freebies/earn/">Earn</a><a class="river-nav-link" href="/freebies/connect/">Connect</a></div>
+      <div class="river-nav-utility"><a class="river-nav-utility-link" href="/freebies/collections/">Collections</a><a class="river-nav-utility-link" href="/freebies/lab/" aria-current="page">Lab</a><a class="river-nav-utility-link" href="/freebies/saved/">Saved</a><a class="river-nav-utility-link" href="/freebies/about/">About</a></div>
+    </nav>
+    <details class="river-mobile-nav">
+      <summary class="river-mobile-summary">Menu</summary>
+      <nav class="river-mobile-drawer" aria-label="Mobile River navigation">
+        <a class="river-mobile-link" href="/freebies/">Discover</a><a class="river-mobile-link" href="/freebies/learn/">Learn</a><a class="river-mobile-link" href="/freebies/create/">Create</a><a class="river-mobile-link" href="/freebies/build/">Build</a><a class="river-mobile-link" href="/freebies/earn/">Earn</a><a class="river-mobile-link" href="/freebies/connect/">Connect</a><a class="river-mobile-link" href="/freebies/collections/">Collections</a><a class="river-mobile-link" href="/freebies/lab/" aria-current="page">Lab</a><a class="river-mobile-link" href="/freebies/saved/">Saved</a><a class="river-mobile-link" href="/freebies/about/">About</a>
+      </nav>
+    </details>
+  </div>
+</header>
+      <main id="main">
+      <div class="lab-shell">
+        
+    <nav class="lab-breadcrumb" aria-label="Breadcrumb">
+      <a href="/freebies/">AI Freebies River</a>
+      <span aria-hidden="true">/</span>
+      <a href="/freebies/lab/">AI Lab</a>
+      <span aria-hidden="true">/</span><span>Caption &amp; SRT Validator</span>
+    </nav>
+        <section class="lab-hero">
+          <span class="lab-eyebrow">L5 · CAPTION &amp; SRT VALIDATOR</span>
+          <h1>Caption / SRT Validator &amp; Formatter</h1>
+          <p>Check <code>.srt</code>, <code>.vtt</code>, and plain double-newline caption blocks for skipped indices, invalid timestamps, overlaps, high reading speed (&gt;20 CPS), and long lines (&gt;42 chars).</p>
+        </section>
+
+        <nav class="lab-switcher" aria-label="AI Lab tool switcher"><a class="lab-switcher-link" href="/freebies/lab/">All 6 Lab Tools</a><a class="lab-switcher-link" href="/freebies/lab/prompt-builder/">L1 · Prompt Builder</a><a class="lab-switcher-link" href="/freebies/lab/shot-list/">L2 · Shot-List Composer</a><a class="lab-switcher-link" href="/freebies/lab/template-validator/">L3 · Template &amp; Schema Validator</a><a class="lab-switcher-link" href="/freebies/lab/stack-matcher/">L4 · AI Stack Matcher</a><a class="lab-switcher-link" href="/freebies/lab/caption-validator/" aria-current="page">L5 · Caption &amp; SRT Validator</a><a class="lab-switcher-link" href="/freebies/lab/budget-planner/">L6 · Budget Planner</a></nav>
+
+        <section class="lab-workspace" data-lab-tool="caption-validator" aria-label="Caption validator workspace">
+          <div class="lab-panel">
+            <div class="lab-panel-header">
+              <h2>1. Caption Input &amp; Formatting Options</h2>
+              <div class="lab-toolbar">
+                <button type="button" class="lab-btn" data-lab-action="load-sample">Load sample</button>
+                <button type="button" class="lab-btn" data-lab-action="reset">Reset</button>
+              </div>
+            </div>
+
+            <div class="lab-field">
+              <label class="lab-label" for="l5-input">Paste .srt, .vtt, or double-newline caption text</label>
+              <textarea class="lab-textarea lab-textarea-mono" id="l5-input" rows="10">1
+00:00:00,500 --&gt; 00:00:03,200
+Welcome to this quick walkthrough on planning accessible mobile captions for short videos.
+
+3
+00:00:02,800 --&gt; 00:00:05,500
+Notice how this cue starts before the first one ends and skips index two.</textarea>
+            </div>
+
+            <div class="lab-field-row">
+              <div class="lab-field">
+                <label class="lab-label" for="l5-shift">Time shift (milliseconds)</label>
+                <input class="lab-input" id="l5-shift" type="number" step="100" value="0">
+                <span class="lab-help">Negative shifts clamp safely at 00:00:00,000 with a warning.</span>
+              </div>
+              <div class="lab-field">
+                <span class="lab-label">Line wrapping</span>
+                <label class="lab-checkbox-row" for="l5-wrap">
+                  <input type="checkbox" id="l5-wrap" checked>
+                  <span>Wrap lines to &lt;= 42 characters</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="lab-toolbar">
+              <button type="button" class="lab-btn" data-lab-action="validate">Validate only</button>
+              <button type="button" class="lab-btn lab-btn-primary" data-lab-action="format">Auto-format to SRT</button>
+            </div>
+          </div>
+
+          <div class="lab-panel">
+            <div class="lab-panel-header">
+              <h2>2. Diagnostics &amp; Normalized SRT</h2>
+            </div>
+            <div class="lab-status" data-lab-status role="status" aria-live="polite" aria-atomic="true">Ready — validation runs locally in your browser.</div>
+
+            <div class="lab-metrics-bar">
+              <div class="lab-metric">
+                <span class="lab-metric-label">Cues</span>
+                <span class="lab-metric-value" data-lab-el="l5-cues">2</span>
+              </div>
+              <div class="lab-metric">
+                <span class="lab-metric-label">Errors</span>
+                <span class="lab-metric-value" data-lab-el="l5-errors">2</span>
+              </div>
+              <div class="lab-metric">
+                <span class="lab-metric-label">Warnings</span>
+                <span class="lab-metric-value" data-lab-el="l5-warnings">4</span>
+              </div>
+              <div class="lab-metric">
+                <span class="lab-metric-label">Timeline end</span>
+                <span class="lab-metric-value" data-lab-el="l5-duration">5.5s</span>
+              </div>
+            </div>
+
+            <h3>Diagnostics</h3>
+            <ul class="lab-list" data-lab-el="l5-diagnostics"></ul>
+
+            <div class="lab-toolbar" style="margin-top:16px">
+              <button type="button" class="lab-btn lab-btn-primary" data-lab-action="copy">Copy formatted SRT</button>
+              <button type="button" class="lab-btn" data-lab-action="download-srt">Download .srt</button>
+            </div>
+            <pre class="lab-pre" data-lab-el="l5-output" tabindex="0" role="region" aria-label="Formatted SRT caption output">1
+00:00:00,500 --&gt; 00:00:03,200
+Welcome to this quick walkthrough on
+planning accessible mobile captions for
+short videos.
+
+2
+00:00:02,800 --&gt; 00:00:05,500
+Notice how this cue starts before the
+first one ends and skips index two.
+</pre>
+          </div>
+        </section>
+
+        <section class="lab-example-box" aria-labelledby="l5-example-heading">
+          <h2 id="l5-example-heading">Real Example Output (Sample Error Detection &amp; Auto-Fix)</h2>
+          <p>Sample input intentionally includes skipped index <code>3</code>, an overlapping start time, and long lines; auto-format renumbers sequentially and wraps lines to &lt;= 42 chars:</p>
+          <pre class="lab-pre" tabindex="0" role="region" aria-label="Example formatted SRT caption output">1
+00:00:00,500 --&gt; 00:00:03,200
+Welcome to this quick walkthrough on
+planning accessible mobile captions for
+short videos.
+
+2
+00:00:02,800 --&gt; 00:00:05,500
+Notice how this cue starts before the
+first one ends and skips index two.
+</pre>
+        </section>
+      </div></main>
+      <footer class="river-subfooter" aria-label="AI Freebies River information and links">
+  <div class="river-container river-subfooter-grid">
+    <div class="river-subfooter-brand">
+      <p class="river-subfooter-title">AI Freebies River · curated by <a href="/about/">Cyrus Alcala</a></p>
+      <p class="river-subfooter-note">Open, static-first directory of free AI learning, creative, builder, and community resources. No accounts, no tracking pixels, no paid placement.</p>
+    </div>
+    <nav class="river-subfooter-links" aria-label="River directory and portfolio links">
+      <a href="/freebies/start/">Start Here</a>
+      <a href="/freebies/catalog/">Full Catalog</a>
+      <a href="/freebies/collections/">Collections &amp; Tracks</a>
+      <a href="/freebies/lab/">AI Lab</a>
+      <a href="/freebies/saved/">Saved Bookmarks</a>
+      <a href="/freebies/about/">Methodology &amp; Takedown</a>
+      <a href="/freebies/feed.xml">RSS Feed</a>
+      <a href="https://remotejobs-ph.pages.dev/" target="_blank" rel="noopener noreferrer">VA Freelance Hub ↗</a>
+      <a href="/work/">Portfolio Work</a>
+      <a href="/about/">About Cyrus</a>
+    </nav>
+  </div>
+</footer>
+    
+</body>
+</html>

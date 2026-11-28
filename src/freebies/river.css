@@ -41,10 +41,6 @@ body.river-layout {
   letter-spacing: 0;
 }
 
-body.river-layout .contact {
-  margin-top: 0;
-}
-
 :where(.river-header, .river-subfooter, body.river-layout main) :where(h1, h2, h3, h4, p, span, a, button, label, input, select, textarea, li, dt, dd, time, small, strong, b, code, pre) {
   letter-spacing: 0;
 }
@@ -438,6 +434,14 @@ body.river-layout .contact {
   overflow: hidden;
 }
 
+.river-hero-sky {
+  z-index: 0;
+}
+
+.river-hero-foreground {
+  z-index: 2;
+}
+
 .river-hero-layer {
   position: absolute;
   inset: 0;
@@ -458,6 +462,7 @@ body.river-layout .contact {
 }
 
 .river-hero-water {
+  z-index: 1;
   object-fit: cover;
   object-position: center bottom;
   animation: river-water-flow 9s ease-in-out infinite;
@@ -471,6 +476,12 @@ body.river-motion-paused .river-hero-water {
 .river-hero-content {
   position: relative;
   z-index: 2;
+}
+
+@media (width >= 1024px) {
+  .river-hero .river-hero-reading {
+    margin-inline: auto 0;
+  }
 }
 
 .river-hero-toolbar {
@@ -978,8 +989,9 @@ body.river-motion-paused .river-hero-water {
 }
 
 .river-checkbox-label input[type="checkbox"] {
-  width: 20px;
-  height: 20px;
+  flex: none;
+  width: 24px;
+  height: 24px;
   accent-color: var(--river-ocean-accent);
 }
 
@@ -1007,6 +1019,17 @@ body.river-motion-paused .river-hero-water {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
   gap: 18px;
+}
+
+#river-catalog-results {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#river-catalog-results > li {
+  display: grid;
+  min-width: 0;
 }
 
 .river-card {
@@ -1059,8 +1082,18 @@ body.river-motion-paused .river-hero-water {
 }
 
 .river-card-title a {
+  display: inline-block;
   color: var(--river-ocean);
   text-decoration: none;
+  line-height: max(24px, 1.25em);
+}
+
+:where(.river-related-panel, .river-step-body, .river-detail-panel) :where(li > a),
+:where(.river-editorial-panel, .river-radar-item) :where(h3 > a),
+:where(.river-flow-title > a) {
+  display: inline-block;
+  min-height: 24px;
+  line-height: max(24px, 1.35em);
 }
 
 .river-card-contrib {
@@ -1818,6 +1851,8 @@ body.river-motion-paused .river-hero-water {
 }
 
 .river-saved-title {
+  display: inline-block;
+  min-height: 24px;
   font-family: var(--font-display);
   font-size: 18px;
   font-weight: 600;
@@ -1941,6 +1976,14 @@ body.river-motion-paused .river-hero-water {
 
   .river-hero {
     padding-block: 16px 32px;
+  }
+
+  .river-hero-art {
+    height: 230px;
+  }
+
+  .river-hero-toolbar {
+    margin-bottom: 104px;
   }
 
   .river-hero-reading {

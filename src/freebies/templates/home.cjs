@@ -8,7 +8,8 @@ const {
 } = require('../escape.cjs');
 const {
   renderRiverPageShell,
-  renderEmptyOrQuietBanner
+  renderEmptyOrQuietBanner,
+  renderFreshnessSlots
 } = require('./layout.cjs');
 
 const HERO_CHIPS = Object.freeze([
@@ -143,12 +144,12 @@ function renderHomePage(data) {
   <div class="river-hero-art" aria-hidden="true">
     <picture class="river-hero-layer river-hero-sky">
       <source srcset="/freebies/assets/hero-sky-mountains.avif" type="image/avif">
-      <img src="/freebies/assets/hero-sky-mountains.webp" alt="" width="1440" height="810" fetchpriority="high" decoding="async">
+      <img src="/freebies/assets/hero-sky-mountains.webp" alt="" width="1440" height="810" fetchpriority="high">
     </picture>
     <img class="river-hero-layer river-hero-water" src="/freebies/assets/hero-water-layer.svg" alt="" width="1440" height="810" decoding="async">
     <picture class="river-hero-layer river-hero-foreground">
       <source srcset="/freebies/assets/hero-riverbank-foreground.avif" type="image/avif">
-      <img src="/freebies/assets/hero-riverbank-foreground.webp" alt="Original Digital Paradise illustration of a sunlit alpine river valley with a young explorer wearing headphones, a resting cat, cherry blossoms, and koi." width="1440" height="810" fetchpriority="high" decoding="async">
+      <img src="/freebies/assets/hero-riverbank-foreground.webp" alt="" width="1440" height="810">
     </picture>
   </div>
 
@@ -170,16 +171,13 @@ function renderHomePage(data) {
         <p class="river-hero-stats">
           <span><strong>${escapeHtml(String(activeCount))}</strong> verified freebies</span>
           <span aria-hidden="true">·</span>
-          <span>Last verified: ${lastSuccessHtml}</span>
+          <span>Last catalog publish: ${lastSuccessHtml}</span>
           <span aria-hidden="true">·</span>
           <span>Snapshot generated ${generatedHtml}</span>
         </p>
       </div>
       ${renderPipelineStatusBanner(snap)}
-      <div class="river-live-slots">
-        <div class="river-update-slot" data-river-update-slot data-catalog-version="${escapeAttr(String(snap.catalog_version ?? 0))}" data-generated-at="${escapeAttr(String(snap.generated_at || ''))}" aria-live="polite"></div>
-        <div class="river-returning-slot" data-river-returning-slot aria-live="polite"></div>
-      </div>
+      ${renderFreshnessSlots(snap, { returning: true })}
     </div>
   </div>
 </section>

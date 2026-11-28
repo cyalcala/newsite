@@ -81,6 +81,7 @@ test.describe('Tier 1 — Creator Identity, Case Study & Portfolio Regression (N
     expect(h1Text.length).toBeGreaterThan(8);
     expect(h1Text).not.toMatch(/\b(?:forward deployed engineer|knowledge manager|process improvement manager|hire me)\b/i);
 
+    await page.locator('main summary').filter({ hasText: 'Engineering, knowledge and process evidence' }).click();
     const text = await page.locator('main').innerText();
     expect(text).toMatch(/problem|audience/i);
     expect(text).toMatch(/constraint/i);

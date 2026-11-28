@@ -55,7 +55,7 @@ test.describe('Kits & Tracks — Tier 1 (Happy Path)', () => {
   test('C6: Kit #6 Filipino Starter Path covers stages -> communities -> VAFH with phone/no-GPU options and zero income guarantees', async ({ page }) => {
     const checkErrors = assertNoConsoleOrPageErrors(page);
     const kitSlugs = await discoverCollectionSlugs(page);
-    const filipinoSlug = kitSlugs.find((s) => /filipino|starter-path|va/i.test(s));
+    const filipinoSlug = kitSlugs.find((s) => s === 'filipino-starter-path');
     expect(filipinoSlug, 'Filipino Starter Path kit must exist among the 6 outcome kits').toBeTruthy();
 
     const res = await page.goto(`${BASE_URL}/freebies/kits/${filipinoSlug}/`, {
@@ -133,7 +133,6 @@ test.describe('Kits & Tracks — Tier 1 (Happy Path)', () => {
       .filter({ hasText: /copy/i })
       .first();
     await expect(copyBtn).toBeVisible();
-    const initialBtnText = await copyBtn.innerText();
     await copyBtn.click();
 
     // Verify accessible feedback specifically related to copying
@@ -141,12 +140,7 @@ test.describe('Kits & Tracks — Tier 1 (Happy Path)', () => {
       .locator('[role="status"], [aria-live]')
       .filter({ hasText: /copied|copy|manual|select/i })
       .first();
-    const statusVisible = await copyStatus.isVisible().catch(() => false);
-    const afterBtnText = await copyBtn.innerText();
-    expect(
-      statusVisible || (/copied|manual|select/i.test(afterBtnText) && afterBtnText !== initialBtnText),
-      'Copy action must surface accessible copy confirmation via live region or button state'
-    ).toBe(true);
+    await expect(copyStatus).toBeVisible();
 
     checkErrors();
   });
@@ -249,7 +243,6 @@ test.describe('Kits & Tracks — Tier 2 (Boundary / Negative / Error / Mobile)',
 
     const copyBtn = page.locator('main#main button').filter({ hasText: /copy/i }).first();
     await expect(copyBtn).toBeVisible();
-    const initialBtnText = await copyBtn.innerText();
     await copyBtn.click();
 
     // Verify concrete fallback/status outcome: live-region feedback, button label change, or selected prompt text
@@ -257,16 +250,7 @@ test.describe('Kits & Tracks — Tier 2 (Boundary / Negative / Error / Mobile)',
       .locator('[role="status"], [aria-live]')
       .filter({ hasText: /copied|copy|manual|select|ctrl|cmd|unavailable|fallback/i })
       .first();
-    const hasLiveStatus = await liveStatus.isVisible().catch(() => false);
-    const afterBtnText = await copyBtn.innerText();
-    const hasBtnFeedback =
-      afterBtnText !== initialBtnText && /copied|manual|select|ctrl|cmd|unavailable|fallback/i.test(afterBtnText);
-    const hasSelectedText = await page.evaluate(() => (window.getSelection()?.toString() || '').trim().length > 0);
-
-    expect(
-      hasLiveStatus || hasBtnFeedback || hasSelectedText,
-      'Clipboard denial fallback must surface accessible status/button feedback or select prompt text for manual copy'
-    ).toBe(true);
+    await expect(liveStatus).toBeVisible();
 
     // Prompt panel remains intact and visible
     await expect(promptBlock).toBeVisible();
@@ -300,12 +284,13 @@ test.describe('Kits & Tracks — Tier 2 (Boundary / Negative / Error / Mobile)',
   });
 
   test('F31, C5: Non-existent kit and track slugs return HTTP 404 gracefully', async ({ page }) => {
-    const checkErrors = assertNoConsoleOrPageErrors(page);
+    const checkErrors = assertNoConsoleOrPageErrors(page, { expected404: ["/freebies/kits/nonexistent-kit-e2e-404/", "/freebies/tracks/nonexistent-track-e2e-404/"] });
 
     const kitRes = await page.goto(`${BASE_URL}/freebies/kits/nonexistent-kit-e2e-404/`, {
       waitUntil: 'domcontentloaded',
     });
     expect(kitRes?.status()).toBe(404);
+    await page.evaluate(() => document.fonts.ready);
 
     const trackRes = await page.goto(`${BASE_URL}/freebies/tracks/nonexistent-track-e2e-404/`, {
       waitUntil: 'domcontentloaded',

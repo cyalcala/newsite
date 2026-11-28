@@ -15,7 +15,7 @@ The `/freebies` subsystem extends the static portfolio on branch `feat/freebies-
    - `river/lake/` (LibSQL / `node:sqlite` lake DB + migrations in `river/migrations/lake/`)
    - `river/refine/` (canonicalize, identity/dedup, classify/100-pt rubric, quarantine, rank/momentum, replay, revalidate, prompt-injection sanitize)
    - `river/shared/eligibility.cjs` — **single frozen source-of-truth eligibility predicate** (`isPublicEligible(resource, now)`) shared by snapshot export and SSG build.
-   - `river/publish/` + `river/cli.ts` + `river/migrations/catalog/` + `river/worker/` (M2b remaining work: single fail-closed publication gateway -> D1/local adapter -> validated `data/freebies/catalog.snapshot.json` + `version.json`).
+   - `river/publish/` + `river/cli.ts` + `river/migrations/catalog/` + `river/worker/` (M2b implemented: single fail-closed publication gateway -> D1/local adapter -> validated `data/freebies/catalog.snapshot.json` + `version.json`).
 3. **Static site generation (`src/freebies/**`, `assets/freebies/**`)**:
    - `src/freebies/pages.cjs` wires all `/freebies/**` routes (including `src/freebies/lab/pages.cjs`) into `src/pages.cjs`.
    - `scripts/build-site.cjs` cleans only `build/freebies/` on rebuild and emits static HTML, `river.css`, `river.js`, `lab.css`, `lab.js`, OG PNGs (`sharp`), `/freebies/data/version.json`, `/freebies/data/catalog.json`, `/freebies/feed.xml`, `/freebies/sitemap.xml` integration, and scoped `_headers` CSP (`script-src 'self'`).

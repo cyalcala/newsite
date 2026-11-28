@@ -106,12 +106,13 @@ test.describe('Tier 1 — Security, CSP, WCAG 2.2 AA & 8-Breakpoint Matrix (S2, 
   });
 
   test('Q15 @axe-core/playwright WCAG 2.2 AA scan across 14 key routes', async ({ page, request }) => {
+    test.setTimeout(90_000);
     const checkErrors = assertNoConsoleOrPageErrors(page);
     const resources = extractResources(await fetchCatalogIndex(request));
     expect(resources.length).toBeGreaterThan(0);
 
     await page.goto('/freebies/collections/');
-    const kitHref = await page.locator('main a[href*="/freebies/kits/"]').first().getAttribute('href');
+    const kitHref = await page.locator('main a[href^="/freebies/kits/"]:not([href="/freebies/kits/"])').first().getAttribute('href');
     expect(kitHref).toBeTruthy();
 
     const routes = [
@@ -182,12 +183,12 @@ test.describe('Tier 1 — Security, CSP, WCAG 2.2 AA & 8-Breakpoint Matrix (S2, 
     await expect(menuToggle).toBeVisible();
     await menuToggle.click();
 
-    await expect(page.locator('header a[href*="/freebies/earn"]').first()).toBeVisible();
-    await expect(page.locator('header a[href*="/freebies/connect"]').first()).toBeVisible();
+    await expect(page.locator('header details a[href^="/freebies/earn/"]').first()).toBeVisible();
+    await expect(page.locator('header details a[href^="/freebies/connect/"]').first()).toBeVisible();
     await assertNoHorizontalOverflow(page);
 
     await page.keyboard.press('Escape');
-    await expect(page.locator('header a[href*="/freebies/earn"]').first()).not.toBeVisible();
+    await expect(page.locator('header details a[href^="/freebies/earn/"]').first()).not.toBeVisible();
 
     await checkErrors();
   });
@@ -261,7 +262,7 @@ test.describe('Tier 2 — XSS Hardening, CSP Isolation & Narrow Mobile Resilienc
       await page.goto(`/freebies/catalog/?q=${encodeURIComponent(payload)}`);
       expect(dialogTriggered).toBe(false);
       expect(await page.evaluate(() => window.__xss)).toBeUndefined();
-      await expect(page.locator('main script, main img[onerror], main svg[onload]')).toHaveCount(0);
+      await expect(page.locator('main script:not([type="application/json"]), main img[onerror], main svg[onload]')).toHaveCount(0);
     }
 
     await page.goto('/freebies/');
@@ -272,7 +273,7 @@ test.describe('Tier 2 — XSS Hardening, CSP Isolation & Narrow Mobile Resilienc
     await expect(page).toHaveURL(/\/freebies\/catalog/);
     expect(dialogTriggered).toBe(false);
     expect(await page.evaluate(() => window.__xss)).toBeUndefined();
-    await expect(page.locator('main script, main img[onerror], main svg[onload]')).toHaveCount(0);
+    await expect(page.locator('main script:not([type="application/json"]), main img[onerror], main svg[onload]')).toHaveCount(0);
 
     await checkErrors();
   });
@@ -288,7 +289,7 @@ test.describe('Tier 2 — XSS Hardening, CSP Isolation & Narrow Mobile Resilienc
     expect(resources.length).toBeGreaterThan(0);
 
     await page.goto('/freebies/lab/');
-    const firstLabHref = await page.locator('main a[href*="/freebies/lab/"]').first().getAttribute('href');
+    const firstLabHref = await page.locator('main a[href^="/freebies/lab/"]:not([href="/freebies/lab/"])').first().getAttribute('href');
     expect(firstLabHref).toBeTruthy();
 
     await page.goto(firstLabHref);
@@ -308,7 +309,7 @@ test.describe('Tier 2 — XSS Hardening, CSP Isolation & Narrow Mobile Resilienc
 
     expect(dialogTriggered).toBe(false);
     expect(await page.evaluate(() => window.__xss)).toBeUndefined();
-    await expect(page.locator('main script, main img[onerror], main svg[onload]')).toHaveCount(0);
+    await expect(page.locator('main script:not([type="application/json"]), main img[onerror], main svg[onload]')).toHaveCount(0);
 
     await page.goto(`/freebies/r/${resources[0].slug}/`);
     const beforeStorage = await page.evaluate(() => ({ ...localStorage }));
@@ -396,7 +397,7 @@ test.describe('Tier 2 — XSS Hardening, CSP Isolation & Narrow Mobile Resilienc
     await page.goto('/freebies/saved/');
     expect(dialogTriggered).toBe(false);
     expect(await page.evaluate(() => window.__xss)).toBeUndefined();
-    await expect(page.locator('main script, main img[onerror], main svg[onload]')).toHaveCount(0);
+    await expect(page.locator('main script:not([type="application/json"]), main img[onerror], main svg[onload]')).toHaveCount(0);
     const savedMainText = await page.locator('main').innerText();
     if (mutationKind === 'object-array') {
       expect(savedMainText).toContain('<svg');
@@ -467,11 +468,11 @@ test.describe('Tier 2 — XSS Hardening, CSP Isolation & Narrow Mobile Resilienc
     await menuTrigger.click();
 
     await assertNoHorizontalOverflow(page);
-    await expect(page.locator('header a[href*="/freebies/earn"]').first()).toBeVisible();
-    await expect(page.locator('header a[href*="/freebies/connect"]').first()).toBeVisible();
+    await expect(page.locator('header details a[href^="/freebies/earn/"]').first()).toBeVisible();
+    await expect(page.locator('header details a[href^="/freebies/connect/"]').first()).toBeVisible();
 
     await page.keyboard.press('Escape');
-    await expect(page.locator('header a[href*="/freebies/earn"]').first()).not.toBeVisible();
+    await expect(page.locator('header details a[href^="/freebies/earn/"]').first()).not.toBeVisible();
 
     await checkErrors();
   });

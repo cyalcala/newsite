@@ -25,7 +25,7 @@ test('home page renders strictly 5 sections inside body and honest freshness whe
 
   const sectionCount = (home.body.match(/<section\b/g) || []).length;
   assert.equal(sectionCount, 5);
-  assert.ok(home.body.includes('<aside class="river-subfooter"'));
+  assert.ok(home.footerHtml.includes('<footer class="river-subfooter"'));
   assert.ok(home.body.includes('id="river-motion-toggle"'));
   assert.ok(home.body.includes('data-river-update-slot'));
   assert.ok(home.body.includes('data-river-returning-slot'));
@@ -41,7 +41,7 @@ test('home page renders strictly 5 sections inside body and honest freshness whe
   const staleHome = renderHomePage(staleData);
   assert.ok(staleHome.body.includes('river-status-stale'));
   assert.ok(staleHome.body.includes('Last verified success: Unknown'));
-  assert.ok(staleHome.body.includes('Last verified: Unknown'));
+  assert.ok(staleHome.body.includes('Last catalog publish: Unknown'));
   assert.equal(staleHome.body.includes('datetime=""'), false);
 });
 

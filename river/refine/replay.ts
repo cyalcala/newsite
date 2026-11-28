@@ -40,7 +40,7 @@ export interface ReplayResult {
   lastCursorId: number;
 }
 
-function parseMetadataJson(rawJson: string, row: Record<string, unknown>): RawCandidateInput {
+function parseMetadataJson(rawJson: string, row: Record<string, unknown>, pending = false): RawCandidateInput {
   const parsed = JSON.parse(rawJson) as RawCandidateInput;
   // Preserve immutable provenance timestamps stored on the lake_candidates row.
   return {
@@ -49,12 +49,12 @@ function parseMetadataJson(rawJson: string, row: Record<string, unknown>): RawCa
     source_id: String(row.source_id),
     first_discovered_at: String(row.first_discovered_at),
     upstream_updated_at:
-      row.upstream_updated_at != null ? String(row.upstream_updated_at) : parsed.upstream_updated_at ?? null,
+      pending ? parsed.upstream_updated_at ?? null : row.upstream_updated_at != null ? String(row.upstream_updated_at) : parsed.upstream_updated_at ?? null,
     first_published_at:
       row.first_published_at != null ? String(row.first_published_at) : parsed.first_published_at,
     verification: {
       ...parsed.verification,
-      last_verified_at: String(row.last_verified_at)
+      last_verified_at: pending ? parsed.verification?.last_verified_at : String(row.last_verified_at)
     }
   };
 }
@@ -88,13 +88,13 @@ export async function replayRefinery(
         : new Date().toISOString();
   const nowMs = Date.parse(nowIso);
 
-  let lastCursorId = 0;
+  let cursorFloor = 0;
   if (!options.resetCursor) {
     const existingCursor = await getCursor(db, cursorKey);
     if (existingCursor) {
       const parsedId = Number.parseInt(existingCursor.value, 10);
       if (Number.isInteger(parsedId) && parsedId >= 0) {
-        lastCursorId = parsedId;
+        cursorFloor = parsedId;
       }
     }
   }
@@ -106,11 +106,16 @@ export async function replayRefinery(
   let decisionsEmitted = 0;
   let intentsStaged = 0;
   let batchesRun = 0;
+  let scannedId = 0;
+  let lastCursorId = cursorFloor;
 
   while (batchesRun < maxBatches) {
     const batchRes = await db.executeRead(
-      'SELECT * FROM lake_candidates WHERE id > ? ORDER BY id ASC LIMIT ?',
-      [lastCursorId, batchSize]
+      `SELECT * FROM lake_candidates WHERE id > ?
+       UNION ALL SELECT * FROM lake_candidates
+         WHERE id > ? AND id <= ? AND pending_observation_json IS NOT NULL
+       ORDER BY id ASC LIMIT ?`,
+      [Math.max(cursorFloor, scannedId), scannedId, cursorFloor, batchSize]
     );
     if (batchRes.rows.length === 0) {
       break;
@@ -120,7 +125,8 @@ export async function replayRefinery(
 
     for (const row of batchRes.rows) {
       const id = Number(row.id);
-      lastCursorId = id;
+      scannedId = id;
+      lastCursorId = Math.max(lastCursorId, id);
       processed += 1;
 
       const currentState = String(row.state) as CandidateState;
@@ -129,7 +135,10 @@ export async function replayRefinery(
       const currentContentVersion = Number(row.content_version);
       const existingMetadataJson = String(row.metadata_json);
 
-      const rawInput = parseMetadataJson(existingMetadataJson, row);
+      const pendingMetadata = row.pending_observation_json;
+      const hasPendingObservation = typeof pendingMetadata === 'string';
+      const observationHash = row.observation_sha256 == null ? null : String(row.observation_sha256);
+      const rawInput = parseMetadataJson(hasPendingObservation ? pendingMetadata : existingMetadataJson, row, hasPendingObservation);
       const sourceEntry = options.sourceRegistry?.get(String(row.source_id));
       const sourcePolicy = options.sourceRegistry
         ? evaluateSourcePolicy(sourceEntry ?? null, nowIso)
@@ -176,26 +185,38 @@ export async function replayRefinery(
         currentReason === nextReason &&
         semanticMatch;
 
-      if (isIdentical) {
+      const stillPublished = (currentState === 'published' || currentState === 'updated') && classified.state === 'qualified';
+      if (isIdentical || (currentPolicyVersion === options.policyVersion && stillPublished && currentReason === nextReason && semanticMatch)) {
+        if (hasPendingObservation) {
+          await db.execute(
+            'UPDATE lake_candidates SET pending_observation_json = NULL WHERE id = ? AND observation_sha256 IS ?',
+            [id, observationHash]
+          );
+        }
         unchanged += 1;
         continue;
       }
 
       const previouslyPublished = row.first_published_at !== null && row.first_published_at !== undefined;
+      const alreadyDecided = !['fetched', 'observed', 'candidate'].includes(currentState);
+      const contentVersion = alreadyDecided ? currentContentVersion + 1 : currentContentVersion;
+      classified.resource.content_version = contentVersion;
+      if (previouslyPublished) classified.resource.updated_at = nowIso;
       let intent: { action: IntentAction; payload: unknown } | null = null;
       if (classified.state === 'qualified') {
         intent = {
           action: previouslyPublished ? 'update' : 'publish',
           payload: classified.resource
         };
-      } else if (previouslyPublished && (classified.state === 'rejected' || classified.state === 'quarantined')) {
+      } else if (previouslyPublished) {
+        const action = eventExpiredAtNow || classified.resource.access.class === 'expired' ? 'expire' : 'withdraw';
         intent = {
-          action: 'withdraw',
+          action,
           payload: {
             stable_id: classified.resource.stable_id,
             slug: classified.resource.slug,
             title: classified.resource.title,
-            reason: 'withdrawn',
+            reason: action === 'expire' ? 'expired' : 'withdrawn',
             at: nowIso
           }
         };
@@ -208,8 +229,10 @@ export async function replayRefinery(
         toState: classified.state,
         expectedState: currentState,
         expectedPolicyVersion: currentPolicyVersion,
+        expectedObservationSha256: observationHash,
+        lastVerifiedAt: classified.resource.verification.last_verified_at,
         policyVersion: options.policyVersion,
-        contentVersion: classified.contentVersion,
+        contentVersion,
         reason: nextReason,
         decidedAt: nowIso,
         runId: options.runId ?? null,
@@ -217,7 +240,7 @@ export async function replayRefinery(
         licenseSpdx: classified.resource.license.spdx,
         licenseEvidenceUrl: classified.resource.license.evidence_url,
         freeAccessEvidenceUrl: classified.resource.access.evidence_url,
-        metadataJson: nextMetadataJson,
+        metadataJson: JSON.stringify(classified.resource),
         intent
       });
 

@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Freebies River</title>
+    <link>https://cyrusalcala.com/freebies/</link>
+    <description>Verified free AI tools, open-source repositories, public courses, and practical workflows curated by Cyrus Alcala.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 28 Nov 2026 08:29:16 GMT</lastBuildDate>
+    <atom:link href="https://cyrusalcala.com/freebies/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>browser-use</title>
+      <link>https://cyrusalcala.com/freebies/r/browser-use/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/browser-use/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>MIT-licensed library enabling AI agents to inspect DOM elements and drive Playwright browser tasks. (Access: osi_open_source; Contributor: browser-use; Source: https://github.com/browser-use/browser-use)</description>
+    </item>
+    <item>
+      <title>Fish Speech</title>
+      <link>https://cyrusalcala.com/freebies/r/fish-speech/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/fish-speech/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Multilingual text-to-speech and voice synthesis stack under Fish Audio Community License v1.0. (Access: source_available; Contributor: fishaudio; Source: https://github.com/fishaudio/fish-speech)</description>
+    </item>
+    <item>
+      <title>DaVinci Resolve (Free Edition)</title>
+      <link>https://cyrusalcala.com/freebies/r/davinci-resolve-free/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/davinci-resolve-free/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Professional non-linear video editor, Fairlight audio mixer, and color grader with a free edition (no watermark). (Access: freemium; Contributor: Blackmagic Design; Source: https://www.blackmagicdesign.com/products/davinciresolve)</description>
+    </item>
+    <item>
+      <title>Letta</title>
+      <link>https://cyrusalcala.com/freebies/r/letta/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/letta/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Apache-2.0 stateful agent framework (formerly MemGPT) with persistent self-editing memory and API server. (Access: osi_open_source; Contributor: letta-ai; Source: https://github.com/letta-ai/letta)</description>
+    </item>
+    <item>
+      <title>Chroma</title>
+      <link>https://cyrusalcala.com/freebies/r/chroma/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/chroma/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Apache-2.0 AI-native open-source embedding and vector database for local or server-backed retrieval. (Access: osi_open_source; Contributor: chroma-core; Source: https://github.com/chroma-core/chroma)</description>
+    </item>
+    <item>
+      <title>Google Gemini Cookbook</title>
+      <link>https://cyrusalcala.com/freebies/r/google-gemini-cookbook/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/google-gemini-cookbook/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Apache-2.0 official notebooks and code examples for multimodal prompting, structured outputs, and tool calling. (Access: osi_open_source; Contributor: google-gemini; Source: https://github.com/google-gemini/cookbook)</description>
+    </item>
+    <item>
+      <title>Vercel AI SDK</title>
+      <link>https://cyrusalcala.com/freebies/r/vercel-ai-sdk/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/vercel-ai-sdk/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Apache-2.0 TypeScript toolkit for building provider-agnostic streaming AI interfaces and structured outputs. (Access: osi_open_source; Contributor: vercel; Source: https://github.com/vercel/ai)</description>
+    </item>
+    <item>
+      <title>Kaggle Learn</title>
+      <link>https://cyrusalcala.com/freebies/r/kaggle-learn/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/kaggle-learn/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Free interactive micro-courses with hosted Python/ML notebooks and free completion certificates. (Access: free_hosted_no_expiry; Contributor: Kaggle; Source: https://www.kaggle.com/learn)</description>
+    </item>
+    <item>
+      <title>Hugging Face Transformers</title>
+      <link>https://cyrusalcala.com/freebies/r/huggingface-transformers/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/huggingface-transformers/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Apache-2.0 model definition library for PyTorch, JAX, and TensorFlow across text, vision, audio, and multimodal AI. (Access: osi_open_source; Contributor: huggingface; Source: https://github.com/huggingface/transformers)</description>
+    </item>
+    <item>
+      <title>Descript</title>
+      <link>https://cyrusalcala.com/freebies/r/descript/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/descript/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Transcript-driven video and audio editor with a limited 1-hour/month free tier. (Access: free_tier_limited; Contributor: Descript; Source: https://www.descript.com/)</description>
+    </item>
+    <item>
+      <title>ComfyUI Official Forum</title>
+      <link>https://cyrusalcala.com/freebies/r/comfyui-official-forum/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/comfyui-official-forum/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Official public forum for ComfyUI visual workflow builders, custom node authors, and video model users. (Access: genuinely_free_membership; Contributor: Comfy Org &amp; Community; Source: https://forum.comfy.org/)</description>
+    </item>
+    <item>
+      <title>CapCut</title>
+      <link>https://cyrusalcala.com/freebies/r/capcut-web/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/capcut-web/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Freemium mobile and web video editor for quick cuts, vertical reels, and captions with Pro-tier gates. (Access: freemium; Contributor: CapCut; Source: https://www.capcut.com/)</description>
+    </item>
+    <item>
+      <title>CogVideo &amp; CogVideoX</title>
+      <link>https://cyrusalcala.com/freebies/r/cogvideo/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/cogvideo/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Apache-2.0 text-to-video and image-to-video models with LoRA fine-tuning scripts. (Access: osi_open_source; Contributor: zai-org; Source: https://github.com/zai-org/CogVideo)</description>
+    </item>
+    <item>
+      <title>LTX-Video</title>
+      <link>https://cyrusalcala.com/freebies/r/ltx-video/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/ltx-video/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Fast DiT-based video generation model with open weights under Apache-2.0. (Access: osi_open_source; Contributor: Lightricks; Source: https://github.com/Lightricks/LTX-Video)</description>
+    </item>
+    <item>
+      <title>InvokeAI</title>
+      <link>https://cyrusalcala.com/freebies/r/invokeai/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/invokeai/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Apache-2.0 unified creative studio for local image generation, canvas compositing, and repeatable workflows. (Access: osi_open_source; Contributor: invoke-ai; Source: https://github.com/invoke-ai/InvokeAI)</description>
+    </item>
+    <item>
+      <title>Docuseal</title>
+      <link>https://cyrusalcala.com/freebies/r/docuseal/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/docuseal/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>AGPL-3.0 open-source document signing and PDF form filling platform for service agreements and onboarding. (Access: osi_open_source; Contributor: docusealco; Source: https://github.com/docusealco/docuseal)</description>
+    </item>
+    <item>
+      <title>Formbricks</title>
+      <link>https://cyrusalcala.com/freebies/r/formbricks/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/formbricks/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>AGPL-3.0 open-source survey and client onboarding feedback platform with self-hosting and free cloud tier. (Access: osi_open_source; Contributor: formbricks; Source: https://github.com/formbricks/formbricks)</description>
+    </item>
+    <item>
+      <title>Notion (Free Plan)</title>
+      <link>https://cyrusalcala.com/freebies/r/notion-free/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/notion-free/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Collaborative workspace and wiki builder with a free individual tier for SOPs, trackers, and public sample portfolios. (Access: freemium; Contributor: Notion Labs; Source: https://www.notion.com/)</description>
+    </item>
+    <item>
+      <title>Hugging Face Diffusers</title>
+      <link>https://cyrusalcala.com/freebies/r/huggingface-diffusers/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/huggingface-diffusers/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Apache-2.0 Python library for state-of-the-art image, video, and audio diffusion pipelines. (Access: osi_open_source; Contributor: huggingface; Source: https://github.com/huggingface/diffusers)</description>
+    </item>
+    <item>
+      <title>Clockify (Free Time Tracker)</title>
+      <link>https://cyrusalcala.com/freebies/r/clockify-free/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/clockify-free/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Free forever time-tracking and weekly timesheet reporting tool for solo freelancers and VA teams. (Access: free_hosted_no_expiry; Contributor: COING / Clockify; Source: https://clockify.me/)</description>
+    </item>
+    <item>
+      <title>LiteLLM</title>
+      <link>https://cyrusalcala.com/freebies/r/litellm/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/litellm/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Open-source Python SDK and proxy translating 100+ LLM providers behind a unified OpenAI-format interface. (Access: osi_open_source; Contributor: BerriAI; Source: https://github.com/BerriAI/litellm)</description>
+    </item>
+    <item>
+      <title>DataTalksClub Machine Learning Zoomcamp</title>
+      <link>https://cyrusalcala.com/freebies/r/datatalks-ml-zoomcamp/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/datatalks-ml-zoomcamp/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Free 4-month hands-on machine learning engineering course from regression to model deployment. (Access: free_public_with_optional_paid; Contributor: DataTalksClub; Source: https://github.com/DataTalksClub/machine-learning-zoomcamp)</description>
+    </item>
+    <item>
+      <title>MCP TypeScript SDK</title>
+      <link>https://cyrusalcala.com/freebies/r/mcp-typescript-sdk/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcp-typescript-sdk/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Official TypeScript SDK for building Model Context Protocol clients and servers in Node.js. (Access: osi_open_source; Contributor: modelcontextprotocol; Source: https://github.com/modelcontextprotocol/typescript-sdk)</description>
+    </item>
+    <item>
+      <title>whisper.cpp</title>
+      <link>https://cyrusalcala.com/freebies/r/whisper-cpp/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/whisper-cpp/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>MIT-licensed C/C++ port of OpenAI Whisper for ultra-fast offline speech recognition on CPU and Apple Silicon. (Access: osi_open_source; Contributor: ggml-org; Source: https://github.com/ggml-org/whisper.cpp)</description>
+    </item>
+    <item>
+      <title>Neural Networks: Zero to Hero</title>
+      <link>https://cyrusalcala.com/freebies/r/nn-zero-to-hero/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/nn-zero-to-hero/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>MIT-licensed lecture code and notebooks by Andrej Karpathy building neural networks and GPT from micrograd upward. (Access: osi_open_source; Contributor: karpathy; Source: https://github.com/karpathy/nn-zero-to-hero)</description>
+    </item>
+    <item>
+      <title>Runway (Free Tier)</title>
+      <link>https://cyrusalcala.com/freebies/r/runway/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/runway/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Cloud AI video studio offering a one-time 125-credit free allocation to test camera-controlled video shots. (Access: free_credits_expiring; Contributor: Runway; Source: https://runway.com/)</description>
+    </item>
+    <item>
+      <title>Mochi 1 (Genmo)</title>
+      <link>https://cyrusalcala.com/freebies/r/mochi-1/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mochi-1/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Apache-2.0 open video generation model focused on smooth motion fidelity and prompt adherence. (Access: osi_open_source; Contributor: genmoai; Source: https://github.com/genmoai/mochi)</description>
+    </item>
+    <item>
+      <title>DataTalksClub Data Engineering Zoomcamp</title>
+      <link>https://cyrusalcala.com/freebies/r/datatalks-data-engineering-zoomcamp/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/datatalks-data-engineering-zoomcamp/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Free practical data engineering course covering Docker, SQL, warehouses, pipelines, and streaming. (Access: free_public_with_optional_paid; Contributor: DataTalksClub; Source: https://github.com/DataTalksClub/data-engineering-zoomcamp)</description>
+    </item>
+    <item>
+      <title>Sifu Yik&apos;s Substack (AI Tips &amp; Prompts)</title>
+      <link>https://cyrusalcala.com/freebies/r/sifu-yik-substack/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/sifu-yik-substack/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Public Substack publication by Sifu Yik Chan sharing free AI tips and creative prompts alongside an optional paid annual tier. (Access: free_public_with_optional_paid; Contributor: Sifu Yik Chan; Source: https://sifuyik.substack.com/)</description>
+    </item>
+    <item>
+      <title>Mem0</title>
+      <link>https://cyrusalcala.com/freebies/r/mem0/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mem0/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Apache-2.0 memory layer for personalized AI agents and assistants across sessions. (Access: osi_open_source; Contributor: mem0ai; Source: https://github.com/mem0ai/mem0)</description>
+    </item>
+    <item>
+      <title>Agno</title>
+      <link>https://cyrusalcala.com/freebies/r/agno/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/agno/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Apache-2.0 lightweight Python framework for building multi-modal agents with memory, knowledge, and tools. (Access: osi_open_source; Contributor: agno-agi; Source: https://github.com/agno-agi/agno)</description>
+    </item>
+    <item>
+      <title>Remotion</title>
+      <link>https://cyrusalcala.com/freebies/r/remotion/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/remotion/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Create programmatic videos and motion graphics in React with source-available licensing. (Access: source_available; Contributor: remotion-dev; Source: https://github.com/remotion-dev/remotion)</description>
+    </item>
+    <item>
+      <title>Qdrant</title>
+      <link>https://cyrusalcala.com/freebies/r/qdrant/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/qdrant/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Apache-2.0 Rust-powered vector similarity search engine with filtering and hybrid retrieval. (Access: osi_open_source; Contributor: qdrant; Source: https://github.com/qdrant/qdrant)</description>
+    </item>
+    <item>
+      <title>LlamaIndex</title>
+      <link>https://cyrusalcala.com/freebies/r/llamaindex/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/llamaindex/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>MIT-licensed data framework for indexing, retrieving, and structuring context for LLM and agent pipelines. (Access: osi_open_source; Contributor: run-llama; Source: https://github.com/run-llama/llama_index)</description>
+    </item>
+    <item>
+      <title>prompts.chat (Awesome ChatGPT Prompts)</title>
+      <link>https://cyrusalcala.com/freebies/r/prompts-chat/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/prompts-chat/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Dual-licensed (MIT code / CC0-1.0 prompts) open community repository of role and task prompts. (Access: osi_open_source; Contributor: f; Source: https://github.com/f/prompts.chat)</description>
+    </item>
+    <item>
+      <title>MIT 6.S191 Introduction to Deep Learning</title>
+      <link>https://cyrusalcala.com/freebies/r/mit-6-s191/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mit-6-s191/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>MIT official introductory deep learning bootcamp with public video lectures, slides, and Colab labs. (Access: free_hosted_no_expiry; Contributor: MIT 6.S191 Teaching Team; Source: https://introtodeeplearning.com/)</description>
+    </item>
+    <item>
+      <title>Upscayl</title>
+      <link>https://cyrusalcala.com/freebies/r/upscayl/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/upscayl/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Free, open-source desktop AI image upscaler using Vulkan NCNN models across Linux, macOS, and Windows. (Access: osi_open_source; Contributor: upscayl; Source: https://github.com/upscayl/upscayl)</description>
+    </item>
+    <item>
+      <title>Activepieces</title>
+      <link>https://cyrusalcala.com/freebies/r/activepieces/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/activepieces/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>MIT-core open-source no-code and AI workflow automation alternative with clean TypeScript pieces. (Access: osi_open_source; Contributor: activepieces; Source: https://github.com/activepieces/activepieces)</description>
+    </item>
+    <item>
+      <title>DeepLearning.AI Short Courses</title>
+      <link>https://cyrusalcala.com/freebies/r/deeplearning-ai-courses/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/deeplearning-ai-courses/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Focused practitioner short courses on MCP, RAG, and agent evaluation with free video lesson access. (Access: free_public_with_optional_paid; Contributor: DeepLearning.AI; Source: https://www.deeplearning.ai/courses)</description>
+    </item>
+    <item>
+      <title>Build a Large Language Model (From Scratch)</title>
+      <link>https://cyrusalcala.com/freebies/r/llms-from-scratch/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/llms-from-scratch/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Apache-2.0 code repository walking step by step through coding, pretraining, and fine-tuning a GPT-style LLM in PyTorch. (Access: osi_open_source; Contributor: rasbt; Source: https://github.com/rasbt/LLMs-from-scratch)</description>
+    </item>
+    <item>
+      <title>GitHub Pages</title>
+      <link>https://cyrusalcala.com/freebies/r/github-pages/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/github-pages/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Free static HTTPS hosting directly from public GitHub repositories for portfolios and project documentation. (Access: free_tier_limited; Contributor: GitHub; Source: https://pages.github.com/)</description>
+    </item>
+    <item>
+      <title>Kdenlive</title>
+      <link>https://cyrusalcala.com/freebies/r/kdenlive/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/kdenlive/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Free, open-source non-linear video editor for Linux, Windows, and macOS with multi-track timelines. (Access: osi_open_source; Contributor: KDE; Source: https://github.com/KDE/kdenlive)</description>
+    </item>
+    <item>
+      <title>LM Studio</title>
+      <link>https://cyrusalcala.com/freebies/r/lm-studio/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/lm-studio/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Free desktop GUI runner for discovering and running quantized GGUF and MLX language models offline. (Access: free_hosted_no_expiry; Contributor: Element Labs (LM Studio); Source: https://lmstudio.ai/)</description>
+    </item>
+    <item>
+      <title>fast.ai Course22 Notebooks</title>
+      <link>https://cyrusalcala.com/freebies/r/fastai-course22-notebooks/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/fastai-course22-notebooks/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Official Jupyter notebooks for fast.ai Practical Deep Learning for Coders (repo has no explicit license file; link-only). (Access: source_available; Contributor: fastai; Source: https://github.com/fastai/course22)</description>
+    </item>
+    <item>
+      <title>Brevo (Free Email Plan)</title>
+      <link>https://cyrusalcala.com/freebies/r/brevo-free/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/brevo-free/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Email marketing and CRM platform offering a free plan for up to 300 emails/day for small operations. (Access: free_tier_limited; Contributor: Brevo; Source: https://www.brevo.com/)</description>
+    </item>
+    <item>
+      <title>Coqui TTS</title>
+      <link>https://cyrusalcala.com/freebies/r/coqui-tts/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/coqui-tts/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>MPL-2.0 open-source toolkit for deep learning text-to-speech (note model weights have separate CPML terms). (Access: osi_open_source; Contributor: coqui-ai; Source: https://github.com/coqui-ai/TTS)</description>
+    </item>
+    <item>
+      <title>Blender</title>
+      <link>https://cyrusalcala.com/freebies/r/blender/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/blender/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Industry-standard open-source 3D creation, VFX compositing, and video sequence editing suite. (Access: osi_open_source; Contributor: blender; Source: https://github.com/blender/blender)</description>
+    </item>
+    <item>
+      <title>AI Engineering from Scratch</title>
+      <link>https://cyrusalcala.com/freebies/r/ai-engineering-from-scratch/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/ai-engineering-from-scratch/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>MIT-licensed open AI engineering repository covering math, LLMs, RAG, agents, MCP, and deployment phases. (Access: osi_open_source; Contributor: rohitg00; Source: https://github.com/rohitg00/ai-engineering-from-scratch)</description>
+    </item>
+    <item>
+      <title>Learn Prompting</title>
+      <link>https://cyrusalcala.com/freebies/r/learn-prompting/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/learn-prompting/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Open-access prompt engineering written guide for beginners and practitioners, paired with optional paid courses. (Access: free_public_with_optional_paid; Contributor: Learn Prompting; Source: https://learnprompting.org/)</description>
+    </item>
+    <item>
+      <title>DataTalksClub LLM Zoomcamp</title>
+      <link>https://cyrusalcala.com/freebies/r/datatalks-llm-zoomcamp/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/datatalks-llm-zoomcamp/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:29:14 GMT</pubDate>
+      <description>Free community-driven practical course on RAG, evaluation, open-source LLMs, and agentic search. (Access: free_public_with_optional_paid; Contributor: DataTalksClub; Source: https://github.com/DataTalksClub/llm-zoomcamp)</description>
+    </item>
+  </channel>
+</rss>

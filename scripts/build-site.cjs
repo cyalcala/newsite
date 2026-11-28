@@ -118,6 +118,7 @@ const footerHtml = `
         <a href="https://www.linkedin.com/in/cyrusalcala/" target="_blank" rel="noopener">LinkedIn ↗</a>
         <a href="https://github.com/cyalcala" target="_blank" rel="noopener">GitHub ↗</a>
         <a href="/lab/">The Lab ↗</a>
+        <a href="/freebies/">AI Freebies River ↗</a>
         <a href="${contact.resumeUrl}" target="_blank" rel="noopener">Résumé ↗</a>
       </nav>
     </div>
@@ -227,8 +228,7 @@ for (const page of pages) {
       <a class="skip" href="#main">Skip to content</a>
       ${page.headerHtml || defaultRiverHeaderHtml}
       <main id="main">${page.body}</main>
-      ${footerHtml}
-      ${inquiryDialogHtml}
+      ${page.footerHtml || footerHtml}
     `;
   } else {
     bodyContent = `
@@ -278,6 +278,7 @@ for (const page of pages) {
     ? page.js.map((src) => `\n  <script src="${escapeAttr(src.includes('?') ? src : `${src}?v=${version}`)}" defer></script>`).join('')
     : '';
   const headExtraTag = page.headExtra ? `\n  ${page.headExtra}` : '';
+  const siteJsTag = isRiver ? '' : `\n  <script src="/site.js?v=${version}" defer></script>`;
   const defaultJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Person',
@@ -310,8 +311,7 @@ for (const page of pages) {
   <meta property="og:image" content="${renderedOgImage}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#ece7de">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">${siteCssTag}${extraCssTags}
-  <script src="/site.js?v=${version}" defer></script>${extraJsTags}${headExtraTag}${jsonLdTag}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">${siteCssTag}${extraCssTags}${siteJsTag}${extraJsTags}${headExtraTag}${jsonLdTag}
 </head>
 ${bodyOpenTag}
   ${bodyContent}
@@ -334,11 +334,18 @@ if (fs.existsSync('src/freebies/river.js')) {
   fs.mkdirSync('build/freebies', { recursive: true });
   fs.copyFileSync('src/freebies/river.js', 'build/freebies/river.js');
 }
+if (fs.existsSync('src/freebies/case.css')) {
+  fs.mkdirSync('build/freebies/sharing', { recursive: true });
+  fs.copyFileSync('src/freebies/case.css', 'build/freebies/sharing/case.css');
+}
 if (fs.existsSync('src/freebies/lab')) {
   copyLabStaticAssets('src/freebies/lab', 'build/freebies/lab');
 }
 if (fs.existsSync('assets/freebies')) {
   copyDirRecursive('assets/freebies', 'build/freebies/assets');
+}
+if (fs.existsSync('assets/freebies-sharing')) {
+  copyDirRecursive('assets/freebies-sharing', 'build/freebies/sharing');
 }
 if (fs.existsSync('src/freebies/assets.cjs')) {
   const freebiesAssets = require('../src/freebies/assets.cjs');
@@ -364,7 +371,7 @@ fs.writeFileSync('build/favicon.svg', '<svg xmlns="http://www.w3.org/2000/svg" v
 const baseHeaders = '/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n/site.css\n  Cache-Control: public, max-age=0, must-revalidate\n/site.js\n  Cache-Control: public, max-age=0, must-revalidate\n/assets/*\n  Cache-Control: public, max-age=86400\n/assets/Cyrus-Alcala-Resume-2026.pdf\n  Content-Type: application/pdf\n  Content-Disposition: inline; filename="Cyrus-Alcala-Resume-2026.pdf"\n  Cache-Control: public, max-age=3600\n';
 const freebiesHeaders = [
   '/freebies/*',
-  "  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://docs.google.com; form-action 'self' https://docs.google.com; frame-src 'self' https://docs.google.com; object-src 'none'; base-uri 'self'; frame-ancestors 'self'",
+  "  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'",
   '  Permissions-Policy: camera=(), microphone=(), geolocation=()',
   '/freebies/data/version.json',
   '  Cache-Control: public, max-age=60, must-revalidate',

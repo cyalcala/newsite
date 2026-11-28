@@ -3,7 +3,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { loadFreebiesData } = require('./data.cjs');
-const { renderRiverPageShell } = require('./templates/layout.cjs');
+const { renderRiverPageShell, renderRiverHeader, renderRiverSubfooter } = require('./templates/layout.cjs');
 const { renderHomePage } = require('./templates/home.cjs');
 const { renderCatalogPage } = require('./templates/catalog.cjs');
 const { renderActiveDetailPage, renderUnavailableDetailPage } = require('./templates/detail.cjs');
@@ -83,7 +83,11 @@ function buildFreebiesPages(options = {}) {
   const labPagesPath = path.join(__dirname, 'lab', 'pages.cjs');
   const labPages = fs.existsSync(labPagesPath) ? require(labPagesPath) : [];
   if (Array.isArray(labPages) && labPages.length > 0) {
-    pages.push(...labPages);
+    pages.push(...labPages.map((page) => ({
+      ...page,
+      headerHtml: renderRiverHeader(page.path, 'lab'),
+      footerHtml: renderRiverSubfooter()
+    })));
   } else {
     pages.push(renderLabPlaceholderPage());
   }

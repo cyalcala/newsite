@@ -67,7 +67,7 @@ Requirements follow Master Prompt v8 precedence:
 ## 4. Test Architecture & Runtime Configuration
 
 - **Runner & A11y Engine**: `@playwright/test@1.65.1` and `@axe-core/playwright@4.14.1` (tags: `wcag2a`, `wcag2aa`, `wcag22aa`; zero `critical` or `serious` violations permitted).
-- **Browser Matrix** (`PLAYWRIGHT_BROWSERS_PATH=/opt/ms-playwright`):
+- **Browser Matrix** (default Playwright cache or configured browser path):
   - `chromium-desktop` (`1280x800`), `firefox-desktop` (`1280x800`), `webkit-desktop` (`1280x800`)
   - `chromium-mobile` (`390x844`), `webkit-mobile` (`390x844`), `firefox-mobile` (`390x844`, `hasTouch: true`, `isMobile` omitted because Playwright's Firefox driver rejects `isMobile: true`)
 - **Viewport Matrix** (tested programmatically via `opaque.mjs`):

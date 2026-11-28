@@ -4,12 +4,13 @@ Cyrus Alcala's portfolio and commercial website. Live at https://cyrusalcala.com
 
 ## Build and preview
 
-Requires Node.js; the build has no package dependencies.
+Requires Node.js 22 and the locked build dependencies.
 
 ```sh
-node scripts/build-site.cjs
-node scripts/validate-site.cjs
-npx serve build -l 4178
+npm ci
+npm run build
+npm run validate
+E2E_PORT=4178 node tests/e2e/helpers/static-server.mjs
 ```
 
 Edit `src/pages.cjs` for content and page templates, `src/site.css` for layout, and `src/site.js` for progressive enhancements. `src/fonts.css` defines locally hosted fonts. Rebuild after edits; do not edit generated HTML directly.
@@ -48,6 +49,8 @@ The complete pre-overhaul tracked repository is preserved in the pushed tag `bac
 For rollback, check that tag out in a separate directory and deploy its `build/` directory to the same Pages project. Avoid resetting an active working copy. The extraction and asset-finishing scripts document one-time migration steps; they are not part of the normal build.
 
 Design rules and verification limits are recorded in `docs/overhaul/design-system.md` and `docs/overhaul/qa-summary.md`.
+
+AI Freebies River is built from the committed catalog snapshot. Its local pipeline, release steps and review evidence are documented in [River setup](docs/freebies/setup.md) and [browser verification](TEST_READY.md).
 
 ## Unified inquiries
 

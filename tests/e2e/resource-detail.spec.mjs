@@ -128,9 +128,9 @@ test.describe('Resource Detail — Tier 1 (Happy Path)', () => {
     expect(catalog.resources.length, 'Catalog must be populated').toBeGreaterThan(0);
 
     const ghResource = catalog.resources.find(
-      (r) => r.metrics && typeof r.metrics.github_stars === 'number'
+      (r) => typeof r.github_stars === 'number'
     );
-    expect(ghResource, 'Catalog should include at least one GitHub repo with metrics.github_stars').toBeTruthy();
+    expect(ghResource, 'Catalog should include at least one GitHub repo with GitHub stars').toBeTruthy();
 
     await page.goto(`${BASE_URL}/freebies/r/${ghResource.slug}/`, { waitUntil: 'domcontentloaded' });
     await assertNoForbiddenMockupArtifacts(page);
@@ -173,7 +173,7 @@ test.describe('Resource Detail — Tier 1 (Happy Path)', () => {
 
 test.describe('Resource Detail — Tier 2 (Boundary / Negative / Error / Mobile)', () => {
   test('F31, F34: Zero expired/paid_only in active catalog; withdrawn/unavailable entries show honest state, noindex, and sitemap exclusion', async ({ page, request }) => {
-    const checkErrors = assertNoConsoleOrPageErrors(page);
+    const checkErrors = assertNoConsoleOrPageErrors(page, { expected404: ["/freebies/r/withdrawn-unavailable-probe/"] });
     const catalog = await fetchCatalogIndex(request);
 
     const invalidActive = catalog.resources.filter((r) => {

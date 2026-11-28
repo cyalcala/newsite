@@ -11,7 +11,8 @@ const {
 } = require('../data.cjs');
 const {
   renderRiverPageShell,
-  renderResourceGlanceCard
+  renderResourceGlanceCard,
+  renderFreshnessSlots
 } = require('./layout.cjs');
 
 const PAGE_SIZE = 24;
@@ -54,7 +55,7 @@ function renderCatalogPage(data) {
     .map((j) => `<option value="${escapeAttr(j.id)}">${escapeHtml(j.title)}</option>`)
     .join('');
 
-  const cardsHtml = firstPage.map((r) => renderResourceGlanceCard(r)).join('');
+  const cardsHtml = firstPage.map((r) => `<li>${renderResourceGlanceCard(r)}</li>`).join('');
 
   const emptyHiddenAttr = totalDefault > 0 ? ' hidden' : '';
 
@@ -150,14 +151,17 @@ function renderCatalogPage(data) {
       </div>
     </form>
 
+    ${renderFreshnessSlots(data.snapshot)}
+
     <div class="river-catalog-status-bar">
       <p id="river-catalog-count" class="river-results-count" data-river-results-count>Showing ${escapeHtml(String(firstPage.length))} of ${escapeHtml(String(totalDefault))} verified resources</p>
       <div id="river-catalog-live" class="river-sr-only" aria-live="polite"></div>
     </div>
+    <p class="river-panel-meta" data-river-index-status role="status" hidden></p>
 
-    <div id="river-catalog-results" class="river-card-grid">
+    <ul id="river-catalog-results" class="river-card-grid" role="list" aria-label="Catalog results">
       ${cardsHtml}
-    </div>
+    </ul>
 
     <div id="river-catalog-empty" class="river-empty-recovery" data-river-empty-state${emptyHiddenAttr}>
       <h2>No matching resources found</h2>
@@ -175,7 +179,7 @@ function renderCatalogPage(data) {
   </div>
 </section>
 
-<script type="application/json" id="river-catalog-data">${safeInlineJson(data.catalogIndex)}</script>
+<script type="application/json" id="river-catalog-data">${safeInlineJson(firstPage.map((resource) => data.catalogIndex.find((entry) => entry.stable_id === resource.stable_id)))}</script>
 <script type="application/json" id="river-synonyms-data">${safeInlineJson(data.synonyms)}</script>`;
 
   return renderRiverPageShell({

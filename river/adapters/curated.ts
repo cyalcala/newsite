@@ -3,7 +3,7 @@ import { createRequire } from 'node:module';
 import path from 'node:path';
 import { recordFetch, recordSightingAndCandidate, upsertSource } from '../lake/repository.ts';
 import { getRiverConfig } from '../shared/config.ts';
-import { computeCanonicalUrlHash } from '../shared/hash.ts';
+import { computeCanonicalUrlHash, sha256Hex } from '../shared/hash.ts';
 import { redactToString } from '../shared/redact.ts';
 import type {
   RawCandidateInput,
@@ -178,7 +178,6 @@ export class CuratedAdapter implements Adapter {
 
     const candidates: RawCandidateInput[] = [];
     const errors: string[] = [];
-    const fetchedBySource = new Map<string, number>();
     let fetched = 0;
 
     for (const file of files) {
@@ -218,13 +217,6 @@ export class CuratedAdapter implements Adapter {
           errors.push(
             `${loc}: collection blocked for "${item.source_id}" (${policy.reasons.join(',')})`
           );
-          continue;
-        }
-
-        // Respect rate_budget.requests_per_run independently per source_id
-        const sourceFetched = fetchedBySource.get(source!.source_id) ?? 0;
-        if (source && sourceFetched >= source.rate_budget.requests_per_run) {
-          errors.push(`${loc}: rate_budget.requests_per_run reached for "${source.source_id}"`);
           continue;
         }
 
@@ -269,15 +261,16 @@ export class CuratedAdapter implements Adapter {
         // Ensure eligibility predicate runs cleanly without failing silently
         eligibility.isPublicEligible(item, nowIso);
 
-        fetchedBySource.set(source!.source_id, sourceFetched + 1);
         fetched += 1;
         candidates.push(candidate);
 
         if (ctx.db) {
+          const metadataJson = JSON.stringify(candidate);
           const fetchRec = await recordFetch(ctx.db, {
             sourceId: item.source_id,
             fetchUrl: item.canonical_url,
-            httpStatus: 200,
+            // A checked-in editorial record is a local observation, with no HTTP response.
+            httpStatus: null,
             fetchedAt: nowIso,
             payload: JSON.stringify(item),
             maxBytes: ctx.fetchMaxBytes,
@@ -301,7 +294,8 @@ export class CuratedAdapter implements Adapter {
             seenAt: nowIso,
             fetchId: fetchRec.id,
             initialState: 'observed',
-            metadataJson: JSON.stringify(candidate)
+            metadataJson,
+            observationSha256: sha256Hex(metadataJson)
           });
         }
       }

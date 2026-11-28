@@ -1,34 +1,20 @@
-# AI Freebies River — Operations Runbook (Deliverable D7)
+# River operator runbook
 
-**Status:** Operational Reference (Local verified; Remote provisioning owner-gated)  
-**Scope:** Ingestion (`river/cli.ts ingest`), Refinement (`refine`), Publication Gateway (`publish`), Snapshot Export (`export-snapshot`), and Incident Response.
+## Controlled refresh
 
----
+Run ingest, refine, publish and export in order using the same isolated lake and catalog. Stop the sequence when a command returns a failure. Export to a review directory first. The website continues serving the committed snapshot while discovery or publication is unavailable. See [setup](setup.md) for local and credentialed commands.
 
-## 1. Normal Pipeline Cadence
+- Add or correct records in `content/freebies/` with their official evidence. Refresh source leases only after checking current terms and authority.
+- Run `npm run river:state -- --local` to inspect candidate states, source health, cursors and catalog version. The snapshot also records candidate history totals and confirmed publication receipts.
+- Use `npm run river:publish -- --local --dry-run` before an operational change. The gateway checks candidate qualification, current source authority, identity, evidence, and suppression before sending a public write.
+- Compare the export with the last committed snapshot, then build and validate the site. Review the two JSON files together so HTML and the version/index endpoints move as one static release.
 
-1. **Ingest:** `npm run river:ingest -- --local` (or configured `TURSO_DATABASE_URL`) reads `content/freebies/sources.registry.json` + `content/freebies/resources/*.json`, optionally polls `GitHubAdapter` when `--github` and `GITHUB_TOKEN` are set.
-2. **Refine:** `npm run river:refine -- --local` runs `replayRefinery()`, re-classifying candidates, applying the 100-point rubric, quarantining unsafe entries, and staging `lake_publication_intents`.
-3. **Publish:** `npm run river:publish -- --local` reconciles any prior `uncertain` intents, executes `publishResources()` inside an atomic batch with `catalog_receipts`, and enforces `catalog_suppressions`.
-4. **Export Snapshot:** `npm run river:export -- --local` validates `catalog.snapshot.json` and `version.json` against `docs/freebies/schemas/*.schema.json` and `river/shared/eligibility.cjs`, writing atomically only when valid.
-5. **Rebuild & Validate Static Site:** `npm run build && npm run validate && npm test`.
+## Pause, withdraw and recover
 
----
+- **Pause.** Set `RIVER_PUBLISH_ENABLED=false` for the invoking process. Keep the previous static build serving. Resume only after examining source state and the staged changes.
+- **Correct or withdraw.** Edit the curated evidence or explicitly mark the resource withdrawn. Retaining the record gives refinement a change to evaluate and a known slug for a tombstone. To apply a source authority change to all prior candidates, run `npm run river:refine -- --local --reset-cursor` before publish. An explicit withdrawal enters the suppression ledger, which prevents silent resurrection.
+- **Recover a failed or interrupted batch.** Preserve publication intents and receipts. Rerun the gateway with the same databases. It queries receipts for sent/uncertain intents, confirms committed rows and requeues missing receipts. A concurrent gateway run uses the same publication lease. Inspect the resulting version before rebuilding.
+- **Recover the bundle.** Check out the previous approved snapshot and build in a separate workspace. Validate it before any owner-approved deployment. In Pages, restore the last approved deployment if available. Preserve evidence files and report the revision restored.
+- **Source outage.** Keep the last reviewed build and follow the upstream provider’s retry schedule. Report delayed refresh and recheck the upstream evidence. Do not change access, license or success timestamps without a corresponding confirmed observation or publication.
 
-## 2. Emergency Procedures
-
-### Pause Publication Immediately
-- Set `RIVER_PUBLISH_ENABLED=false` in the Worker / CI environment, **or** call `setCatalogPaused(catalogDb, GATEWAY_AUTHORITY, true)` to set `catalog_meta.paused = 1`.
-- Static `/freebies/` pages continue serving the committed Last-Known-Good (LKG) snapshot with zero visitor downtime.
-
-### Recover From Uncertain Intents (Partial Batch / Network Timeout)
-- Do **not** manually delete `lake_publication_intents` or `catalog_receipts`.
-- Run `npm run river:publish -- --local` (or scheduled gateway run): `reconcileUncertainIntents()` queries `catalog_receipts` in `<=90`-param chunks, confirms intents that actually committed, and requeues missing ones to `staged`.
-
-### Withdraw / Takedown a Resource
-1. Update the resource status or remove/suppress it in `content/freebies/resources/` (or record `withdraw` intent).
-2. Re-run `refine` -> `publish` -> `export-snapshot` -> `npm run build && npm run validate`.
-3. The gateway inserts `catalog_suppressions` so the withdrawn `stable_id` cannot be silently resurrected on future runs, and `/freebies/r/<slug>/` renders an honest `noindex` tombstone page.
-
-### Rollback Static Deployment
-- If a bad snapshot ever reached `build/freebies/`, restore the previous `data/freebies/catalog.snapshot.json` + `data/freebies/version.json` from git, run `npm run build && npm run validate`, and redeploy `build/`.
+Use the protected credentials and isolated Freebies databases for any owner-approved production steps. Leave VA Freelance Hub and its databases outside this runbook.

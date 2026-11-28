@@ -32,7 +32,7 @@ export function resolveIdentity(candidate: Pick<RawCandidateInput, 'stable_id' |
     canonicalUrl,
     canonicalUrlHash,
     validUrl: canon.ok,
-    urlError: canon.ok ? null : canon.error
+    urlError: canon.ok === false ? canon.error : null
   };
 }
 

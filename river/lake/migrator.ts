@@ -70,11 +70,16 @@ export async function migrateLake(
       continue;
     }
     const sqlText = fs.readFileSync(path.join(migrationsDir, filename), 'utf8');
-    await db.executeMultiple(sqlText);
-    await db.execute('INSERT INTO lake_migrations (id, applied_at) VALUES (?, ?)', [
-      filename,
-      nowIso
-    ]);
+    if (filename === '0002_candidate_observations.sql') {
+      // Apply the non-reentrant ALTER statements together with their ledger entry.
+      await db.batch([
+        ...sqlText.split(';').map((sql) => sql.trim()).filter(Boolean).map((sql) => ({ sql })),
+        { sql: 'INSERT INTO lake_migrations (id, applied_at) VALUES (?, ?)', args: [filename, nowIso] }
+      ]);
+    } else {
+      await db.executeMultiple(sqlText);
+      await db.execute('INSERT INTO lake_migrations (id, applied_at) VALUES (?, ?)', [filename, nowIso]);
+    }
     applied.push(filename);
   }
 

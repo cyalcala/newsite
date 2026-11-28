@@ -21,7 +21,7 @@ jobs:
   verify:
     name: Audit, Lint, Test, Build & Validate
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -52,3 +52,11 @@ jobs:
 
       - name: Validate static site and Freebies contracts
         run: npm run validate
+
+      - name: Install Playwright browsers
+        if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
+        run: npx playwright install --with-deps chromium firefox webkit
+
+      - name: Verify browser behavior and accessibility
+        if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
+        run: npm run test:e2e -- --workers=2 --retries=0

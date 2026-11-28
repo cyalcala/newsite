@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI Agents &amp; Model Context Protocol (MCP) Track — AI Freebies River</title>
+  <meta name="description" content="Learn practical agent design, local LLM serving, read-only MCP tool servers, schema-enforced outputs, and deterministic evaluation without vendor lock-in.">
+  <link rel="canonical" href="https://cyrusalcala.com/freebies/tracks/ai-agents-and-mcp/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI Agents &amp; Model Context Protocol (MCP) Track — AI Freebies River">
+  <meta property="og:description" content="Learn practical agent design, local LLM serving, read-only MCP tool servers, schema-enforced outputs, and deterministic evaluation without vendor lock-in.">
+  <meta property="og:url" content="https://cyrusalcala.com/freebies/tracks/ai-agents-and-mcp/">
+  <meta property="og:image" content="https://cyrusalcala.com/freebies/og/track-ai-agents-and-mcp.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ece7de">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/site.css?v=20260923">
+  <link rel="stylesheet" href="/freebies/river.css?v=20260923">
+  <script src="/freebies/river.js?v=20260923" defer></script>
+  <link rel="alternate" type="application/rss+xml" title="AI Freebies River RSS" href="/freebies/feed.xml">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Cyrus Alcala","url":"https://cyrusalcala.com","image":"https://cyrusalcala.com/assets/headshot-dark.webp","sameAs":["https://github.com/cyalcala","https://www.linkedin.com/in/cyrusalcala/"],"knowsAbout":["Web design","Technical writing","Knowledge management","AI automation"]}</script>
+</head>
+<body class="river-layout">
+  
+      <a class="skip" href="#main">Skip to content</a>
+      <header class="river-header">
+  <div class="river-header-inner">
+    <a class="river-brand" href="/freebies/">
+      <svg class="river-brand-mark" viewBox="0 0 36 24" width="32" height="22" aria-hidden="true">
+        <path d="M2 15 C8 7, 14 21, 20 12 C25 5, 30 14, 34 9" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M4 20 C10 14, 16 23, 22 17 C27 12, 31 18, 34 15" fill="none" stroke="#0d8a94" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="river-brand-text">
+        <span class="river-brand-title">AI Freebies River</span>
+        <span class="river-brand-byline">by Cyrus Alcala</span>
+      </span>
+    </a>
+    <nav class="river-nav" aria-label="AI Freebies River navigation">
+      <div class="river-nav-primary"><a class="river-nav-link" href="/freebies/">Discover</a><a class="river-nav-link" href="/freebies/learn/">Learn</a><a class="river-nav-link" href="/freebies/create/">Create</a><a class="river-nav-link" href="/freebies/build/">Build</a><a class="river-nav-link" href="/freebies/earn/">Earn</a><a class="river-nav-link" href="/freebies/connect/">Connect</a></div>
+      <div class="river-nav-utility"><a class="river-nav-utility-link" href="/freebies/collections/" aria-current="page">Collections</a><a class="river-nav-utility-link" href="/freebies/lab/">Lab</a><a class="river-nav-utility-link" href="/freebies/saved/">Saved</a><a class="river-nav-utility-link" href="/freebies/about/">About</a></div>
+    </nav>
+    <details class="river-mobile-nav">
+      <summary class="river-mobile-summary">Menu</summary>
+      <nav class="river-mobile-drawer" aria-label="Mobile River navigation">
+        <a class="river-mobile-link" href="/freebies/">Discover</a><a class="river-mobile-link" href="/freebies/learn/">Learn</a><a class="river-mobile-link" href="/freebies/create/">Create</a><a class="river-mobile-link" href="/freebies/build/">Build</a><a class="river-mobile-link" href="/freebies/earn/">Earn</a><a class="river-mobile-link" href="/freebies/connect/">Connect</a><a class="river-mobile-link" href="/freebies/collections/" aria-current="page">Collections</a><a class="river-mobile-link" href="/freebies/lab/">Lab</a><a class="river-mobile-link" href="/freebies/saved/">Saved</a><a class="river-mobile-link" href="/freebies/about/">About</a>
+      </nav>
+    </details>
+  </div>
+</header>
+      <main id="main">
+<div class="river-container river-breadcrumbs">
+  <a href="/freebies/collections/">← Back to collections</a>
+</div>
+
+<section class="river-page-header" aria-labelledby="river-track-heading">
+  <div class="river-container">
+    <div class="river-card-badges">
+      <span class="river-badge river-badge-info">intermediate</span>
+      <span class="river-badge river-badge-free">Editorial Track</span>
+      <span class="river-badge river-badge-neutral">Reviewed <time datetime="2026-11-28">Nov 28, 2026</time></span>
+    </div>
+    <h1 id="river-track-heading">AI Agents &amp; Model Context Protocol (MCP) Track</h1>
+    <p class="river-lead">Learn practical agent design, local LLM serving, read-only MCP tool servers, schema-enforced outputs, and deterministic evaluation without vendor lock-in.</p>
+    <h2>Before you start</h2><ul><li>Comfort with Python or TypeScript/Node.js basics and command-line terminals</li><li>Familiarity with JSON schemas and HTTP APIs</li></ul>
+    <div class="river-detail-actions">
+      <button type="button" class="river-btn river-btn-primary" data-share-url="https://cyrusalcala.com/freebies/tracks/ai-agents-and-mcp/" data-share-title="AI Agents &amp; Model Context Protocol (MCP) Track">Share this track</button>
+      <span class="river-share-status" data-river-share-status aria-live="polite"></span>
+    </div>
+  </div>
+</section>
+
+<section class="river-section" aria-labelledby="river-track-lessons">
+  <div class="river-container">
+    <h2 id="river-track-lessons">Curriculum Lessons</h2>
+    <ol class="river-ordered-list">
+      <li class="river-ordered-step">
+  <div class="river-step-num">01</div>
+  <div class="river-step-body">
+    <div class="river-step-meta">
+      <h3>Lesson 1: Agent Design Patterns &amp; When NOT to Use an Agent</h3>
+      <span class="river-badge river-badge-neutral">45 minutes</span>
+    </div>
+    <p>Distinguish deterministic pipelines from agentic loops and study MCP&#39;s standardized tool/resource/prompt primitives.</p>
+    <div class="river-step-refs"><div class="river-ref-row">
+  <div class="river-ref-info">
+    <a class="river-ref-title" href="/freebies/r/microsoft-ai-agents-for-beginners/">Microsoft AI Agents for Beginners</a>
+    <span class="river-badge river-badge-free">Open Source (OSI)</span>
+    <span class="river-badge river-badge-ver">Editorially curated</span>
+  </div>
+  <div class="river-ref-actions">
+    <a class="river-btn river-btn-secondary" href="/freebies/r/microsoft-ai-agents-for-beginners/">Details</a>
+    <a class="river-btn river-btn-primary" href="https://github.com/microsoft/ai-agents-for-beginners" target="_blank" rel="noopener noreferrer">Visit original ↗</a>
+  </div>
+</div><div class="river-ref-row">
+  <div class="river-ref-info">
+    <a class="river-ref-title" href="/freebies/r/anthropic-courses/">Anthropic Academy Courses</a>
+    <span class="river-badge river-badge-free">Free Hosted (No Expiry)</span>
+    <span class="river-badge river-badge-ver">Editorially curated</span>
+  </div>
+  <div class="river-ref-actions">
+    <a class="river-btn river-btn-secondary" href="/freebies/r/anthropic-courses/">Details</a>
+    <a class="river-btn river-btn-primary" href="https://anthropic.skilljar.com/" target="_blank" rel="noopener noreferrer">Visit original ↗</a>
+  </div>
+</div><div class="river-ref-row">
+  <div class="river-ref-info">
+    <a class="river-ref-title" href="/freebies/r/mcp-specification/">Model Context Protocol (MCP) Specification</a>
+    <span class="river-badge river-badge-free">Open Source (OSI)</span>
+    <span class="river-badge river-badge-ver">Editorially curated</span>
+  </div>
+  <div class="river-ref-actions">
+    <a class="river-btn river-btn-secondary" href="/freebies/r/mcp-specification/">Details</a>
+    <a class="river-btn river-btn-primary" href="https://github.com/modelcontextprotocol/modelcontextprotocol" target="_blank" rel="noopener noreferrer">Visit original ↗</a>
+  </div>
+</div></div>
+    <h4>Official sources</h4><ul><li><a href="https://github.com/modelcontextprotocol/modelcontextprotocol" target="_blank" rel="noopener noreferrer">MCP Specification ↗</a></li><li><a href="https://anthropic.skilljar.com/" target="_blank" rel="noopener noreferrer">Anthropic Academy Courses ↗</a></li></ul>
+    <h4>Lesson checklist</h4><ul class="river-checklist"><li>Identify 3 sub-tasks best solved deterministically (parsing, validation, sorting)</li><li>Review MCP user-consent and untrusted-data security boundaries</li><li>Start Anthropic&#39;s free Introduction to MCP course</li></ul>
+    <p class="river-panel-meta"><strong>Phone / No-GPU note:</strong> All reading modules and Anthropic&#39;s Skilljar MCP course work on mobile browsers.</p>
+  </div>
+</li><li class="river-ordered-step">
+  <div class="river-step-num">02</div>
+  <div class="river-step-body">
+    <div class="river-step-meta">
+      <h3>Lesson 2: Local Model Serving &amp; Read-Only MCP Reference Servers</h3>
+      <span class="river-badge river-badge-neutral">60 minutes</span>
+    </div>
+    <p>Serve an open-weight model locally with Ollama or llama.cpp and inspect official reference MCP servers in a sandbox.</p>
+    <div class="river-step-refs"><div class="river-ref-row">
+  <div class="river-ref-info">
+    <a class="river-ref-title" href="/freebies/r/ollama/">Ollama</a>
+    <span class="river-badge river-badge-free">Open Source (OSI)</span>
+    <span class="river-badge river-badge-ver">Editorially curated</span>
+  </div>
+  <div class="river-ref-actions">
+    <a class="river-btn river-btn-secondary" href="/freebies/r/ollama/">Details</a>
+    <a class="river-btn river-btn-primary" href="https://github.com/ollama/ollama" target="_blank" rel="noopener noreferrer">Visit original ↗</a>
+  </div>
+</div><div class="river-ref-row">
+  <div class="river-ref-info">
+    <a class="river-ref-title" href="/freebies/r/llama-cpp/">llama.cpp</a>
+    <span class="river-badge river-badge-free">Open Source (OSI)</span>
+    <span class="river-badge river-badge-ver">Editorially curated</span>
+  </div>
+  <div class="river-ref-actions">
+    <a class="river-btn river-btn-secondary" href="/freebies/r/llama-cpp/">Details</a>
+    <a class="river-btn river-btn-primary" href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noopener noreferrer">Visit original ↗</a>
+  </div>
+</div><div class="river-ref-row">
+  <div class="river-ref-info">
+    <a class="river-ref-title" href="/freebies/r/mcp-servers/">Model Context Protocol (MCP) Reference Servers</a>
+    <span class="river-badge river-badge-free">Open Source (OSI)</span>
+    <span class="river-badge river-badge-ver">Editorially curated</span>
+  </div>
+  <div class="river-ref-actions">
+    <a class="river-btn river-btn-secondary" href="/freebies/r/mcp-servers/">Details</a>
+    <a class="river-btn river-btn-primary" href="https://github.com/modelcontextprotocol/servers" target="_blank" rel="noopener noreferrer">Visit original ↗</a>
+  </div>
+</div></div>
+    <h4>Official sources</h4><ul><li><a href="https://github.com/ollama/ollama" target="_blank" rel="noopener noreferrer">Ollama Repository ↗</a></li><li><a href="https://github.com/modelcontextprotocol/servers" target="_blank" rel="noopener noreferrer">MCP Reference Servers ↗</a></li></ul>
+    <h4>Lesson checklist</h4><ul class="river-checklist"><li>Run a quantized model sized cleanly for your available RAM</li><li>Scope filesystem MCP access strictly to a read-only sandbox folder</li><li>Verify zero private keys or home directories are exposed</li></ul>
+    <p class="river-panel-meta"><strong>Phone / No-GPU note:</strong> No GPU required for small quantized models on 8–16 GB laptops; on phone-only, study Hugging Face Learn&#39;s Agents course.</p>
+  </div>
+</li><li class="river-ordered-step">
+  <div class="river-step-num">03</div>
+  <div class="river-step-body">
+    <div class="river-step-meta">
+      <h3>Lesson 3: Typed SDKs, Schema Validation &amp; Deterministic Evals</h3>
+      <span class="river-badge river-badge-neutral">75 minutes</span>
+    </div>
+    <p>Implement a typed MCP tool server with Python/TypeScript SDKs and validate outputs via PydanticAI and Promptfoo.</p>
+    <div class="river-step-refs"><div class="river-ref-row">
+  <div class="river-ref-info">
+    <a class="river-ref-title" href="/freebies/r/mcp-python-sdk/">MCP Python SDK</a>
+    <span class="river-badge river-badge-free">Open Source (OSI)</span>
+    <span class="river-badge river-badge-ver">Editorially curated</span>
+  </div>
+  <div class="river-ref-actions">
+    <a class="river-btn river-btn-secondary" href="/freebies/r/mcp-python-sdk/">Details</a>
+    <a class="river-btn river-btn-primary" href="https://github.com/modelcontextprotocol/python-sdk" target="_blank" rel="noopener noreferrer">Visit original ↗</a>
+  </div>
+</div><div class="river-ref-row">
+  <div class="river-ref-info">
+    <a class="river-ref-title" href="/freebies/r/pydantic-ai/">PydanticAI</a>
+    <span class="river-badge river-badge-free">Open Source (OSI)</span>
+    <span class="river-badge river-badge-ver">Editorially curated</span>
+  </div>
+  <div class="river-ref-actions">
+    <a class="river-btn river-btn-secondary" href="/freebies/r/pydantic-ai/">Details</a>
+    <a class="river-btn river-btn-primary" href="https://github.com/pydantic/pydantic-ai" target="_blank" rel="noopener noreferrer">Visit original ↗</a>
+  </div>
+</div><div class="river-ref-row">
+  <div class="river-ref-info">
+    <a class="river-ref-title" href="/freebies/r/promptfoo/">Promptfoo</a>
+    <span class="river-badge river-badge-free">Open Source (OSI)</span>
+    <span class="river-badge river-badge-ver">Editorially curated</span>
+  </div>
+  <div class="river-ref-actions">
+    <a class="river-btn river-btn-secondary" href="/freebies/r/promptfoo/">Details</a>
+    <a class="river-btn river-btn-primary" href="https://github.com/promptfoo/promptfoo" target="_blank" rel="noopener noreferrer">Visit original ↗</a>
+  </div>
+</div></div>
+    <h4>Official sources</h4><ul><li><a href="https://github.com/modelcontextprotocol/python-sdk" target="_blank" rel="noopener noreferrer">MCP Python SDK ↗</a></li><li><a href="https://github.com/pydantic/pydantic-ai" target="_blank" rel="noopener noreferrer">PydanticAI ↗</a></li></ul>
+    <h4>Lesson checklist</h4><ul class="river-checklist"><li>Validate all model tool outputs against an explicit JSON Schema</li><li>Write offline mock unit tests that run without network/API spend</li><li>Gate destructive actions behind explicit human confirmation (Cline pattern)</li></ul>
+    <p class="river-panel-meta"><strong>Phone / No-GPU note:</strong> Test tool JSON schemas in /freebies/lab/template-validator/ directly from a browser.</p>
+  </div>
+</li>
+    </ol>
+  </div>
+</section>
+
+<section class="river-section" aria-labelledby="river-track-project">
+  <div class="river-container river-detail-two-col">
+    <div class="river-detail-panel">
+      <h2 id="river-track-project">Capstone Project: Read-Only Local Docs MCP Assistant with Schema-Checked Output</h2>
+      <p>Build a small read-only MCP server over a sample docs folder, connect it to a local Ollama model or mock runner, and verify JSON outputs with deterministic tests.</p>
+      <h3>Deliverables</h3>
+      <ul><li>1 read-only MCP server (Python or TypeScript SDK)</li><li>1 JSON schema validated in /freebies/lab/template-validator/</li><li>1 offline unit test suite proving prompt-injection strings inside docs are treated as data</li></ul>
+      <h3>Verification checklist</h3>
+      <ul class="river-checklist"><li>Path traversal outside sandbox directory is rejected</li><li>Tests pass completely offline without live LLM calls</li><li>License and hardware requirements documented</li></ul>
+    </div>
+    <div class="river-detail-panel">
+      <h2>Official Sources &amp; Limitations</h2>
+      <ul><li><a href="https://github.com/modelcontextprotocol/modelcontextprotocol" target="_blank" rel="noopener noreferrer">Model Context Protocol (MCP) ↗</a> — Model Context Protocol maintainers</li><li><a href="https://huggingface.co/learn" target="_blank" rel="noopener noreferrer">Hugging Face Learn ↗</a> — Hugging Face</li><li><a href="https://www.deeplearning.ai/courses" target="_blank" rel="noopener noreferrer">DeepLearning.AI Short Courses ↗</a> — DeepLearning.AI</li></ul>
+      <h3>Known limitations</h3>
+      <ul><li>Local tool-calling quality varies widely on small (&lt;7B) quantized models.</li><li>DeepLearning.AI graded labs/certificates require Pro, though short-course videos are free.</li></ul>
+      <div class="river-detail-actions"><a class="river-btn river-btn-primary" href="/freebies/kits/ai-agent-and-mcp-starter/">Open AI Agent &amp; MCP Starter Kit</a><a class="river-btn river-btn-primary" href="/freebies/lab/template-validator/">Test JSON Schemas in AI Lab</a></div>
+    </div>
+  </div>
+</section></main>
+      <footer class="river-subfooter" aria-label="AI Freebies River information and links">
+  <div class="river-container river-subfooter-grid">
+    <div class="river-subfooter-brand">
+      <p class="river-subfooter-title">AI Freebies River · curated by <a href="/about/">Cyrus Alcala</a></p>
+      <p class="river-subfooter-note">Open, static-first directory of free AI learning, creative, builder, and community resources. No accounts, no tracking pixels, no paid placement.</p>
+    </div>
+    <nav class="river-subfooter-links" aria-label="River directory and portfolio links">
+      <a href="/freebies/start/">Start Here</a>
+      <a href="/freebies/catalog/">Full Catalog</a>
+      <a href="/freebies/collections/">Collections &amp; Tracks</a>
+      <a href="/freebies/lab/">AI Lab</a>
+      <a href="/freebies/saved/">Saved Bookmarks</a>
+      <a href="/freebies/about/">Methodology &amp; Takedown</a>
+      <a href="/freebies/feed.xml">RSS Feed</a>
+      <a href="https://remotejobs-ph.pages.dev/" target="_blank" rel="noopener noreferrer">VA Freelance Hub ↗</a>
+      <a href="/work/">Portfolio Work</a>
+      <a href="/about/">About Cyrus</a>
+    </nav>
+  </div>
+</footer>
+    
+</body>
+</html>

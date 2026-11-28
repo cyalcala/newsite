@@ -127,7 +127,7 @@ test.describe('Home & Navigation — Tier 1 (Happy Path)', () => {
     const main = page.locator('main#main');
 
     // §3 Today's Flow
-    const todaysFlow = main.locator('section').filter({ hasText: /Today'?s Flow/i }).first();
+    const todaysFlow = main.locator('section').filter({ hasText: /Today['’]?s Flow/i }).first();
     await expect(todaysFlow).toBeVisible();
     const rawFlowHrefs = await todaysFlow
       .locator('a[href*="/freebies/r/"]')
@@ -294,12 +294,12 @@ test.describe('Home & Navigation — Tier 2 (Boundary / Negative / Error / Mobil
     await page.setViewportSize(VIEWPORT_DIMENSIONS[390]);
     await page.goto(`${BASE_URL}/freebies/`, { waitUntil: 'domcontentloaded' });
 
-    const menuToggle = page.locator('header button[aria-expanded], header button[aria-controls], header button:has-text("Menu")').first();
+    const menuToggle = page.locator('header details summary, header button[aria-expanded], header button[aria-controls], header button:has-text("Menu")').first();
     if (await menuToggle.isVisible()) {
       await menuToggle.click();
     }
-    await expect(page.locator('a[href*="/freebies/earn/"]').first()).toBeVisible();
-    await expect(page.locator('a[href*="/freebies/connect/"]').first()).toBeVisible();
+    await expect(page.locator('details a[href^="/freebies/earn/"]').first()).toBeVisible();
+    await expect(page.locator('details a[href^="/freebies/connect/"]').first()).toBeVisible();
 
     checkErrors();
   });
@@ -330,7 +330,7 @@ test.describe('Home & Navigation — Tier 2 (Boundary / Negative / Error / Mobil
 
     const searchInput = page.locator('main#main input[type="search"], main#main input[role="searchbox"], main#main input[name="q"]').first();
     await expect(searchInput).toBeVisible();
-    await expect(page.locator('a[href*="/freebies/learn/"]').first()).toBeVisible();
+    await expect(page.locator('main a[href^="/freebies/learn/"]').first()).toBeVisible();
 
     checkErrors();
   });
@@ -350,7 +350,7 @@ test.describe('Home & Navigation — Tier 2 (Boundary / Negative / Error / Mobil
   });
 
   test('F1: Non-existent route under /freebies/ returns HTTP 404 cleanly without JS crashes', async ({ page }) => {
-    const checkErrors = assertNoConsoleOrPageErrors(page);
+    const checkErrors = assertNoConsoleOrPageErrors(page, { expected404: ["/freebies/nonexistent-route-e2e-check/"] });
     const res = await page.goto(`${BASE_URL}/freebies/nonexistent-route-e2e-check/`, {
       waitUntil: 'domcontentloaded',
     });

@@ -914,6 +914,8 @@
     const liveEl = document.getElementById('river-catalog-live');
     const emptyEl = document.getElementById('river-catalog-empty');
     const paginationEl = document.getElementById('river-catalog-pagination');
+    const indexStatus = document.querySelector('[data-river-index-status]');
+    const catalogVersion = Number(document.querySelector('[data-river-update-slot]')?.dataset.catalogVersion);
 
     let state = parseCatalogQuery(window.location.search);
 
@@ -929,7 +931,6 @@
       if (viewToggleBtn) {
         const isCompact = state.view === 'compact';
         viewToggleBtn.setAttribute('aria-pressed', isCompact ? 'true' : 'false');
-        viewToggleBtn.textContent = isCompact ? 'Card grid' : 'Compact list';
       }
       if (state.view === 'compact') {
         resultsEl.classList.add('is-compact');
@@ -1006,7 +1007,9 @@
       const savedIds = new Set(getSavedBookmarks().map(function (b) { return b.id; }));
       resultsEl.textContent = '';
       for (let i = 0; i < paged.items.length; i += 1) {
-        resultsEl.appendChild(buildResourceCardElement(paged.items[i], savedIds));
+        const row = document.createElement('li');
+        row.appendChild(buildResourceCardElement(paged.items[i], savedIds));
+        resultsEl.appendChild(row);
       }
 
       if (emptyEl) {
@@ -1089,12 +1092,31 @@
     });
 
     syncControlsFromState();
-    applyAndRender(false);
+    // Leave the prerendered cards in place while the full static index loads.
+    fetch('/freebies/data/catalog.json', { signal: AbortSignal.timeout(10000) })
+      .then(function (response) {
+        if (!response.ok) throw new Error('Catalog index unavailable');
+        return response.json();
+      })
+      .then(function (index) {
+        if (!index || index.catalog_version !== catalogVersion || !Array.isArray(index.resources)) {
+          throw new Error('Catalog index does not match this page');
+        }
+        catalogItems = index.resources;
+        applyAndRender(false);
+      })
+      .catch(function () {
+        if (indexStatus) {
+          indexStatus.textContent = 'Full search is unavailable. You can still browse the first page of the verified catalog.';
+          indexStatus.hidden = false;
+        }
+      });
   }
 
   function initReturningAndPolling() {
     const updateSlot = document.querySelector('[data-river-update-slot]');
     const returningSlot = document.querySelector('[data-river-returning-slot]');
+    const healthSlot = document.querySelector('[data-river-health-slot]');
     if (!updateSlot && !returningSlot) return;
 
     const rawVer = updateSlot ? updateSlot.getAttribute('data-catalog-version') : '0';
@@ -1125,6 +1147,29 @@
     let pollTimer = null;
     let errorCount = 0;
     let lastEtag = '';
+    let checking = false;
+
+    function renderHealth(status) {
+      if (!healthSlot || healthSlot.dataset.status === status) return;
+      healthSlot.dataset.status = status;
+      healthSlot.replaceChildren();
+      const messages = {
+        stale: 'Catalog snapshot is stale. Showing the last verified resources.',
+        paused: 'Catalog refresh is paused. Showing the last verified snapshot.',
+        degraded: 'Catalog refresh is degraded. Showing the last verified snapshot.',
+        unavailable: 'Update check unavailable. You can keep using the last verified catalog.'
+      };
+      if (!Object.hasOwn(messages, status)) return;
+      const notice = makeEl('div', 'river-live-notice');
+      notice.appendChild(makeEl('span', '', messages[status]));
+      if (status === 'unavailable') {
+        const retry = makeEl('button', 'river-btn river-btn-secondary', 'Retry update check');
+        retry.type = 'button';
+        retry.addEventListener('click', checkVersion);
+        notice.appendChild(retry);
+      }
+      healthSlot.appendChild(notice);
+    }
 
     function renderUpdateBanner(remoteVersion) {
       if (updateSlot.querySelector('[data-river-refresh-notice]')) return;
@@ -1146,32 +1191,47 @@
     }
 
     function checkVersion() {
-      if (document.visibilityState !== 'visible') return;
+      if (document.visibilityState !== 'visible' || checking) return;
+      checking = true;
+      clearTimeout(pollTimer);
       const headers = {};
       if (lastEtag) headers['If-None-Match'] = lastEtag;
 
-      window.fetch('/freebies/data/version.json', { cache: 'no-cache', headers })
+      window.fetch('/freebies/data/version.json', {
+        cache: 'no-cache', headers, signal: AbortSignal.timeout(10000)
+      })
         .then(function (res) {
           if (res.status === 304) {
             errorCount = 0;
             return null;
           }
           if (!res.ok) throw new Error('HTTP ' + res.status);
-          const etag = res.headers && typeof res.headers.get === 'function' ? res.headers.get('etag') : '';
-          if (etag) lastEtag = etag;
-          return res.json();
+          return res.json().then(function (payload) {
+            if (!payload || !Number.isInteger(payload.catalog_version) ||
+                !['ok', 'stale', 'paused', 'degraded'].includes(payload.pipeline_status)) {
+              throw new Error('Invalid version metadata');
+            }
+            lastEtag = res.headers.get('etag') || '';
+            return payload;
+          });
         })
         .then(function (payload) {
           if (!payload) return;
           errorCount = 0;
+          renderHealth(payload.pipeline_status);
           if (shouldShowUpdateNotice(currentVersion, payload)) {
             renderUpdateBanner(payload.catalog_version);
+          } else {
+            updateSlot.replaceChildren();
           }
         })
         .catch(function () {
           errorCount += 1;
+          lastEtag = '';
+          renderHealth('unavailable');
         })
         .finally(function () {
+          checking = false;
           scheduleNextPoll();
         });
     }
@@ -1191,7 +1251,7 @@
       }
     });
 
-    scheduleNextPoll();
+    checkVersion();
   }
 
   function initDelegatedInteractions() {
@@ -1232,21 +1292,22 @@
         const rawUrl = shareBtn.getAttribute('data-share-url') || '';
         const shareTitle = shareBtn.getAttribute('data-share-title') || document.title;
         const safeUrl = safeClientHref(rawUrl, window.location.href);
-        if (navigator.share && typeof navigator.share === 'function') {
+        function copyShareLink() {
+          copyTextToClipboard(safeUrl).then(function (ok) {
+            announceShareStatus(shareBtn, ok ? 'Link copied to clipboard.' : 'Could not copy the link. Use this URL: ' + safeUrl);
+          });
+        }
+        if (typeof navigator.share === 'function') {
           navigator.share({ title: shareTitle, url: safeUrl })
             .then(function () {
               announceShareStatus(shareBtn, 'Shared.');
             })
             .catch(function (err) {
               if (err && err.name === 'AbortError') return;
-              copyTextToClipboard(safeUrl).then(function (ok) {
-                announceShareStatus(shareBtn, ok ? 'Link copied to clipboard.' : 'Copy link from address bar.');
-              });
+              copyShareLink();
             });
         } else {
-          copyTextToClipboard(safeUrl).then(function (ok) {
-            announceShareStatus(shareBtn, ok ? 'Link copied to clipboard.' : 'Copy link from address bar.');
-          });
+          copyShareLink();
         }
         return;
       }
@@ -1308,6 +1369,13 @@
   function initRiver() {
     if (initialized || typeof document === 'undefined' || typeof window === 'undefined') return;
     initialized = true;
+    document.addEventListener('keydown', function (event) {
+      if (event.key !== 'Escape') return;
+      const menu = document.querySelector('.river-mobile-nav[open]');
+      if (!menu) return;
+      menu.open = false;
+      menu.querySelector('summary')?.focus();
+    });
     initMotionToggle();
     initCatalog();
     initDelegatedInteractions();

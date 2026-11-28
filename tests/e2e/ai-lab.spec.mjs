@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 import {
   BASE_URL,
+  installClipboardSpy,
   MOBILE_VIEWPORTS,
   VIEWPORT_DIMENSIONS,
   discoverLabToolLinks,
@@ -59,70 +60,6 @@ const extractOutputText = async (page) => {
   return combined.trim();
 };
 
-const installClipboardSpy = async (page, context, varName = '__copiedText') => {
-  await context.grantPermissions(['clipboard-read', 'clipboard-write']).catch(() => {});
-  await page.addInitScript((key) => {
-    window[key] = null;
-    const stubWrite = async (txt) => {
-      window[key] = String(txt);
-    };
-    const stubRead = async () => window[key] || '';
-    try {
-      Object.defineProperty(navigator, 'share', { value: undefined, configurable: true });
-    } catch {
-      // ignore if non-configurable
-    }
-    try {
-      if (navigator.clipboard) {
-        const origWrite = navigator.clipboard.writeText?.bind(navigator.clipboard);
-        try {
-          Object.defineProperty(navigator.clipboard, 'writeText', {
-            configurable: true,
-            value: async (txt) => {
-              window[key] = String(txt);
-              if (origWrite) {
-                try { await origWrite(txt); } catch { /* captured */ }
-              }
-            },
-          });
-          Object.defineProperty(navigator.clipboard, 'readText', {
-            configurable: true,
-            value: stubRead,
-          });
-          return;
-        } catch {
-          // fall through to prototype/clipboard override
-        }
-      }
-      if (typeof Clipboard !== 'undefined' && Clipboard.prototype) {
-        const protoOrig = Clipboard.prototype.writeText;
-        Object.defineProperty(Clipboard.prototype, 'writeText', {
-          configurable: true,
-          value: async function (txt) {
-            window[key] = String(txt);
-            if (protoOrig) {
-              try { await protoOrig.call(this, txt); } catch { /* captured */ }
-            }
-          },
-        });
-      } else {
-        Object.defineProperty(navigator, 'clipboard', {
-          configurable: true,
-          value: { writeText: stubWrite, readText: stubRead },
-        });
-      }
-    } catch {
-      try {
-        Object.defineProperty(navigator, 'clipboard', {
-          configurable: true,
-          value: { writeText: stubWrite, readText: stubRead },
-        });
-      } catch {
-        // ignore
-      }
-    }
-  }, varName);
-};
 
 test.describe('Tier 1 — AI Lab L0–L6 Core Happy Paths', () => {
   test('L0 Lab Hub discovery & 6-tool inventory', async ({ page }) => {
@@ -157,9 +94,9 @@ test.describe('Tier 1 — AI Lab L0–L6 Core Happy Paths', () => {
     await checkErrors();
   });
 
-  test('Zero-LLM / zero-API / zero-server-upload execution across all 6 tools (incl. L1 & L2)', async ({ page, context }) => {
+  test('Zero-LLM / zero-API / zero-server-upload execution across all 6 tools (incl. L1 & L2)', async ({ page }) => {
     const checkErrors = assertNoConsoleOrPageErrors(page);
-    await installClipboardSpy(page, context, '__labCopied');
+    await installClipboardSpy(page, '__labCopied');
     const baseOrigin = new URL(BASE_URL).origin;
     const forbiddenRequests = [];
 
@@ -230,9 +167,9 @@ test.describe('Tier 1 — AI Lab L0–L6 Core Happy Paths', () => {
     await checkErrors();
   });
 
-  test('Sample input -> deterministic output -> Copy (aria-live) -> Export download across tools', async ({ page, context }) => {
+  test('Sample input -> deterministic output -> Copy (aria-live) -> Export download across tools', async ({ page }) => {
     const checkErrors = assertNoConsoleOrPageErrors(page);
-    await installClipboardSpy(page, context, '__copiedText');
+    await installClipboardSpy(page, '__copiedText');
 
     await page.goto('/freebies/lab/');
     const toolPaths = [...new Set((await discoverLabToolLinks(page)).map(toPath).filter(Boolean))];

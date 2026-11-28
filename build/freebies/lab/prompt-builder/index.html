@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Structured Prompt Builder (L1) — AI Freebies River · Cyrus Alcala</title>
+  <meta name="description" content="Compose role, context, task, constraints, output schema, and {{variable}} placeholders deterministically in your browser.">
+  <link rel="canonical" href="https://cyrusalcala.com/freebies/lab/prompt-builder/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Structured Prompt Builder (L1) — AI Freebies River · Cyrus Alcala">
+  <meta property="og:description" content="Compose role, context, task, constraints, output schema, and {{variable}} placeholders deterministically in your browser.">
+  <meta property="og:url" content="https://cyrusalcala.com/freebies/lab/prompt-builder/">
+  <meta property="og:image" content="https://cyrusalcala.com/assets/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ece7de">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/site.css?v=20260923">
+  <link rel="stylesheet" href="/freebies/river.css?v=20260923">
+  <link rel="stylesheet" href="/freebies/lab/lab.css?v=20260923">
+  <script src="/freebies/river.js?v=20260923" defer></script>
+  <script src="/freebies/lab/tools/common.js?v=20260923" defer></script>
+  <script src="/freebies/lab/tools/prompt-builder.js?v=20260923" defer></script>
+  <script src="/freebies/lab/lab.js?v=20260923" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Cyrus Alcala","url":"https://cyrusalcala.com","image":"https://cyrusalcala.com/assets/headshot-dark.webp","sameAs":["https://github.com/cyalcala","https://www.linkedin.com/in/cyrusalcala/"],"knowsAbout":["Web design","Technical writing","Knowledge management","AI automation"]}</script>
+</head>
+<body class="river-layout">
+  
+      <a class="skip" href="#main">Skip to content</a>
+      <header class="river-header">
+  <div class="river-header-inner">
+    <a class="river-brand" href="/freebies/">
+      <svg class="river-brand-mark" viewBox="0 0 36 24" width="32" height="22" aria-hidden="true">
+        <path d="M2 15 C8 7, 14 21, 20 12 C25 5, 30 14, 34 9" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M4 20 C10 14, 16 23, 22 17 C27 12, 31 18, 34 15" fill="none" stroke="#0d8a94" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="river-brand-text">
+        <span class="river-brand-title">AI Freebies River</span>
+        <span class="river-brand-byline">by Cyrus Alcala</span>
+      </span>
+    </a>
+    <nav class="river-nav" aria-label="AI Freebies River navigation">
+      <div class="river-nav-primary"><a class="river-nav-link" href="/freebies/">Discover</a><a class="river-nav-link" href="/freebies/learn/">Learn</a><a class="river-nav-link" href="/freebies/create/">Create</a><a class="river-nav-link" href="/freebies/build/">Build</a><a class="river-nav-link" href="/freebies/earn/">Earn</a><a class="river-nav-link" href="/freebies/connect/">Connect</a></div>
+      <div class="river-nav-utility"><a class="river-nav-utility-link" href="/freebies/collections/">Collections</a><a class="river-nav-utility-link" href="/freebies/lab/" aria-current="page">Lab</a><a class="river-nav-utility-link" href="/freebies/saved/">Saved</a><a class="river-nav-utility-link" href="/freebies/about/">About</a></div>
+    </nav>
+    <details class="river-mobile-nav">
+      <summary class="river-mobile-summary">Menu</summary>
+      <nav class="river-mobile-drawer" aria-label="Mobile River navigation">
+        <a class="river-mobile-link" href="/freebies/">Discover</a><a class="river-mobile-link" href="/freebies/learn/">Learn</a><a class="river-mobile-link" href="/freebies/create/">Create</a><a class="river-mobile-link" href="/freebies/build/">Build</a><a class="river-mobile-link" href="/freebies/earn/">Earn</a><a class="river-mobile-link" href="/freebies/connect/">Connect</a><a class="river-mobile-link" href="/freebies/collections/">Collections</a><a class="river-mobile-link" href="/freebies/lab/" aria-current="page">Lab</a><a class="river-mobile-link" href="/freebies/saved/">Saved</a><a class="river-mobile-link" href="/freebies/about/">About</a>
+      </nav>
+    </details>
+  </div>
+</header>
+      <main id="main">
+      <div class="lab-shell">
+        
+    <nav class="lab-breadcrumb" aria-label="Breadcrumb">
+      <a href="/freebies/">AI Freebies River</a>
+      <span aria-hidden="true">/</span>
+      <a href="/freebies/lab/">AI Lab</a>
+      <span aria-hidden="true">/</span><span>Prompt Builder</span>
+    </nav>
+        <section class="lab-hero">
+          <span class="lab-eyebrow">L1 · DETERMINISTIC PROMPT BUILDER</span>
+          <h1>Structured Prompt Builder</h1>
+          <p>Organize role, context, task, constraints, and output schema with safe single-pass <code>{{variable}}</code> substitution. Substituted values are never re-expanded.</p>
+        </section>
+
+        <nav class="lab-switcher" aria-label="AI Lab tool switcher"><a class="lab-switcher-link" href="/freebies/lab/">All 6 Lab Tools</a><a class="lab-switcher-link" href="/freebies/lab/prompt-builder/" aria-current="page">L1 · Prompt Builder</a><a class="lab-switcher-link" href="/freebies/lab/shot-list/">L2 · Shot-List Composer</a><a class="lab-switcher-link" href="/freebies/lab/template-validator/">L3 · Template &amp; Schema Validator</a><a class="lab-switcher-link" href="/freebies/lab/stack-matcher/">L4 · AI Stack Matcher</a><a class="lab-switcher-link" href="/freebies/lab/caption-validator/">L5 · Caption &amp; SRT Validator</a><a class="lab-switcher-link" href="/freebies/lab/budget-planner/">L6 · Budget Planner</a></nav>
+
+        <section class="lab-workspace" data-lab-tool="prompt-builder" aria-label="Structured Prompt Builder workspace">
+          <div class="lab-panel">
+            <div class="lab-panel-header">
+              <h2>1. Prompt Structure &amp; Variables</h2>
+              <div class="lab-toolbar">
+                <button type="button" class="lab-btn" data-lab-action="load-sample">Load sample</button>
+                <button type="button" class="lab-btn" data-lab-action="reset">Reset</button>
+              </div>
+            </div>
+
+            <div class="lab-field">
+              <label class="lab-label" for="l1-role">Role</label>
+              <textarea class="lab-textarea" id="l1-role" rows="2">You are a plain-language technical editor helping {{audience}} ship accessible web pages.</textarea>
+            </div>
+            <div class="lab-field">
+              <label class="lab-label" for="l1-context">Context</label>
+              <textarea class="lab-textarea" id="l1-context" rows="2">We are reviewing a landing page for {{project_name}} aimed at mobile visitors on slow connections.</textarea>
+            </div>
+            <div class="lab-field">
+              <label class="lab-label" for="l1-task">Task</label>
+              <textarea class="lab-textarea" id="l1-task" rows="3">Produce a prioritized 5-item checklist covering heading hierarchy, tap target size, contrast, and {{focus_area}}.</textarea>
+            </div>
+            <div class="lab-field">
+              <label class="lab-label" for="l1-constraints">Constraints (one per line)</label>
+              <textarea class="lab-textarea" id="l1-constraints" rows="3">Use plain everyday language without jargon.
+Flag any assumption that requires manual verification.
+Keep each checklist item under 25 words.</textarea>
+            </div>
+            <div class="lab-field-row">
+              <div class="lab-field">
+                <label class="lab-label" for="l1-format">Output format</label>
+                <select class="lab-select" id="l1-format">
+                  <option value="plain_text">plain_text</option><option value="markdown">markdown</option><option value="json" selected>json</option>
+                </select>
+              </div>
+            </div>
+            <div class="lab-field">
+              <label class="lab-label" for="l1-schema">Output schema or template notes</label>
+              <textarea class="lab-textarea lab-textarea-mono" id="l1-schema" rows="4">{
+  "checklist": [
+    { "priority": 1, "item": "string", "manual_check": "string" }
+  ],
+  "word_budget_ok": true
+}</textarea>
+            </div>
+
+            <div class="lab-field">
+              <span class="lab-label">Detected {{variables}}</span>
+              <div data-lab-el="l1-var-inputs"></div>
+            </div>
+          </div>
+
+          <div class="lab-panel">
+            <div class="lab-panel-header">
+              <h2>2. Compiled Output</h2>
+            </div>
+            <div class="lab-status" data-lab-status role="status" aria-live="polite" aria-atomic="true">Ready — compiled locally in your browser.</div>
+            <div class="lab-badge-row" data-lab-el="l1-var-status"></div>
+            <div class="lab-toolbar" role="group" aria-label="Output format preview">
+              <button type="button" class="lab-btn lab-btn-tab" data-lab-tab="markdown" aria-pressed="true">Markdown</button>
+              <button type="button" class="lab-btn lab-btn-tab" data-lab-tab="plain_text" aria-pressed="false">Plain Text</button>
+              <button type="button" class="lab-btn lab-btn-tab" data-lab-tab="json" aria-pressed="false">JSON</button>
+            </div>
+            <div class="lab-toolbar">
+              <button type="button" class="lab-btn lab-btn-primary" data-lab-action="copy">Copy output</button>
+              <button type="button" class="lab-btn" data-lab-action="download-txt">Download .txt</button>
+              <button type="button" class="lab-btn" data-lab-action="download-md">Download .md</button>
+              <button type="button" class="lab-btn" data-lab-action="download-json">Download .json</button>
+            </div>
+            <pre class="lab-pre" data-lab-el="l1-output" tabindex="0" role="region" aria-label="Compiled prompt output"># Compiled Structured Prompt
+
+## Role
+You are a plain-language technical editor helping independent small-business owners ship accessible web pages.
+
+## Context
+We are reviewing a landing page for a neighborhood bakery menu page aimed at mobile visitors on slow connections.
+
+## Task
+Produce a prioritized 5-item checklist covering heading hierarchy, tap target size, contrast, and keyboard focus visibility.
+
+## Constraints
+- Use plain everyday language without jargon.
+- Flag any assumption that requires manual verification.
+- Keep each checklist item under 25 words.
+
+## Output Specification
+Preferred format: `JSON`
+
+```json
+{
+  "checklist": [
+    { "priority": 1, "item": "string", "manual_check": "string" }
+  ],
+  "word_budget_ok": true
+}
+```</pre>
+          </div>
+        </section>
+
+        <section class="lab-example-box" aria-labelledby="l1-example-heading">
+          <h2 id="l1-example-heading">Real Example Output (Plain Text Compilation)</h2>
+          <p>Generated deterministically from the built-in sample prompt with all 3 placeholders resolved:</p>
+          <pre class="lab-pre" tabindex="0" role="region" aria-label="Example compiled prompt output">ROLE:
+You are a plain-language technical editor helping independent small-business owners ship accessible web pages.
+
+CONTEXT:
+We are reviewing a landing page for a neighborhood bakery menu page aimed at mobile visitors on slow connections.
+
+TASK:
+Produce a prioritized 5-item checklist covering heading hierarchy, tap target size, contrast, and keyboard focus visibility.
+
+CONSTRAINTS:
+- Use plain everyday language without jargon.
+- Flag any assumption that requires manual verification.
+- Keep each checklist item under 25 words.
+
+OUTPUT SPECIFICATION:
+FORMAT: JSON
+{
+  "checklist": [
+    { "priority": 1, "item": "string", "manual_check": "string" }
+  ],
+  "word_budget_ok": true
+}</pre>
+        </section>
+      </div></main>
+      <footer class="river-subfooter" aria-label="AI Freebies River information and links">
+  <div class="river-container river-subfooter-grid">
+    <div class="river-subfooter-brand">
+      <p class="river-subfooter-title">AI Freebies River · curated by <a href="/about/">Cyrus Alcala</a></p>
+      <p class="river-subfooter-note">Open, static-first directory of free AI learning, creative, builder, and community resources. No accounts, no tracking pixels, no paid placement.</p>
+    </div>
+    <nav class="river-subfooter-links" aria-label="River directory and portfolio links">
+      <a href="/freebies/start/">Start Here</a>
+      <a href="/freebies/catalog/">Full Catalog</a>
+      <a href="/freebies/collections/">Collections &amp; Tracks</a>
+      <a href="/freebies/lab/">AI Lab</a>
+      <a href="/freebies/saved/">Saved Bookmarks</a>
+      <a href="/freebies/about/">Methodology &amp; Takedown</a>
+      <a href="/freebies/feed.xml">RSS Feed</a>
+      <a href="https://remotejobs-ph.pages.dev/" target="_blank" rel="noopener noreferrer">VA Freelance Hub ↗</a>
+      <a href="/work/">Portfolio Work</a>
+      <a href="/about/">About Cyrus</a>
+    </nav>
+  </div>
+</footer>
+    
+</body>
+</html>

@@ -4,8 +4,10 @@ import type { LakeDb } from './db.ts';
 export interface LakeStateCounters {
   fetched: number | null;
   observed: number | null;
+  observedTotal: number | null;
   candidate: number | null;
   qualified: number | null;
+  qualifiedTotal: number | null;
   quarantined: number | null;
   held: number | null;
   rejected: number | null;
@@ -76,7 +78,9 @@ export async function inspectLakeState(
       await Promise.all([
         db.executeRead('SELECT COUNT(*) AS cnt FROM lake_fetches'),
         db.executeRead('SELECT state, COUNT(*) AS cnt FROM lake_candidates GROUP BY state'),
-        db.executeRead('SELECT COUNT(*) AS cnt FROM lake_decisions'),
+        db.executeRead(`SELECT COUNT(*) AS cnt,
+          COUNT(DISTINCT CASE WHEN to_state = 'qualified' THEN candidate_id END) AS qualified,
+          (SELECT COUNT(DISTINCT candidate_id) FROM lake_sightings) AS observed FROM lake_decisions`),
         db.executeRead('SELECT cursor_key, cursor_value, updated_at FROM lake_cursors ORDER BY cursor_key ASC'),
         db.executeRead(
           `SELECT source_id, kind, health, consecutive_failures, paused, etag, cursor_updated_at, updated_at
@@ -95,8 +99,10 @@ export async function inspectLakeState(
     const counts: LakeStateCounters = {
       fetched: Number(fetchRes.rows[0]?.cnt ?? 0),
       observed: stateCounts.get('observed') ?? 0,
+      observedTotal: Number(decisionsRes.rows[0]?.observed ?? 0),
       candidate: stateCounts.get('candidate') ?? 0,
       qualified: stateCounts.get('qualified') ?? 0,
+      qualifiedTotal: Number(decisionsRes.rows[0]?.qualified ?? 0),
       quarantined: stateCounts.get('quarantined') ?? 0,
       held: stateCounts.get('held') ?? 0,
       rejected: stateCounts.get('rejected') ?? 0,

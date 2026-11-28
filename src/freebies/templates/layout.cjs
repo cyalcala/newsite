@@ -134,7 +134,7 @@ function renderRiverHeader(currentPath, activeNav) {
 }
 
 function renderRiverSubfooter() {
-  return `<aside class="river-subfooter" aria-label="AI Freebies River information and links">
+  return `<footer class="river-subfooter" aria-label="AI Freebies River information and links">
   <div class="river-container river-subfooter-grid">
     <div class="river-subfooter-brand">
       <p class="river-subfooter-title">AI Freebies River · curated by <a href="/about/">Cyrus Alcala</a></p>
@@ -153,7 +153,15 @@ function renderRiverSubfooter() {
       <a href="/about/">About Cyrus</a>
     </nav>
   </div>
-</aside>`;
+</footer>`;
+}
+
+function renderFreshnessSlots(snapshot, { returning = false } = {}) {
+  return `<div class="river-live-slots">
+    <div class="river-update-slot" data-river-update-slot data-catalog-version="${escapeAttr(String(snapshot.catalog_version ?? 0))}" aria-live="polite"></div>
+    <div class="river-update-slot" data-river-health-slot aria-live="polite"></div>
+    ${returning ? '<div class="river-returning-slot" data-river-returning-slot aria-live="polite"></div>' : ''}
+  </div>`;
 }
 
 function renderRiverPageShell({
@@ -194,7 +202,8 @@ function renderRiverPageShell({
     jsonLd,
     headExtra: combinedHeadExtra,
     headerHtml: renderRiverHeader(currentPath, activeNav),
-    body: `${body}\n${renderRiverSubfooter()}`
+    footerHtml: renderRiverSubfooter(),
+    body
   };
 }
 
@@ -288,6 +297,7 @@ module.exports = {
   getAccessToneClass,
   renderRiverHeader,
   renderRiverSubfooter,
+  renderFreshnessSlots,
   renderRiverPageShell,
   renderResourceGlanceCard,
   renderEmptyOrQuietBanner

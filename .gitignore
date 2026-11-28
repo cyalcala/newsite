@@ -13,3 +13,4 @@ test-results/
 playwright-report/
 playwright/.cache/
 .lighthouseci/
+river/worker/wrangler.owner.toml

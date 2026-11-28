@@ -49,7 +49,7 @@ test.describe('Tier 1 — Freshness, Feeds & SEO Parity (Real Built Data)', () =
     const homeText = await page.locator('main').innerText();
     expect(homeText).toContain(String(resources.length));
 
-    const todaysFlowHeading = page.getByRole('heading', { name: /today'?s flow/i }).first();
+    const todaysFlowHeading = page.getByRole('heading', { name: /today['’]?s flow/i }).first();
     await expect(todaysFlowHeading).toBeVisible();
     const todaysFlowSection = page.locator('section').filter({ has: todaysFlowHeading }).first();
 
@@ -214,7 +214,7 @@ test.describe('Tier 1 — Freshness, Feeds & SEO Parity (Real Built Data)', () =
     expect(resources.length).toBeGreaterThan(0);
 
     await page.goto('/freebies/collections/');
-    const kitHref = await page.locator('main a[href*="/freebies/kits/"]').first().getAttribute('href');
+    const kitHref = await page.locator('main a[href^="/freebies/kits/"]:not([href="/freebies/kits/"])').first().getAttribute('href');
     expect(kitHref).toBeTruthy();
 
     const routesToAudit = [
@@ -319,12 +319,20 @@ test.describe('Tier 2 — Simulated Polling, Degradation, Error Recovery & Mobil
     const boxAfter = await searchBox.boundingBox();
     expect(Math.abs((boxAfter?.y || 0) - (boxBefore?.y || 0))).toBeLessThanOrEqual(2);
 
-    const refreshControl = page.getByRole('button', { name: /new discoveries available|refresh|update|load new/i }).first();
-    if ((await refreshControl.count()) > 0 && (await refreshControl.isVisible())) {
-      await refreshControl.click();
-    } else {
-      await updateBanner.click();
-    }
+    await page.route((url) => url.pathname === '/freebies/catalog/', async (route) => {
+      const original = await route.fetch();
+      const html = (await original.text()).replace(
+        `data-catalog-version="${baseVersion.catalog_version}"`,
+        `data-catalog-version="${baseVersion.catalog_version + 1}"`
+      );
+      await route.fulfill({ response: original, body: html });
+    });
+    await page.route('**/freebies/data/catalog.json', async (route) => {
+      const original = await route.fetch();
+      const index = await original.json();
+      await route.fulfill({ json: { ...index, catalog_version: baseVersion.catalog_version + 1 } });
+    });
+    await page.getByRole('button', { name: 'Refresh page' }).click();
     await expect(page.locator('[role="status"], [aria-live], .status-banner, [data-pipeline-status], button, a').filter({ hasText: /new discoveries available/i })).toHaveCount(0);
 
     await checkErrors();
@@ -470,7 +478,7 @@ test.describe('Tier 2 — Simulated Polling, Degradation, Error Recovery & Mobil
 
     await page.clock.install();
     await page.addInitScript(() => {
-      const keys = ['river_last_seen', 'river_version', 'freebies_last_seen', 'freebies_state'];
+      const keys = ['river_last_seen_v1'];
       for (const k of keys) {
         try {
           localStorage.setItem(k, '{broken-json');
@@ -521,36 +529,13 @@ test.describe('Tier 2 — Simulated Polling, Degradation, Error Recovery & Mobil
       await returnPage.waitForLoadState('networkidle');
 
       phase = 'returning';
-      await returnPage.route('**/freebies/data/catalog.json**', async (route) => {
-        const updated = Array.isArray(catalogData)
-          ? [
-              {
-                ...resources[0],
-                stable_id: `${resources[0].stable_id || resources[0].slug}-new-diff`,
-                title: `${resources[0].title} (Updated)`,
-                updated_at: new Date(Date.now() + 3600_000).toISOString(),
-                first_published_at: new Date(Date.now() + 3600_000).toISOString(),
-              },
-              ...resources,
-            ]
-          : {
-              ...catalogData,
-              catalog_version: nextVersion,
-              changes: [
-                {
-                  stable_id: resources[0].stable_id || resources[0].slug,
-                  action: 'updated',
-                  at: new Date(Date.now() + 3600_000).toISOString(),
-                  catalog_version: nextVersion,
-                },
-                ...(catalogData.changes || []),
-              ],
-            };
-        await route.fulfill({
-          status: 200,
-          contentType: 'application/json',
-          body: JSON.stringify(updated),
-        });
+      await returnPage.route('**/freebies/', async (route) => {
+        const original = await route.fetch();
+        const html = (await original.text()).replace(
+          `data-catalog-version="${baseVersion.catalog_version}"`,
+          `data-catalog-version="${nextVersion}"`
+        );
+        await route.fulfill({ response: original, body: html });
       });
 
       await returnPage.goto('/freebies/');
@@ -588,11 +573,16 @@ test.describe('Tier 2 — Simulated Polling, Degradation, Error Recovery & Mobil
       await page.setViewportSize(VIEWPORT_DIMENSIONS[width]);
       for (const route of ['/freebies/latest/', '/freebies/recap/', '/freebies/']) {
         bumped = false;
-        await page.goto(route);
         if (route === '/freebies/') {
+          await Promise.all([
+            page.waitForResponse((response) => new URL(response.url()).pathname === '/freebies/data/version.json'),
+            page.goto(route, { waitUntil: 'networkidle' })
+          ]);
           bumped = true;
           await page.clock.fastForward(130_000);
           await expect(page.getByText(/new discoveries available/i).first()).toBeVisible();
+        } else {
+          await page.goto(route);
         }
         await assertNoHorizontalOverflow(page);
         await assertMinimumTapTargets(

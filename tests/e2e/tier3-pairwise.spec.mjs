@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 import {
   BASE_URL,
+  installClipboardSpy,
   fetchCatalogIndex,
   fetchVersionJson,
   discoverCollectionSlugs,
@@ -38,70 +39,6 @@ const readDownloadText = async (download) => {
   return Buffer.concat(chunks).toString('utf8');
 };
 
-const installClipboardSpy = async (page, context, varName = '__sharedCopied') => {
-  await context.grantPermissions(['clipboard-read', 'clipboard-write']).catch(() => {});
-  await page.addInitScript((key) => {
-    window[key] = null;
-    const stubWrite = async (txt) => {
-      window[key] = String(txt);
-    };
-    const stubRead = async () => window[key] || '';
-    try {
-      Object.defineProperty(navigator, 'share', { value: undefined, configurable: true });
-    } catch {
-      // ignore
-    }
-    try {
-      if (navigator.clipboard) {
-        const origWrite = navigator.clipboard.writeText?.bind(navigator.clipboard);
-        try {
-          Object.defineProperty(navigator.clipboard, 'writeText', {
-            configurable: true,
-            value: async (txt) => {
-              window[key] = String(txt);
-              if (origWrite) {
-                try { await origWrite(txt); } catch { /* captured */ }
-              }
-            },
-          });
-          Object.defineProperty(navigator.clipboard, 'readText', {
-            configurable: true,
-            value: stubRead,
-          });
-          return;
-        } catch {
-          // fall through
-        }
-      }
-      if (typeof Clipboard !== 'undefined' && Clipboard.prototype) {
-        const protoOrig = Clipboard.prototype.writeText;
-        Object.defineProperty(Clipboard.prototype, 'writeText', {
-          configurable: true,
-          value: async function (txt) {
-            window[key] = String(txt);
-            if (protoOrig) {
-              try { await protoOrig.call(this, txt); } catch { /* captured */ }
-            }
-          },
-        });
-      } else {
-        Object.defineProperty(navigator, 'clipboard', {
-          configurable: true,
-          value: { writeText: stubWrite, readText: stubRead },
-        });
-      }
-    } catch {
-      try {
-        Object.defineProperty(navigator, 'clipboard', {
-          configurable: true,
-          value: { writeText: stubWrite, readText: stubRead },
-        });
-      } catch {
-        // ignore
-      }
-    }
-  }, varName);
-};
 
 const ERROR_IGNORE_PATTERNS = [/Failed to load resource|status of 50[03]|net::ERR_FAILED/i];
 
@@ -131,23 +68,23 @@ test.describe('Tier 3 — Pairwise Cross-Feature Integration', () => {
     const filteredUrl = page.url();
     expect(filteredUrl).toMatch(/[?&]q=ai/i);
 
-    await page.evaluate(() => window.scrollTo(0, 350));
+    const detailLink = page.locator('main a[href*="/freebies/r/"]').first();
+    await expect(detailLink).toBeVisible();
+    await detailLink.scrollIntoViewIfNeeded();
     const canScroll = await page.evaluate(() => document.documentElement.scrollHeight > window.innerHeight);
     const scrollBefore = await page.evaluate(() => window.scrollY);
     if (canScroll) {
       expect(scrollBefore).toBeGreaterThan(0);
     }
 
-    const detailLink = page.locator('main a[href*="/freebies/r/"]').first();
-    await expect(detailLink).toBeVisible();
     await detailLink.click();
     await expect(page).toHaveURL(/\/freebies\/r\/.+/);
 
     await page.goBack();
     await expect(page).toHaveURL(filteredUrl);
     await expect(page.locator('main input[type="search"], main input[name="q"]').first()).toHaveValue('ai');
-    const scrollAfter = await page.evaluate(() => window.scrollY);
-    expect(Math.abs(scrollAfter - scrollBefore)).toBeLessThanOrEqual(80);
+    await expect.poll(async () => Math.abs(await page.evaluate(() => window.scrollY) - scrollBefore))
+      .toBeLessThanOrEqual(80);
 
     await checkErrors();
   });
@@ -258,14 +195,14 @@ test.describe('Tier 3 — Pairwise Cross-Feature Integration', () => {
     await checkErrors();
   });
 
-  test('4. Outcome kit discovery -> Share/Copy <=2 interactions -> aria-live -> fresh context arrival', async ({ page, browser, context }) => {
+  test('4. Outcome kit discovery -> Share/Copy <=2 interactions -> aria-live -> fresh context arrival', async ({ page, browser }) => {
     const checkErrors = assertNoConsoleOrPageErrors(page);
-    await installClipboardSpy(page, context, '__sharedCopied');
+    await installClipboardSpy(page, '__sharedCopied');
 
     await page.goto('/freebies/collections/');
     const slugs = await discoverCollectionSlugs(page);
     const kitPath = slugs.map(toCollectionPath).find((p) => p.includes('/kits/')) ||
-      await page.locator('main a[href*="/freebies/kits/"]').first().getAttribute('href');
+      await page.locator('main a[href^="/freebies/kits/"]:not([href="/freebies/kits/"])').first().getAttribute('href');
     expect(kitPath).toBeTruthy();
 
     await page.goto(kitPath);
@@ -299,7 +236,7 @@ test.describe('Tier 3 — Pairwise Cross-Feature Integration', () => {
     const checkErrors = assertNoConsoleOrPageErrors(page);
     await page.goto('/freebies/learn/');
 
-    const sections = page.locator('main section');
+    const sections = page.getByRole('region', { name: 'Guided steps' }).locator('section');
     const sectionCount = await sections.count();
     expect(sectionCount).toBeGreaterThan(0);
 
@@ -351,10 +288,10 @@ test.describe('Tier 3 — Pairwise Cross-Feature Integration', () => {
       .first();
     await expect(menuBtn).toBeVisible();
     await menuBtn.click();
-    await expect(page.locator('header a[href*="/freebies/earn"]').first()).toBeVisible();
-    await expect(page.locator('header a[href*="/freebies/connect"]').first()).toBeVisible();
+    await expect(page.locator('header details a[href^="/freebies/earn/"]').first()).toBeVisible();
+    await expect(page.locator('header details a[href^="/freebies/connect/"]').first()).toBeVisible();
     await page.keyboard.press('Escape');
-    await expect(page.locator('header a[href*="/freebies/earn"]').first()).not.toBeVisible();
+    await expect(page.locator('header details a[href^="/freebies/earn/"]').first()).not.toBeVisible();
 
     const homeSearch = page.locator('main input[type="search"], main input[name="q"]').first();
     await homeSearch.fill('video');
@@ -411,9 +348,9 @@ test.describe('Tier 3 — Pairwise Cross-Feature Integration', () => {
     await checkErrors();
   });
 
-  test('8. Lab tool + sample + copy (aria-live) + navigation to /freebies/catalog/ and back cleanly', async ({ page, context }) => {
+  test('8. Lab tool + sample + copy (aria-live) + navigation to /freebies/catalog/ and back cleanly', async ({ page }) => {
     const checkErrors = assertNoConsoleOrPageErrors(page);
-    await installClipboardSpy(page, context, '__labPairwiseCopied');
+    await installClipboardSpy(page, '__labPairwiseCopied');
 
     await page.goto('/freebies/lab/');
     const toolPaths = [...new Set((await discoverLabToolLinks(page)).map(toLabPath).filter(Boolean))];

@@ -37,6 +37,6 @@
     "sharp": "0.35.5",
     "stylelint": "18.1.0",
     "stylelint-config-standard": "41.1.0",
-    "wrangler": "^4.136.3"
+    "wrangler": "4.169.0"
   }
 }

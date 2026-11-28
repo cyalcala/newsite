@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Neural Networks: Zero to Hero — AI Freebies River</title>
+  <meta name="description" content="MIT-licensed lecture code and notebooks by Andrej Karpathy building neural networks and GPT from micrograd upward.">
+  <link rel="canonical" href="https://cyrusalcala.com/freebies/r/nn-zero-to-hero/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Neural Networks: Zero to Hero — AI Freebies River">
+  <meta property="og:description" content="MIT-licensed lecture code and notebooks by Andrej Karpathy building neural networks and GPT from micrograd upward.">
+  <meta property="og:url" content="https://cyrusalcala.com/freebies/r/nn-zero-to-hero/">
+  <meta property="og:image" content="https://cyrusalcala.com/freebies/og/catalog.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ece7de">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/site.css?v=20260923">
+  <link rel="stylesheet" href="/freebies/river.css?v=20260923">
+  <script src="/freebies/river.js?v=20260923" defer></script>
+  <link rel="alternate" type="application/rss+xml" title="AI Freebies River RSS" href="/freebies/feed.xml">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Neural Networks: Zero to Hero","description":"MIT-licensed lecture code and notebooks by Andrej Karpathy building neural networks and GPT from micrograd upward.","url":"https://cyrusalcala.com/freebies/r/nn-zero-to-hero/","sameAs":"https://github.com/karpathy/nn-zero-to-hero","author":{"@type":"Organization","name":"karpathy","url":"https://github.com/karpathy"}}</script>
+</head>
+<body class="river-layout">
+  
+      <a class="skip" href="#main">Skip to content</a>
+      <header class="river-header">
+  <div class="river-header-inner">
+    <a class="river-brand" href="/freebies/">
+      <svg class="river-brand-mark" viewBox="0 0 36 24" width="32" height="22" aria-hidden="true">
+        <path d="M2 15 C8 7, 14 21, 20 12 C25 5, 30 14, 34 9" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M4 20 C10 14, 16 23, 22 17 C27 12, 31 18, 34 15" fill="none" stroke="#0d8a94" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="river-brand-text">
+        <span class="river-brand-title">AI Freebies River</span>
+        <span class="river-brand-byline">by Cyrus Alcala</span>
+      </span>
+    </a>
+    <nav class="river-nav" aria-label="AI Freebies River navigation">
+      <div class="river-nav-primary"><a class="river-nav-link" href="/freebies/">Discover</a><a class="river-nav-link" href="/freebies/learn/" aria-current="page">Learn</a><a class="river-nav-link" href="/freebies/create/">Create</a><a class="river-nav-link" href="/freebies/build/">Build</a><a class="river-nav-link" href="/freebies/earn/">Earn</a><a class="river-nav-link" href="/freebies/connect/">Connect</a></div>
+      <div class="river-nav-utility"><a class="river-nav-utility-link" href="/freebies/collections/">Collections</a><a class="river-nav-utility-link" href="/freebies/lab/">Lab</a><a class="river-nav-utility-link" href="/freebies/saved/">Saved</a><a class="river-nav-utility-link" href="/freebies/about/">About</a></div>
+    </nav>
+    <details class="river-mobile-nav">
+      <summary class="river-mobile-summary">Menu</summary>
+      <nav class="river-mobile-drawer" aria-label="Mobile River navigation">
+        <a class="river-mobile-link" href="/freebies/">Discover</a><a class="river-mobile-link" href="/freebies/learn/" aria-current="page">Learn</a><a class="river-mobile-link" href="/freebies/create/">Create</a><a class="river-mobile-link" href="/freebies/build/">Build</a><a class="river-mobile-link" href="/freebies/earn/">Earn</a><a class="river-mobile-link" href="/freebies/connect/">Connect</a><a class="river-mobile-link" href="/freebies/collections/">Collections</a><a class="river-mobile-link" href="/freebies/lab/">Lab</a><a class="river-mobile-link" href="/freebies/saved/">Saved</a><a class="river-mobile-link" href="/freebies/about/">About</a>
+      </nav>
+    </details>
+  </div>
+</header>
+      <main id="main">
+<div class="river-container river-breadcrumbs">
+  <a href="/freebies/catalog/">← Back to catalog</a>
+</div>
+
+<article class="river-detail-article">
+  <section class="river-detail-glance" aria-labelledby="river-detail-heading">
+    <div class="river-container">
+      <div class="river-detail-hero-card">
+        <div class="river-detail-hero-top">
+          <img class="river-detail-thumb" src="/freebies/assets/fallback-course.svg" alt="" width="120" height="96">
+          <div class="river-detail-head-meta">
+            <div class="river-card-badges">
+              <span class="river-badge river-badge-free">Open Source (OSI)</span>
+              <span class="river-badge river-badge-neutral">Public Course</span>
+              <span class="river-badge river-badge-ver">Editorially curated</span>
+            </div>
+            <h1 id="river-detail-heading">Neural Networks: Zero to Hero</h1>
+            <p class="river-detail-contrib">Original contributor: <a href="https://github.com/karpathy" target="_blank" rel="noopener noreferrer">karpathy ↗</a></p>
+          </div>
+        </div>
+
+        <p class="river-detail-summary">MIT-licensed lecture code and notebooks by Andrej Karpathy building neural networks and GPT from micrograd upward.</p>
+
+        
+
+        <div class="river-access-disclosure">
+          <h2>Access &amp; eligibility upfront</h2>
+          <dl class="river-dl-grid">
+            <div><dt>Access class</dt><dd>Open Source (OSI)</dd></div>
+            <div><dt>Registration required</dt><dd>No</dd></div>
+            <div><dt>External account required</dt><dd>No</dd></div>
+            <div><dt>Free portion</dt><dd>Public repository under MIT license.</dd></div>
+            <div><dt>Limits</dt><dd>Free source code; local or cloud compute costs apply.</dd></div>
+            <div><dt>Cost notes</dt><dd>No software fee; user provides local hardware or cloud runtime.</dd></div>
+            <div><dt>Upsell / paid tier</dt><dd>Unknown</dd></div>
+            <div><dt>Region</dt><dd>Unknown</dd></div>
+            <div><dt>Last verified</dt><dd><time datetime="2026-11-28">Nov 28, 2026</time></dd></div>
+          </dl>
+        </div>
+
+        <div class="river-detail-actions">
+          <a class="river-btn river-btn-primary" href="https://github.com/karpathy/nn-zero-to-hero" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+          <button type="button" class="river-btn river-btn-secondary" data-save-id="github:karpathy/nn-zero-to-hero" data-save-slug="nn-zero-to-hero" data-save-title="Neural Networks: Zero to Hero" aria-pressed="false">Save</button>
+          <button type="button" class="river-btn river-btn-secondary" data-share-url="https://cyrusalcala.com/freebies/r/nn-zero-to-hero/" data-share-title="Neural Networks: Zero to Hero">Share</button>
+          <span class="river-share-status" data-river-share-status aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="river-detail-explore" aria-labelledby="river-explore-level-heading">
+    <div class="river-container">
+      <h2 id="river-explore-level-heading">Explore: Suitability &amp; Hardware Requirements</h2>
+      <div class="river-detail-two-col">
+        <div class="river-detail-panel">
+          <h3>Who &amp; what it fits</h3>
+          <dl class="river-dl-grid">
+            <div><dt>Skill level</dt><dd>intermediate</dd></div>
+            <div><dt>Audience</dt><dd>students, engineers, researchers</dd></div>
+            <div><dt>Journeys</dt><dd>learn</dd></div>
+            <div><dt>Why ranked</dt><dd>Quality rubric 81/100 · Verification level: editorially_curated · Permanent/open access (osi_open_source)</dd></div>
+          </dl>
+          <h4>Practical use cases</h4>
+          <ul><li>Learn backpropagation and transformers from first principles</li><li>Follow free companion video lectures</li></ul>
+        </div>
+
+        <div class="river-detail-panel">
+          <h3>Device &amp; setup</h3>
+          <dl class="river-dl-grid">
+            <div><dt>Supported OS</dt><dd>linux, macos, windows</dd></div>
+            <div><dt>Hardware</dt><dd>Standard laptop/desktop (8 GB RAM)</dd></div>
+            <div><dt>GPU required</dt><dd>No</dd></div>
+            <div><dt>Phone friendly</dt><dd>Yes</dd></div>
+            <div><dt>Setup friction</dt><dd>web_or_notebooks</dd></div>
+          </dl>
+          <h3>Repository &amp; maintenance</h3>
+          <dl class="river-dl-grid">
+  <div><dt>GitHub stars</dt><dd>26,055</dd></div>
+  <div><dt>Forks</dt><dd>3,780</dd></div>
+  <div><dt>Archived</dt><dd>No</dd></div>
+  <div><dt>Last push</dt><dd><time datetime="2024-08-18">Aug 18, 2024</time></dd></div>
+  
+</dl>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <section class="river-detail-deep" aria-labelledby="river-deep-level-heading">
+    <div class="river-container">
+      <h2 id="river-deep-level-heading">Deep Dive: Licensing, Provenance &amp; Verification</h2>
+      <div class="river-detail-two-col">
+        <div class="river-detail-panel">
+          <h3>License breakdown</h3>
+          <dl class="river-dl-grid">
+            <div><dt>SPDX identifier</dt><dd>MIT</dd></div>
+            <div><dt>Code license</dt><dd>MIT</dd></div>
+            <div><dt>Weights license</dt><dd>Unknown</dd></div>
+            <div><dt>Content license</dt><dd>MIT</dd></div>
+            <div><dt>Commercial use</dt><dd>allowed</dd></div>
+          </dl>
+          <p class="river-evidence-link">
+            <a href="https://github.com/karpathy/nn-zero-to-hero/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">Access evidence ↗</a>
+            <span aria-hidden="true"> · </span>
+            <a href="https://github.com/karpathy/nn-zero-to-hero/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">License evidence ↗</a>
+          </p>
+        </div>
+
+        <div class="river-detail-panel">
+          <h3>Timeline &amp; verification record</h3>
+          <dl class="river-dl-grid">
+            <div><dt>Verification level</dt><dd>Editorially curated</dd></div>
+            <div><dt>First discovered</dt><dd><time datetime="2026-11-28">Nov 28, 2026</time></dd></div>
+            <div><dt>Upstream updated</dt><dd><time datetime="2024-08-18">Aug 18, 2024</time></dd></div>
+            <div><dt>First published</dt><dd><time datetime="2026-11-28">Nov 28, 2026</time></dd></div>
+            <div><dt>Record updated</dt><dd><time datetime="2026-11-28">Nov 28, 2026</time></dd></div>
+            <div><dt>Stable ID</dt><dd><code>github:karpathy/nn-zero-to-hero</code></dd></div>
+          </dl>
+          <h4>Verification evidence</h4>
+          <ul><li><a href="https://github.com/karpathy/nn-zero-to-hero" target="_blank" rel="noopener noreferrer">https://github.com/karpathy/nn-zero-to-hero ↗</a></li><li><a href="https://github.com/karpathy/nn-zero-to-hero/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">https://github.com/karpathy/nn-zero-to-hero/blob/master/LICENSE ↗</a></li></ul>
+        </div>
+      </div>
+
+      
+    </div>
+  </section>
+</article></main>
+      <footer class="river-subfooter" aria-label="AI Freebies River information and links">
+  <div class="river-container river-subfooter-grid">
+    <div class="river-subfooter-brand">
+      <p class="river-subfooter-title">AI Freebies River · curated by <a href="/about/">Cyrus Alcala</a></p>
+      <p class="river-subfooter-note">Open, static-first directory of free AI learning, creative, builder, and community resources. No accounts, no tracking pixels, no paid placement.</p>
+    </div>
+    <nav class="river-subfooter-links" aria-label="River directory and portfolio links">
+      <a href="/freebies/start/">Start Here</a>
+      <a href="/freebies/catalog/">Full Catalog</a>
+      <a href="/freebies/collections/">Collections &amp; Tracks</a>
+      <a href="/freebies/lab/">AI Lab</a>
+      <a href="/freebies/saved/">Saved Bookmarks</a>
+      <a href="/freebies/about/">Methodology &amp; Takedown</a>
+      <a href="/freebies/feed.xml">RSS Feed</a>
+      <a href="https://remotejobs-ph.pages.dev/" target="_blank" rel="noopener noreferrer">VA Freelance Hub ↗</a>
+      <a href="/work/">Portfolio Work</a>
+      <a href="/about/">About Cyrus</a>
+    </nav>
+  </div>
+</footer>
+    
+</body>
+</html>

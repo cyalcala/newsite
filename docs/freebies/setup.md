@@ -1,48 +1,47 @@
-# AI Freebies River — Manual Provisioning & Setup Guide (Deliverable D8)
+# Local and production setup
 
-All pipeline stages run locally today via `node:sqlite` (`npm run river:* -- --local`). Follow these exact owner-executed steps when provisioning live Turso + Cloudflare D1 + Worker Cron:
+## Verify locally
 
----
-
-## 1. Provision Turso LibSQL Lake
+Use Node 22.23.5 or a compatible Node 22 release with native TypeScript and SQLite support.
 
 ```sh
-turso db create ai-freebies-river-lake
-turso db show ai-freebies-river-lake --url
-turso db tokens create ai-freebies-river-lake
-```
-
-Apply lake migrations once (`TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` set in shell):
-```sh
-node river/cli.ts state
-```
-
-## 2. Provision Cloudflare D1 Catalog
-
-```sh
-npx wrangler d1 create ai-freebies-river-catalog
-# Copy the returned database_id UUID into river/worker/wrangler.toml
-npx wrangler d1 migrations apply ai-freebies-river-catalog --remote
-```
-
-## 3. Configure Secrets (Never Commit Values)
-
-For GitHub Actions / local scheduled runs:
-- `TURSO_DATABASE_URL`
-- `TURSO_AUTH_TOKEN`
-- `GITHUB_TOKEN` (read-only public repo metadata)
-
-For Cloudflare Worker (`river/worker/`):
-```sh
-npx wrangler secret put RIVER_CRON_SECRET --config river/worker/wrangler.toml
-npx wrangler deploy --config river/worker/wrangler.toml
-```
-
-## 4. Static Site Deployment (Cloudflare Pages)
-
-```sh
+npm ci
+npm run river:ingest -- --local
+npm run river:refine -- --local
+npm run river:publish -- --local
+npm run river:export -- --local --out-dir .river-local/review-export
 npm run build
 npm run validate
-npx wrangler pages deploy build --project-name=cyrusalcala --branch=main
-node scripts/check-deployment.cjs https://cyrusalcala.com
+npx playwright install chromium firefox webkit
+npm run test:e2e
 ```
+
+To exercise D1 locally, add `--d1-config river/worker/wrangler.toml` to the publish, export and state commands. The catalog adapter then uses the Wrangler D1 emulator under `.river-local/d1-proxy`. Use a common lake/catalog pair for a run. The setup also works with the checked-in snapshot and zero database calls via `npm run build`.
+
+## Owner-approved isolated production rehearsal
+
+1. Review the PR, actual desktop/mobile captures, QR slide, public case-study claims and permissions for redistribution. Confirm shared free-tier headroom for Pages, Workers, D1, Turso and any Actions schedule. Budget values in this repo are limits or estimates until measured in an isolated account or project.
+2. Select or create a River-only Turso lake and D1 catalog within approved allowances. Keep both separate from the live portfolio and VA Freelance Hub. Scope the Wrangler identity to the River rehearsal account or project and provide the token through the runner’s protected environment. Avoid copying IDs or credentials into Git.
+3. Make a private copy of `river/worker/wrangler.toml` alongside the original so `migrations_dir` remains valid. Ignore the private file locally. Set the River D1 database UUID, name and `remote = true` in its `[[d1_databases]]` entry. Keep `workers_dev = false`. The CLI enables remoting only with `--remote-d1`.
+4. Apply the target D1 migrations with that config. The River CLI applies Lake migrations when opening the Turso URL. Set `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` in the runner’s protected environment. Set `GITHUB_TOKEN` only when enabling the bounded GitHub adapter. Wrangler’s remote binding may use a temporary Cloudflare preview session. Approve that isolated usage before running it.
+
+```sh
+npx wrangler d1 migrations apply ai-freebies-river-catalog --remote \
+  --config river/worker/wrangler.owner.toml
+npm run river:ingest
+npm run river:refine
+npm run river:publish -- --dry-run --remote-d1 --d1-config river/worker/wrangler.owner.toml
+```
+
+5. Inspect source state, proposed writes, quota and publication authorization. On the approved River-only database, run real publication and export to a separate directory for review.
+
+```sh
+npm run river:publish -- --remote-d1 --d1-config river/worker/wrangler.owner.toml
+npm run river:export -- --remote-d1 --d1-config river/worker/wrangler.owner.toml \
+  --out-dir .river-local/remote-review
+```
+
+Review the JSON diff, record the version and SHA-256, and use a review branch to copy both files to `data/freebies/` and rebuild. Check a second run republishes zero unchanged entries. Test changed access, pause and interrupted writes on isolated data. Measure usage before activating a cadence. If authorized, schedule the same commands on an existing trusted runner with one active job, an elapsed-time cap and a review branch for updated artifacts. The included optional Worker exposes a health probe and authenticated trigger endpoint. Its checked-in configuration has no Lake binding, so it does not perform the ingest-to-snapshot sequence. The runner is the publishing path.
+
+6. After explicit preview approval, deploy the verified `build/` to an isolated Pages preview branch and run the release checks against the returned URL. Confirm the portfolio project’s target branch in Pages before sending any build. Do not use `main` or the live hostname for rehearsal.
+7. After explicit production approval, deploy the reviewed static bundle to Pages project `cyrusalcala`. Run `node scripts/check-deployment.cjs https://cyrusalcala.com` and verify the canonical route, version/index cache headers, RSS, OG assets, case-study link and QR arrival. Keep the last-good deploy available in Pages for rollback.

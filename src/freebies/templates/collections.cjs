@@ -415,6 +415,7 @@ function renderTrackDetailPage(track, data) {
     </div>
     <h1 id="river-track-heading">${escapeHtml(track.title)}</h1>
     <p class="river-lead">${escapeHtml(track.summary)}</p>
+    ${track.prerequisites?.length ? `<h2>Before you start</h2><ul>${track.prerequisites.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul>` : ''}
     <div class="river-detail-actions">
       <button type="button" class="river-btn river-btn-primary" data-share-url="${escapeAttr(shareUrl)}" data-share-title="${escapeAttr(track.title)}">Share this track</button>
       <span class="river-share-status" data-river-share-status aria-live="polite"></span>

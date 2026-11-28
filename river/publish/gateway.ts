@@ -1,11 +1,15 @@
 import { createRequire } from 'node:module';
+import { evaluateSourcePolicy } from '../adapters/types.ts';
 import type { LakeDb } from '../lake/db.ts';
+import { acquireLease, releaseLease } from '../lake/repository.ts';
+import { sha256Hex } from '../shared/hash.ts';
 import { redactToString } from '../shared/redact.ts';
 import type {
   IntentAction,
   LakePublicationIntentRow,
   PipelineStatus,
-  Resource
+  Resource,
+  SourceEntry
 } from '../shared/types.ts';
 import type { CatalogDb, CatalogSqlStatement } from './catalog-db.ts';
 
@@ -28,6 +32,7 @@ export interface PublishGatewayOptions {
   maxDailyWrites?: number;
   pipelineStatusOverride?: PipelineStatus;
   extraSecrets?: readonly string[];
+  sourceRegistry?: ReadonlyMap<string, SourceEntry>;
 }
 
 export interface ReconcileResult {
@@ -37,7 +42,7 @@ export interface ReconcileResult {
 }
 
 export interface PublishGatewayResult {
-  status: 'ok' | 'paused' | 'skipped_not_configured' | 'dry_run' | 'no_changes';
+  status: 'ok' | 'paused' | 'skipped_not_configured' | 'dry_run' | 'no_changes' | 'lock_held';
   catalogVersion: number;
   reconciled: ReconcileResult;
   planned: number;
@@ -205,6 +210,31 @@ export async function publishResources(
     throw new Error('Unauthorized publication attempt: missing GATEWAY_AUTHORITY');
   }
 
+  if (!lakeDb || !catalogDb || options.dryRun || options.publishEnabled === false || process.env.RIVER_PUBLISH_ENABLED === 'false') {
+    return publishUnderLease(lakeDb, catalogDb, options);
+  }
+
+  const holder = crypto.randomUUID();
+  const lease = await acquireLease(lakeDb, 'catalog-publication', holder, 300);
+  if (!lease.acquired || lease.fencingToken === null) {
+    return {
+      status: 'lock_held', catalogVersion: (await ensureValidCatalogVersion(catalogDb)).catalogVersion,
+      reconciled: { checked: 0, confirmed: 0, requeued: 0 },
+      planned: 0, confirmed: 0, blocked: 0, uncertain: 0, heldNotices: [], batchWriteCount: 0
+    };
+  }
+  try {
+    return await publishUnderLease(lakeDb, catalogDb, options);
+  } finally {
+    await releaseLease(lakeDb, 'catalog-publication', holder, lease.fencingToken);
+  }
+}
+
+async function publishUnderLease(
+  lakeDb: LakeDb | null,
+  catalogDb: CatalogDb | null,
+  options: PublishGatewayOptions
+): Promise<PublishGatewayResult> {
   const nowIso = toIso(options.now);
   const dryRun = options.dryRun === true;
   const maxIntents = Math.max(1, Math.min(options.maxIntents ?? DEFAULT_MAX_BATCH_INTENTS, 500));
@@ -261,9 +291,12 @@ export async function publishResources(
     : await reconcileUncertainIntents(lakeDb, catalogDb, nowIso);
 
   const stagedRes = await lakeDb.executeRead(
-    `SELECT * FROM lake_publication_intents
-     WHERE state = 'staged'
-     ORDER BY staged_at ASC, intent_key ASC
+    `SELECT i.*, c.state AS candidate_state, c.source_id AS candidate_source_id,
+            c.content_version AS candidate_version, c.first_published_at AS candidate_first_published_at,
+            c.pending_observation_json AS candidate_pending_observation
+     FROM lake_publication_intents i JOIN lake_candidates c ON c.id = i.candidate_id
+     WHERE i.state = 'staged'
+     ORDER BY i.staged_at ASC, i.intent_key ASC
      LIMIT ?`,
     [maxIntents]
   );
@@ -331,7 +364,12 @@ export async function publishResources(
     const row = rawRow as unknown as LakePublicationIntentRow;
     let payload: Record<string, unknown>;
     try {
-      payload = JSON.parse(String(row.payload_json)) as Record<string, unknown>;
+      const parsed = JSON.parse(String(row.payload_json));
+      if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed) ||
+          parsed.stable_id !== row.stable_id || sha256Hex(String(row.payload_json)) !== row.payload_sha256) {
+        throw new Error('Publication payload does not match intent');
+      }
+      payload = parsed;
     } catch {
       blocked += 1;
       if (!dryRun) {
@@ -346,7 +384,14 @@ export async function publishResources(
     }
 
     if (row.action === 'publish' || row.action === 'update') {
-      if (suppressedSet.has(row.stable_id) || !isPublicEligible(payload, nowIso)) {
+      const sourceId = String(rawRow.candidate_source_id);
+      const source = options.sourceRegistry?.get(sourceId) ?? null;
+      const eligible = isPublicEligible(payload, nowIso);
+      const sourceAllowed = source && evaluateSourcePolicy(source, nowIso).publicationAllowed &&
+        eligible && source.allowed_hosts.includes(new URL(String(payload.canonical_url)).hostname);
+      if (rawRow.candidate_state !== 'qualified' || rawRow.candidate_pending_observation !== null ||
+          Number(rawRow.candidate_version) !== Number(row.content_version) || payload.source_id !== sourceId ||
+          !sourceAllowed || suppressedSet.has(row.stable_id) || !eligible) {
         blocked += 1;
         if (!dryRun) {
           await lakeDb.execute(
@@ -356,13 +401,18 @@ export async function publishResources(
             [
               suppressedSet.has(row.stable_id)
                 ? 'Blocked by catalog_suppressions anti-resurrection guard'
-                : 'Blocked by isPublicEligible fail-closed gate',
+                : 'Blocked by source, candidate, or eligibility gate',
               row.intent_key
             ]
           );
         }
         continue;
       }
+    }
+
+    if (row.action === 'publish' || row.action === 'update') {
+      payload.first_published_at = rawRow.candidate_first_published_at || nowIso;
+      payload.updated_at = nowIso;
     }
 
     actionable.push({ row, payload });

@@ -22,6 +22,8 @@ import workerModule, { handleScheduled } from '../../../river/worker/index.ts';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
 const SCHEMAS_DIR = path.join(ROOT, 'docs', 'freebies', 'schemas');
+const sourceRegistry = new Map(JSON.parse(fs.readFileSync(path.join(ROOT, 'content/freebies/sources.registry.json'), 'utf8'))
+  .sources.map((source) => [source.source_id, source]));
 
 function makeValidResource(overrides = {}) {
   const id = overrides.stable_id ?? 'curated:test-tool-1';
@@ -32,7 +34,7 @@ function makeValidResource(overrides = {}) {
     title: 'Test Free AI Tool',
     summary: 'Verified free AI tool with real evidence URLs and explicit limits.',
     canonical_url: `https://github.com/org/${slug}`,
-    source_id: 'github-official-ai',
+    source_id: 'github_api',
     contributor: { name: 'Org', url: 'https://github.com/org' },
     resource_type: 'tool',
     journeys: ['build'],
@@ -154,6 +156,7 @@ test('gateway: enforces authority, dry-run, pause, budget, anti-resurrection, st
     // 3. Dry-run writes zero rows to catalog
     const dryRes = await publishResources(lakeDb, catalogDb, {
       authority: GATEWAY_AUTHORITY,
+      sourceRegistry,
       dryRun: true
     });
     assert.equal(dryRes.status, 'dry_run');
@@ -170,6 +173,7 @@ test('gateway: enforces authority, dry-run, pause, budget, anti-resurrection, st
     // 5. Real publish succeeds
     const pubRes = await publishResources(lakeDb, catalogDb, {
       authority: GATEWAY_AUTHORITY,
+      sourceRegistry,
       now: '2026-11-28T01:00:00Z'
     });
     assert.equal(pubRes.status, 'ok');
@@ -198,6 +202,7 @@ test('gateway: enforces authority, dry-run, pause, budget, anti-resurrection, st
     await seedQualifiedCandidate(lakeDb, r1, 3, 'publish');
     const resurrectRes = await publishResources(lakeDb, catalogDb, {
       authority: GATEWAY_AUTHORITY,
+      sourceRegistry,
       now: '2026-11-28T03:00:00Z'
     });
     assert.equal(resurrectRes.blocked, 1);
@@ -263,7 +268,7 @@ test('snapshot-export: validates schema, preserves LKG on failure, and CLI runs 
     const ref = await runRiverCli(['refine', '--local', '--lake-db', lakeFile, '--content-dir', fixtureContent]);
     assert.equal(ref.ok, true);
 
-    const pub = await runRiverCli(['publish', '--local', '--lake-db', lakeFile, '--catalog-db', catalogFile]);
+    const pub = await runRiverCli(['publish', '--local', '--lake-db', lakeFile, '--catalog-db', catalogFile, '--content-dir', fixtureContent]);
     assert.equal(pub.ok, true);
 
     const exp = await runRiverCli([
@@ -326,4 +331,39 @@ test('worker: authenticates /trigger with constant-time secret check and skips c
 
   const healthRes = await workerModule.fetch(new Request('https://worker.local/health'), {});
   assert.equal(healthRes.status, 200);
+});
+
+test('a changed access observation behind the replay cursor withdraws a previously published listing', async () => {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'river-access-change-'));
+  const contentDir = path.join(tmpDir, 'content');
+  const outDir = path.join(tmpDir, 'snapshot');
+  const args = [
+    '--local', '--lake-db', path.join(tmpDir, 'lake.sqlite'),
+    '--catalog-db', path.join(tmpDir, 'catalog.sqlite'), '--content-dir', contentDir, '--out-dir', outDir
+  ];
+  fs.cpSync(path.join(ROOT, 'tests', 'fixtures', 'm2', 'curated-content'), contentDir, { recursive: true });
+  const input = path.join(contentDir, 'resources', 'seed-ai-tools.json');
+
+  try {
+    for (const stage of ['ingest', 'refine', 'publish', 'export-snapshot']) {
+      assert.equal((await runRiverCli([stage, ...args])).ok, true);
+    }
+    const initial = JSON.parse(fs.readFileSync(path.join(outDir, 'catalog.snapshot.json'), 'utf8'));
+    const resource = initial.resources[0];
+    const seeds = JSON.parse(fs.readFileSync(input, 'utf8'));
+    const seed = seeds.find((item) => item.slug === resource.slug);
+    assert.ok(seed);
+    seed.access.class = 'paid_only';
+    fs.writeFileSync(input, JSON.stringify(seeds));
+
+    for (const stage of ['ingest', 'refine', 'publish', 'export-snapshot']) {
+      assert.equal((await runRiverCli([stage, ...args])).ok, true);
+    }
+    const revised = JSON.parse(fs.readFileSync(path.join(outDir, 'catalog.snapshot.json'), 'utf8'));
+    assert.equal(revised.catalog_version, initial.catalog_version + 1);
+    assert.equal(revised.resources.some((item) => item.slug === resource.slug), false);
+    assert.ok(revised.unavailable.some((item) => item.slug === resource.slug && item.reason === 'withdrawn'));
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
 });

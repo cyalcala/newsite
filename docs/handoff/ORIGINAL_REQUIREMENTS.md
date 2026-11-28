@@ -224,3 +224,12 @@ If live credentials or permissions are absent, deliver a working local/preview i
 12. Required deliverables and stop condition
 Deliver a reviewable PR containing code, schema and migrations, source adapters, frontend, automation config, tests, seed/backfill scripts, setup/deployment steps, ADR, source/license policy, threat model, measured cost budget, ops/recovery runbook, CI evidence, website screenshots and final audit. Report actual branch, commit, PR URL, preview URL if verified, active resource counts, source categories, timestamps, test results, cost evidence, limitations and rollback procedure. Supply copy-paste commands and concise operating guide.
 Do not merge, deploy to the live domain, modify production DNS or provision billable resources until I explicitly approve. Preview/staging is allowed only with verified existing authorization, free allowance and isolation. If a step is blocked, explain the exact blocker, what actually works and how to finish. Success is a trustworthy, continuously useful free resource river that strengthens my personal brand without consuming my Gemini allocation or interfering with Hypercore or VA Freelance Hub. Start now with Phase A.
+
+
+---
+
+## Continuation reconciliation (2026-11-28)
+
+The continuation begins at `b90ca43eec629474bad70b8ae03feb104de3f4a2`. Repository reality supersedes the earlier work order. The M5 security and accessibility changes and the M2b gateway, CLI and migration work were already present.
+
+Evidence for M6 and M7 is tracked in [project state](PROJECT_STATE.md), [verification](VERIFICATION_STATUS.md) and the [final review](../freebies/final-review.md). The repository’s printed canonical URLs are production targets. Local evidence does not authorize release or assert production deployment, paid-service usage, user adoption or employment outcomes.

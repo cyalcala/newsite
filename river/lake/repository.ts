@@ -52,7 +52,7 @@ export async function recordFetch(db: LakeDb, input: RecordFetchInput): Promise<
   let truncated = rawBuffer.length > maxBytes;
   const retainedBuffer = truncated ? sliceUtf8ToMaxBytes(rawBuffer, maxBytes) : rawBuffer;
   let retainedPayload = retainedBuffer.toString('utf8');
-  let retainedUtf8Bytes = Buffer.from(retainedPayload, 'utf8');
+  let retainedUtf8Bytes: Buffer = Buffer.from(retainedPayload, 'utf8');
   if (retainedUtf8Bytes.length > maxBytes) {
     truncated = true;
     retainedUtf8Bytes = sliceUtf8ToMaxBytes(retainedUtf8Bytes, maxBytes);
@@ -128,6 +128,7 @@ export interface RecordSightingInput {
   stateReason?: string | null;
   policyVersion?: string;
   metadataJson: string;
+  observationSha256?: string;
 }
 
 export interface RecordSightingResult {
@@ -241,6 +242,18 @@ export async function recordSightingAndCandidate(
     }
     const candidateId = Number(row.id);
 
+    if (input.observationSha256) {
+      await tx.execute(
+        `UPDATE lake_candidates SET observation_sha256 = ?,
+           pending_observation_json = CASE
+             WHEN state IN ('fetched', 'observed', 'candidate') THEN NULL
+             ELSE ?
+           END
+         WHERE id = ? AND source_id = ? AND observation_sha256 IS NOT ?`,
+        [input.observationSha256, input.metadataJson, candidateId, input.sourceId, input.observationSha256]
+      );
+    }
+
     const sightingRes = await tx.execute(
       `INSERT INTO lake_sightings (candidate_id, fetch_id, source_id, seen_at)
        VALUES (?, ?, ?, ?)`,
@@ -264,6 +277,8 @@ export interface RefinementDecisionInput {
   toState: CandidateState;
   expectedState?: CandidateState;
   expectedPolicyVersion?: string;
+  expectedObservationSha256?: string | null;
+  lastVerifiedAt?: string;
   policyVersion: string;
   contentVersion: number;
   reason: string;
@@ -300,8 +315,9 @@ export async function applyRefinementDecision(
         `UPDATE lake_candidates
          SET state = ?, state_reason = ?, policy_version = ?, content_version = ?,
              access_class = ?, license_spdx = ?, license_evidence_url = ?,
-             free_access_evidence_url = ?, metadata_json = ?
-         WHERE id = ? AND state = ? AND policy_version = ?`,
+             free_access_evidence_url = ?, metadata_json = ?, last_verified_at = COALESCE(?, last_verified_at),
+             pending_observation_json = CASE WHEN ? THEN NULL ELSE pending_observation_json END
+         WHERE id = ? AND state = ? AND policy_version = ? AND (NOT ? OR observation_sha256 IS ?)`,
         [
           input.toState,
           input.reason,
@@ -312,9 +328,13 @@ export async function applyRefinementDecision(
           input.licenseEvidenceUrl,
           input.freeAccessEvidenceUrl,
           input.metadataJson,
+          input.lastVerifiedAt ?? null,
+          Number(input.expectedObservationSha256 !== undefined),
           input.candidateId,
           input.expectedState,
-          input.expectedPolicyVersion
+          input.expectedPolicyVersion,
+          Number(input.expectedObservationSha256 !== undefined),
+          input.expectedObservationSha256 ?? null
         ]
       );
     } else {

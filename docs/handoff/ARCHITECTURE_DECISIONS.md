@@ -8,7 +8,7 @@ Canonical architecture details also live in `docs/freebies/adr/0001-architecture
 
 ### D-1: Static-First Delivery via Last-Known-Good (LKG) Snapshot
 - **Decision:** Prerender all `/freebies/**` HTML pages and public JSON/RSS artifacts at build time (`scripts/build-site.cjs`) from a committed `data/freebies/catalog.snapshot.json`.
-- **Rationale:** Zero per-visitor DB reads, instant CDN edge speed on Cloudflare Pages, deterministic builds, full no-JS usability, and zero paid runtime compute.
+- **Rationale:** Zero per-visitor DB reads, CDN cacheability on Cloudflare Pages, deterministic builds, full no-JS usability, and zero paid runtime compute.
 - **Rejected Alternative:** Dynamic SSR querying D1/Turso per page load — rejected due to latency, free-tier D1 read-unit exhaustion risk under traffic spikes, and failure-domain coupling.
 
 ### D-2: Two-Tier Data Pipeline ("Turso Remembers, D1 Publishes")
@@ -18,7 +18,7 @@ Canonical architecture details also live in `docs/freebies/adr/0001-architecture
 
 ### D-3: Single Eligibility Predicate (`river/shared/eligibility.cjs`)
 - **Decision:** Freeze `isPublicEligible(resource, now)` in `river/shared/eligibility.cjs` and invoke it in BOTH `export-snapshot` (M2b) AND the static build (`src/freebies/data.cjs`, M4) + AI Lab Stack Matcher (`L4`, M5, 13-class allowlist parity).
-- **Rationale:** Prevents `free_trial` or `withdrawn`/`expired` leaks across UI cards, `/freebies/data/catalog.json`, `/freebies/feed.xml`, `/freebies/latest/`, and sitemap (parity check `Q12`).
+- **Rationale:** Withdrawn and expired records are excluded from public discovery. A qualified trial is discoverable through explicit catalog opt-in. The catalog index checks its version against the HTML build and retains the prerendered first page if the index is unavailable.
 
 ### D-4: Honest Unknowns & Anti-Slop Editorial Integrity
 - **Decision:** Unknown metadata MUST remain `null` and render as `"Unknown"` — never fabricated or defaulted to optimistic strings (`"Free"`, `"Global"`, `"★4.9"`). Mockup decorative hype (`"5m ago"`, `"Hot"`, `"Trending"`, notification bell, `"OPEN SOURCE"` blanket claims, invented tools) is strictly prohibited.
@@ -44,3 +44,11 @@ Canonical architecture details also live in `docs/freebies/adr/0001-architecture
 3. **Never commit secrets, `.env*`, `.agents/`, `node_modules/`, `test-results/`, or `playwright-report/`.**
 4. **Honest shortfall allowed on resource counts** — never pad `content/freebies/resources/` with unverified or low-value links (currently 162 verified resources already curated).
 5. **No automatic merge to `main`, no live Cloudflare deploy, and no billing/DNS changes without explicit owner approval.**
+
+
+## Review-branch refinements
+
+- Checked-in editorial records have no HTTP status and consume no upstream request budget. Actual GitHub fetches remain bounded by registry policy.
+- Changed source observations re-enter refinement even when the original candidate sits behind the incremental cursor. Durable publication receipts retain the first-publication time and allow reconciliation after interrupted writes.
+- The publication CLI uses either local SQLite or a Wrangler D1 binding. Remote bindings require explicit configuration and a separate flag. The Worker template remains a health entry point, with content refresh performed by an approved external runner.
+- Keep the case study on the portfolio’s existing template. The River’s semantic footer offers methodology and source pathways without embedding the portfolio’s inquiry modal. Its methodology page links to the existing contact flow and optional case study.

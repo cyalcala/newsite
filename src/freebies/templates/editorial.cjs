@@ -9,7 +9,8 @@ const {
 } = require('../escape.cjs');
 const {
   renderRiverPageShell,
-  renderEmptyOrQuietBanner
+  renderEmptyOrQuietBanner,
+  renderFreshnessSlots
 } = require('./layout.cjs');
 
 function renderLatestPage(data) {
@@ -59,6 +60,7 @@ function renderLatestPage(data) {
       <a class="river-btn river-btn-secondary" href="/freebies/feed.xml">Subscribe via RSS</a>
       <a class="river-btn river-btn-secondary" href="/freebies/recap/">Weekly Recap</a>
     </div>
+    ${renderFreshnessSlots(data.snapshot, { returning: true })}
   </div>
 </section>
 
@@ -222,7 +224,7 @@ function renderAboutPage() {
       <h2>Corrections &amp; Takedown Procedure</h2>
       <p>Maintainers, educators, and visitors can request a correction, license update, or immediate removal at any time:</p>
       <ol>
-        <li>Use the inquiry button below (or the portfolio <a href="/hire/">contact form</a>) and include the resource URL or slug plus the requested change.</li>
+        <li>Use the <a href="/about/#contact">portfolio contact form</a> and include the resource URL or slug plus the requested change.</li>
         <li>Verified takedown or opt-out requests are recorded in the suppression ledger so automated refreshes cannot re-activate the listing.</li>
         <li>Withdrawn or expired URLs resolve to an honest unavailable notice (<code>noindex</code>) or a verified alternative.</li>
       </ol>
@@ -237,7 +239,7 @@ function renderAboutPage() {
       <p>AI Freebies River does not require accounts, login walls, tracking pixels, third-party ad scripts, or behavioral profiling. Local bookmarks on <a href="/freebies/saved/">/freebies/saved/</a> and motion preferences remain strictly in your browser’s <code>localStorage</code>. External links point directly to original contributors so traffic and credit go to them.</p>
       <div class="river-detail-actions">
         <a class="river-btn river-btn-primary" href="/freebies/catalog/">Explore Full Catalog</a>
-        <a class="river-btn river-btn-secondary" href="/work/">See Cyrus Alcala’s Portfolio Work</a>
+        <a class="river-btn river-btn-secondary" href="/work/ai-freebies-river/">How this was built</a>
       </div>
     </div>
   </div>

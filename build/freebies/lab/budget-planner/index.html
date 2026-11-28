@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI Production Budget Planner (L6) — AI Freebies River · Cyrus Alcala</title>
+  <meta name="description" content="Estimate monthly and annual AI production spend using editable, dated assumptions linked to official vendor pricing pages, with CSV and JSON exports.">
+  <link rel="canonical" href="https://cyrusalcala.com/freebies/lab/budget-planner/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI Production Budget Planner (L6) — AI Freebies River · Cyrus Alcala">
+  <meta property="og:description" content="Estimate monthly and annual AI production spend using editable, dated assumptions linked to official vendor pricing pages, with CSV and JSON exports.">
+  <meta property="og:url" content="https://cyrusalcala.com/freebies/lab/budget-planner/">
+  <meta property="og:image" content="https://cyrusalcala.com/assets/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ece7de">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/site.css?v=20260923">
+  <link rel="stylesheet" href="/freebies/river.css?v=20260923">
+  <link rel="stylesheet" href="/freebies/lab/lab.css?v=20260923">
+  <script src="/freebies/river.js?v=20260923" defer></script>
+  <script src="/freebies/lab/tools/common.js?v=20260923" defer></script>
+  <script src="/freebies/lab/tools/budget-planner.js?v=20260923" defer></script>
+  <script src="/freebies/lab/lab.js?v=20260923" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Cyrus Alcala","url":"https://cyrusalcala.com","image":"https://cyrusalcala.com/assets/headshot-dark.webp","sameAs":["https://github.com/cyalcala","https://www.linkedin.com/in/cyrusalcala/"],"knowsAbout":["Web design","Technical writing","Knowledge management","AI automation"]}</script>
+</head>
+<body class="river-layout">
+  
+      <a class="skip" href="#main">Skip to content</a>
+      <header class="river-header">
+  <div class="river-header-inner">
+    <a class="river-brand" href="/freebies/">
+      <svg class="river-brand-mark" viewBox="0 0 36 24" width="32" height="22" aria-hidden="true">
+        <path d="M2 15 C8 7, 14 21, 20 12 C25 5, 30 14, 34 9" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M4 20 C10 14, 16 23, 22 17 C27 12, 31 18, 34 15" fill="none" stroke="#0d8a94" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="river-brand-text">
+        <span class="river-brand-title">AI Freebies River</span>
+        <span class="river-brand-byline">by Cyrus Alcala</span>
+      </span>
+    </a>
+    <nav class="river-nav" aria-label="AI Freebies River navigation">
+      <div class="river-nav-primary"><a class="river-nav-link" href="/freebies/">Discover</a><a class="river-nav-link" href="/freebies/learn/">Learn</a><a class="river-nav-link" href="/freebies/create/">Create</a><a class="river-nav-link" href="/freebies/build/">Build</a><a class="river-nav-link" href="/freebies/earn/">Earn</a><a class="river-nav-link" href="/freebies/connect/">Connect</a></div>
+      <div class="river-nav-utility"><a class="river-nav-utility-link" href="/freebies/collections/">Collections</a><a class="river-nav-utility-link" href="/freebies/lab/" aria-current="page">Lab</a><a class="river-nav-utility-link" href="/freebies/saved/">Saved</a><a class="river-nav-utility-link" href="/freebies/about/">About</a></div>
+    </nav>
+    <details class="river-mobile-nav">
+      <summary class="river-mobile-summary">Menu</summary>
+      <nav class="river-mobile-drawer" aria-label="Mobile River navigation">
+        <a class="river-mobile-link" href="/freebies/">Discover</a><a class="river-mobile-link" href="/freebies/learn/">Learn</a><a class="river-mobile-link" href="/freebies/create/">Create</a><a class="river-mobile-link" href="/freebies/build/">Build</a><a class="river-mobile-link" href="/freebies/earn/">Earn</a><a class="river-mobile-link" href="/freebies/connect/">Connect</a><a class="river-mobile-link" href="/freebies/collections/">Collections</a><a class="river-mobile-link" href="/freebies/lab/" aria-current="page">Lab</a><a class="river-mobile-link" href="/freebies/saved/">Saved</a><a class="river-mobile-link" href="/freebies/about/">About</a>
+      </nav>
+    </details>
+  </div>
+</header>
+      <main id="main">
+      <div class="lab-shell">
+        
+    <nav class="lab-breadcrumb" aria-label="Breadcrumb">
+      <a href="/freebies/">AI Freebies River</a>
+      <span aria-hidden="true">/</span>
+      <a href="/freebies/lab/">AI Lab</a>
+      <span aria-hidden="true">/</span><span>Budget Planner</span>
+    </nav>
+        <section class="lab-hero">
+          <span class="lab-eyebrow">L6 · AI PRODUCTION BUDGET PLANNER</span>
+          <h1>AI Production Budget Planner</h1>
+          <p>Model usage, free-tier deductions, monthly spend, and per-deliverable costs using transparent, editable assumptions. Verify current rates directly on each vendor’s official pricing page.</p>
+        </section>
+
+        <nav class="lab-switcher" aria-label="AI Lab tool switcher"><a class="lab-switcher-link" href="/freebies/lab/">All 6 Lab Tools</a><a class="lab-switcher-link" href="/freebies/lab/prompt-builder/">L1 · Prompt Builder</a><a class="lab-switcher-link" href="/freebies/lab/shot-list/">L2 · Shot-List Composer</a><a class="lab-switcher-link" href="/freebies/lab/template-validator/">L3 · Template &amp; Schema Validator</a><a class="lab-switcher-link" href="/freebies/lab/stack-matcher/">L4 · AI Stack Matcher</a><a class="lab-switcher-link" href="/freebies/lab/caption-validator/">L5 · Caption &amp; SRT Validator</a><a class="lab-switcher-link" href="/freebies/lab/budget-planner/" aria-current="page">L6 · Budget Planner</a></nav>
+
+        <section class="lab-workspace lab-workspace-stack" data-lab-tool="budget-planner" aria-label="AI Production Budget Planner workspace">
+          <div class="lab-panel">
+            <div class="lab-panel-header">
+              <h2>Editable Dated Assumptions</h2>
+              <div class="lab-toolbar">
+                <button type="button" class="lab-btn" data-lab-action="add-row">Add assumption row</button>
+                <button type="button" class="lab-btn" data-lab-action="load-sample">Load default assumptions</button>
+                <button type="button" class="lab-btn" data-lab-action="reset">Reset</button>
+              </div>
+            </div>
+
+            <div class="lab-notice lab-notice-warn">
+              <strong>Planning Estimate Disclaimer:</strong> Editable planning estimate based on dated user assumptions — not guaranteed vendor pricing, live quotes, or projected ROI.
+            </div>
+
+            <div class="lab-status" data-lab-status role="status" aria-live="polite" aria-atomic="true">Ready — calculations run locally with your editable assumptions.</div>
+
+            <div class="lab-metrics-bar">
+              <div class="lab-metric">
+                <span class="lab-metric-label">Estimated monthly total</span>
+                <span class="lab-metric-value" data-lab-el="l6-monthly-total">$4.75</span>
+              </div>
+              <div class="lab-metric">
+                <span class="lab-metric-label">Estimated annual total</span>
+                <span class="lab-metric-value" data-lab-el="l6-annual-total">$56.94</span>
+              </div>
+              <div class="lab-metric">
+                <span class="lab-metric-label">Monthly deliverables sum</span>
+                <span class="lab-metric-value" data-lab-el="l6-deliverables-total">100</span>
+              </div>
+            </div>
+
+            <div class="lab-table-wrap" tabindex="0" role="region" aria-label="Editable budget assumptions table">
+              <table class="lab-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Assumption &amp; unit</th>
+                    <th scope="col">Unit price (USD)</th>
+                    <th scope="col">Free tier / mo</th>
+                    <th scope="col">Units / deliverable</th>
+                    <th scope="col">Deliverables / mo</th>
+                    <th scope="col">Monthly units</th>
+                    <th scope="col">Billable units</th>
+                    <th scope="col">Monthly cost</th>
+                    <th scope="col">Reference source</th>
+                    <th scope="col">Action</th>
+                  </tr>
+                </thead>
+                <tbody data-lab-el="l6-rows"></tbody>
+              </table>
+            </div>
+
+            <ul class="lab-list" data-lab-el="l6-warnings" aria-label="Budget input validation warnings"></ul>
+
+            <div class="lab-toolbar" style="margin-top:16px">
+              <button type="button" class="lab-btn lab-btn-primary" data-lab-action="download-csv">Export CSV (formula-safe)</button>
+              <button type="button" class="lab-btn" data-lab-action="download-json">Export JSON</button>
+              <button type="button" class="lab-btn" data-lab-action="copy-json">Copy JSON summary</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="lab-example-box" aria-labelledby="l6-example-heading">
+          <h2 id="l6-example-heading">Real Example Output (JSON Export Preview)</h2>
+          <p>Calculated from the dated sample assumptions above, including explicit disclaimer metadata:</p>
+          <pre class="lab-pre" tabindex="0" role="region" aria-label="Example budget estimate JSON output">{
+  "schema_version": "1.0.0",
+  "tool": "budget-planner",
+  "disclaimer": "Editable planning estimate based on dated user assumptions — not guaranteed vendor pricing, live quotes, or projected ROI.",
+  "totals": {
+    "rowCount": 6,
+    "totalMonthlyUnits": 858,
+    "totalFreeTierApplied": 260,
+    "totalBillableUnits": 598,
+    "totalDeliverablesPerMonth": 100,
+    "totalMonthlyUsd": 4.745,
+    "totalAnnualUsd": 56.94
+  },
+  "items": [
+    {
+      "id": "text-llm-drafting",
+      "category": "Language Model API",
+      "label": "Script &amp; outline drafting (editable assumption, per 1K tokens)",
+      "unitName": "1K tokens",
+      "unitPriceUsd": 0.002,
+      "freeTierUnits": 0,
+      "unitsPerDeliverable": 12,
+      "deliverablesPerMonth": 20,
+      "referenceDate": "2026-11-28",
+      "sourceLabel": "OpenAI API Pricing (verify current rates)",
+      "sourceUrl": "https://openai.com/api/pricing/",
+      "monthlyUnits": 240,
+      "freeTierApplied": 0,
+      "billableUnits": 240,
+      "monthlyCostUsd": 0.48,
+      "costPerDeliverableUsd": 0.024
+    },
+    {
+      "id": "claude-review-pass",
+      "category": "Language Model API",
+      "label": "Editorial &amp; structured JSON check (editable assumption, per 1K tokens)",
+      "unitName": "1K tokens",
+      "unitPriceUsd": 0.003,
+      "freeTierUnits": 0,
+      "unitsPerDeliverable": 8,
+      "deliverablesPerMonth": 20,
+      "referenceDate": "2026-11-28",
+      "sourceLabel": "Anthropic Pricing (verify current rates)",
+      "sourceUrl": "https://www.anthropic.com/pricing",
+      "monthlyUnits": 160,
+      "freeTierApplied": 0,
+      "billableUnits": 160,
+      "monthlyCostUsd": 0.48,
+      "costPerDeliverableUsd": 0.024
+    },
+    {
+      "id": "gemini-free-tier",
+      "category": "Multimodal API",
+      "label": "Caption / transcript cleanup (editable assumption, per 1K tokens)",
+      "unitName": "1K tokens",
+      "unitPriceUsd": 0.0005,
+      "freeTierUnits": 150,
+      "unitsPerDeliverable": 10,
+      "deliverablesPerMonth": 20,
+      "referenceDate": "2026-11-28",
+      "sourceLabel": "Google AI Studio / Gemini Pricing (verify current rates)",
+      "sourceUrl": "https://ai.google.dev/pricing",
+      "monthlyUnits": 200,
+      "freeTierApplied": 150,
+      "billableUnits": 50,
+      "monthlyCostUsd": 0.025,
+      "costPerDeliverableUsd": 0.0013
+    },
+    {
+      "id": "voice-narration",
+      "category": "Audio / TTS",
+      "label": "Voiceover narration (editable assumption, per 1K characters)",
+      "unitName": "1K chars",
+      "unitPriceUsd": 0.22,
+      "freeTierUnits": 10,
+      "unitsPerDeliverable": 1.5,
+      "deliverablesPerMonth": 12,
+      "referenceDate": "2026-11-28",
+      "sourceLabel": "ElevenLabs Pricing (verify current rates)",
+      "sourceUrl": "https://elevenlabs.io/pricing",
+      "monthlyUnits": 18,
+      "freeTierApplied": 10,
+      "billableUnits": 8,
+      "monthlyCostUsd": 1.76,
+      "costPerDeliverableUsd": 0.1467
+    },
+    {
+      "id": "cloud-gpu-render",
+      "category": "GPU Compute",
+      "label": "On-demand GPU batch render (editable assumption, per GPU minute)",
+      "unitName": "GPU minutes",
+      "unitPriceUsd": 0.015,
+      "freeTierUnits": 0,
+      "unitsPerDeliverable": 15,
+      "deliverablesPerMonth": 8,
+      "referenceDate": "2026-11-28",
+      "sourceLabel": "RunPod Pricing (verify current rates)",
+      "sourceUrl": "https://runpod.io/pricing",
+      "monthlyUnits": 120,
+      "freeTierApplied": 0,
+      "billableUnits": 120,
+      "monthlyCostUsd": 1.8,
+      "costPerDeliverableUsd": 0.225
+    },
+    {
+      "id": "serverless-worker-jobs",
+      "category": "Serverless Compute",
+      "label": "Batch media preprocessing (editable assumption, per compute minute)",
+      "unitName": "compute mins",
+      "unitPriceUsd": 0.01,
+      "freeTierUnits": 100,
+      "unitsPerDeliverable": 6,
+      "deliverablesPerMonth": 20,
+      "referenceDate": "2026-11-28",
+      "sourceLabel": "Modal Pricing (verify current rates)",
+      "sourceUrl": "https://modal.com/pricing",
+      "monthlyUnits": 120,
+      "freeTierApplied": 100,
+      "billableUnits": 20,
+      "monthlyCostUsd": 0.2,
+      "costPerDeliverableUsd": 0.01
+    }
+  ],
+  "warnings": []
+}</pre>
+        </section>
+      </div></main>
+      <footer class="river-subfooter" aria-label="AI Freebies River information and links">
+  <div class="river-container river-subfooter-grid">
+    <div class="river-subfooter-brand">
+      <p class="river-subfooter-title">AI Freebies River · curated by <a href="/about/">Cyrus Alcala</a></p>
+      <p class="river-subfooter-note">Open, static-first directory of free AI learning, creative, builder, and community resources. No accounts, no tracking pixels, no paid placement.</p>
+    </div>
+    <nav class="river-subfooter-links" aria-label="River directory and portfolio links">
+      <a href="/freebies/start/">Start Here</a>
+      <a href="/freebies/catalog/">Full Catalog</a>
+      <a href="/freebies/collections/">Collections &amp; Tracks</a>
+      <a href="/freebies/lab/">AI Lab</a>
+      <a href="/freebies/saved/">Saved Bookmarks</a>
+      <a href="/freebies/about/">Methodology &amp; Takedown</a>
+      <a href="/freebies/feed.xml">RSS Feed</a>
+      <a href="https://remotejobs-ph.pages.dev/" target="_blank" rel="noopener noreferrer">VA Freelance Hub ↗</a>
+      <a href="/work/">Portfolio Work</a>
+      <a href="/about/">About Cyrus</a>
+    </nav>
+  </div>
+</footer>
+    
+</body>
+</html>

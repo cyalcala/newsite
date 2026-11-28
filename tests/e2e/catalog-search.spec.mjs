@@ -342,11 +342,9 @@ test.describe('Catalog & Search — Tier 1 (Happy Path)', () => {
             slug: trialSlug,
             title: 'Simulated Time-Limited Trial Tool',
             summary: '7-day trial fixture to test opt-in exclusion.',
-            access: {
-              ...(catalog.resources[0].access || {}),
-              class: 'free_trial',
-              limits: '7-day trial only',
-            },
+            access_class: 'free_trial',
+            access_limits: '7-day trial only',
+            default_visible: false,
           },
         ],
       };
@@ -383,7 +381,7 @@ test.describe('Catalog & Search — Tier 1 (Happy Path)', () => {
     ).toBe(true);
 
     if (hasTrialToggle) {
-      await trialToggle.click();
+      await page.getByRole('checkbox', { name: /include.*trial/i }).check();
     } else {
       const trialOpt = await accessSelect
         .locator('option')
@@ -392,6 +390,9 @@ test.describe('Catalog & Search — Tier 1 (Happy Path)', () => {
       await accessSelect.selectOption(trialOpt);
     }
 
+    const trialSearch = page.getByRole('searchbox');
+    await trialSearch.fill('Simulated Time-Limited Trial Tool');
+    await trialSearch.press('Enter');
     await expect(page.locator('main#main')).toContainText('Simulated Time-Limited Trial Tool');
 
     checkErrors();

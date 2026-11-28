@@ -8,7 +8,7 @@ import {
   upsertSource
 } from '../lake/repository.ts';
 import { getRiverConfig } from '../shared/config.ts';
-import { computeCanonicalUrlHash } from '../shared/hash.ts';
+import { computeCanonicalUrlHash, sha256Hex } from '../shared/hash.ts';
 import { redactToString } from '../shared/redact.ts';
 import type {
   AccessClass,
@@ -658,7 +658,8 @@ export class GitHubAdapter implements Adapter {
               seenAt: nowIso,
               fetchId,
               initialState: 'observed',
-              metadataJson: JSON.stringify(candidate)
+              metadataJson: JSON.stringify(candidate),
+              observationSha256: sha256Hex(JSON.stringify(repo))
             });
           }
         }

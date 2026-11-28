@@ -11,7 +11,7 @@ import { replayRefinery } from './refine/replay.ts';
 import { getRiverConfig } from './shared/config.ts';
 import { redactToString } from './shared/redact.ts';
 import type { SourceEntry } from './shared/types.ts';
-import { openCatalogDb, type CatalogDb } from './publish/catalog-db.ts';
+import { openCatalogDb, type CatalogDb, type D1DatabaseLike } from './publish/catalog-db.ts';
 import { GATEWAY_AUTHORITY, publishResources } from './publish/gateway.ts';
 import { migrateCatalogDb } from './publish/migrator.ts';
 import { exportCatalogSnapshot } from './publish/snapshot-export.ts';
@@ -26,6 +26,8 @@ export interface ParsedCliArgs {
   outDir: string | null;
   lakePath: string | null;
   catalogPath: string | null;
+  d1Config: string | null;
+  remoteD1: boolean;
   contentDir: string | null;
 }
 
@@ -41,6 +43,8 @@ export function parseCliArgs(argv: readonly string[]): ParsedCliArgs {
     outDir: null,
     lakePath: null,
     catalogPath: null,
+    d1Config: null,
+    remoteD1: false,
     contentDir: null
   };
 
@@ -51,6 +55,11 @@ export function parseCliArgs(argv: readonly string[]): ParsedCliArgs {
     else if (arg === '--json') out.json = true;
     else if (arg === '--github') out.includeGithub = true;
     else if (arg === '--reset-cursor') out.resetCursor = true;
+    else if (arg === '--remote-d1') out.remoteD1 = true;
+    else if (arg === '--d1-config' && argv[i + 1]) {
+      out.d1Config = argv[i + 1];
+      i += 1;
+    }
     else if (arg === '--out-dir' && argv[i + 1]) {
       out.outDir = argv[i + 1];
       i += 1;
@@ -102,6 +111,32 @@ async function openConfiguredLake(args: ParsedCliArgs): Promise<LakeDb | null> {
 
 async function openConfiguredCatalog(args: ParsedCliArgs): Promise<CatalogDb | null> {
   const cfg = getRiverConfig();
+  if (args.remoteD1 && (!args.d1Config || args.local || args.catalogPath)) {
+    throw new Error('--remote-d1 requires --d1-config and cannot be combined with --local or --catalog-db');
+  }
+  if (args.d1Config) {
+    const { getPlatformProxy, unstable_readConfig } = await import('wrangler');
+    const config = unstable_readConfig({ config: args.d1Config });
+    const binding = config.d1_databases.find((database) => database.binding === 'RIVER_CATALOG_DB');
+    if (!binding || (args.remoteD1 && (!binding.remote || !binding.database_id || /^0+-0+-0+-0+-0+$/.test(binding.database_id)))) {
+      throw new Error('Configure the RIVER_CATALOG_DB binding before opening the catalog');
+    }
+
+    const proxy = await getPlatformProxy<{ RIVER_CATALOG_DB: D1DatabaseLike }>({
+      configPath: args.d1Config,
+      remoteBindings: args.remoteD1,
+      envFiles: [],
+      persist: { path: path.join(cfg.rootDir, '.river-local', 'd1-proxy') }
+    });
+    try {
+      const db = await openCatalogDb({ d1: proxy.env.RIVER_CATALOG_DB });
+      if (!args.remoteD1) await migrateCatalogDb(db);
+      return { ...db, close: async () => { await proxy.dispose(); } };
+    } catch (error) {
+      await proxy.dispose();
+      throw error;
+    }
+  }
   if (args.local || args.catalogPath) {
     const localFile = args.catalogPath ?? path.join(cfg.rootDir, '.river-local', 'catalog.sqlite');
     fs.mkdirSync(path.dirname(localFile), { recursive: true });
@@ -163,9 +198,10 @@ export async function runRiverCli(argv: readonly string[]): Promise<{ ok: boolea
             now: nowIso
           });
         }
-        const summary = { status: 'ok', curated: curatedRes, github: githubRes };
-        await finishRun(lakeDb, runId, 'ok', summary);
-        return { ok: true, data: summary };
+        const success = curatedRes.status === 'ok' && (!githubRes || githubRes.status === 'ok');
+        const summary = { status: success ? 'ok' : 'incomplete', curated: curatedRes, github: githubRes };
+        await finishRun(lakeDb, runId, success ? 'ok' : 'failed', summary);
+        return { ok: success, data: summary };
       } catch (err) {
         await finishRun(lakeDb, runId, 'failed', { error: redactToString(err) });
         throw err;
@@ -203,6 +239,7 @@ export async function runRiverCli(argv: readonly string[]): Promise<{ ok: boolea
       const result = await publishResources(lakeDb, catalogDb, {
         authority: GATEWAY_AUTHORITY,
         dryRun: args.dryRun,
+        sourceRegistry: loadSourceRegistryMap(cfg.contentDir),
         now: nowIso
       });
       return { ok: result.status !== 'skipped_not_configured', data: result };

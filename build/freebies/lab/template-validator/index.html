@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Template Variable Tester &amp; JSON Schema Validator (L3) — AI Freebies River · Cyrus Alcala</title>
+  <meta name="description" content="Test {{variable}} interpolation for missing or unused keys and validate JSON payloads against bounded JSON Schema rules locally.">
+  <link rel="canonical" href="https://cyrusalcala.com/freebies/lab/template-validator/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Template Variable Tester &amp; JSON Schema Validator (L3) — AI Freebies River · Cyrus Alcala">
+  <meta property="og:description" content="Test {{variable}} interpolation for missing or unused keys and validate JSON payloads against bounded JSON Schema rules locally.">
+  <meta property="og:url" content="https://cyrusalcala.com/freebies/lab/template-validator/">
+  <meta property="og:image" content="https://cyrusalcala.com/assets/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ece7de">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/site.css?v=20260923">
+  <link rel="stylesheet" href="/freebies/river.css?v=20260923">
+  <link rel="stylesheet" href="/freebies/lab/lab.css?v=20260923">
+  <script src="/freebies/river.js?v=20260923" defer></script>
+  <script src="/freebies/lab/tools/common.js?v=20260923" defer></script>
+  <script src="/freebies/lab/tools/template-validator.js?v=20260923" defer></script>
+  <script src="/freebies/lab/lab.js?v=20260923" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Cyrus Alcala","url":"https://cyrusalcala.com","image":"https://cyrusalcala.com/assets/headshot-dark.webp","sameAs":["https://github.com/cyalcala","https://www.linkedin.com/in/cyrusalcala/"],"knowsAbout":["Web design","Technical writing","Knowledge management","AI automation"]}</script>
+</head>
+<body class="river-layout">
+  
+      <a class="skip" href="#main">Skip to content</a>
+      <header class="river-header">
+  <div class="river-header-inner">
+    <a class="river-brand" href="/freebies/">
+      <svg class="river-brand-mark" viewBox="0 0 36 24" width="32" height="22" aria-hidden="true">
+        <path d="M2 15 C8 7, 14 21, 20 12 C25 5, 30 14, 34 9" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M4 20 C10 14, 16 23, 22 17 C27 12, 31 18, 34 15" fill="none" stroke="#0d8a94" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="river-brand-text">
+        <span class="river-brand-title">AI Freebies River</span>
+        <span class="river-brand-byline">by Cyrus Alcala</span>
+      </span>
+    </a>
+    <nav class="river-nav" aria-label="AI Freebies River navigation">
+      <div class="river-nav-primary"><a class="river-nav-link" href="/freebies/">Discover</a><a class="river-nav-link" href="/freebies/learn/">Learn</a><a class="river-nav-link" href="/freebies/create/">Create</a><a class="river-nav-link" href="/freebies/build/">Build</a><a class="river-nav-link" href="/freebies/earn/">Earn</a><a class="river-nav-link" href="/freebies/connect/">Connect</a></div>
+      <div class="river-nav-utility"><a class="river-nav-utility-link" href="/freebies/collections/">Collections</a><a class="river-nav-utility-link" href="/freebies/lab/" aria-current="page">Lab</a><a class="river-nav-utility-link" href="/freebies/saved/">Saved</a><a class="river-nav-utility-link" href="/freebies/about/">About</a></div>
+    </nav>
+    <details class="river-mobile-nav">
+      <summary class="river-mobile-summary">Menu</summary>
+      <nav class="river-mobile-drawer" aria-label="Mobile River navigation">
+        <a class="river-mobile-link" href="/freebies/">Discover</a><a class="river-mobile-link" href="/freebies/learn/">Learn</a><a class="river-mobile-link" href="/freebies/create/">Create</a><a class="river-mobile-link" href="/freebies/build/">Build</a><a class="river-mobile-link" href="/freebies/earn/">Earn</a><a class="river-mobile-link" href="/freebies/connect/">Connect</a><a class="river-mobile-link" href="/freebies/collections/">Collections</a><a class="river-mobile-link" href="/freebies/lab/" aria-current="page">Lab</a><a class="river-mobile-link" href="/freebies/saved/">Saved</a><a class="river-mobile-link" href="/freebies/about/">About</a>
+      </nav>
+    </details>
+  </div>
+</header>
+      <main id="main">
+      <div class="lab-shell">
+        
+    <nav class="lab-breadcrumb" aria-label="Breadcrumb">
+      <a href="/freebies/">AI Freebies River</a>
+      <span aria-hidden="true">/</span>
+      <a href="/freebies/lab/">AI Lab</a>
+      <span aria-hidden="true">/</span><span>Template &amp; Schema Validator</span>
+    </nav>
+        <section class="lab-hero">
+          <span class="lab-eyebrow">L3 · TEMPLATE &amp; JSON SCHEMA VALIDATOR</span>
+          <h1>Prompt Template Tester &amp; JSON Schema Validator</h1>
+          <p>Verify <code>{{variable}}</code> completeness with single-pass rendering and validate structured JSON outputs with bounded recursion and prototype-pollution guards.</p>
+        </section>
+
+        <nav class="lab-switcher" aria-label="AI Lab tool switcher"><a class="lab-switcher-link" href="/freebies/lab/">All 6 Lab Tools</a><a class="lab-switcher-link" href="/freebies/lab/prompt-builder/">L1 · Prompt Builder</a><a class="lab-switcher-link" href="/freebies/lab/shot-list/">L2 · Shot-List Composer</a><a class="lab-switcher-link" href="/freebies/lab/template-validator/" aria-current="page">L3 · Template &amp; Schema Validator</a><a class="lab-switcher-link" href="/freebies/lab/stack-matcher/">L4 · AI Stack Matcher</a><a class="lab-switcher-link" href="/freebies/lab/caption-validator/">L5 · Caption &amp; SRT Validator</a><a class="lab-switcher-link" href="/freebies/lab/budget-planner/">L6 · Budget Planner</a></nav>
+
+        <section class="lab-workspace" data-lab-tool="template-validator" aria-label="Template and JSON Schema validator workspace">
+          <div class="lab-panel">
+            <div class="lab-panel-header">
+              <h2>1. Template &amp; JSON Inputs</h2>
+              <div class="lab-toolbar">
+                <button type="button" class="lab-btn" data-lab-action="load-sample">Load sample</button>
+                <button type="button" class="lab-btn" data-lab-action="reset">Reset</button>
+              </div>
+            </div>
+
+            <div class="lab-field">
+              <label class="lab-label" for="l3-template">Template text (<code>{{variables}}</code>)</label>
+              <textarea class="lab-textarea lab-textarea-mono" id="l3-template" rows="4">Project: {{project_name}}
+Owner: {{owner_name}}
+Deliverable: {{deliverable}}
+Target runtime: {{runtime}}</textarea>
+            </div>
+            <div class="lab-field">
+              <label class="lab-label" for="l3-variables">Variable values (JSON object)</label>
+              <textarea class="lab-textarea lab-textarea-mono" id="l3-variables" rows="5">{
+  "project_name": "Barangay Clinic Queue Board",
+  "owner_name": "Maria Santos",
+  "deliverable": "Static HTML status page",
+  "runtime": "Offline tablet browser",
+  "notes": "Not referenced in template"
+}</textarea>
+            </div>
+            <div class="lab-field">
+              <label class="lab-label" for="l3-data">JSON data payload to validate</label>
+              <textarea class="lab-textarea lab-textarea-mono" id="l3-data" rows="6">{
+  "project_name": "Barangay Clinic Queue Board",
+  "max_items": 12,
+  "offline_ready": true,
+  "tags": [
+    "clinic",
+    "accessibility"
+  ]
+}</textarea>
+            </div>
+            <div class="lab-field">
+              <label class="lab-label" for="l3-schema">JSON Schema</label>
+              <textarea class="lab-textarea lab-textarea-mono" id="l3-schema" rows="8">{
+  "type": "object",
+  "required": [
+    "project_name",
+    "max_items",
+    "offline_ready"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "project_name": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 80
+    },
+    "max_items": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50
+    },
+    "offline_ready": {
+      "type": "boolean"
+    },
+    "tags": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      }
+    }
+  }
+}</textarea>
+            </div>
+          </div>
+
+          <div class="lab-panel">
+            <div class="lab-panel-header">
+              <h2>2. Validation Results</h2>
+            </div>
+            <div class="lab-status" data-lab-status role="status" aria-live="polite" aria-atomic="true">Ready — validation runs locally with depth and size caps.</div>
+            <div class="lab-toolbar">
+              <button type="button" class="lab-btn lab-btn-primary" data-lab-action="validate">Validate now</button>
+              <button type="button" class="lab-btn" data-lab-action="copy-template">Copy rendered template</button>
+              <button type="button" class="lab-btn" data-lab-action="download-report">Download report .json</button>
+            </div>
+
+            <h3>Template Variable Check</h3>
+            <div class="lab-badge-row" data-lab-el="l3-template-badges"></div>
+            <pre class="lab-pre" data-lab-el="l3-template-output" tabindex="0" role="region" aria-label="Rendered template output">Project: Barangay Clinic Queue Board
+Owner: Maria Santos
+Deliverable: Static HTML status page
+Target runtime: Offline tablet browser</pre>
+
+            <h3 style="margin-top:16px">JSON Schema Check</h3>
+            <div class="lab-notice lab-notice-ok" data-lab-el="l3-schema-banner">Valid JSON — matches schema with 0 errors.</div>
+            <ul class="lab-list" data-lab-el="l3-schema-errors"></ul>
+          </div>
+        </section>
+
+        <section class="lab-example-box" aria-labelledby="l3-example-heading">
+          <h2 id="l3-example-heading">Real Example Output (Template &amp; Schema Report)</h2>
+          <p>Sample output demonstrating unused-variable detection (<code>notes</code>) alongside valid schema confirmation:</p>
+          <pre class="lab-pre" tabindex="0" role="region" aria-label="Example template and schema validation report">{
+  "template_missing": [],
+  "template_unused": [
+    "notes"
+  ],
+  "schema_valid": true,
+  "schema_errors": []
+}</pre>
+        </section>
+      </div></main>
+      <footer class="river-subfooter" aria-label="AI Freebies River information and links">
+  <div class="river-container river-subfooter-grid">
+    <div class="river-subfooter-brand">
+      <p class="river-subfooter-title">AI Freebies River · curated by <a href="/about/">Cyrus Alcala</a></p>
+      <p class="river-subfooter-note">Open, static-first directory of free AI learning, creative, builder, and community resources. No accounts, no tracking pixels, no paid placement.</p>
+    </div>
+    <nav class="river-subfooter-links" aria-label="River directory and portfolio links">
+      <a href="/freebies/start/">Start Here</a>
+      <a href="/freebies/catalog/">Full Catalog</a>
+      <a href="/freebies/collections/">Collections &amp; Tracks</a>
+      <a href="/freebies/lab/">AI Lab</a>
+      <a href="/freebies/saved/">Saved Bookmarks</a>
+      <a href="/freebies/about/">Methodology &amp; Takedown</a>
+      <a href="/freebies/feed.xml">RSS Feed</a>
+      <a href="https://remotejobs-ph.pages.dev/" target="_blank" rel="noopener noreferrer">VA Freelance Hub ↗</a>
+      <a href="/work/">Portfolio Work</a>
+      <a href="/about/">About Cyrus</a>
+    </nav>
+  </div>
+</footer>
+    
+</body>
+</html>

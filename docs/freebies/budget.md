@@ -1,25 +1,13 @@
-# AI Freebies River — Cost & Free-Tier Budget Model (Deliverable D5)
+# River cost and quota controls
 
-**Objective:** Operate AI Freebies River at **$0/month** on Cloudflare + Turso + GitHub free tiers with zero per-visitor database reads and conservative hard caps.
+Target zero incremental recurring spend within shared free allowances. Confirm account-level headroom before approving any scheduled or remote run.
 
----
+| Surface | Observed locally | Operating control |
+| --- | --- | --- |
+| Public serving | Static HTML, JSON and RSS. Zero visitor database reads or inference calls. | Keep Pages serving the reviewed build. The browser polls a 149-byte version payload while foregrounded and uses ETags where available. |
+| Catalog publication | 162 updates to the initial empty catalog in one local D1 batch with 487 SQL statements. Two no-change repeats confirmed zero publications. | Gateway limits staged intents to 250 per default run, estimates writes before committing and uses at most 100 parameters per statement. The 5,000 default write threshold applies to the individual batch estimate. It does not meter the shared account. |
+| Private lake | 4.60 MB after one initial and two repeat runs. | Default payload record cap is 65,536 bytes and default expiry is 30 days. The operator must verify that retention pruning runs before unattended scheduling. |
+| GitHub | Zero requests for the seed import. Bounded public smoke checks are recorded separately. | Registry limits HTTP requests. Keep the adapter optional. Avoid overlapping runs and stop when reported remaining quota falls below its threshold. |
+| Advisory and image tooling | Local art, PNG and audit generation. No paid inference calls. | Jev runs offline in CI. Third-party LLM keys are optional developer tooling. |
 
-## 1. Local Benchmarked Measurements vs Modeled Production Budgets
-
-| Metric | Local Measured Baseline | Modeled Production Ceiling | Free-Tier Allowance (Reference) |
-|---|---|---|---|
-| **Static Site Build (`npm run build`)** | 43 pages, `< 2 s` locally | ~2–5 s per rebuild | GitHub Actions / CF Pages free builds (500/mo) |
-| **Per-Visitor DB Reads (`/freebies/*`)** | **0** (all static HTML + JSON) | **0** | Cloudflare D1: 5M rows read/day free |
-| **Gateway D1 Writes per Run** | ~3 SQL statements per changed intent + 1 `catalog_meta` write | Hard cap `<= 5,000` writes/run (`DEFAULT_MAX_DAILY_WRITES`) | Cloudflare D1: 100k rows written/day free |
-| **Lake Fetch Payload Cap** | `65,536` bytes/fetch (`RIVER_FETCH_MAX_BYTES`), 30-day TTL prune | `< 20 MB` total lake storage | Turso Starter: 5–9 GB storage, 500M+ row reads/mo |
-| **GitHub API Calls** | 0 without `--github`; bounded pagination with ETag/`304` | `<= 60` req/run (`sources.registry.json` `rate_budget`) | GitHub REST authenticated: 5,000 req/hr |
-| **External Paid AI / Image APIs** | **$0** (0 runtime/build LLM calls; local SVG + `sharp`) | **$0** | N/A (prohibited by architecture) |
-
----
-
-## 2. Hard Quota Guardrails
-
-1. `gateway.ts` refuses batches exceeding `maxDailyWrites` (`5,000` default) before executing `catalogDb.batch()`.
-2. `catalog-db.ts` enforces `<= 100` bound parameters per SQL statement and chunks `reconcileUncertainIntents()` at `<= 90` parameters.
-3. `curated.ts` and `github.ts` respect `rate_budget.requests_per_run` and `ETag` conditional requests (`304 Not Modified`).
-4. Client freshness polling (`src/freebies/river.js`) polls tiny `/freebies/data/version.json` (`~125` bytes) every `60–120 s` only while `document.visibilityState === 'visible'`.
+Cloudflare Worker CPU/requests, D1 billed rows, Turso usage and shared Actions minutes are unknown. For the first isolated rehearsal, capture available quota before and after one dry run, one bounded real run and two repeats. Stop before the smallest shared limit or when a service returns a quota warning. Record the exact allowance and approved cadence in the owner’s runbook before enabling automation. See [setup](setup.md) and [local measurements](benchmark.md).

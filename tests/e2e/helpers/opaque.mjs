@@ -335,6 +335,17 @@ export async function runAxeScan(page, options = {}) {
   return results;
 }
 
+export async function installClipboardSpy(page, captureKey) {
+  await page.addInitScript((key) => {
+    window[key] = null;
+    Object.defineProperty(navigator, 'share', { value: undefined, configurable: true });
+    Object.defineProperty(navigator, 'clipboard', {
+      value: { writeText: async (text) => { window[key] = String(text); } },
+      configurable: true
+    });
+  }, captureKey);
+}
+
 export function assertNoConsoleOrPageErrors(page, options = {}) {
   const errors = [];
   const ignorePatterns = options.ignore || [];
@@ -350,6 +361,10 @@ export function assertNoConsoleOrPageErrors(page, options = {}) {
     if (msg.type() === 'error') {
       const rawText = msg.text();
       const text = `console.error: ${rawText}`;
+      if (options.expected404?.length && /\b404\b/.test(rawText)) {
+        const location = msg.location().url;
+        if (location && options.expected404.some((path) => new URL(location, BASE_URL).pathname === path)) return;
+      }
       if (!matchesIgnored(rawText) && !matchesIgnored(text)) errors.push(text);
     }
   });

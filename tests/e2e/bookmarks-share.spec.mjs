@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 import {
   BASE_URL,
+  installClipboardSpy,
   MOBILE_VIEWPORTS,
   VIEWPORT_DIMENSIONS,
   fetchCatalogIndex,
@@ -23,70 +24,6 @@ const readDownloadText = async (download) => {
   return Buffer.concat(chunks).toString('utf8');
 };
 
-const installClipboardSpy = async (page, context, varName = '__copiedText') => {
-  await context.grantPermissions(['clipboard-read', 'clipboard-write']).catch(() => {});
-  await page.addInitScript((key) => {
-    window[key] = null;
-    const stubWrite = async (txt) => {
-      window[key] = String(txt);
-    };
-    const stubRead = async () => window[key] || '';
-    try {
-      Object.defineProperty(navigator, 'share', { value: undefined, configurable: true });
-    } catch {
-      // ignore
-    }
-    try {
-      if (navigator.clipboard) {
-        const origWrite = navigator.clipboard.writeText?.bind(navigator.clipboard);
-        try {
-          Object.defineProperty(navigator.clipboard, 'writeText', {
-            configurable: true,
-            value: async (txt) => {
-              window[key] = String(txt);
-              if (origWrite) {
-                try { await origWrite(txt); } catch { /* captured */ }
-              }
-            },
-          });
-          Object.defineProperty(navigator.clipboard, 'readText', {
-            configurable: true,
-            value: stubRead,
-          });
-          return;
-        } catch {
-          // fall through to prototype
-        }
-      }
-      if (typeof Clipboard !== 'undefined' && Clipboard.prototype) {
-        const protoOrig = Clipboard.prototype.writeText;
-        Object.defineProperty(Clipboard.prototype, 'writeText', {
-          configurable: true,
-          value: async function (txt) {
-            window[key] = String(txt);
-            if (protoOrig) {
-              try { await protoOrig.call(this, txt); } catch { /* captured */ }
-            }
-          },
-        });
-      } else {
-        Object.defineProperty(navigator, 'clipboard', {
-          configurable: true,
-          value: { writeText: stubWrite, readText: stubRead },
-        });
-      }
-    } catch {
-      try {
-        Object.defineProperty(navigator, 'clipboard', {
-          configurable: true,
-          value: { writeText: stubWrite, readText: stubRead },
-        });
-      } catch {
-        // ignore
-      }
-    }
-  }, varName);
-};
 
 test.describe('Tier 1 — Local Bookmarks & Frictionless Sharing', () => {
   test('Save bookmarks in localStorage without account & persist across reload', async ({ page, request }) => {
@@ -191,16 +128,16 @@ test.describe('Tier 1 — Local Bookmarks & Frictionless Sharing', () => {
     await checkErrors();
   });
 
-  test('Share / Copy link in <=2 interactions + aria-live confirmation on resource, kit & track', async ({ page, request, context }) => {
+  test('Share / Copy link in <=2 interactions + aria-live confirmation on resource, kit & track', async ({ page, request }) => {
     const checkErrors = assertNoConsoleOrPageErrors(page);
-    await installClipboardSpy(page, context, '__copiedText');
+    await installClipboardSpy(page, '__copiedText');
 
     const resources = extractResources(await fetchCatalogIndex(request));
     expect(resources.length).toBeGreaterThan(0);
 
     await page.goto('/freebies/collections/');
-    const kitHref = await page.locator('main a[href*="/freebies/kits/"]').first().getAttribute('href');
-    const trackHref = await page.locator('main a[href*="/freebies/tracks/"]').first().getAttribute('href');
+    const kitHref = await page.locator('main a[href^="/freebies/kits/"]:not([href="/freebies/kits/"])').first().getAttribute('href');
+    const trackHref = await page.locator('main a[href^="/freebies/tracks/"]:not([href="/freebies/tracks/"])').first().getAttribute('href');
     expect(kitHref).toBeTruthy();
     expect(trackHref).toBeTruthy();
 
@@ -238,7 +175,7 @@ test.describe('Tier 1 — Local Bookmarks & Frictionless Sharing', () => {
     expect(resources.length).toBeGreaterThan(0);
 
     await page.goto('/freebies/collections/');
-    const kitHref = await page.locator('main a[href*="/freebies/kits/"]').first().getAttribute('href');
+    const kitHref = await page.locator('main a[href^="/freebies/kits/"]:not([href="/freebies/kits/"])').first().getAttribute('href');
     expect(kitHref).toBeTruthy();
 
     const urls = [
@@ -285,7 +222,7 @@ test.describe('Tier 1 — Local Bookmarks & Frictionless Sharing', () => {
     });
 
     await page.goto('/freebies/collections/');
-    const kitHref = await page.locator('main a[href*="/freebies/kits/"]').first().getAttribute('href');
+    const kitHref = await page.locator('main a[href^="/freebies/kits/"]:not([href="/freebies/kits/"])').first().getAttribute('href');
     expect(kitHref).toBeTruthy();
 
     for (const target of [`/freebies/r/${resources[0].slug}/`, kitHref]) {
@@ -401,8 +338,9 @@ test.describe('Tier 2 — Bookmarks & Share Resilience, Edge Cases & A11y', () =
     const resources = extractResources(await fetchCatalogIndex(request));
     expect(resources.length).toBeGreaterThan(0);
 
-    // Case 1: clipboard rejected, no navigator.share
+    // Case 1: both clipboard methods are denied and native sharing is unavailable.
     await page.addInitScript(() => {
+      document.execCommand = () => false;
       try {
         Object.defineProperty(navigator, 'share', { value: undefined, configurable: true });
       } catch {
@@ -511,9 +449,9 @@ test.describe('Tier 2 — Bookmarks & Share Resilience, Edge Cases & A11y', () =
     await checkErrors();
   });
 
-  test('Mobile (320, 360, 390, 430) + keyboard-only + Axe scan on resource & /freebies/saved/', async ({ page, request, context }) => {
+  test('Mobile (320, 360, 390, 430) + keyboard-only + Axe scan on resource & /freebies/saved/', async ({ page, request }) => {
     const checkErrors = assertNoConsoleOrPageErrors(page);
-    await installClipboardSpy(page, context, '__kbCopied');
+    await installClipboardSpy(page, '__kbCopied');
 
     const resources = extractResources(await fetchCatalogIndex(request));
     expect(resources.length).toBeGreaterThan(0);

@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 import {
   BASE_URL,
+  installClipboardSpy,
   fetchCatalogIndex,
   fetchVersionJson,
   discoverJourneyLinks,
@@ -20,70 +21,6 @@ const toPath = (item) => {
   return raw;
 };
 
-const installClipboardSpy = async (page, context, varName = '__copiedPrompt') => {
-  await context.grantPermissions(['clipboard-read', 'clipboard-write']).catch(() => {});
-  await page.addInitScript((key) => {
-    window[key] = null;
-    const stubWrite = async (txt) => {
-      window[key] = String(txt);
-    };
-    const stubRead = async () => window[key] || '';
-    try {
-      Object.defineProperty(navigator, 'share', { value: undefined, configurable: true });
-    } catch {
-      // ignore
-    }
-    try {
-      if (navigator.clipboard) {
-        const origWrite = navigator.clipboard.writeText?.bind(navigator.clipboard);
-        try {
-          Object.defineProperty(navigator.clipboard, 'writeText', {
-            configurable: true,
-            value: async (txt) => {
-              window[key] = String(txt);
-              if (origWrite) {
-                try { await origWrite(txt); } catch { /* captured */ }
-              }
-            },
-          });
-          Object.defineProperty(navigator.clipboard, 'readText', {
-            configurable: true,
-            value: stubRead,
-          });
-          return;
-        } catch {
-          // fall through
-        }
-      }
-      if (typeof Clipboard !== 'undefined' && Clipboard.prototype) {
-        const protoOrig = Clipboard.prototype.writeText;
-        Object.defineProperty(Clipboard.prototype, 'writeText', {
-          configurable: true,
-          value: async function (txt) {
-            window[key] = String(txt);
-            if (protoOrig) {
-              try { await protoOrig.call(this, txt); } catch { /* captured */ }
-            }
-          },
-        });
-      } else {
-        Object.defineProperty(navigator, 'clipboard', {
-          configurable: true,
-          value: { writeText: stubWrite, readText: stubRead },
-        });
-      }
-    } catch {
-      try {
-        Object.defineProperty(navigator, 'clipboard', {
-          configurable: true,
-          value: { writeText: stubWrite, readText: stubRead },
-        });
-      } catch {
-        // ignore
-      }
-    }
-  }, varName);
-};
 
 const ERROR_IGNORE_PATTERNS = [/Failed to load resource|status of 50[03]|net::ERR_FAILED/i];
 
@@ -165,9 +102,9 @@ test.describe('Tier 4 — Real-World End-to-End Application Scenarios (v3/v5/v7/
     await checkErrors();
   });
 
-  test('Scenario 3: Phone-only creator -> cinematic prompt / no-GPU workflow (<2 min)', async ({ page, context }) => {
+  test('Scenario 3: Phone-only creator -> cinematic prompt / no-GPU workflow (<2 min)', async ({ page }) => {
     const checkErrors = assertNoConsoleOrPageErrors(page);
-    await installClipboardSpy(page, context, '__copiedPrompt');
+    await installClipboardSpy(page, '__copiedPrompt');
     await page.setViewportSize({ width: 360, height: 800 });
 
     const startMs = Date.now();
@@ -266,7 +203,7 @@ test.describe('Tier 4 — Real-World End-to-End Application Scenarios (v3/v5/v7/
     expect(vafhRel).toContain('noopener');
     expect(vafhRel).toContain('noreferrer');
 
-    const starterKitLink = page.locator('main a[href*="/freebies/kits/"]').filter({ hasText: /filipino|va|starter/i }).first();
+    const starterKitLink = page.locator('main a[href^="/freebies/kits/"]:not([href="/freebies/kits/"])').filter({ hasText: /filipino|va|starter/i }).first();
     await expect(starterKitLink).toBeVisible();
     await starterKitLink.click();
     await expect(page).toHaveURL(/\/freebies\/kits\//);
@@ -285,13 +222,14 @@ test.describe('Tier 4 — Real-World End-to-End Application Scenarios (v3/v5/v7/
     expect(kitVafhRel).toContain('noopener');
     expect(kitVafhRel).toContain('noreferrer');
 
-    const stages = page.locator('main section');
+    const stages = page.getByRole('region', { name: 'Step-by-step Pathway' }).locator('ol > li');
     const stageCount = await stages.count();
     expect(stageCount).toBeGreaterThan(0);
     let totalStageCards = 0;
     for (let i = 0; i < stageCount; i++) {
-      const stageItems = stages.nth(i).locator('article, [data-recommendation], li:has(a[href*="/freebies/r/"])');
-      const count = await stageItems.count();
+      const links = await stages.nth(i).locator('a[href^="/freebies/r/"]').all();
+      const hrefs = await Promise.all(links.map((link) => link.getAttribute('href')));
+      const count = new Set(hrefs).size;
       if (count > 0) {
         totalStageCards += count;
         expect(count).toBeLessThanOrEqual(3);
@@ -328,12 +266,12 @@ test.describe('Tier 4 — Real-World End-to-End Application Scenarios (v3/v5/v7/
     await checkErrors();
   });
 
-  test('Scenario 7: Founder / educator shares kit in <=2 interactions + recipient opens without wall', async ({ page, browser, context }) => {
+  test('Scenario 7: Founder / educator shares kit in <=2 interactions + recipient opens without wall', async ({ page, browser }) => {
     const checkErrors = assertNoConsoleOrPageErrors(page);
-    await installClipboardSpy(page, context, '__kitShared');
+    await installClipboardSpy(page, '__kitShared');
 
     await page.goto('/freebies/collections/');
-    const kitLink = page.locator('main a[href*="/freebies/kits/"]').first();
+    const kitLink = page.locator('main a[href^="/freebies/kits/"]:not([href="/freebies/kits/"])').first();
     const kitHref = await kitLink.getAttribute('href');
     await kitLink.click();
     await expect(page).toHaveURL(/\/freebies\/kits\//);
@@ -403,6 +341,15 @@ test.describe('Tier 4 — Real-World End-to-End Application Scenarios (v3/v5/v7/
     await expect(search).toHaveValue('ai');
     expect(await page.evaluate(() => window.scrollY)).toBe(scrollY);
 
+    // The higher version is seen after the matching HTML build reaches the visitor.
+    await page.route('**/freebies/', async (route) => {
+      const original = await route.fetch();
+      const html = (await original.text()).replace(
+        `data-catalog-version="${baseVersion.catalog_version}"`,
+        `data-catalog-version="${baseVersion.catalog_version + 1}"`
+      );
+      await route.fulfill({ response: original, body: html });
+    });
     await page.goto('/freebies/');
     await expect(page.locator('main').getByText(/since your last visit|what changed|new since/i).first()).toBeVisible();
 
@@ -429,6 +376,7 @@ test.describe('Tier 4 — Real-World End-to-End Application Scenarios (v3/v5/v7/
     await page.locator('main a[href*="/work/ai-freebies-river"]').first().click();
     await expect(page).toHaveURL(/\/work\/ai-freebies-river\/?/);
 
+    await page.locator('main summary').filter({ hasText: 'Engineering, knowledge and process evidence' }).click();
     const caseText = await page.locator('main').innerText();
     expect(caseText).toMatch(/problem/i);
     expect(caseText).toMatch(/forward deployed|\bfde\b/i);
@@ -499,9 +447,9 @@ test.describe('Tier 4 — Real-World End-to-End Application Scenarios (v3/v5/v7/
     await checkErrors();
   });
 
-  test('Scenario 11: VA builds an automation plan (v3 journey 3)', async ({ page, context }) => {
+  test('Scenario 11: VA builds an automation plan (v3 journey 3)', async ({ page }) => {
     const checkErrors = assertNoConsoleOrPageErrors(page);
-    await installClipboardSpy(page, context, '__vaCopied');
+    await installClipboardSpy(page, '__vaCopied');
 
     const externalCalls = [];
     page.on('request', (req) => {
@@ -514,7 +462,7 @@ test.describe('Tier 4 — Real-World End-to-End Application Scenarios (v3/v5/v7/
     await assertSingleH1AndMainLandmark(page);
     await expect(page.locator('main a[href*="remotejobs-ph.pages.dev"]').first()).toBeVisible();
 
-    const sections = page.locator('main section');
+    const sections = page.getByRole('region', { name: 'Guided steps' }).locator('section');
     for (let i = 0; i < (await sections.count()); i++) {
       const cards = sections.nth(i).locator('article, [data-recommendation], li:has(a[href*="/freebies/r/"])');
       if ((await cards.count()) > 0) {
