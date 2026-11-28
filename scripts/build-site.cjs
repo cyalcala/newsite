@@ -327,9 +327,12 @@ ${bodyOpenTag}
 fs.writeFileSync('build/site.css', fs.readFileSync('src/fonts.css', 'utf8') + '\n' + fs.readFileSync('src/site.css', 'utf8'));
 fs.copyFileSync('src/site.js', 'build/site.js');
 
-if (fs.existsSync('src/freebies/river.css')) {
-  fs.mkdirSync('build/freebies', { recursive: true });
-  fs.copyFileSync('src/freebies/river.css', 'build/freebies/river.css');
+for (const stylesheet of ['river.css', 'home.css']) {
+  const source = `src/freebies/${stylesheet}`;
+  if (fs.existsSync(source)) {
+    fs.mkdirSync('build/freebies', { recursive: true });
+    fs.copyFileSync(source, `build/freebies/${stylesheet}`);
+  }
 }
 if (fs.existsSync('src/freebies/river.js')) {
   fs.mkdirSync('build/freebies', { recursive: true });

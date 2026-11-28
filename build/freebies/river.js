@@ -834,18 +834,14 @@
       if (toggleBtn) {
         const userStopped = userPaused || reducedMotion;
         toggleBtn.setAttribute('aria-pressed', userStopped ? 'true' : 'false');
-        toggleBtn.textContent = userStopped ? 'Resume river motion' : 'Pause river motion';
+        toggleBtn.disabled = reducedMotion;
+        toggleBtn.textContent = reducedMotion ? 'River motion reduced by device' : (userPaused ? 'Resume river motion' : 'Pause river motion');
       }
     }
 
     if (toggleBtn) {
       toggleBtn.addEventListener('click', function () {
-        if (reducedMotion && !userPaused) {
-          reducedMotion = false;
-          userPaused = false;
-        } else {
-          userPaused = !userPaused;
-        }
+        userPaused = !userPaused;
         writeStorage(MOTION_KEY, userPaused ? '1' : '0');
         applyMotionState();
       });
@@ -1365,7 +1361,7 @@
     initialized = true;
     document.addEventListener('keydown', function (event) {
       if (event.key !== 'Escape') return;
-      const menu = document.querySelector('.river-mobile-nav[open]');
+      const menu = document.querySelector('.river-mobile-nav[open], .river-home-more[open]');
       if (!menu) return;
       menu.open = false;
       menu.querySelector('summary')?.focus();

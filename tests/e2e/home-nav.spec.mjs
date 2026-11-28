@@ -86,7 +86,7 @@ test.describe('Home & Navigation — Tier 1 (Happy Path)', () => {
     checkErrors();
   });
 
-  test('F3: Choose your journey exposes exactly 5 destinations (Learn, Create, Build, Earn, Connect) without Discover as a 6th tile', async ({ page }) => {
+  test('F3: Home preserves all five journeys and offers the eight reference shortcuts', async ({ page }) => {
     const checkErrors = assertNoConsoleOrPageErrors(page);
     await page.goto(`${BASE_URL}/freebies/`, { waitUntil: 'domcontentloaded' });
 
@@ -99,23 +99,22 @@ test.describe('Home & Navigation — Tier 1 (Happy Path)', () => {
       '/freebies/learn/',
     ]);
 
-    // Ensure the journey chooser section does not include "Discover" as a 6th competing tile
-    const journeySection = page
-      .locator('main#main section')
-      .filter({ hasText: /Choose your journey/i })
-      .first();
+    const journeySection = page.getByRole('region', { name: 'Choose your journey', exact: true });
     await expect(journeySection).toBeVisible();
 
-    const sectionJourneyLinks = await journeySection
-      .locator('a[href]')
-      .evaluateAll((els) => els.map((a) => ({ text: (a.textContent || '').trim(), href: a.getAttribute('href') || '' })));
+    const hrefs = await page.locator('section[aria-labelledby="river-journeys-heading"] a[href]')
+      .evaluateAll((links) => links.map((link) => link.getAttribute('href')));
 
-    const journeyTileHrefs = sectionJourneyLinks.filter((l) =>
-      /^\/freebies\/(learn|create|build|earn|connect)\/?$/.test(new URL(l.href, 'http://127.0.0.1').pathname)
-    );
-    expect(journeyTileHrefs.length).toBe(5);
-    const hasDiscoverTile = sectionJourneyLinks.some((l) => /^discover$/i.test(l.text));
-    expect(hasDiscoverTile, 'Discover must not be a 6th tile in Choose your journey').toBe(false);
+    expect(hrefs).toEqual([
+      '/freebies/start/',
+      '/freebies/catalog/?q=image',
+      '/freebies/kits/ai-filmmaking-on-a-budget/',
+      '/freebies/create/',
+      '/freebies/kits/no-code-automation-starter/',
+      '/freebies/build/',
+      '/freebies/learn/',
+      '/freebies/catalog/',
+    ]);
 
     checkErrors();
   });
@@ -261,11 +260,17 @@ test.describe('Home & Navigation — Tier 2 (Boundary / Negative / Error / Mobil
       activeInfiniteAnimations,
       'Infinite CSS animations must be disabled/paused under prefers-reduced-motion: reduce'
     ).toEqual([]);
+    await expect(page.getByRole('button', { name: 'River motion reduced by device' })).toBeDisabled();
+    await expect(page.locator('.river-hero-water')).toHaveCSS('animation-name', 'none');
 
     // 2. User-controlled pause toggle under normal motion
     await page.emulateMedia({ reducedMotion: 'no-preference' });
     await page.goto(`${BASE_URL}/freebies/`, { waitUntil: 'domcontentloaded' });
     await page.evaluate(() => document.fonts.ready);
+    await expect(page.locator('.river-hero-water')).toHaveCSS('animation-iteration-count', '1');
+    const duration = await page.locator('.river-hero-water').evaluate((water) => parseFloat(getComputedStyle(water).animationDuration));
+    expect(duration).toBeLessThan(5);
+    await expect(page.locator('.river-hero button#river-motion-toggle')).toHaveCount(0);
 
     const pauseBtn = page.getByRole('button', { name: /pause|play|resume|motion|river/i }).first();
     await expect(pauseBtn, 'Living river must expose a user-controlled pause button').toBeVisible();

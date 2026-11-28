@@ -22,7 +22,7 @@ function copyDir(src, dest) {
   }
 }
 
-test('assets/freebies/provenance.md matches all 16 asset files on disk without banned mockup strings', () => {
+test('assets/freebies/provenance.md matches all 24 asset files on disk without banned mockup strings', () => {
   const assetsDir = path.join(ROOT, 'assets', 'freebies');
   const provenancePath = path.join(assetsDir, 'provenance.md');
   const provenance = fs.readFileSync(provenancePath, 'utf8');
@@ -32,7 +32,7 @@ test('assets/freebies/provenance.md matches all 16 asset files on disk without b
   }
 
   const assetFiles = fs.readdirSync(assetsDir).filter((f) => f !== 'provenance.md');
-  assert.equal(assetFiles.length, 16);
+  assert.equal(assetFiles.length, 24);
   for (const file of assetFiles) {
     assert.ok(provenance.includes(`assets/freebies/${file}`), `provenance.md missing entry for ${file}`);
   }
@@ -61,6 +61,7 @@ test('isolated full build + validateFreebies passes on synthetic valid-site fixt
     const homeHtml = fs.readFileSync(path.join(tmpDir, 'build', 'freebies', 'index.html'), 'utf8');
     assert.equal((homeHtml.match(/<section\b/g) || []).length, 5);
     assert.ok(homeHtml.includes('/freebies/river.css'));
+    assert.ok(homeHtml.includes('/freebies/home.css'));
     assert.ok(homeHtml.includes('/freebies/river.js'));
 
     const sitemap = fs.readFileSync(path.join(tmpDir, 'build', 'sitemap.xml'), 'utf8');

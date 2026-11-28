@@ -154,3 +154,11 @@ Columns: `Asset Path | Role | Creation Method | Author / Tool | License / Rights
 Direct inspection of `/home/antigravity/file_00000000ed8482099006c30bb0e6ce33.png`:
 - **Keep:** Explorer with headphones & cat on left riverbank under cherry blossoms, sunlit mountains, waterfall, turquoise river with koi, natural sky, calm light surfaces below hero.
 - **Reject (Prohibited):** `"FREE · OPEN SOURCE · VERIFIED · EVER-GROWING"` slogan, notification bell with red dot, `"5m ago"`/`"12m ago"`/`"26m ago"` fake freshness, `"★ 4.9"`/`"★ 4.8"` ratings, `"Hot"`/`"Trending"`/`"★ New"` hype badges, invented names (`"Open Agent Framework"`, `"The Cinema Vault"`, `"Wan 2.1 Video (Open)"`, `"ComfyUI Cinematic Pack"`, `"Flux.1 Tools"`), repeated anime art on discovery cards, 8 competing journey tiles, and any floating city / urban drainage.
+
+## 7. Owner-requested home reference alignment
+
+The November 28 revision uses the full-bleed art, central search, blue glass surfaces, featured collection rail and four-card discovery row from the supplied 1280 × 720 composition. Its eight home shortcuts include three of the five canonical journeys and useful entry points to Start Here, catalog search and kits. Earn and Connect remain available through the header and Explore links. Mobile uses a cropped version of the same visual and a four-column shortcut grid with two columns of discoveries. The desktop and mobile captures are in [render evidence](evidence/).
+
+Today’s Flow uses publication ledger dates. The four discovery cards use the latest eligible publication records, same-batch editorial tie ordering, true access labels and original decorative illustrations. Category controls lead to the filtered catalog. The original mockup’s fake badges, ratings and alerts are excluded.
+
+The river’s optional shimmer plays once for 3.8 seconds when the device permits motion. Reduced-motion preferences disable it, and offscreen or backgrounded motion is paused. A stored pause preference sits below the homepage content. The control reports when the device setting already disables the shimmer.

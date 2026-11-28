@@ -49,3 +49,13 @@ Wrangler’s local Pages emulator matched route status, MIME types and River cac
 ## Owner sign-off
 
 The local review uses scripted browser scenarios and objective measurements. Independent creative, UX and technical sign-off, human screen-reader and phone-camera checks, and any visitor feedback belong to the owner’s release review. The public portfolio claims, template redistribution rights, remote rehearsals and provider quota remain under the [owner gate](NEXT_STEPS.md).
+
+## Reference-aligned homepage revision
+
+The revised homepage uses the supplied 1280 × 720 composition. Search, eight shortcuts, four verified discovery cards, the publication panel and the featured collection are present in the first desktop view. Mobile uses the same elements in a narrower layout. Publication dates and card details are drawn from the current 162-resource snapshot. The illustration was recreated from the reference, so individual art details differ. See [the desktop and mobile captures](evidence/README.md).
+
+The river now uses one 3.8-second shimmer and a stored preference below the homepage content. Device reduced-motion settings prevent animation. The preference accurately reports when that setting is active. The revised browser tests also check the exact destinations for all eight shortcuts and keep the five canonical journeys reachable.
+
+The standard build, validation, CSS lint, 110 unit/integration tests and eight offline Jev checks passed. The first 252-case browser sweep passed 250 cases and exposed a Firefox crash in a chained test locator. The final affected suite passed all 24 cases across Chromium, Firefox and WebKit desktop and mobile, including Axe scans of 14 routes. The release candidate retains the existing Pages portfolio and API artifacts.
+
+Three mobile Lighthouse runs each scored 90 for performance and 100 for accessibility. Median lab LCP was 3.465 s and median CLS was 0.0077. Field performance is unmeasured. A scoped Impeccable run reported 54 warnings and one advisory after two gradient contrast issues were corrected. The remaining findings largely concern the reference’s edge glow and compact typography. The desktop and mobile captures were examined after the layout and loading changes.

@@ -1,23 +1,32 @@
 'use strict';
 
-const {
-  escapeHtml,
-  escapeAttr,
-  formatDateHuman,
-  formatDateIso
-} = require('../escape.cjs');
-const {
-  renderRiverPageShell,
-  renderEmptyOrQuietBanner,
-  renderFreshnessSlots
-} = require('./layout.cjs');
+const { escapeHtml, escapeAttr, formatDateHuman, formatDateIso } = require('../escape.cjs');
+const { ACCESS_LABELS, RESOURCE_TYPE_LABELS } = require('../data.cjs');
+const { renderRiverPageShell, renderFreshnessSlots } = require('./layout.cjs');
+const { renderIcon } = require('./icons.cjs');
 
-const HERO_CHIPS = Object.freeze([
-  { label: 'Phone-only', href: '/freebies/catalog/?device=phone' },
-  { label: 'No GPU', href: '/freebies/catalog/?device=no-gpu' },
-  { label: 'AI Video', href: '/freebies/catalog/?q=video' },
-  { label: 'VA & Earn', href: '/freebies/catalog/?journey=earn' },
-  { label: 'Open Source', href: '/freebies/catalog/?access=osi_open_source' }
+const catalog = '/freebies/catalog/';
+const HERO_CHIPS = [
+  ['Tools', 'tool', '?type=tool'], ['Models', 'cube', '?type=model'],
+  ['Prompts', 'wand', '?type=prompt'], ['Tutorials', 'play', '?type=tutorial'],
+  ['Repos', 'layers', '?type=repo'], ['Free', 'gift', '?access=free_hosted_no_expiry']
+];
+const PATHWAYS = [
+  ['🚀', 'Start Here', 'Begin your AI journey', '/freebies/start/'],
+  ['🎨', 'Imagine', 'AI images, art and design', `${catalog}?q=image`],
+  ['🎬', 'Cinema', 'AI filmmaking and storytelling', '/freebies/kits/ai-filmmaking-on-a-budget/'],
+  ['⚡', 'Create', 'Prompts, tools and workflows', '/freebies/create/'],
+  ['🧩', 'Automate', 'Work smarter with AI', '/freebies/kits/no-code-automation-starter/'],
+  ['💻', 'Build', 'Repos, AI agents and dev tools', '/freebies/build/'],
+  ['📚', 'Learn', 'Free courses and guides', '/freebies/learn/'],
+  ['🧭', 'Explore', 'Browse verified discoveries', catalog]
+];
+const DISCOVERY_FILTERS = [
+  ['All', ''], ['Tools', '?type=tool'], ['Models', '?type=model'],
+  ['Repos', '?type=repo'], ['Tutorials', '?type=tutorial'], ['Prompts', '?type=prompt']
+];
+const DISCOVERY_ART = new Map([
+  ['wan-2-1', 'cinema'], ['comfyui', 'studio'], ['browser-use', 'agent'], ['flux-black-forest-labs', 'image']
 ]);
 
 function renderPipelineStatusBanner(snapshot) {
@@ -29,253 +38,168 @@ function renderPipelineStatusBanner(snapshot) {
     degraded: 'Freshness notice: one or more upstream sources are degraded. Showing only verified resources from the last-known-good snapshot.'
   };
   const messageText = Object.hasOwn(messages, status) ? messages[status] : messages.degraded;
-  const lastSuccessIso = formatDateIso(snapshot.last_success_at);
-  const lastSuccessHtml = lastSuccessIso
-    ? `<time datetime="${escapeAttr(lastSuccessIso)}">${escapeHtml(formatDateHuman(snapshot.last_success_at))}</time>`
-    : 'Unknown';
   return `<div class="river-status-banner river-status-${escapeAttr(status)}" role="status">
-  <strong>${escapeHtml(status.toUpperCase())}:</strong> ${escapeHtml(messageText)} Last verified success: ${lastSuccessHtml}.
+  <strong>${escapeHtml(status.toUpperCase())}:</strong> ${escapeHtml(messageText)} Last verified success: ${renderDate(snapshot.last_success_at)}.
 </div>`;
 }
 
-function renderFeaturedJourney(data) {
-  const starterKit =
-    data.kitsBySlug.get('filipino-starter-path') ||
-    data.kits[0] ||
-    null;
+function renderDate(date, compact = false) {
+  const iso = formatDateIso(date);
+  if (!iso) return 'Unknown';
+  const label = formatDateHuman(iso);
+  return `<time datetime="${escapeAttr(iso)}">${escapeHtml(compact ? label.replace(/, \d{4}$/, '') : label)}</time>`;
+}
 
-  if (starterKit) {
-    const stepCount = Array.isArray(starterKit.steps) ? starterKit.steps.length : 0;
-    const prereqs = Array.isArray(starterKit.prerequisites) && starterKit.prerequisites.length > 0
-      ? starterKit.prerequisites.slice(0, 2).join(' · ')
-      : 'Browser access only';
-    const originLabel = starterKit.editorial_origin === 'editorial' ? 'Editorial pathway' : 'Automated-assisted pathway';
-    return `<article class="river-featured-card">
-  <div class="river-featured-meta">
-    <span class="river-badge river-badge-free">${escapeHtml(originLabel)}</span>
-    <span class="river-badge river-badge-neutral">${escapeHtml(String(stepCount))} guided steps</span>
-  </div>
-  <h3 class="river-featured-title">${escapeHtml(starterKit.title)}</h3>
-  <p class="river-featured-summary">${escapeHtml(starterKit.summary)}</p>
-  <dl class="river-featured-facts">
-    <div><dt>Outcome</dt><dd>${escapeHtml(starterKit.goal)}</dd></div>
-    <div><dt>Prerequisites</dt><dd>${escapeHtml(prereqs)}</dd></div>
-  </dl>
-  <div class="river-featured-actions">
-    <a class="river-btn river-btn-primary" href="/freebies/kits/${escapeAttr(starterKit.slug)}/">Start this pathway</a>
-    <a class="river-btn river-btn-secondary" href="/freebies/collections/">Browse all collections</a>
-  </div>
-</article>`;
+function renderDiscovery(resource) {
+  const href = `/freebies/r/${encodeURIComponent(resource.slug)}/`;
+  const access = ACCESS_LABELS[resource.access.class] || ACCESS_LABELS.unknown;
+  const type = RESOURCE_TYPE_LABELS[resource.resource_type] || 'Resource';
+  const art = DISCOVERY_ART.get(resource.slug) || 'image';
+  return `<li><article class="river-discovery-card" data-resource-slug="${escapeAttr(resource.slug)}">
+    <div class="river-discovery-art">
+      <img src="/freebies/assets/reference-${art}.webp" alt="" width="416" height="168" loading="lazy" fetchpriority="low" decoding="async">
+      <span class="river-discovery-type">${escapeHtml(type)}</span>
+    </div>
+    <div class="river-discovery-copy">
+      <h3><a href="${href}">${escapeHtml(resource.title.replace(/ \(Black Forest Labs\)$/, ''))}</a></h3>
+      <button type="button" class="river-discovery-save" aria-label="Save ${escapeAttr(resource.title)}" aria-pressed="false" data-save-id="${escapeAttr(resource.stable_id)}" data-save-slug="${escapeAttr(resource.slug)}" data-save-title="${escapeAttr(resource.title)}">Save</button>
+      <p>${escapeHtml(resource.summary)}</p>
+      <span class="river-discovery-access">${escapeHtml(access)}</span>
+    </div>
+  </article></li>`;
+}
+
+function renderLatestDiscoveries(data) {
+  const visibleIds = new Set(data.defaultVisibleResources.map((resource) => resource.stable_id));
+  const latestById = new Map();
+  for (const item of data.rssItems) {
+    const id = item.resource.stable_id;
+    if (visibleIds.has(id) && !latestById.has(id)) latestById.set(id, item);
   }
+  const entries = [...latestById.values()];
+  const latestDate = entries[0]?.at;
+  const batch = entries.filter((item) => item.at === latestDate);
+  const ordered = [...DISCOVERY_ART.keys()].map((slug) => batch.find((item) => item.resource.slug === slug)).filter(Boolean);
+  const latest = [...new Set([...ordered, ...entries])].slice(0, 4);
+  return latest.length
+    ? `<ul class="river-discovery-grid">${latest.map((item) => renderDiscovery(item.resource)).join('')}</ul>`
+    : '<p class="river-discoveries-quiet">Discoveries will appear here after the next verified publication.</p>';
+}
 
-  return `<article class="river-featured-card">
-  <div class="river-featured-meta">
-    <span class="river-badge river-badge-free">Guided starter path</span>
-    <span class="river-badge river-badge-neutral">Phone &amp; browser friendly</span>
-  </div>
-  <h3 class="river-featured-title">First 60 Minutes with Free AI</h3>
-  <p class="river-featured-summary">Begin with practical fundamentals, test one zero-install workflow, and pick a destination tailored to your device and goal.</p>
-  <dl class="river-featured-facts">
-    <div><dt>Outcome</dt><dd>Reach one verified free resource and clear next step without creating unnecessary accounts.</dd></div>
-    <div><dt>Prerequisites</dt><dd>Any phone or computer browser; zero paid subscriptions required.</dd></div>
-  </dl>
-  <div class="river-featured-actions">
-    <a class="river-btn river-btn-primary" href="/freebies/start/">Open Start Here</a>
-    <a class="river-btn river-btn-secondary" href="/freebies/earn/">Explore VA &amp; Earn path</a>
-  </div>
-</article>`;
+function renderTodaysFlow(items) {
+  if (!items.length) return '<p class="river-reference-quiet">Quiet river today. Check the catalog for verified resources.</p>';
+  return `<ul class="river-reference-feed">${items.map((item) => `<li>
+    <span class="river-reference-feed-icon">${renderIcon(item.resource.resource_type === 'repo' ? 'layers' : 'cube')}</span>
+    <div><h3><a href="${escapeAttr(item.href)}">${escapeHtml(item.title)}</a></h3><p>${escapeHtml(item.summary)}</p></div>
+    ${renderDate(item.at, true)}
+  </li>`).join('')}</ul>`;
+}
+
+function renderFeaturedCollection(data) {
+  const kit = data.kitsBySlug.get('ai-filmmaking-on-a-budget') || data.kits[0];
+  const href = kit ? `/freebies/kits/${encodeURIComponent(kit.slug)}/` : '/freebies/start/';
+  const title = kit ? kit.title : 'First 60 Minutes with Free AI';
+  const summary = kit ? kit.summary : 'Get started with a verified resource and a clear next step.';
+  return `<a class="river-reference-collection" href="${href}">
+    <img src="/freebies/assets/reference-featured.webp" alt="" width="520" height="174" loading="lazy" decoding="async">
+    <div><h3>${escapeHtml(title)}</h3><p>${escapeHtml(summary)}</p></div>
+    <span class="river-reference-collection-arrow">${renderIcon('arrow')}</span>
+  </a>`;
 }
 
 function renderHomePage(data) {
   const snap = data.snapshot;
-  const activeCount = data.activeResources.length;
-  const lastSuccessIso = formatDateIso(snap.last_success_at);
-  const lastSuccessHtml = lastSuccessIso
-    ? `<time datetime="${escapeAttr(lastSuccessIso)}">${escapeHtml(formatDateHuman(snap.last_success_at))}</time>`
-    : 'Unknown';
-  const generatedIso = formatDateIso(snap.generated_at);
-  const generatedHtml = generatedIso
-    ? `<time datetime="${escapeAttr(generatedIso)}">${escapeHtml(formatDateHuman(snap.generated_at))}</time>`
-    : 'Unknown';
-  const chipsHtml = HERO_CHIPS.map(
-    (chip) => `<a class="river-chip" href="${escapeAttr(chip.href)}">${escapeHtml(chip.label)}</a>`
-  ).join('');
-
-  const journeysHtml = data.journeys
-    .map(
-      (j) => `<a class="river-journey-tile" href="${escapeAttr(j.href)}">
-  <img class="river-journey-icon" src="${escapeAttr(j.icon)}" alt="" width="120" height="96" loading="lazy" decoding="async">
-  <span class="river-journey-name">${escapeHtml(j.title)}</span>
-  <span class="river-journey-desc">${escapeHtml(j.subtitle)}</span>
-</a>`
-    )
-    .join('');
-
-  const flowItems = data.todaysFlowItems;
-  const flowBody = flowItems.length > 0
-    ? `<ul class="river-flow-list">
-  ${flowItems
-    .map((item) => {
-      const dateIso = formatDateIso(item.at) || '';
-      const dateHuman = formatDateHuman(item.at);
-      const badgeText = item.action === 'updated' ? 'Updated' : 'New';
-      return `<li class="river-flow-item">
-    <div class="river-flow-row">
-      <span class="river-badge ${item.action === 'updated' ? 'river-badge-info' : 'river-badge-free'}">${escapeHtml(badgeText)}</span>
-      <time class="river-flow-date" datetime="${escapeAttr(dateIso)}">${escapeHtml(dateHuman)}</time>
-    </div>
-    <h3 class="river-flow-title"><a href="${escapeAttr(item.href)}">${escapeHtml(item.title)}</a></h3>
-    <p class="river-flow-summary">${escapeHtml(item.summary)}</p>
-  </li>`;
-    })
-    .join('')}
-</ul>`
-    : renderEmptyOrQuietBanner(
-        'Quiet river today',
-        'No new or updated discoveries have been published in the current snapshot yet. You can still browse verified free resources across all five journeys.',
-        [
-          { label: 'Browse Full Catalog', href: '/freebies/catalog/' },
-          { label: 'Open Start Here', href: '/freebies/start/' }
-        ]
-      );
-
+  const chipsHtml = HERO_CHIPS.map(([label, glyph, query]) => `<a href="${escapeAttr(catalog + query)}">${renderIcon(glyph)}${escapeHtml(label)}</a>`).join('');
+  const pathwaysHtml = PATHWAYS.map(([glyph, label, summary, href]) => `<li><a class="river-reference-path" href="${escapeAttr(href)}">
+    <span class="river-reference-path-icon" aria-hidden="true">${glyph}</span>
+    <span class="river-reference-path-name">${escapeHtml(label)}</span>
+    <span class="river-reference-path-description">${escapeHtml(summary)}</span>
+  </a></li>`).join('');
+  const filtersHtml = DISCOVERY_FILTERS.map(([label, query]) => `<a href="${escapeAttr(catalog + query)}">${escapeHtml(label)}</a>`).join('');
   const body = `
-<section class="river-hero" aria-labelledby="river-hero-heading">
-  <div class="river-hero-art" aria-hidden="true">
-    <picture class="river-hero-layer river-hero-sky">
-      <source srcset="/freebies/assets/hero-sky-mountains.avif" type="image/avif">
-      <img src="/freebies/assets/hero-sky-mountains.webp" alt="" width="1440" height="810" fetchpriority="high">
-    </picture>
-    <img class="river-hero-layer river-hero-water" src="/freebies/assets/hero-water-layer.svg" alt="" width="1440" height="810" decoding="async">
-    <picture class="river-hero-layer river-hero-foreground">
-      <source srcset="/freebies/assets/hero-riverbank-foreground.avif" type="image/avif">
-      <img src="/freebies/assets/hero-riverbank-foreground.webp" alt="" width="1440" height="810">
-    </picture>
+<div class="river-reference-scene">
+  <div class="river-reference-grid">
+    <div class="river-reference-main">
+      <section class="river-hero river-reference-hero" aria-labelledby="river-hero-heading">
+        <div class="river-reference-art" aria-hidden="true">
+          <picture>
+            <source type="image/avif" media="(width <= 720px)" srcset="/freebies/assets/reference-river-mobile.avif">
+            <source type="image/avif" srcset="/freebies/assets/reference-river.avif">
+            <img src="/freebies/assets/reference-river.webp" alt="" width="1280" height="720" fetchpriority="high">
+          </picture>
+          <img class="river-hero-water" src="/freebies/assets/hero-water-layer.svg" alt="" width="1440" height="810" decoding="async">
+        </div>
+        <div class="river-reference-intro">
+          <p class="river-reference-kicker"><strong>${escapeHtml(String(data.activeResources.length))}</strong> verified AI resources</p>
+          <h1 id="river-hero-heading">AI Freebies <em>River</em></h1>
+          <p class="river-reference-lead">Free tools, open models, and practical guides.<br> Find your next step in AI.</p>
+          <form class="river-reference-search" role="search" action="${catalog}" method="get">
+            <label class="river-sr-only" for="river-hero-search">Search free AI tools, courses, prompts, and guides</label>
+            <span class="river-reference-search-icon">${renderIcon('search')}</span>
+            <input id="river-hero-search" type="search" name="q" placeholder="Find tools, models, prompts and guides…">
+            <button type="submit" aria-label="Search"><span aria-hidden="true">✦</span></button>
+          </form>
+          <nav class="river-reference-chips" aria-label="Quick catalog filters">${chipsHtml}</nav>
+          ${renderPipelineStatusBanner(snap)}
+          ${renderFreshnessSlots(snap, { returning: true })}
+        </div>
+      </section>
+      <section class="river-reference-pathways" aria-labelledby="river-journeys-heading">
+        <h2 class="river-sr-only" id="river-journeys-heading">Choose your journey</h2>
+        <ul>${pathwaysHtml}</ul>
+      </section>
+      <section class="river-reference-discoveries" aria-labelledby="river-discovery-heading">
+        <div class="river-reference-discovery-head">
+          <h2 id="river-discovery-heading"><span aria-hidden="true">🌿</span> Latest Discoveries from the River</h2>
+          <nav aria-label="Browse discoveries by type">${filtersHtml}</nav>
+        </div>
+        ${renderLatestDiscoveries(data)}
+        <nav class="river-reference-explore" aria-label="Explore the River">
+          <span>Explore the River</span>
+          <a href="${catalog}">Full Catalog</a><a href="/freebies/collections/">Collections</a>
+          <a href="/freebies/latest/">Latest</a><a href="/freebies/lab/">AI Lab</a>
+          <a href="/freebies/earn/">Earn</a><a href="/freebies/connect/">Connect</a>
+        </nav>
+      </section>
+    </div>
+    <aside class="river-reference-rail" aria-label="Recent updates and featured collection">
+      <section class="river-reference-panel" aria-labelledby="river-flow-heading">
+        <h2 id="river-flow-heading"><span class="river-reference-flow-dot" aria-hidden="true"></span>Today’s Flow</h2>
+        <p class="river-reference-published">Last catalog publish: ${renderDate(snap.last_success_at)}</p>
+        ${renderTodaysFlow(data.todaysFlowItems)}
+        <a class="river-reference-all" href="/freebies/latest/">See all updates ${renderIcon('arrow')}</a>
+      </section>
+      <section class="river-reference-panel river-reference-featured" aria-labelledby="river-featured-heading">
+        <h2 id="river-featured-heading"><span aria-hidden="true">⭐</span> Featured Collection</h2>
+        ${renderFeaturedCollection(data)}
+      </section>
+    </aside>
   </div>
-
-  <div class="river-container river-hero-content">
-    <div class="river-hero-toolbar">
-      <button type="button" id="river-motion-toggle" class="river-motion-btn" aria-pressed="false">Pause river motion</button>
-    </div>
-    <div class="river-hero-reading">
-      <h1 id="river-hero-heading" class="river-hero-title">Verified free AI tools, courses, and open workflows.</h1>
-      <p class="river-hero-promise">Clear access terms, honest hardware notes, and direct links to original contributors — zero accounts or paywalls.</p>
-      <form class="river-hero-search" role="search" action="/freebies/catalog/" method="get">
-        <label class="river-sr-only" for="river-hero-search">Search free AI tools, courses, prompts, and guides</label>
-        <input id="river-hero-search" class="river-search-input" type="search" name="q" placeholder="Search goals, tools, courses, or e.g. no GPU, VA, AI video...">
-        <button class="river-btn river-btn-primary river-search-submit" type="submit">Search</button>
-      </form>
-      <div class="river-hero-chips" aria-label="Quick filters">${chipsHtml}</div>
-      <div class="river-hero-meta-row">
-        <a class="river-btn river-btn-primary" href="/freebies/start/">Start Here</a>
-        <p class="river-hero-stats">
-          <span><strong>${escapeHtml(String(activeCount))}</strong> verified freebies</span>
-          <span aria-hidden="true">·</span>
-          <span>Last catalog publish: ${lastSuccessHtml}</span>
-          <span aria-hidden="true">·</span>
-          <span>Snapshot generated ${generatedHtml}</span>
-        </p>
-      </div>
-      ${renderPipelineStatusBanner(snap)}
-      ${renderFreshnessSlots(snap, { returning: true })}
-    </div>
-  </div>
-</section>
-
-<section class="river-section river-journeys" aria-labelledby="river-journeys-heading">
-  <div class="river-container">
-    <div class="river-section-head">
-      <h2 id="river-journeys-heading">Choose your journey</h2>
-      <p>Five calm starting places organized by what you want to do next.</p>
-    </div>
-    <div class="river-journey-grid">
-      ${journeysHtml}
-    </div>
-  </div>
-</section>
-
-<div class="river-container river-flow-featured-grid">
-  <section class="river-section river-flow" aria-labelledby="river-flow-heading">
-    <div class="river-section-head river-section-head-inline">
-      <div>
-        <h2 id="river-flow-heading">Today’s Flow</h2>
-        <p>Recent verified additions and updates from the catalog ledger.</p>
-      </div>
-      <a class="river-text-link" href="/freebies/latest/">View all updates <span aria-hidden="true">→</span></a>
-    </div>
-    ${flowBody}
-  </section>
-
-  <section class="river-section river-featured" aria-labelledby="river-featured-heading">
-    <div class="river-section-head">
-      <h2 id="river-featured-heading">Featured Journey</h2>
-      <p>One guided pathway with clear prerequisites and next actions.</p>
-    </div>
-    ${renderFeaturedJourney(data)}
-  </section>
 </div>
-
-<section class="river-section river-explore" aria-labelledby="river-explore-heading">
-  <div class="river-container">
-    <div class="river-section-head">
-      <h2 id="river-explore-heading">Explore the River</h2>
-      <p>Jump straight to the full searchable directory, curated collections, or browser-first utilities.</p>
-    </div>
-    <div class="river-explore-grid">
-      <a class="river-doorway" href="/freebies/catalog/">
-        <h3>Full Catalog</h3>
-        <p>Search by outcome, access class, skill level, and device requirements.</p>
-      </a>
-      <a class="river-doorway" href="/freebies/collections/">
-        <h3>Outcome Kits &amp; Tracks</h3>
-        <p>Step-by-step pathways and structured lessons with eligibility checks.</p>
-      </a>
-      <a class="river-doorway" href="/freebies/latest/">
-        <h3>Latest &amp; Weekly Recap</h3>
-        <p>Chronological release radar and transparent weekly catalog summary.</p>
-      </a>
-      <a class="river-doorway" href="/freebies/lab/">
-        <h3>AI Lab</h3>
-        <p>Zero-API browser tools: prompt builder, shot list, workflow helpers.</p>
-      </a>
-      <a class="river-doorway" href="/freebies/saved/">
-        <h3>Saved Bookmarks</h3>
-        <p>Private local-only bookmarks with JSON and plain-text export.</p>
-      </a>
-      <a class="river-doorway" href="/freebies/about/">
-        <h3>Methodology &amp; Trust</h3>
-        <p>Verification levels, access honesty, takedown policy, and privacy.</p>
-      </a>
-    </div>
-  </div>
-</section>`;
+<div class="river-container river-reference-preferences">
+  <button type="button" id="river-motion-toggle" class="river-motion-btn" aria-pressed="false">Pause river motion</button>
+</div>`;
 
   return renderRiverPageShell({
     currentPath: '/freebies/',
     activeNav: 'discover',
     title: 'AI Freebies River — Free AI Tools, Courses & Open Workflows',
     titleSuffix: '',
-    description:
-      'Discover verified free AI tools, open-source repositories, courses, communities, and practical workflows with transparent access and hardware facts.',
+    description: 'Discover verified free AI tools, open-source repositories, courses, communities, and practical workflows with transparent access and hardware facts.',
     ogImage: '/freebies/og/home.png',
+    css: ['/freebies/river.css', '/freebies/home.css'],
+    headExtra: `<link rel="preload" as="image" type="image/avif" href="/freebies/assets/reference-river-mobile.avif" media="(width <= 720px)" fetchpriority="high">
+  <link rel="preload" as="image" type="image/avif" href="/freebies/assets/reference-river.avif" media="(width > 720px)" fetchpriority="high">`,
     jsonLd: {
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
       name: 'AI Freebies River',
       url: 'https://cyrusalcala.com/freebies/',
-      description:
-        'Verified free AI tools, open-source repositories, public courses, and practical pathways curated by Cyrus Alcala.',
-      creator: {
-        '@type': 'Person',
-        name: 'Cyrus Alcala',
-        url: 'https://cyrusalcala.com'
-      }
+      description: 'Verified free AI tools, open-source repositories, public courses, and practical pathways curated by Cyrus Alcala.',
+      creator: { '@type': 'Person', name: 'Cyrus Alcala', url: 'https://cyrusalcala.com' }
     },
     body
   });
 }
 
-module.exports = {
-  HERO_CHIPS,
-  renderHomePage
-};
+module.exports = { renderHomePage };

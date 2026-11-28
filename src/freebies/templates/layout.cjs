@@ -2,6 +2,7 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
+const { renderIcon } = require('./icons.cjs');
 const {
   escapeHtml,
   escapeAttr,
@@ -84,6 +85,7 @@ function getAccessToneClass(accessClass) {
 }
 
 function renderRiverHeader(currentPath, activeNav) {
+  const isHome = currentPath === '/freebies/';
   const resolvedActive = activeNav || currentPath;
   const isCurrent = (item) =>
     resolvedActive === item.id ||
@@ -107,7 +109,21 @@ function renderRiverHeader(currentPath, activeNav) {
     })
     .join('');
 
-  return `<header class="river-header">
+  const homeNavItems = [...PRIMARY_NAV_ITEMS.slice(0, 4), UTILITY_NAV_ITEMS[0]];
+  const homeNavIcons = ['compass', 'book', 'wand', 'layers', 'bookmark'];
+  const homeLinks = homeNavItems.map((item, index) => `<a class="river-nav-link" href="${escapeAttr(item.href)}"${isCurrent(item) ? ' aria-current="page"' : ''}>${renderIcon(homeNavIcons[index])}${escapeHtml(item.label)}</a>`).join('');
+  const homeTools = `<div class="river-home-tools">
+      <a class="river-home-icon-link" href="#river-hero-search" aria-label="Search River">${renderIcon('search')}</a>
+      <a class="river-home-icon-link" href="/freebies/latest/" aria-label="Recent catalog updates">${renderIcon('rss')}</a>
+      <details class="river-home-more">
+        <summary class="river-home-icon-link" aria-label="More River pages">${renderIcon('wave')}</summary>
+        <nav class="river-mobile-drawer" aria-label="More River pages">
+          ${[...PRIMARY_NAV_ITEMS.slice(4), ...UTILITY_NAV_ITEMS.slice(1)].map((item) => `<a class="river-mobile-link" href="${escapeAttr(item.href)}">${escapeHtml(item.label)}</a>`).join('')}
+        </nav>
+      </details>
+    </div>`;
+
+  return `<header class="river-header${isHome ? ' river-header-home' : ''}">
   <div class="river-header-inner">
     <a class="river-brand" href="/freebies/">
       <svg class="river-brand-mark" viewBox="0 0 36 24" width="32" height="22" aria-hidden="true">
@@ -119,16 +135,16 @@ function renderRiverHeader(currentPath, activeNav) {
         <span class="river-brand-byline">by Cyrus Alcala</span>
       </span>
     </a>
-    <nav class="river-nav" aria-label="AI Freebies River navigation">
+    ${isHome ? `<nav class="river-nav river-home-nav" aria-label="AI Freebies River navigation">${homeLinks}</nav>` : `<nav class="river-nav" aria-label="AI Freebies River navigation">
       <div class="river-nav-primary">${desktopPrimary}</div>
       <div class="river-nav-utility">${desktopUtility}</div>
-    </nav>
+    </nav>`}
     <details class="river-mobile-nav">
       <summary class="river-mobile-summary">Menu</summary>
       <nav class="river-mobile-drawer" aria-label="Mobile River navigation">
         ${mobileLinks}
       </nav>
-    </details>
+    </details>${isHome ? `\n    ${homeTools}` : ''}
   </div>
 </header>`;
 }

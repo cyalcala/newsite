@@ -20,3 +20,18 @@ All visual assets below are original Digital Paradise works created in-repo spec
 | `assets/freebies/fallback-community.svg` | Category fallback thumbnail for free communities & public events | Hand-authored vector SVG | Cyrus Alcala (project original) | Site-owned original asset | `viewBox="0 0 120 96"` · 603 B | Decorative (`alt=""`, paired with resource title) | 2026-11-28 |
 | `assets/freebies/fallback-prompt.svg` | Category fallback thumbnail for original prompts & templates | Hand-authored vector SVG | Cyrus Alcala (project original) | Site-owned original asset | `viewBox="0 0 120 96"` · 565 B | Decorative (`alt=""`, paired with resource title) | 2026-11-28 |
 | `assets/freebies/fallback-video.svg` | Category fallback thumbnail for AI filmmaking & video workflows | Hand-authored vector SVG | Cyrus Alcala (project original) | Site-owned original asset | `viewBox="0 0 120 96"` · 493 B | Decorative (`alt=""`, paired with resource title) | 2026-11-28 |
+
+## Reference-aligned homepage art, 2026-11-28
+
+The `reference-river` desktop image and mobile crop are generated from the owner-supplied visual reference using ImageGen. The five `reference-*.webp` discovery and collection thumbnails are original illustrations from a separate ImageGen contact sheet. All are decorative and sit beside live HTML. The artwork contains no UI, resource claims, or third-party logos. Sharp produced the AVIF, WebP and responsive crops. Desktop AVIF is about 100 KiB and the mobile crop is about 25 KiB.
+
+| Asset | Role | Dimensions and size |
+| --- | --- | --- |
+| `assets/freebies/reference-river.avif` | Desktop scene | 1280×720 · 102,188 B |
+| `assets/freebies/reference-river.webp` | Desktop scene fallback | 1280×720 · 198,120 B |
+| `assets/freebies/reference-river-mobile.avif` | Mobile scene | 672×378 · 25,332 B |
+| `assets/freebies/reference-cinema.webp` | Filmmaking discovery card | 416×168 · 14,990 B |
+| `assets/freebies/reference-studio.webp` | Creative workflow discovery card | 416×168 · 16,436 B |
+| `assets/freebies/reference-agent.webp` | Agent discovery card | 416×168 · 14,922 B |
+| `assets/freebies/reference-image.webp` | Image discovery card | 416×168 · 19,702 B |
+| `assets/freebies/reference-featured.webp` | Featured collection card | 520×174 · 11,962 B |

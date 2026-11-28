@@ -16,14 +16,17 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/site.css?v=20260923">
   <link rel="stylesheet" href="/freebies/river.css?v=20260923">
+  <link rel="stylesheet" href="/freebies/home.css?v=20260923">
   <script src="/freebies/river.js?v=20260923" defer></script>
   <link rel="alternate" type="application/rss+xml" title="AI Freebies River RSS" href="/freebies/feed.xml">
+  <link rel="preload" as="image" type="image/avif" href="/freebies/assets/reference-river-mobile.avif" media="(width <= 720px)" fetchpriority="high">
+  <link rel="preload" as="image" type="image/avif" href="/freebies/assets/reference-river.avif" media="(width > 720px)" fetchpriority="high">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI Freebies River","url":"https://cyrusalcala.com/freebies/","description":"Verified free AI tools, open-source repositories, public courses, and practical pathways curated by Cyrus Alcala.","creator":{"@type":"Person","name":"Cyrus Alcala","url":"https://cyrusalcala.com"}}</script>
 </head>
 <body class="river-layout">
 
       <a class="skip" href="#main">Skip to content</a>
-      <header class="river-header">
+      <header class="river-header river-header-home">
   <div class="river-header-inner">
     <a class="river-brand" href="/freebies/">
       <svg class="river-brand-mark" viewBox="0 0 36 24" width="32" height="22" aria-hidden="true">
@@ -35,190 +38,184 @@
         <span class="river-brand-byline">by Cyrus Alcala</span>
       </span>
     </a>
-    <nav class="river-nav" aria-label="AI Freebies River navigation">
-      <div class="river-nav-primary"><a class="river-nav-link" href="/freebies/" aria-current="page">Discover</a><a class="river-nav-link" href="/freebies/learn/">Learn</a><a class="river-nav-link" href="/freebies/create/">Create</a><a class="river-nav-link" href="/freebies/build/">Build</a><a class="river-nav-link" href="/freebies/earn/">Earn</a><a class="river-nav-link" href="/freebies/connect/">Connect</a></div>
-      <div class="river-nav-utility"><a class="river-nav-utility-link" href="/freebies/collections/">Collections</a><a class="river-nav-utility-link" href="/freebies/lab/">Lab</a><a class="river-nav-utility-link" href="/freebies/saved/">Saved</a><a class="river-nav-utility-link" href="/freebies/about/">About</a></div>
-    </nav>
+    <nav class="river-nav river-home-nav" aria-label="AI Freebies River navigation"><a class="river-nav-link" href="/freebies/" aria-current="page"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>Discover</a><a class="river-nav-link" href="/freebies/learn/"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6v14m0-14c-3-3-7-3-10-2v14c4-1 7 0 10 2 3-2 6-3 10-2V4c-3-1-7-1-10 2Z"/></svg>Learn</a><a class="river-nav-link" href="/freebies/create/"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 20 11-11 2 2L5 22zM16 3v4m-2-2h4m3 7v4m-2-2h4M8 2v5M5.5 4.5h5"/></svg>Create</a><a class="river-nav-link" href="/freebies/build/"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 9 5-9 5-9-5zm-9 9 9 5 9-5M3 16l9 5 9-5"/></svg>Build</a><a class="river-nav-link" href="/freebies/collections/"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Collections</a></nav>
     <details class="river-mobile-nav">
       <summary class="river-mobile-summary">Menu</summary>
       <nav class="river-mobile-drawer" aria-label="Mobile River navigation">
         <a class="river-mobile-link" href="/freebies/" aria-current="page">Discover</a><a class="river-mobile-link" href="/freebies/learn/">Learn</a><a class="river-mobile-link" href="/freebies/create/">Create</a><a class="river-mobile-link" href="/freebies/build/">Build</a><a class="river-mobile-link" href="/freebies/earn/">Earn</a><a class="river-mobile-link" href="/freebies/connect/">Connect</a><a class="river-mobile-link" href="/freebies/collections/">Collections</a><a class="river-mobile-link" href="/freebies/lab/">Lab</a><a class="river-mobile-link" href="/freebies/saved/">Saved</a><a class="river-mobile-link" href="/freebies/about/">About</a>
       </nav>
     </details>
+    <div class="river-home-tools">
+      <a class="river-home-icon-link" href="#river-hero-search" aria-label="Search River"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg></a>
+      <a class="river-home-icon-link" href="/freebies/latest/" aria-label="Recent catalog updates"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5a15 15 0 0 1 15 15M4 11a9 9 0 0 1 9 9"/><circle cx="5" cy="19" r="1"/></svg></a>
+      <details class="river-home-more">
+        <summary class="river-home-icon-link" aria-label="More River pages"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 16c5 2 6-8 11-8 4 0 5 4 9 4M2 21c6 0 7-7 11-7 3 0 5 3 8 3"/></svg></summary>
+        <nav class="river-mobile-drawer" aria-label="More River pages">
+          <a class="river-mobile-link" href="/freebies/earn/">Earn</a><a class="river-mobile-link" href="/freebies/connect/">Connect</a><a class="river-mobile-link" href="/freebies/lab/">Lab</a><a class="river-mobile-link" href="/freebies/saved/">Saved</a><a class="river-mobile-link" href="/freebies/about/">About</a>
+        </nav>
+      </details>
+    </div>
   </div>
 </header>
       <main id="main">
-<section class="river-hero" aria-labelledby="river-hero-heading">
-  <div class="river-hero-art" aria-hidden="true">
-    <picture class="river-hero-layer river-hero-sky">
-      <source srcset="/freebies/assets/hero-sky-mountains.avif" type="image/avif">
-      <img src="/freebies/assets/hero-sky-mountains.webp" alt="" width="1440" height="810" fetchpriority="high">
-    </picture>
-    <img class="river-hero-layer river-hero-water" src="/freebies/assets/hero-water-layer.svg" alt="" width="1440" height="810" decoding="async">
-    <picture class="river-hero-layer river-hero-foreground">
-      <source srcset="/freebies/assets/hero-riverbank-foreground.avif" type="image/avif">
-      <img src="/freebies/assets/hero-riverbank-foreground.webp" alt="" width="1440" height="810">
-    </picture>
-  </div>
+<div class="river-reference-scene">
+  <div class="river-reference-grid">
+    <div class="river-reference-main">
+      <section class="river-hero river-reference-hero" aria-labelledby="river-hero-heading">
+        <div class="river-reference-art" aria-hidden="true">
+          <picture>
+            <source type="image/avif" media="(width <= 720px)" srcset="/freebies/assets/reference-river-mobile.avif">
+            <source type="image/avif" srcset="/freebies/assets/reference-river.avif">
+            <img src="/freebies/assets/reference-river.webp" alt="" width="1280" height="720" fetchpriority="high">
+          </picture>
+          <img class="river-hero-water" src="/freebies/assets/hero-water-layer.svg" alt="" width="1440" height="810" decoding="async">
+        </div>
+        <div class="river-reference-intro">
+          <p class="river-reference-kicker"><strong>162</strong> verified AI resources</p>
+          <h1 id="river-hero-heading">AI Freebies <em>River</em></h1>
+          <p class="river-reference-lead">Free tools, open models, and practical guides.<br> Find your next step in AI.</p>
+          <form class="river-reference-search" role="search" action="/freebies/catalog/" method="get">
+            <label class="river-sr-only" for="river-hero-search">Search free AI tools, courses, prompts, and guides</label>
+            <span class="river-reference-search-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg></span>
+            <input id="river-hero-search" type="search" name="q" placeholder="Find tools, models, prompts and guides…">
+            <button type="submit" aria-label="Search"><span aria-hidden="true">✦</span></button>
+          </form>
+          <nav class="river-reference-chips" aria-label="Quick catalog filters"><a href="/freebies/catalog/?type=tool"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 6a5 5 0 0 0-6 6L3 17l4 4 5-5a5 5 0 0 0 6-6l-3 3-4-4z"/></svg>Tools</a><a href="/freebies/catalog/?type=model"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2 9 5v10l-9 5-9-5V7zm-9 5 9 5 9-5m-9 5v10"/></svg>Models</a><a href="/freebies/catalog/?type=prompt"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 20 11-11 2 2L5 22zM16 3v4m-2-2h4m3 7v4m-2-2h4M8 2v5M5.5 4.5h5"/></svg>Prompts</a><a href="/freebies/catalog/?type=tutorial"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>Tutorials</a><a href="/freebies/catalog/?type=repo"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 9 5-9 5-9-5zm-9 9 9 5 9-5M3 16l9 5 9-5"/></svg>Repos</a><a href="/freebies/catalog/?access=free_hosted_no_expiry"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 8h18v4H3zm2 4v8h14v-8M12 8v12M12 8C4 8 5 1 9 3c2 1 3 5 3 5s1-4 3-5c4-2 5 5-3 5Z"/></svg>Free</a></nav>
 
-  <div class="river-container river-hero-content">
-    <div class="river-hero-toolbar">
-      <button type="button" id="river-motion-toggle" class="river-motion-btn" aria-pressed="false">Pause river motion</button>
-    </div>
-    <div class="river-hero-reading">
-      <h1 id="river-hero-heading" class="river-hero-title">Verified free AI tools, courses, and open workflows.</h1>
-      <p class="river-hero-promise">Clear access terms, honest hardware notes, and direct links to original contributors — zero accounts or paywalls.</p>
-      <form class="river-hero-search" role="search" action="/freebies/catalog/" method="get">
-        <label class="river-sr-only" for="river-hero-search">Search free AI tools, courses, prompts, and guides</label>
-        <input id="river-hero-search" class="river-search-input" type="search" name="q" placeholder="Search goals, tools, courses, or e.g. no GPU, VA, AI video...">
-        <button class="river-btn river-btn-primary river-search-submit" type="submit">Search</button>
-      </form>
-      <div class="river-hero-chips" aria-label="Quick filters"><a class="river-chip" href="/freebies/catalog/?device=phone">Phone-only</a><a class="river-chip" href="/freebies/catalog/?device=no-gpu">No GPU</a><a class="river-chip" href="/freebies/catalog/?q=video">AI Video</a><a class="river-chip" href="/freebies/catalog/?journey=earn">VA &amp; Earn</a><a class="river-chip" href="/freebies/catalog/?access=osi_open_source">Open Source</a></div>
-      <div class="river-hero-meta-row">
-        <a class="river-btn river-btn-primary" href="/freebies/start/">Start Here</a>
-        <p class="river-hero-stats">
-          <span><strong>162</strong> verified freebies</span>
-          <span aria-hidden="true">·</span>
-          <span>Last catalog publish: <time datetime="2026-11-28">Nov 28, 2026</time></span>
-          <span aria-hidden="true">·</span>
-          <span>Snapshot generated <time datetime="2026-11-28">Nov 28, 2026</time></span>
-        </p>
-      </div>
-
-      <div class="river-live-slots">
+          <div class="river-live-slots">
     <div class="river-update-slot" data-river-update-slot data-catalog-version="1" aria-live="polite"></div>
     <div class="river-update-slot" data-river-health-slot aria-live="polite"></div>
     <div class="river-returning-slot" data-river-returning-slot aria-live="polite"></div>
   </div>
+        </div>
+      </section>
+      <section class="river-reference-pathways" aria-labelledby="river-journeys-heading">
+        <h2 class="river-sr-only" id="river-journeys-heading">Choose your journey</h2>
+        <ul><li><a class="river-reference-path" href="/freebies/start/">
+    <span class="river-reference-path-icon" aria-hidden="true">🚀</span>
+    <span class="river-reference-path-name">Start Here</span>
+    <span class="river-reference-path-description">Begin your AI journey</span>
+  </a></li><li><a class="river-reference-path" href="/freebies/catalog/?q=image">
+    <span class="river-reference-path-icon" aria-hidden="true">🎨</span>
+    <span class="river-reference-path-name">Imagine</span>
+    <span class="river-reference-path-description">AI images, art and design</span>
+  </a></li><li><a class="river-reference-path" href="/freebies/kits/ai-filmmaking-on-a-budget/">
+    <span class="river-reference-path-icon" aria-hidden="true">🎬</span>
+    <span class="river-reference-path-name">Cinema</span>
+    <span class="river-reference-path-description">AI filmmaking and storytelling</span>
+  </a></li><li><a class="river-reference-path" href="/freebies/create/">
+    <span class="river-reference-path-icon" aria-hidden="true">⚡</span>
+    <span class="river-reference-path-name">Create</span>
+    <span class="river-reference-path-description">Prompts, tools and workflows</span>
+  </a></li><li><a class="river-reference-path" href="/freebies/kits/no-code-automation-starter/">
+    <span class="river-reference-path-icon" aria-hidden="true">🧩</span>
+    <span class="river-reference-path-name">Automate</span>
+    <span class="river-reference-path-description">Work smarter with AI</span>
+  </a></li><li><a class="river-reference-path" href="/freebies/build/">
+    <span class="river-reference-path-icon" aria-hidden="true">💻</span>
+    <span class="river-reference-path-name">Build</span>
+    <span class="river-reference-path-description">Repos, AI agents and dev tools</span>
+  </a></li><li><a class="river-reference-path" href="/freebies/learn/">
+    <span class="river-reference-path-icon" aria-hidden="true">📚</span>
+    <span class="river-reference-path-name">Learn</span>
+    <span class="river-reference-path-description">Free courses and guides</span>
+  </a></li><li><a class="river-reference-path" href="/freebies/catalog/">
+    <span class="river-reference-path-icon" aria-hidden="true">🧭</span>
+    <span class="river-reference-path-name">Explore</span>
+    <span class="river-reference-path-description">Browse verified discoveries</span>
+  </a></li></ul>
+      </section>
+      <section class="river-reference-discoveries" aria-labelledby="river-discovery-heading">
+        <div class="river-reference-discovery-head">
+          <h2 id="river-discovery-heading"><span aria-hidden="true">🌿</span> Latest Discoveries from the River</h2>
+          <nav aria-label="Browse discoveries by type"><a href="/freebies/catalog/">All</a><a href="/freebies/catalog/?type=tool">Tools</a><a href="/freebies/catalog/?type=model">Models</a><a href="/freebies/catalog/?type=repo">Repos</a><a href="/freebies/catalog/?type=tutorial">Tutorials</a><a href="/freebies/catalog/?type=prompt">Prompts</a></nav>
+        </div>
+        <ul class="river-discovery-grid"><li><article class="river-discovery-card" data-resource-slug="wan-2-1">
+    <div class="river-discovery-art">
+      <img src="/freebies/assets/reference-cinema.webp" alt="" width="416" height="168" loading="lazy" fetchpriority="low" decoding="async">
+      <span class="river-discovery-type">Model</span>
     </div>
+    <div class="river-discovery-copy">
+      <h3><a href="/freebies/r/wan-2-1/">Wan2.1 Open Video Suite</a></h3>
+      <button type="button" class="river-discovery-save" aria-label="Save Wan2.1 Open Video Suite" aria-pressed="false" data-save-id="github:Wan-Video/Wan2.1" data-save-slug="wan-2-1" data-save-title="Wan2.1 Open Video Suite">Save</button>
+      <p>Open-weight text-to-video, image-to-video, and video editing models licensed under Apache-2.0.</p>
+      <span class="river-discovery-access">Open Source (OSI)</span>
+    </div>
+  </article></li><li><article class="river-discovery-card" data-resource-slug="comfyui">
+    <div class="river-discovery-art">
+      <img src="/freebies/assets/reference-studio.webp" alt="" width="416" height="168" loading="lazy" fetchpriority="low" decoding="async">
+      <span class="river-discovery-type">Tool</span>
+    </div>
+    <div class="river-discovery-copy">
+      <h3><a href="/freebies/r/comfyui/">ComfyUI</a></h3>
+      <button type="button" class="river-discovery-save" aria-label="Save ComfyUI" aria-pressed="false" data-save-id="github:Comfy-Org/ComfyUI" data-save-slug="comfyui" data-save-title="ComfyUI">Save</button>
+      <p>Node-based local visual AI workflow engine for image, video, and audio generation pipelines.</p>
+      <span class="river-discovery-access">Open Source (OSI)</span>
+    </div>
+  </article></li><li><article class="river-discovery-card" data-resource-slug="browser-use">
+    <div class="river-discovery-art">
+      <img src="/freebies/assets/reference-agent.webp" alt="" width="416" height="168" loading="lazy" fetchpriority="low" decoding="async">
+      <span class="river-discovery-type">Repository</span>
+    </div>
+    <div class="river-discovery-copy">
+      <h3><a href="/freebies/r/browser-use/">browser-use</a></h3>
+      <button type="button" class="river-discovery-save" aria-label="Save browser-use" aria-pressed="false" data-save-id="github:browser-use/browser-use" data-save-slug="browser-use" data-save-title="browser-use">Save</button>
+      <p>MIT-licensed library enabling AI agents to inspect DOM elements and drive Playwright browser tasks.</p>
+      <span class="river-discovery-access">Open Source (OSI)</span>
+    </div>
+  </article></li><li><article class="river-discovery-card" data-resource-slug="flux-black-forest-labs">
+    <div class="river-discovery-art">
+      <img src="/freebies/assets/reference-image.webp" alt="" width="416" height="168" loading="lazy" fetchpriority="low" decoding="async">
+      <span class="river-discovery-type">Model</span>
+    </div>
+    <div class="river-discovery-copy">
+      <h3><a href="/freebies/r/flux-black-forest-labs/">FLUX.1 Inference Repo</a></h3>
+      <button type="button" class="river-discovery-save" aria-label="Save FLUX.1 Inference Repo (Black Forest Labs)" aria-pressed="false" data-save-id="github:black-forest-labs/flux" data-save-slug="flux-black-forest-labs" data-save-title="FLUX.1 Inference Repo (Black Forest Labs)">Save</button>
+      <p>Reference inference repository for FLUX.1 image models (Apache-2.0 code; schnell weights Apache-2.0, dev non-commercial).</p>
+      <span class="river-discovery-access">Open Source (OSI)</span>
+    </div>
+  </article></li></ul>
+        <nav class="river-reference-explore" aria-label="Explore the River">
+          <span>Explore the River</span>
+          <a href="/freebies/catalog/">Full Catalog</a><a href="/freebies/collections/">Collections</a>
+          <a href="/freebies/latest/">Latest</a><a href="/freebies/lab/">AI Lab</a>
+          <a href="/freebies/earn/">Earn</a><a href="/freebies/connect/">Connect</a>
+        </nav>
+      </section>
+    </div>
+    <aside class="river-reference-rail" aria-label="Recent updates and featured collection">
+      <section class="river-reference-panel" aria-labelledby="river-flow-heading">
+        <h2 id="river-flow-heading"><span class="river-reference-flow-dot" aria-hidden="true"></span>Today’s Flow</h2>
+        <p class="river-reference-published">Last catalog publish: <time datetime="2026-11-28">Nov 28, 2026</time></p>
+        <ul class="river-reference-feed"><li>
+    <span class="river-reference-feed-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 9 5-9 5-9-5zm-9 9 9 5 9-5M3 16l9 5 9-5"/></svg></span>
+    <div><h3><a href="/freebies/r/browser-use/">browser-use</a></h3><p>MIT-licensed library enabling AI agents to inspect DOM elements and drive Playwright browser tasks.</p></div>
+    <time datetime="2026-11-28">Nov 28</time>
+  </li><li>
+    <span class="river-reference-feed-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2 9 5v10l-9 5-9-5V7zm-9 5 9 5 9-5m-9 5v10"/></svg></span>
+    <div><h3><a href="/freebies/r/fish-speech/">Fish Speech</a></h3><p>Multilingual text-to-speech and voice synthesis stack under Fish Audio Community License v1.0.</p></div>
+    <time datetime="2026-11-28">Nov 28</time>
+  </li><li>
+    <span class="river-reference-feed-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2 9 5v10l-9 5-9-5V7zm-9 5 9 5 9-5m-9 5v10"/></svg></span>
+    <div><h3><a href="/freebies/r/davinci-resolve-free/">DaVinci Resolve (Free Edition)</a></h3><p>Professional non-linear video editor, Fairlight audio mixer, and color grader with a free edition (no watermark).</p></div>
+    <time datetime="2026-11-28">Nov 28</time>
+  </li></ul>
+        <a class="river-reference-all" href="/freebies/latest/">See all updates <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+      </section>
+      <section class="river-reference-panel river-reference-featured" aria-labelledby="river-featured-heading">
+        <h2 id="river-featured-heading"><span aria-hidden="true">⭐</span> Featured Collection</h2>
+        <a class="river-reference-collection" href="/freebies/kits/ai-filmmaking-on-a-budget/">
+    <img src="/freebies/assets/reference-featured.webp" alt="" width="520" height="174" loading="lazy" decoding="async">
+    <div><h3>AI Filmmaking on a Budget</h3><p>Assemble a complete short product or story film using verified open-weight models, free audio cleanup, and open-source editors—with a phone-only browser fallback at every step.</p></div>
+    <span class="river-reference-collection-arrow"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+  </a>
+      </section>
+    </aside>
   </div>
-</section>
-
-<section class="river-section river-journeys" aria-labelledby="river-journeys-heading">
-  <div class="river-container">
-    <div class="river-section-head">
-      <h2 id="river-journeys-heading">Choose your journey</h2>
-      <p>Five calm starting places organized by what you want to do next.</p>
-    </div>
-    <div class="river-journey-grid">
-      <a class="river-journey-tile" href="/freebies/learn/">
-  <img class="river-journey-icon" src="/freebies/assets/journey-learn.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
-  <span class="river-journey-name">Learn</span>
-  <span class="river-journey-desc">Foundations, open university courses, and certifications</span>
-</a><a class="river-journey-tile" href="/freebies/create/">
-  <img class="river-journey-icon" src="/freebies/assets/journey-create.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
-  <span class="river-journey-name">Create</span>
-  <span class="river-journey-desc">AI film, design, writing, prompts, and creative workflows</span>
-</a><a class="river-journey-tile" href="/freebies/build/">
-  <img class="river-journey-icon" src="/freebies/assets/journey-build.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
-  <span class="river-journey-name">Build</span>
-  <span class="river-journey-desc">Open-source repos, agents, MCP, local models, and automation</span>
-</a><a class="river-journey-tile" href="/freebies/earn/">
-  <img class="river-journey-icon" src="/freebies/assets/journey-earn.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
-  <span class="river-journey-name">Earn</span>
-  <span class="river-journey-desc">VA skills, freelancing readiness, client workflows, and remote work</span>
-</a><a class="river-journey-tile" href="/freebies/connect/">
-  <img class="river-journey-icon" src="/freebies/assets/journey-connect.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
-  <span class="river-journey-name">Connect</span>
-  <span class="river-journey-desc">Genuinely free communities, public webinars, and peer learning</span>
-</a>
-    </div>
-  </div>
-</section>
-
-<div class="river-container river-flow-featured-grid">
-  <section class="river-section river-flow" aria-labelledby="river-flow-heading">
-    <div class="river-section-head river-section-head-inline">
-      <div>
-        <h2 id="river-flow-heading">Today’s Flow</h2>
-        <p>Recent verified additions and updates from the catalog ledger.</p>
-      </div>
-      <a class="river-text-link" href="/freebies/latest/">View all updates <span aria-hidden="true">→</span></a>
-    </div>
-    <ul class="river-flow-list">
-  <li class="river-flow-item">
-    <div class="river-flow-row">
-      <span class="river-badge river-badge-free">New</span>
-      <time class="river-flow-date" datetime="2026-11-28">Nov 28, 2026</time>
-    </div>
-    <h3 class="river-flow-title"><a href="/freebies/r/browser-use/">browser-use</a></h3>
-    <p class="river-flow-summary">MIT-licensed library enabling AI agents to inspect DOM elements and drive Playwright browser tasks.</p>
-  </li><li class="river-flow-item">
-    <div class="river-flow-row">
-      <span class="river-badge river-badge-free">New</span>
-      <time class="river-flow-date" datetime="2026-11-28">Nov 28, 2026</time>
-    </div>
-    <h3 class="river-flow-title"><a href="/freebies/r/fish-speech/">Fish Speech</a></h3>
-    <p class="river-flow-summary">Multilingual text-to-speech and voice synthesis stack under Fish Audio Community License v1.0.</p>
-  </li><li class="river-flow-item">
-    <div class="river-flow-row">
-      <span class="river-badge river-badge-free">New</span>
-      <time class="river-flow-date" datetime="2026-11-28">Nov 28, 2026</time>
-    </div>
-    <h3 class="river-flow-title"><a href="/freebies/r/davinci-resolve-free/">DaVinci Resolve (Free Edition)</a></h3>
-    <p class="river-flow-summary">Professional non-linear video editor, Fairlight audio mixer, and color grader with a free edition (no watermark).</p>
-  </li>
-</ul>
-  </section>
-
-  <section class="river-section river-featured" aria-labelledby="river-featured-heading">
-    <div class="river-section-head">
-      <h2 id="river-featured-heading">Featured Journey</h2>
-      <p>One guided pathway with clear prerequisites and next actions.</p>
-    </div>
-    <article class="river-featured-card">
-  <div class="river-featured-meta">
-    <span class="river-badge river-badge-free">Editorial pathway</span>
-    <span class="river-badge river-badge-neutral">5 guided steps</span>
-  </div>
-  <h3 class="river-featured-title">Filipino Starter Path: Beginner to AI-Powered VA &amp; Freelancer</h3>
-  <p class="river-featured-summary">A 5-stage, zero-hype pathway from foundational Virtual Assistant training and practical AI workflows to sample portfolio work, free communities, and verified remote opportunities on VA Freelance Hub.</p>
-  <dl class="river-featured-facts">
-    <div><dt>Outcome</dt><dd>Build verifiable VA &amp; AI operational skills, assemble 2 honest self-directed sample deliverables, join grounded peer communities, and apply directly via VA Freelance Hub—with no paid courses or income guarantees.</dd></div>
-    <div><dt>Prerequisites</dt><dd>Basic English reading/writing comprehension and reliable internet access · Honesty rule: sample portfolio work must be labeled as self-directed practice, never fabricated client results</dd></div>
-  </dl>
-  <div class="river-featured-actions">
-    <a class="river-btn river-btn-primary" href="/freebies/kits/filipino-starter-path/">Start this pathway</a>
-    <a class="river-btn river-btn-secondary" href="/freebies/collections/">Browse all collections</a>
-  </div>
-</article>
-  </section>
 </div>
-
-<section class="river-section river-explore" aria-labelledby="river-explore-heading">
-  <div class="river-container">
-    <div class="river-section-head">
-      <h2 id="river-explore-heading">Explore the River</h2>
-      <p>Jump straight to the full searchable directory, curated collections, or browser-first utilities.</p>
-    </div>
-    <div class="river-explore-grid">
-      <a class="river-doorway" href="/freebies/catalog/">
-        <h3>Full Catalog</h3>
-        <p>Search by outcome, access class, skill level, and device requirements.</p>
-      </a>
-      <a class="river-doorway" href="/freebies/collections/">
-        <h3>Outcome Kits &amp; Tracks</h3>
-        <p>Step-by-step pathways and structured lessons with eligibility checks.</p>
-      </a>
-      <a class="river-doorway" href="/freebies/latest/">
-        <h3>Latest &amp; Weekly Recap</h3>
-        <p>Chronological release radar and transparent weekly catalog summary.</p>
-      </a>
-      <a class="river-doorway" href="/freebies/lab/">
-        <h3>AI Lab</h3>
-        <p>Zero-API browser tools: prompt builder, shot list, workflow helpers.</p>
-      </a>
-      <a class="river-doorway" href="/freebies/saved/">
-        <h3>Saved Bookmarks</h3>
-        <p>Private local-only bookmarks with JSON and plain-text export.</p>
-      </a>
-      <a class="river-doorway" href="/freebies/about/">
-        <h3>Methodology &amp; Trust</h3>
-        <p>Verification levels, access honesty, takedown policy, and privacy.</p>
-      </a>
-    </div>
-  </div>
-</section></main>
+<div class="river-container river-reference-preferences">
+  <button type="button" id="river-motion-toggle" class="river-motion-btn" aria-pressed="false">Pause river motion</button>
+</div></main>
       <footer class="river-subfooter" aria-label="AI Freebies River information and links">
   <div class="river-container river-subfooter-grid">
     <div class="river-subfooter-brand">
