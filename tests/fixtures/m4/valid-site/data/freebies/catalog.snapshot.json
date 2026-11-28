@@ -1,0 +1,441 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_version": 3,
+  "generated_at": "2026-11-28T02:00:00Z",
+  "last_success_at": "2026-11-28T02:00:00Z",
+  "last_attempt_at": "2026-11-28T02:00:00Z",
+  "pipeline_status": "ok",
+  "counts": {
+    "active": 5,
+    "fetched": 7,
+    "observed": 7,
+    "qualified": 5,
+    "held": 0,
+    "quarantined": 0,
+    "withdrawn": 1,
+    "expired": 1,
+    "first_published": 2,
+    "updated": 1,
+    "replayed": 0
+  },
+  "resources": [
+    {
+      "stable_id": "github:repo:900001",
+      "slug": "synthetic-video-toolkit",
+      "title": "Synthetic Video Toolkit",
+      "summary": "Deterministic open-source video workflow toolkit for frame processing and storyboard rendering.",
+      "canonical_url": "https://github.com/synthetic-org/synthetic-video-toolkit",
+      "source_id": "github_topics_ai",
+      "contributor": {
+        "name": "Synthetic Org",
+        "url": "https://github.com/synthetic-org"
+      },
+      "resource_type": "repo",
+      "journeys": ["create", "build"],
+      "categories": ["ai-video"],
+      "tags": ["video", "workflow", "open-source"],
+      "use_cases": ["Local video frame processing", "Storyboard sequence rendering"],
+      "skill_level": "intermediate",
+      "audience": ["creators", "developers"],
+      "access": {
+        "class": "osi_open_source",
+        "limits": "Requires local compute for rendering",
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "Code is free; local electricity or GPU compute applies",
+        "region": null,
+        "free_portion": "Full repository under MIT license",
+        "upsell": null,
+        "evidence_url": "https://github.com/synthetic-org/synthetic-video-toolkit/blob/main/LICENSE"
+      },
+      "license": {
+        "spdx": "MIT",
+        "code": "MIT",
+        "weights": null,
+        "content": "MIT",
+        "commercial_use": "allowed",
+        "evidence_url": "https://github.com/synthetic-org/synthetic-video-toolkit/blob/main/LICENSE"
+      },
+      "requirements": {
+        "os": ["linux", "macos", "windows"],
+        "hardware": "8 GB RAM; optional GPU",
+        "gpu_required": false,
+        "phone_friendly": false,
+        "setup": "local_cli"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-11-28T01:00:00Z",
+        "evidence_urls": [
+          "https://github.com/synthetic-org/synthetic-video-toolkit"
+        ]
+      },
+      "first_discovered_at": "2026-11-20T00:00:00Z",
+      "upstream_updated_at": "2026-11-27T12:00:00Z",
+      "first_published_at": "2026-11-21T00:00:00Z",
+      "updated_at": "2026-11-28T01:00:00Z",
+      "metrics": {
+        "github_stars": 420,
+        "forks": 35,
+        "archived": false,
+        "last_push_at": "2026-11-27T12:00:00Z",
+        "momentum_score": 48.5,
+        "momentum_window_days": 14
+      },
+      "rank": {
+        "score": 88,
+        "reasons": ["Verified MIT license", "Active maintenance"]
+      },
+      "related": {
+        "kits": ["synthetic-starter-kit"],
+        "tracks": ["ai-filmmaking"],
+        "lab": ["shot-list"]
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 2,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:ph-va-guide",
+      "slug": "filipino-va-starter-guide",
+      "title": "Practical AI Guide for Filipino Virtual Assistants",
+      "summary": "Browser-based handbook covering client email drafting, calendar workflows, and portfolio readiness.",
+      "canonical_url": "https://river-fixture.invalid/guides/filipino-va-starter",
+      "source_id": "curated_allowlist",
+      "contributor": {
+        "name": "River Editorial Fixture",
+        "url": "https://river-fixture.invalid/about"
+      },
+      "resource_type": "free_guide",
+      "journeys": ["earn", "learn"],
+      "categories": ["va-skills"],
+      "tags": ["filipino-va", "va-fundamentals", "no-gpu", "phone-friendly"],
+      "use_cases": ["Draft client status updates", "Prepare VA portfolio samples"],
+      "skill_level": "beginner",
+      "audience": ["virtual-assistants", "beginners"],
+      "access": {
+        "class": "free_hosted_no_expiry",
+        "limits": null,
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "Public web guide with no fees",
+        "region": null,
+        "free_portion": "All modules publicly readable",
+        "upsell": null,
+        "evidence_url": "https://river-fixture.invalid/guides/filipino-va-starter/terms"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "CC-BY-4.0",
+        "commercial_use": "allowed",
+        "evidence_url": "https://river-fixture.invalid/guides/filipino-va-starter/license"
+      },
+      "requirements": {
+        "os": ["web", "android", "ios"],
+        "hardware": "Any mobile or desktop browser",
+        "gpu_required": false,
+        "phone_friendly": true,
+        "setup": "browser_only"
+      },
+      "event": null,
+      "verification": {
+        "level": "editorially_curated",
+        "last_verified_at": "2026-11-28T01:30:00Z",
+        "evidence_urls": [
+          "https://river-fixture.invalid/guides/filipino-va-starter"
+        ]
+      },
+      "first_discovered_at": "2026-11-25T00:00:00Z",
+      "upstream_updated_at": "2026-11-28T00:30:00Z",
+      "first_published_at": "2026-11-28T01:30:00Z",
+      "updated_at": "2026-11-28T01:30:00Z",
+      "metrics": null,
+      "rank": {
+        "score": 91,
+        "reasons": ["Zero account required", "Phone friendly"]
+      },
+      "related": {
+        "kits": ["synthetic-starter-kit"],
+        "tracks": [],
+        "lab": ["prompt-builder"]
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:noise-cleaner-web",
+      "slug": "browser-voice-denoiser",
+      "title": "Browser Voice Denoiser",
+      "summary": "Clean voice recordings and reduce background room hum directly in the browser with daily free caps.",
+      "canonical_url": "https://river-fixture.invalid/tools/voice-denoiser",
+      "source_id": "curated_allowlist",
+      "contributor": {
+        "name": "Audio Commons Fixture",
+        "url": "https://river-fixture.invalid/audio"
+      },
+      "resource_type": "tool",
+      "journeys": ["create"],
+      "categories": ["ai-audio"],
+      "tags": ["noise-removal", "voice-cleanup", "ai-audio", "no-gpu"],
+      "use_cases": ["Remove background fan noise from voiceovers"],
+      "skill_level": "all_levels",
+      "audience": ["creators", "podcasters"],
+      "access": {
+        "class": "free_tier_limited",
+        "limits": "Up to 30 minutes of audio per day on free tier",
+        "registration_required": true,
+        "account_required": true,
+        "cost_notes": "Free tier includes 30 min/day; paid plans add batch export",
+        "region": "Global",
+        "free_portion": "Single-file speech enhancement",
+        "upsell": "Pro batch processing tier",
+        "evidence_url": "https://river-fixture.invalid/tools/voice-denoiser/pricing"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Proprietary SaaS free tier",
+        "commercial_use": "allowed",
+        "evidence_url": "https://river-fixture.invalid/tools/voice-denoiser/terms"
+      },
+      "requirements": {
+        "os": ["web", "android", "ios"],
+        "hardware": "Modern browser",
+        "gpu_required": false,
+        "phone_friendly": true,
+        "setup": "web_account"
+      },
+      "event": null,
+      "verification": {
+        "level": "hands_on_tested",
+        "last_verified_at": "2026-11-27T20:00:00Z",
+        "evidence_urls": [
+          "https://river-fixture.invalid/tools/voice-denoiser"
+        ]
+      },
+      "first_discovered_at": "2026-11-22T00:00:00Z",
+      "upstream_updated_at": "2026-11-27T19:00:00Z",
+      "first_published_at": "2026-11-27T20:00:00Z",
+      "updated_at": "2026-11-27T20:00:00Z",
+      "metrics": null,
+      "rank": {
+        "score": 79,
+        "reasons": ["Clear daily free cap", "No GPU required"]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:open-builders-forum",
+      "slug": "open-ai-builders-forum",
+      "title": "Open AI Builders Forum",
+      "summary": "Public peer-learning discussion forum for sharing open-source AI workflows and troubleshooting setups.",
+      "canonical_url": "https://river-fixture.invalid/community/builders-forum",
+      "source_id": "curated_allowlist",
+      "contributor": {
+        "name": "Builders Guild Fixture",
+        "url": "https://river-fixture.invalid/community"
+      },
+      "resource_type": "free_community",
+      "journeys": ["connect", "build"],
+      "categories": ["communities"],
+      "tags": ["communities", "peer-learning", "forum"],
+      "use_cases": ["Ask setup questions", "Share open-source templates"],
+      "skill_level": null,
+      "audience": ["learners", "developers"],
+      "access": {
+        "class": "genuinely_free_membership",
+        "limits": "Read-only browsing open; account needed to post",
+        "registration_required": true,
+        "account_required": true,
+        "cost_notes": "Membership is free with no paid tiers",
+        "region": null,
+        "free_portion": "All public channels and archives",
+        "upsell": null,
+        "evidence_url": "https://river-fixture.invalid/community/builders-forum/about"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Community public posts",
+        "commercial_use": "unknown",
+        "evidence_url": "https://river-fixture.invalid/community/builders-forum/rules"
+      },
+      "requirements": {
+        "os": ["web", "android", "ios"],
+        "hardware": "Any browser",
+        "gpu_required": false,
+        "phone_friendly": true,
+        "setup": "web_account"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-11-26T10:00:00Z",
+        "evidence_urls": [
+          "https://river-fixture.invalid/community/builders-forum"
+        ]
+      },
+      "first_discovered_at": "2026-11-20T00:00:00Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-11-22T00:00:00Z",
+      "updated_at": "2026-11-26T10:00:00Z",
+      "metrics": null,
+      "rank": {
+        "score": 74,
+        "reasons": ["Free membership terms verified"]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:hosted-trial-studio",
+      "slug": "hosted-video-trial-studio",
+      "title": "Hosted Video Trial Studio",
+      "summary": "Seven-day opt-in hosted video trial for short experimental renders.",
+      "canonical_url": "https://river-fixture.invalid/trials/video-studio",
+      "source_id": "curated_allowlist",
+      "contributor": {
+        "name": "Studio Fixture",
+        "url": "https://river-fixture.invalid/studio"
+      },
+      "resource_type": "public_creator_resource",
+      "journeys": ["create"],
+      "categories": ["ai-video"],
+      "tags": ["video", "trial"],
+      "use_cases": ["Short-term hosted evaluation"],
+      "skill_level": "beginner",
+      "audience": ["creators"],
+      "access": {
+        "class": "free_trial",
+        "limits": "7-day time-limited trial; expires automatically",
+        "registration_required": true,
+        "account_required": true,
+        "cost_notes": "Paid subscription required after 7 days",
+        "region": null,
+        "free_portion": "7-day evaluation quota",
+        "upsell": "Monthly creator subscription",
+        "evidence_url": "https://river-fixture.invalid/trials/video-studio/pricing"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Proprietary",
+        "commercial_use": "restricted",
+        "evidence_url": "https://river-fixture.invalid/trials/video-studio/terms"
+      },
+      "requirements": {
+        "os": ["web"],
+        "hardware": "Browser only",
+        "gpu_required": false,
+        "phone_friendly": true,
+        "setup": "web_account"
+      },
+      "event": null,
+      "verification": {
+        "level": "discovered",
+        "last_verified_at": "2026-11-28T01:45:00Z",
+        "evidence_urls": [
+          "https://river-fixture.invalid/trials/video-studio"
+        ]
+      },
+      "first_discovered_at": "2026-11-28T01:45:00Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-11-28T01:45:00Z",
+      "updated_at": "2026-11-28T01:45:00Z",
+      "metrics": null,
+      "rank": {
+        "score": 65,
+        "reasons": ["Opt-in trial clearly labeled"]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    }
+  ],
+  "unavailable": [
+    {
+      "stable_id": "curated:old-clip-tool",
+      "slug": "retired-clip-tool",
+      "title": "Retired Clip Tool",
+      "reason": "withdrawn",
+      "alternative_stable_id": "github:repo:900001",
+      "at": "2026-11-27T18:00:00Z"
+    },
+    {
+      "stable_id": "curated:past-webinar",
+      "slug": "expired-ai-webinar",
+      "title": "Expired AI Webinar",
+      "reason": "expired",
+      "alternative_stable_id": "curated:hosted-trial-studio",
+      "at": "2026-11-26T12:00:00Z"
+    }
+  ],
+  "changes": [
+    {
+      "stable_id": "curated:ph-va-guide",
+      "action": "published",
+      "at": "2026-11-28T01:30:00Z",
+      "catalog_version": 3
+    },
+    {
+      "stable_id": "github:repo:900001",
+      "action": "updated",
+      "at": "2026-11-28T01:00:00Z",
+      "catalog_version": 3
+    },
+    {
+      "stable_id": "curated:noise-cleaner-web",
+      "action": "published",
+      "at": "2026-11-27T20:00:00Z",
+      "catalog_version": 2
+    },
+    {
+      "stable_id": "curated:hosted-trial-studio",
+      "action": "published",
+      "at": "2026-11-28T01:45:00Z",
+      "catalog_version": 3
+    },
+    {
+      "stable_id": "curated:old-clip-tool",
+      "action": "withdrawn",
+      "at": "2026-11-27T18:00:00Z",
+      "catalog_version": 2
+    },
+    {
+      "stable_id": "curated:past-webinar",
+      "action": "expired",
+      "at": "2026-11-26T12:00:00Z",
+      "catalog_version": 1
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "slug": "ai-filmmaking",
+  "title": "Synthetic AI Filmmaking Track",
+  "summary": "Deterministic synthetic learning track fixture with deep Lab action link.",
+  "topic": "ai_filmmaking",
+  "journeys": ["create", "learn"],
+  "skill_level": "beginner",
+  "prerequisites": ["No prior editing experience required"],
+  "lessons": [
+    {
+      "lesson_number": 1,
+      "title": "Visual framing basics",
+      "objective": "Plan a 3-shot sequence before opening any tool.",
+      "duration_estimate": "20 minutes",
+      "resource_stable_ids": ["github:repo:900001"],
+      "official_sources": [
+        {
+          "label": "Synthetic Org Repository",
+          "url": "https://github.com/synthetic-org/synthetic-video-toolkit"
+        }
+      ],
+      "checklist": ["Write a 3-shot list", "Verify tool license"],
+      "phone_no_gpu_note": "Draft the shot list using the mobile AI Lab composer."
+    }
+  ],
+  "project": {
+    "title": "15-Second Silent Ad Concept",
+    "brief": "Assemble a storyboard and shot list.",
+    "deliverables": ["3-shot prompt sheet"],
+    "verification_checklist": ["No unverified commercial claims"]
+  },
+  "checklists": ["Confirm commercial license on assets"],
+  "official_sources": [
+    {
+      "label": "Synthetic Org",
+      "url": "https://github.com/synthetic-org/synthetic-video-toolkit",
+      "attribution": "Synthetic Org contributors"
+    }
+  ],
+  "limitations": ["Free hosted video tiers cap daily exports"],
+  "next_actions": [
+    {
+      "label": "Open Shot-List Composer",
+      "href": "/freebies/lab/shot-list/",
+      "kind": "lab"
+    },
+    {
+      "label": "Open Nonexistent Lab Fallback",
+      "href": "/freebies/lab/nonexistent-tool/",
+      "kind": "lab"
+    }
+  ],
+  "editorial_origin": "editorial",
+  "last_reviewed_at": "2026-11-28T00:00:00Z"
+}

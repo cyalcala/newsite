@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-11-28T03:25:00Z",
+  "outcome_intents": [
+    {
+      "phrase": "remove background noise",
+      "aliases": ["noise removal", "clean audio", "voice cleanup", "denoise"],
+      "target_tags": ["noise-removal", "voice-cleanup", "ai-audio"]
+    },
+    {
+      "phrase": "virtual assistant training",
+      "aliases": ["filipino va", "va starter", "become a va"],
+      "target_tags": ["filipino-va", "va-fundamentals"]
+    }
+  ],
+  "synonyms": {
+    "noise": ["noise-removal", "voice-cleanup", "audio"],
+    "va": ["filipino-va", "va-fundamentals", "virtual-assistant"]
+  }
+}
