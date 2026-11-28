@@ -1,0 +1,103 @@
+{
+  "stable_id": "github:docusealco/docuseal",
+  "slug": "docuseal",
+  "title": "Docuseal",
+  "summary": "AGPL-3.0 open-source document signing and PDF form filling platform for service agreements and onboarding.",
+  "canonical_url": "https://github.com/docusealco/docuseal",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "docusealco",
+    "url": "https://github.com/docusealco"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "earn",
+    "build"
+  ],
+  "categories": [
+    "freelancing",
+    "documents"
+  ],
+  "tags": [
+    "docuseal",
+    "esignature",
+    "contracts",
+    "agpl-3.0"
+  ],
+  "use_cases": [
+    "Collect signed client service agreements without costly per-envelope fees",
+    "Automate intake PDFs"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "freelancers",
+    "founders",
+    "virtual_assistants"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under AGPL-3.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/docusealco/docuseal/blob/master/LICENSE"
+  },
+  "license": {
+    "spdx": "AGPL-3.0",
+    "code": "AGPL-3.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/docusealco/docuseal/blob/master/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "docker_self_hosted"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:49.196Z",
+    "evidence_urls": [
+      "https://github.com/docusealco/docuseal",
+      "https://github.com/docusealco/docuseal/blob/master/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:49.196Z",
+  "upstream_updated_at": "2026-11-23T11:28:40Z",
+  "first_published_at": "2026-11-28T03:16:49.196Z",
+  "updated_at": "2026-11-28T03:16:49.196Z",
+  "metrics": {
+    "github_stars": 19183,
+    "forks": 1981,
+    "archived": false,
+    "last_push_at": "2026-11-23T11:28:40Z"
+  },
+  "rank": {
+    "score": 87,
+    "reasons": [
+      "Verified AGPL-3.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

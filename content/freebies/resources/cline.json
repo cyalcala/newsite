@@ -1,0 +1,105 @@
+{
+  "stable_id": "github:cline/cline",
+  "slug": "cline",
+  "title": "Cline",
+  "summary": "Apache-2.0 autonomous coding agent for VS Code with explicit step-by-step human approval and MCP support.",
+  "canonical_url": "https://github.com/cline/cline",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "cline",
+    "url": "https://github.com/cline"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build"
+  ],
+  "categories": [
+    "coding-assistants",
+    "mcp",
+    "ai-agents"
+  ],
+  "tags": [
+    "cline",
+    "vscode",
+    "mcp",
+    "apache-2.0"
+  ],
+  "use_cases": [
+    "Review every file edit and terminal command before execution",
+    "Attach local MCP servers in VS Code"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Apache-2.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/cline/cline/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "code": "Apache-2.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/cline/cline/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "ide_extension"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:37.806Z",
+    "evidence_urls": [
+      "https://github.com/cline/cline",
+      "https://github.com/cline/cline/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:37.806Z",
+  "upstream_updated_at": "2026-11-27T19:44:04Z",
+  "first_published_at": "2026-11-28T03:16:37.806Z",
+  "updated_at": "2026-11-28T03:16:37.806Z",
+  "metrics": {
+    "github_stars": 71955,
+    "forks": 7977,
+    "archived": false,
+    "last_push_at": "2026-11-27T19:44:04Z"
+  },
+  "rank": {
+    "score": 92,
+    "reasons": [
+      "Verified Apache-2.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-agent-and-mcp-starter"
+    ],
+    "tracks": [
+      "ai-agents-and-mcp"
+    ],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,97 @@
+{
+  "stable_id": "curated:grow-with-google-ai",
+  "slug": "grow-with-google-ai",
+  "title": "Grow with Google — Free AI Training",
+  "summary": "Google portal offering no-cost AI workshops for educators and small teams alongside separate Coursera tracks.",
+  "canonical_url": "https://grow.google/ai/",
+  "source_id": "google_ai",
+  "contributor": {
+    "name": "Google",
+    "url": "https://grow.google/ai/"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn",
+    "earn"
+  ],
+  "categories": [
+    "ai-fundamentals",
+    "educators"
+  ],
+  "tags": [
+    "google",
+    "educators",
+    "workplace-ai",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Access no-cost workshops like Generative AI for Educators",
+    "Explore practical workplace AI lessons"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "educators",
+    "beginners",
+    "virtual_assistants",
+    "founders"
+  ],
+  "access": {
+    "class": "free_public_with_optional_paid",
+    "limits": "No-cost Google workshops (such as Generative AI for Educators) are free; Google AI Essentials on Coursera is paid unless financial aid applies.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Official workshops on grow.google/ai are free; Coursera certificate courses are separate paid/aid offerings.",
+    "region": null,
+    "free_portion": "No-cost educator and small-business AI workshops.",
+    "upsell": "Google AI Essentials and Career Certificates hosted on Coursera.",
+    "evidence_url": "https://grow.google/ai/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://grow.google/ai/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:25.825Z",
+    "evidence_urls": [
+      "https://grow.google/ai/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:25.825Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:25.825Z",
+  "updated_at": "2026-11-28T03:16:25.825Z",
+  "metrics": null,
+  "rank": {
+    "score": 89,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,100 @@
+{
+  "stable_id": "github:NirDiamant/Prompt_Engineering",
+  "slug": "nirdiamant-prompt-engineering",
+  "title": "Prompt Engineering Techniques (NirDiamant)",
+  "summary": "Educational repository of structured prompting tutorials under a personal/non-commercial custom license.",
+  "canonical_url": "https://github.com/NirDiamant/Prompt_Engineering",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "NirDiamant",
+    "url": "https://github.com/NirDiamant"
+  },
+  "resource_type": "tutorial",
+  "journeys": [
+    "learn"
+  ],
+  "categories": [
+    "prompts",
+    "curricula"
+  ],
+  "tags": [
+    "prompting",
+    "notebooks",
+    "noncommercial"
+  ],
+  "use_cases": [
+    "Study prompting patterns in runnable notebooks",
+    "Compare chain-of-thought and structured techniques"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "students",
+    "engineers"
+  ],
+  "access": {
+    "class": "personal_noncommercial",
+    "limits": "Personal, academic, and non-commercial use only per repository LICENSE.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Custom Non-Commercial License license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/NirDiamant/Prompt_Engineering/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": null,
+    "code": "Custom Non-Commercial License",
+    "weights": null,
+    "content": null,
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://github.com/NirDiamant/Prompt_Engineering/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_or_notebooks"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:47.594Z",
+    "evidence_urls": [
+      "https://github.com/NirDiamant/Prompt_Engineering",
+      "https://github.com/NirDiamant/Prompt_Engineering/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:47.594Z",
+  "upstream_updated_at": "2026-10-31T02:16:00Z",
+  "first_published_at": "2026-11-28T03:16:47.594Z",
+  "updated_at": "2026-11-28T03:16:47.594Z",
+  "metrics": {
+    "github_stars": 7940,
+    "forks": 1037,
+    "archived": false,
+    "last_push_at": "2026-10-31T02:16:00Z"
+  },
+  "rank": {
+    "score": 83,
+    "reasons": [
+      "Verified upstream license file",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

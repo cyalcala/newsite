@@ -1,0 +1,105 @@
+{
+  "stable_id": "curated:capcut-web",
+  "slug": "capcut-web",
+  "title": "CapCut",
+  "summary": "Freemium mobile and web video editor for quick cuts, vertical reels, and captions with Pro-tier gates.",
+  "canonical_url": "https://www.capcut.com/",
+  "source_id": "curated_creative_web",
+  "contributor": {
+    "name": "CapCut",
+    "url": "https://www.capcut.com/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create",
+    "earn"
+  ],
+  "categories": [
+    "video-editing",
+    "ai-video"
+  ],
+  "tags": [
+    "capcut",
+    "mobile-video",
+    "captions",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Assemble vertical product reels on a phone",
+    "Add quick auto-captions to short clips"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "virtual_assistants",
+    "beginners"
+  ],
+  "access": {
+    "class": "freemium",
+    "limits": "Account required for cloud exports; many Pro effects, templates, and auto-caption quotas are paywalled.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free tier usable for basic edits; Pro subscription required for Pro assets/cloud features.",
+    "region": null,
+    "free_portion": "Basic timeline editing, trimming, and standard mobile/web exports.",
+    "upsell": "CapCut Pro subscription for advanced AI effects, stock assets, and higher export caps.",
+    "evidence_url": "https://www.capcut.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "restricted",
+    "evidence_url": "https://www.capcut.com/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios",
+      "windows",
+      "macos"
+    ],
+    "hardware": "Smartphone or browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:22.815Z",
+    "evidence_urls": [
+      "https://www.capcut.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:22.815Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:22.815Z",
+  "updated_at": "2026-11-28T03:16:22.815Z",
+  "metrics": null,
+  "rank": {
+    "score": 87,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-filmmaking-on-a-budget",
+      "filipino-starter-path"
+    ],
+    "tracks": [
+      "ai-filmmaking"
+    ],
+    "lab": [
+      "caption-srt-formatter"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,100 @@
+{
+  "stable_id": "github:lmstudio-ai/lms",
+  "slug": "lm-studio-cli",
+  "title": "LM Studio CLI (lms)",
+  "summary": "MIT-licensed open-source command-line tool for scripting local model loading and servers with LM Studio.",
+  "canonical_url": "https://github.com/lmstudio-ai/lms",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "lmstudio-ai",
+    "url": "https://github.com/lmstudio-ai"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build"
+  ],
+  "categories": [
+    "local-llm",
+    "offline-ai"
+  ],
+  "tags": [
+    "lm-studio",
+    "cli",
+    "local-llm",
+    "mit"
+  ],
+  "use_cases": [
+    "Automate local model startup in dev scripts",
+    "Inspect local model status from terminal"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "CLI (lms) is MIT; the LM Studio desktop app itself is proprietary.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/lmstudio-ai/lms/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/lmstudio-ai/lms/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "local_cli"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:37.425Z",
+    "evidence_urls": [
+      "https://github.com/lmstudio-ai/lms",
+      "https://github.com/lmstudio-ai/lms/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:37.425Z",
+  "upstream_updated_at": "2026-11-27T18:11:18Z",
+  "first_published_at": "2026-11-28T03:16:37.425Z",
+  "updated_at": "2026-11-28T03:16:37.425Z",
+  "metrics": {
+    "github_stars": 5450,
+    "forks": 478,
+    "archived": false,
+    "last_push_at": "2026-11-27T18:11:18Z"
+  },
+  "rank": {
+    "score": 82,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

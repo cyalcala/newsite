@@ -1,0 +1,106 @@
+{
+  "stable_id": "github:pydantic/pydantic-ai",
+  "slug": "pydantic-ai",
+  "title": "PydanticAI",
+  "summary": "MIT-licensed type-safe Python agent framework built around Pydantic schema validation and dependency injection.",
+  "canonical_url": "https://github.com/pydantic/pydantic-ai",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "pydantic",
+    "url": "https://github.com/pydantic"
+  },
+  "resource_type": "repo",
+  "journeys": [
+    "build"
+  ],
+  "categories": [
+    "ai-agents",
+    "structured-output"
+  ],
+  "tags": [
+    "pydantic-ai",
+    "typed-agents",
+    "python",
+    "mit"
+  ],
+  "use_cases": [
+    "Enforce strict JSON schema outputs from models",
+    "Test agents deterministically with mocks"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/pydantic/pydantic-ai/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/pydantic/pydantic-ai/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "local_python_pkg"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:42.283Z",
+    "evidence_urls": [
+      "https://github.com/pydantic/pydantic-ai",
+      "https://github.com/pydantic/pydantic-ai/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:42.283Z",
+  "upstream_updated_at": "2026-11-28T03:11:52Z",
+  "first_published_at": "2026-11-28T03:16:42.283Z",
+  "updated_at": "2026-11-28T03:16:42.283Z",
+  "metrics": {
+    "github_stars": 21433,
+    "forks": 3301,
+    "archived": false,
+    "last_push_at": "2026-11-28T03:11:52Z"
+  },
+  "rank": {
+    "score": 91,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-agent-and-mcp-starter"
+    ],
+    "tracks": [
+      "ai-agents-and-mcp"
+    ],
+    "lab": [
+      "prompt-json-validator"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

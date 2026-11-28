@@ -1,0 +1,101 @@
+{
+  "stable_id": "github:windmill-labs/windmill",
+  "slug": "windmill",
+  "title": "Windmill",
+  "summary": "Self-hostable developer platform turning Python, TypeScript, and SQL scripts into workflows and internal UIs.",
+  "canonical_url": "https://github.com/windmill-labs/windmill",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "windmill-labs",
+    "url": "https://github.com/windmill-labs"
+  },
+  "resource_type": "workflow",
+  "journeys": [
+    "build"
+  ],
+  "categories": [
+    "automation",
+    "developer-tools"
+  ],
+  "tags": [
+    "windmill",
+    "workflows",
+    "scripts",
+    "agpl-3.0"
+  ],
+  "use_cases": [
+    "Schedule reliable Python/TS data pipelines",
+    "Build internal approval forms quickly"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "founders"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "AGPL-3.0 open-source core; enterprise features require commercial plan.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under AGPL-3.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/windmill-labs/windmill/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "AGPL-3.0",
+    "code": "AGPL-3.0 / Apache-2.0 (+ EE)",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/windmill-labs/windmill/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "docker_self_hosted"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:39.391Z",
+    "evidence_urls": [
+      "https://github.com/windmill-labs/windmill",
+      "https://github.com/windmill-labs/windmill/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:39.391Z",
+  "upstream_updated_at": "2026-11-27T22:40:15Z",
+  "first_published_at": "2026-11-28T03:16:39.391Z",
+  "updated_at": "2026-11-28T03:16:39.391Z",
+  "metrics": {
+    "github_stars": 18751,
+    "forks": 1177,
+    "archived": false,
+    "last_push_at": "2026-11-27T22:40:15Z"
+  },
+  "rank": {
+    "score": 88,
+    "reasons": [
+      "Verified AGPL-3.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

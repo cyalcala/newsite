@@ -1,0 +1,95 @@
+{
+  "stable_id": "curated:stanford-cs229",
+  "slug": "stanford-cs229",
+  "title": "Stanford CS229 Machine Learning",
+  "summary": "Public Stanford University syllabus, mathematical lecture notes, and study references for machine learning.",
+  "canonical_url": "https://cs229.stanford.edu/",
+  "source_id": "stanford_cs229",
+  "contributor": {
+    "name": "Stanford University",
+    "url": "https://cs229.stanford.edu/"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn"
+  ],
+  "categories": [
+    "machine-learning",
+    "math"
+  ],
+  "tags": [
+    "stanford",
+    "cs229",
+    "machine-learning",
+    "notes"
+  ],
+  "use_cases": [
+    "Study rigorous mathematical foundations of supervised and unsupervised learning",
+    "Download official lecture notes"
+  ],
+  "skill_level": "advanced",
+  "audience": [
+    "students",
+    "researchers",
+    "engineers"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Public syllabus, lecture notes, and study materials; university enrollment/credit is separate.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Public lecture notes and course materials are free.",
+    "region": null,
+    "free_portion": "Complete public syllabus, notes, and problem references.",
+    "upsell": null,
+    "evidence_url": "https://cs229.stanford.edu/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://cs229.stanford.edu/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:24.945Z",
+    "evidence_urls": [
+      "https://cs229.stanford.edu/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:24.945Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:24.945Z",
+  "updated_at": "2026-11-28T03:16:24.945Z",
+  "metrics": null,
+  "rank": {
+    "score": 92,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

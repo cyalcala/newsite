@@ -1,0 +1,96 @@
+{
+  "stable_id": "curated:cs50-ai",
+  "slug": "cs50-ai",
+  "title": "CS50's Introduction to Artificial Intelligence with Python",
+  "summary": "Harvard's free OpenCourseWare AI course covering search, knowledge, uncertainty, optimization, ML, and neural nets.",
+  "canonical_url": "https://cs50.harvard.edu/ai/",
+  "source_id": "harvard_cs50",
+  "contributor": {
+    "name": "Harvard University (CS50)",
+    "url": "https://cs50.harvard.edu/ai/"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn"
+  ],
+  "categories": [
+    "ai-fundamentals",
+    "curricula"
+  ],
+  "tags": [
+    "harvard",
+    "cs50",
+    "python",
+    "search",
+    "neural-networks"
+  ],
+  "use_cases": [
+    "Build foundational AI algorithms from search to neural nets",
+    "Watch free lectures on any device"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "students",
+    "engineers",
+    "educators"
+  ],
+  "access": {
+    "class": "free_public_with_optional_paid",
+    "limits": "OpenCourseWare lectures, notes, and problem sets are completely free; edX verified certificate is optional and paid.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Free via OpenCourseWare (CC BY-NC-SA 4.0); optional paid edX verified certificate.",
+    "region": null,
+    "free_portion": "Full 7-week video lectures, slides, source code, and assignments.",
+    "upsell": "Optional paid edX verified certificate.",
+    "evidence_url": "https://cs50.harvard.edu/ai/"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "code": null,
+    "weights": null,
+    "content": "CC BY-NC-SA 4.0",
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://cs50.harvard.edu/ai/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:24.778Z",
+    "evidence_urls": [
+      "https://cs50.harvard.edu/ai/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:24.778Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:24.778Z",
+  "updated_at": "2026-11-28T03:16:24.778Z",
+  "metrics": null,
+  "rank": {
+    "score": 96,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

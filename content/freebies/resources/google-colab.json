@@ -1,0 +1,97 @@
+{
+  "stable_id": "curated:google-colab",
+  "slug": "google-colab",
+  "title": "Google Colab",
+  "summary": "Browser-based hosted Jupyter notebook service offering free CPU and limited T4 GPU runtimes.",
+  "canonical_url": "https://colab.research.google.com/",
+  "source_id": "google_ai",
+  "contributor": {
+    "name": "Google Research",
+    "url": "https://colab.research.google.com/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "learn",
+    "build",
+    "create"
+  ],
+  "categories": [
+    "notebooks",
+    "cloud-gpu"
+  ],
+  "tags": [
+    "colab",
+    "jupyter",
+    "free-gpu",
+    "no-local-gpu"
+  ],
+  "use_cases": [
+    "Run Python ML tutorials and open models in browser without a local GPU",
+    "Share reproducible notebooks"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "students",
+    "engineers",
+    "creators"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "Google account required; free T4 GPU sessions have dynamic idle timeouts and daily compute limits.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free tier includes CPU and limited T4 GPU; Colab Pro is optional.",
+    "region": null,
+    "free_portion": "Interactive Jupyter notebooks with free CPU and limited T4 GPU runtimes.",
+    "upsell": "Colab Pro / Pay As You Go compute units.",
+    "evidence_url": "https://colab.research.google.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "allowed",
+    "evidence_url": "https://colab.research.google.com/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:25.461Z",
+    "evidence_urls": [
+      "https://colab.research.google.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:25.461Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:25.461Z",
+  "updated_at": "2026-11-28T03:16:25.461Z",
+  "metrics": null,
+  "rank": {
+    "score": 92,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,102 @@
+{
+  "stable_id": "github:open-webui/open-webui",
+  "slug": "open-webui",
+  "title": "Open WebUI",
+  "summary": "Self-hosted extensible WebUI for Ollama and OpenAI-compatible APIs with RAG and prompt libraries.",
+  "canonical_url": "https://github.com/open-webui/open-webui",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "open-webui",
+    "url": "https://github.com/open-webui"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build",
+    "earn"
+  ],
+  "categories": [
+    "local-llm",
+    "rag"
+  ],
+  "tags": [
+    "open-webui",
+    "ollama-ui",
+    "self-hosted",
+    "source-available"
+  ],
+  "use_cases": [
+    "Provide a clean browser chat UI over local Ollama",
+    "Share internal knowledge bases locally"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "founders"
+  ],
+  "access": {
+    "class": "source_available",
+    "limits": "Free for self-hosting; commercial white-labeling/large-team branding requires compliance with Open WebUI License.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Open WebUI License (Apache-2.0 derivative with branding/enterprise terms) license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/open-webui/open-webui/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": null,
+    "code": "Open WebUI License (Apache-2.0 derivative with branding/enterprise terms)",
+    "weights": null,
+    "content": null,
+    "commercial_use": "restricted",
+    "evidence_url": "https://github.com/open-webui/open-webui/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "docker_self_hosted"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:36.007Z",
+    "evidence_urls": [
+      "https://github.com/open-webui/open-webui",
+      "https://github.com/open-webui/open-webui/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:36.007Z",
+  "upstream_updated_at": "2026-11-27T16:00:01Z",
+  "first_published_at": "2026-11-28T03:16:36.007Z",
+  "updated_at": "2026-11-28T03:16:36.007Z",
+  "metrics": {
+    "github_stars": 159700,
+    "forks": 23171,
+    "archived": false,
+    "last_push_at": "2026-11-27T16:00:01Z"
+  },
+  "rank": {
+    "score": 89,
+    "reasons": [
+      "Verified upstream license file",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

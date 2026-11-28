@@ -1,0 +1,113 @@
+{
+  "stable_id": "github:openai/whisper",
+  "slug": "openai-whisper",
+  "title": "OpenAI Whisper",
+  "summary": "MIT-licensed multilingual speech recognition model for local audio transcription and SRT subtitles.",
+  "canonical_url": "https://github.com/openai/whisper",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "openai",
+    "url": "https://github.com/openai"
+  },
+  "resource_type": "model",
+  "journeys": [
+    "create",
+    "build",
+    "earn"
+  ],
+  "categories": [
+    "ai-audio",
+    "transcription"
+  ],
+  "tags": [
+    "whisper",
+    "speech-to-text",
+    "subtitles",
+    "srt",
+    "mit"
+  ],
+  "use_cases": [
+    "Transcribe interviews and client meetings locally",
+    "Generate video captions and SRT files"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "creators",
+    "virtual_assistants",
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/openai/whisper/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": "MIT",
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/openai/whisper/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "8 GB RAM (GPU accelerates large models)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "local_cli"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:29.135Z",
+    "evidence_urls": [
+      "https://github.com/openai/whisper",
+      "https://github.com/openai/whisper/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:29.135Z",
+  "upstream_updated_at": "2026-08-31T17:19:19Z",
+  "first_published_at": "2026-11-28T03:16:29.135Z",
+  "updated_at": "2026-11-28T03:16:29.135Z",
+  "metrics": {
+    "github_stars": 113594,
+    "forks": 13758,
+    "archived": false,
+    "last_push_at": "2026-08-31T17:19:19Z"
+  },
+  "rank": {
+    "score": 92,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-filmmaking-on-a-budget",
+      "ai-powered-va-workflow"
+    ],
+    "tracks": [
+      "ai-filmmaking",
+      "practical-ai-for-va"
+    ],
+    "lab": [
+      "caption-srt-formatter"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

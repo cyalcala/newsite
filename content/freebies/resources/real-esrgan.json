@@ -1,0 +1,102 @@
+{
+  "stable_id": "github:xinntao/Real-ESRGAN",
+  "slug": "real-esrgan",
+  "title": "Real-ESRGAN",
+  "summary": "BSD-3-Clause practical image and video frame restoration and super-resolution upscaler.",
+  "canonical_url": "https://github.com/xinntao/Real-ESRGAN",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "xinntao",
+    "url": "https://github.com/xinntao"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create",
+    "build"
+  ],
+  "categories": [
+    "ai-image",
+    "upscaling"
+  ],
+  "tags": [
+    "real-esrgan",
+    "upscaler",
+    "restoration",
+    "bsd-3-clause"
+  ],
+  "use_cases": [
+    "Upscale low-res AI keyframes cleanly",
+    "Restore compressed archival footage"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "creators",
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under BSD-3-Clause license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE"
+  },
+  "license": {
+    "spdx": "BSD-3-Clause",
+    "code": "BSD-3-Clause",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+    "gpu_required": true,
+    "phone_friendly": false,
+    "setup": "local_cli"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:31.979Z",
+    "evidence_urls": [
+      "https://github.com/xinntao/Real-ESRGAN",
+      "https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:31.979Z",
+  "upstream_updated_at": "2024-08-06T13:15:18Z",
+  "first_published_at": "2026-11-28T03:16:31.979Z",
+  "updated_at": "2026-11-28T03:16:31.979Z",
+  "metrics": {
+    "github_stars": 37711,
+    "forks": 4565,
+    "archived": false,
+    "last_push_at": "2024-08-06T13:15:18Z"
+  },
+  "rank": {
+    "score": 86,
+    "reasons": [
+      "Verified BSD-3-Clause license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

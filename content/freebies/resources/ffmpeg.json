@@ -1,0 +1,109 @@
+{
+  "stable_id": "github:FFmpeg/FFmpeg",
+  "slug": "ffmpeg",
+  "title": "FFmpeg",
+  "summary": "Essential open-source command-line toolkit for converting, trimming, muxing, and normalizing audio and video.",
+  "canonical_url": "https://github.com/FFmpeg/FFmpeg",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "FFmpeg",
+    "url": "https://github.com/FFmpeg"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create",
+    "build"
+  ],
+  "categories": [
+    "video-editing",
+    "ai-audio"
+  ],
+  "tags": [
+    "ffmpeg",
+    "media-cli",
+    "transcoding",
+    "lgpl"
+  ],
+  "use_cases": [
+    "Extract clean audio for Whisper transcription",
+    "Burn SRT captions or resize clips for vertical reels"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "creators",
+    "filmmakers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under LGPL-2.1-or-later license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/FFmpeg/FFmpeg/blob/master/COPYING.GPLv2"
+  },
+  "license": {
+    "spdx": "LGPL-2.1-or-later",
+    "code": "LGPL-2.1-or-later (optional GPL-2.0 components)",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/FFmpeg/FFmpeg/blob/master/COPYING.GPLv2"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "local_cli"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:31.908Z",
+    "evidence_urls": [
+      "https://github.com/FFmpeg/FFmpeg",
+      "https://github.com/FFmpeg/FFmpeg/blob/master/COPYING.GPLv2"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:31.908Z",
+  "upstream_updated_at": "2026-11-28T01:59:06Z",
+  "first_published_at": "2026-11-28T03:16:31.908Z",
+  "updated_at": "2026-11-28T03:16:31.908Z",
+  "metrics": {
+    "github_stars": 68292,
+    "forks": 14769,
+    "archived": false,
+    "last_push_at": "2026-11-28T01:59:06Z"
+  },
+  "rank": {
+    "score": 94,
+    "reasons": [
+      "Verified LGPL-2.1-or-later license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-filmmaking-on-a-budget"
+    ],
+    "tracks": [
+      "ai-filmmaking"
+    ],
+    "lab": [
+      "caption-srt-formatter"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

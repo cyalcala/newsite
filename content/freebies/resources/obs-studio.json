@@ -1,0 +1,103 @@
+{
+  "stable_id": "github:obsproject/obs-studio",
+  "slug": "obs-studio",
+  "title": "OBS Studio",
+  "summary": "GPL-2.0 open-source screen recording and livestreaming studio for tutorials, demos, and courses.",
+  "canonical_url": "https://github.com/obsproject/obs-studio",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "obsproject",
+    "url": "https://github.com/obsproject"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create",
+    "earn"
+  ],
+  "categories": [
+    "video-recording",
+    "creator-tools"
+  ],
+  "tags": [
+    "obs-studio",
+    "screen-recording",
+    "streaming",
+    "gpl-2.0"
+  ],
+  "use_cases": [
+    "Record crisp software walkthroughs and VA SOP demos",
+    "Capture multi-source podcasts locally"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "educators",
+    "virtual_assistants"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under GPL-2.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/obsproject/obs-studio/blob/master/COPYING"
+  },
+  "license": {
+    "spdx": "GPL-2.0",
+    "code": "GPL-2.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/obsproject/obs-studio/blob/master/COPYING"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "desktop_installer"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:32.351Z",
+    "evidence_urls": [
+      "https://github.com/obsproject/obs-studio",
+      "https://github.com/obsproject/obs-studio/blob/master/COPYING"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:32.351Z",
+  "upstream_updated_at": "2026-11-28T00:42:16Z",
+  "first_published_at": "2026-11-28T03:16:32.351Z",
+  "updated_at": "2026-11-28T03:16:32.351Z",
+  "metrics": {
+    "github_stars": 80161,
+    "forks": 11387,
+    "archived": false,
+    "last_push_at": "2026-11-28T00:42:16Z"
+  },
+  "rank": {
+    "score": 92,
+    "reasons": [
+      "Verified GPL-2.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

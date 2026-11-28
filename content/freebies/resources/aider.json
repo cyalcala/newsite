@@ -1,0 +1,100 @@
+{
+  "stable_id": "github:Aider-AI/aider",
+  "slug": "aider",
+  "title": "Aider",
+  "summary": "Apache-2.0 terminal-based AI pair programmer that edits git repositories cleanly with automatic commits.",
+  "canonical_url": "https://github.com/Aider-AI/aider",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "Aider-AI",
+    "url": "https://github.com/Aider-AI"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build"
+  ],
+  "categories": [
+    "coding-assistants",
+    "ai-agents"
+  ],
+  "tags": [
+    "aider",
+    "git-workflow",
+    "cli-coding",
+    "apache-2.0"
+  ],
+  "use_cases": [
+    "Refactor modules with git-tracked diffs",
+    "Pair with local Ollama or free-tier APIs"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Apache-2.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/Aider-AI/aider/blob/main/LICENSE.txt"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "code": "Apache-2.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/Aider-AI/aider/blob/main/LICENSE.txt"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "local_cli"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:37.408Z",
+    "evidence_urls": [
+      "https://github.com/Aider-AI/aider",
+      "https://github.com/Aider-AI/aider/blob/main/LICENSE.txt"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:37.408Z",
+  "upstream_updated_at": "2026-05-22T14:02:20Z",
+  "first_published_at": "2026-11-28T03:16:37.408Z",
+  "updated_at": "2026-11-28T03:16:37.408Z",
+  "metrics": {
+    "github_stars": 50288,
+    "forks": 5196,
+    "archived": false,
+    "last_push_at": "2026-05-22T14:02:20Z"
+  },
+  "rank": {
+    "score": 91,
+    "reasons": [
+      "Verified Apache-2.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

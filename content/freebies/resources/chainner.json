@@ -1,0 +1,101 @@
+{
+  "stable_id": "github:chaiNNer-org/chaiNNer",
+  "slug": "chainner",
+  "title": "chaiNNer",
+  "summary": "GPL-3.0 node-based visual image processing and upscaling GUI supporting local ONNX/PyTorch models.",
+  "canonical_url": "https://github.com/chaiNNer-org/chaiNNer",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "chaiNNer-org",
+    "url": "https://github.com/chaiNNer-org"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "ai-image",
+    "upscaling"
+  ],
+  "tags": [
+    "chainner",
+    "node-graph",
+    "image-processing",
+    "gpl-3.0"
+  ],
+  "use_cases": [
+    "Batch upscale and color-correct image frames",
+    "Build reusable local image pipelines"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "creators",
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under GPL-3.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/chaiNNer-org/chaiNNer/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "GPL-3.0",
+    "code": "GPL-3.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/chaiNNer-org/chaiNNer/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "8 GB RAM (GPU optional for ONNX/PyTorch)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "desktop_installer"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:34.303Z",
+    "evidence_urls": [
+      "https://github.com/chaiNNer-org/chaiNNer",
+      "https://github.com/chaiNNer-org/chaiNNer/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:34.303Z",
+  "upstream_updated_at": "2026-11-13T00:06:22Z",
+  "first_published_at": "2026-11-28T03:16:34.303Z",
+  "updated_at": "2026-11-28T03:16:34.303Z",
+  "metrics": {
+    "github_stars": 6202,
+    "forks": 384,
+    "archived": false,
+    "last_push_at": "2026-11-13T00:06:22Z"
+  },
+  "rank": {
+    "score": 84,
+    "reasons": [
+      "Verified GPL-3.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

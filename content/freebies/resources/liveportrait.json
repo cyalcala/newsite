@@ -1,0 +1,100 @@
+{
+  "stable_id": "github:KlingAIResearch/LivePortrait",
+  "slug": "liveportrait",
+  "title": "LivePortrait",
+  "summary": "Efficient portrait animation and expression retargeting for still images and videos under MIT.",
+  "canonical_url": "https://github.com/KlingAIResearch/LivePortrait",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "KlingAIResearch",
+    "url": "https://github.com/KlingAIResearch"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "ai-video",
+    "avatar-animation"
+  ],
+  "tags": [
+    "liveportrait",
+    "portrait-animation",
+    "mit"
+  ],
+  "use_cases": [
+    "Refine facial expressions in generated shots",
+    "Animate character portraits cleanly"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "creators",
+    "filmmakers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/KlingAIResearch/LivePortrait/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/KlingAIResearch/LivePortrait/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+    "gpu_required": true,
+    "phone_friendly": false,
+    "setup": "local_python_ui"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:28.679Z",
+    "evidence_urls": [
+      "https://github.com/KlingAIResearch/LivePortrait",
+      "https://github.com/KlingAIResearch/LivePortrait/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:28.679Z",
+  "upstream_updated_at": "2026-06-01T17:25:09Z",
+  "first_published_at": "2026-11-28T03:16:28.679Z",
+  "updated_at": "2026-11-28T03:16:28.679Z",
+  "metrics": {
+    "github_stars": 19601,
+    "forks": 2047,
+    "archived": false,
+    "last_push_at": "2026-06-01T17:25:09Z"
+  },
+  "rank": {
+    "score": 86,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

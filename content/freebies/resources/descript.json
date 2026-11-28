@@ -1,0 +1,93 @@
+{
+  "stable_id": "curated:descript",
+  "slug": "descript",
+  "title": "Descript",
+  "summary": "Transcript-driven video and audio editor with a limited 1-hour/month free tier.",
+  "canonical_url": "https://www.descript.com/",
+  "source_id": "curated_creative_web",
+  "contributor": {
+    "name": "Descript",
+    "url": "https://www.descript.com/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "video-editing",
+    "transcription"
+  ],
+  "tags": [
+    "descript",
+    "text-based-editing",
+    "captions"
+  ],
+  "use_cases": [
+    "Edit talking-head clips by deleting transcript text",
+    "Draft quick rough cuts from interviews"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "educators"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "Free plan includes 1 transcription hour/month and 720p watermarked exports on restricted features.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free tier limited to 1 hr/mo transcription; paid plans unlock 1080p/4K and higher limits.",
+    "region": null,
+    "free_portion": "Limited monthly transcription and basic text-based timeline editing.",
+    "upsell": "Hobbyist and Creator paid plans.",
+    "evidence_url": "https://www.descript.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "restricted",
+    "evidence_url": "https://www.descript.com/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "windows",
+      "macos"
+    ],
+    "hardware": "Standard laptop/desktop",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:22.830Z",
+    "evidence_urls": [
+      "https://www.descript.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:22.830Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:22.830Z",
+  "updated_at": "2026-11-28T03:16:22.830Z",
+  "metrics": null,
+  "rank": {
+    "score": 82,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

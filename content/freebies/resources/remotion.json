@@ -1,0 +1,103 @@
+{
+  "stable_id": "github:remotion-dev/remotion",
+  "slug": "remotion",
+  "title": "Remotion",
+  "summary": "Create programmatic videos and motion graphics in React with source-available licensing.",
+  "canonical_url": "https://github.com/remotion-dev/remotion",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "remotion-dev",
+    "url": "https://github.com/remotion-dev"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create",
+    "build"
+  ],
+  "categories": [
+    "video-editing",
+    "code-video"
+  ],
+  "tags": [
+    "remotion",
+    "react-video",
+    "motion-graphics",
+    "source-available"
+  ],
+  "use_cases": [
+    "Render data-driven explainer videos from JSON",
+    "Automate branded caption templates"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "creators",
+    "founders"
+  ],
+  "access": {
+    "class": "source_available",
+    "limits": "Free for individuals and companies with <=3 employees; company license required for larger orgs.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Remotion License (free for individuals and small teams <=3 people) license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/remotion-dev/remotion/blob/main/LICENSE.md"
+  },
+  "license": {
+    "spdx": null,
+    "code": "Remotion License (free for individuals and small teams <=3 people)",
+    "weights": null,
+    "content": null,
+    "commercial_use": "restricted",
+    "evidence_url": "https://github.com/remotion-dev/remotion/blob/main/LICENSE.md"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "local_node"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:32.163Z",
+    "evidence_urls": [
+      "https://github.com/remotion-dev/remotion",
+      "https://github.com/remotion-dev/remotion/blob/main/LICENSE.md"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:32.163Z",
+  "upstream_updated_at": "2026-11-27T20:44:17Z",
+  "first_published_at": "2026-11-28T03:16:32.163Z",
+  "updated_at": "2026-11-28T03:16:32.163Z",
+  "metrics": {
+    "github_stars": 76195,
+    "forks": 6541,
+    "archived": false,
+    "last_push_at": "2026-11-27T20:44:17Z"
+  },
+  "rank": {
+    "score": 87,
+    "reasons": [
+      "Verified upstream license file",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,96 @@
+{
+  "stable_id": "curated:gimp",
+  "slug": "gimp",
+  "title": "GIMP",
+  "summary": "GPL-3.0 open-source desktop image editor for photo retouching, compositing, and graphic assets.",
+  "canonical_url": "https://www.gimp.org/",
+  "source_id": "curated_creative_web",
+  "contributor": {
+    "name": "The GIMP Team",
+    "url": "https://www.gimp.org/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create",
+    "earn"
+  ],
+  "categories": [
+    "design",
+    "image-editing"
+  ],
+  "tags": [
+    "gimp",
+    "open-source",
+    "image-editor",
+    "gpl-3.0"
+  ],
+  "use_cases": [
+    "Edit product photos and thumbnails offline with zero subscription",
+    "Retouch AI-generated frames locally"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "virtual_assistants",
+    "beginners"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Desktop application only (Windows, macOS, Linux).",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "100% free open-source software.",
+    "region": null,
+    "free_portion": "Complete desktop image manipulation program.",
+    "upsell": null,
+    "evidence_url": "https://www.gimp.org/"
+  },
+  "license": {
+    "spdx": "GPL-3.0-or-later",
+    "code": "GPL-3.0-or-later",
+    "weights": null,
+    "content": "GPL-3.0-or-later",
+    "commercial_use": "allowed",
+    "evidence_url": "https://www.gimp.org/"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "4 GB RAM desktop/laptop",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "desktop_installer"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:24.449Z",
+    "evidence_urls": [
+      "https://www.gimp.org/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:24.449Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:24.449Z",
+  "updated_at": "2026-11-28T03:16:24.449Z",
+  "metrics": null,
+  "rank": {
+    "score": 90,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,100 @@
+{
+  "stable_id": "curated:anthropic-courses",
+  "slug": "anthropic-courses",
+  "title": "Anthropic Academy Courses",
+  "summary": "Official free Anthropic Skilljar courses covering Introduction to MCP, Claude Code, and AI Fluency.",
+  "canonical_url": "https://anthropic.skilljar.com/",
+  "source_id": "anthropic_learn",
+  "contributor": {
+    "name": "Anthropic",
+    "url": "https://anthropic.skilljar.com/"
+  },
+  "resource_type": "free_certification_opportunity",
+  "journeys": [
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "prompts",
+    "mcp",
+    "ai-agents"
+  ],
+  "tags": [
+    "anthropic",
+    "claude",
+    "mcp",
+    "free-certificate"
+  ],
+  "use_cases": [
+    "Take official courses on Introduction to MCP and Claude fluency",
+    "Earn free course completion certificates"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "engineers",
+    "students",
+    "educators",
+    "founders"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Free Skilljar account registration required to track lessons and download completion certificates.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "No course fee.",
+    "region": null,
+    "free_portion": "All Anthropic Academy courses including MCP and AI Fluency tracks.",
+    "upsell": null,
+    "evidence_url": "https://anthropic.skilljar.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://anthropic.skilljar.com/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:26.059Z",
+    "evidence_urls": [
+      "https://anthropic.skilljar.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:26.059Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:26.059Z",
+  "updated_at": "2026-11-28T03:16:26.059Z",
+  "metrics": null,
+  "rank": {
+    "score": 93,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [
+      "ai-agents-and-mcp"
+    ],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,100 @@
+{
+  "stable_id": "curated:loom-free",
+  "slug": "loom-free",
+  "title": "Loom (Starter Free)",
+  "summary": "Async screen and camera recording tool with a free Starter plan covering up to 25 five-minute videos.",
+  "canonical_url": "https://www.loom.com/",
+  "source_id": "curated_earn_web",
+  "contributor": {
+    "name": "Atlassian / Loom",
+    "url": "https://www.loom.com/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "earn",
+    "create"
+  ],
+  "categories": [
+    "video-recording",
+    "va-tools"
+  ],
+  "tags": [
+    "loom",
+    "async-video",
+    "sop",
+    "client-updates"
+  ],
+  "use_cases": [
+    "Record async 5-minute walkthroughs to explain SOPs or portfolio projects to clients",
+    "Share instant browser links instead of heavy files"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "virtual_assistants",
+    "freelancers",
+    "founders",
+    "educators"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "Free Starter plan caps recordings at 25 videos/person and 5 minutes per video.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free up to 25 videos (5 min max); Business plan removes caps.",
+    "region": null,
+    "free_portion": "Up to 25 shareable 5-minute screen+cam recordings.",
+    "upsell": "Loom Business and Business + AI subscriptions.",
+    "evidence_url": "https://www.loom.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "allowed",
+    "evidence_url": "https://www.loom.com/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:28.868Z",
+    "evidence_urls": [
+      "https://www.loom.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:28.868Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:28.868Z",
+  "updated_at": "2026-11-28T03:16:28.868Z",
+  "metrics": null,
+  "rank": {
+    "score": 88,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "filipino-starter-path",
+      "ai-powered-va-workflow"
+    ],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

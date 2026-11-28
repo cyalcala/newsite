@@ -1,0 +1,99 @@
+{
+  "stable_id": "curated:photopea",
+  "slug": "photopea",
+  "title": "Photopea",
+  "summary": "Free browser-based raster and vector image editor supporting PSD, XD, Sketch, and PDF files with zero install.",
+  "canonical_url": "https://www.photopea.com/",
+  "source_id": "curated_creative_web",
+  "contributor": {
+    "name": "Ivan Kutskir / Photopea",
+    "url": "https://www.photopea.com/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create",
+    "earn"
+  ],
+  "categories": [
+    "design",
+    "image-editing"
+  ],
+  "tags": [
+    "photopea",
+    "psd",
+    "browser-editor",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Edit PSD/PNG thumbnails and client graphics in a browser without installing software",
+    "Composite storyboards on Chromebook or phone"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "virtual_assistants",
+    "beginners"
+  ],
+  "access": {
+    "class": "freemium",
+    "limits": "Ad-supported free version in browser; no account needed.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Free browser usage with ads; optional paid Premium removes ads.",
+    "region": null,
+    "free_portion": "Full layered raster/vector/PSD browser editor.",
+    "upsell": "Optional Photopea Premium subscription removes ads.",
+    "evidence_url": "https://www.photopea.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "allowed",
+    "evidence_url": "https://www.photopea.com/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:22.803Z",
+    "evidence_urls": [
+      "https://www.photopea.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:22.803Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:22.803Z",
+  "updated_at": "2026-11-28T03:16:22.803Z",
+  "metrics": null,
+  "rank": {
+    "score": 91,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-powered-va-workflow",
+      "filipino-starter-path"
+    ],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

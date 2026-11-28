@@ -1,0 +1,103 @@
+{
+  "stable_id": "github:huggingface/diffusers",
+  "slug": "huggingface-diffusers",
+  "title": "Hugging Face Diffusers",
+  "summary": "Apache-2.0 Python library for state-of-the-art image, video, and audio diffusion pipelines.",
+  "canonical_url": "https://github.com/huggingface/diffusers",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "huggingface",
+    "url": "https://github.com/huggingface"
+  },
+  "resource_type": "repo",
+  "journeys": [
+    "build",
+    "create"
+  ],
+  "categories": [
+    "ai-video",
+    "ai-image",
+    "ml-frameworks"
+  ],
+  "tags": [
+    "diffusers",
+    "diffusion",
+    "video-pipelines",
+    "apache-2.0"
+  ],
+  "use_cases": [
+    "Script reproducible image and video diffusion pipelines",
+    "Fine-tune LoRAs cleanly"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "researchers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Apache-2.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/huggingface/diffusers/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "code": "Apache-2.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/huggingface/diffusers/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+    "gpu_required": true,
+    "phone_friendly": false,
+    "setup": "local_python_pkg"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:36.850Z",
+    "evidence_urls": [
+      "https://github.com/huggingface/diffusers",
+      "https://github.com/huggingface/diffusers/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:36.850Z",
+  "upstream_updated_at": "2026-11-28T02:52:28Z",
+  "first_published_at": "2026-11-28T03:16:36.850Z",
+  "updated_at": "2026-11-28T03:16:36.850Z",
+  "metrics": {
+    "github_stars": 34985,
+    "forks": 7518,
+    "archived": false,
+    "last_push_at": "2026-11-28T02:52:28Z"
+  },
+  "rank": {
+    "score": 92,
+    "reasons": [
+      "Verified Apache-2.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

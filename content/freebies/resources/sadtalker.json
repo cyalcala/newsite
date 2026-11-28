@@ -1,0 +1,101 @@
+{
+  "stable_id": "github:OpenTalker/SadTalker",
+  "slug": "sadtalker",
+  "title": "SadTalker",
+  "summary": "Audio-driven talking-head animation from a single portrait image under Apache-2.0.",
+  "canonical_url": "https://github.com/OpenTalker/SadTalker",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "OpenTalker",
+    "url": "https://github.com/OpenTalker"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "ai-video",
+    "avatar-animation"
+  ],
+  "tags": [
+    "sadtalker",
+    "talking-head",
+    "lip-sync",
+    "apache-2.0"
+  ],
+  "use_cases": [
+    "Animate still presenter portraits from voiceovers",
+    "Create quick explainer avatars"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "creators",
+    "educators"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Apache-2.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/OpenTalker/SadTalker/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "code": "Apache-2.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/OpenTalker/SadTalker/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+    "gpu_required": true,
+    "phone_friendly": false,
+    "setup": "local_python_ui"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:28.766Z",
+    "evidence_urls": [
+      "https://github.com/OpenTalker/SadTalker",
+      "https://github.com/OpenTalker/SadTalker/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:28.766Z",
+  "upstream_updated_at": "2024-06-26T12:51:53Z",
+  "first_published_at": "2026-11-28T03:16:28.766Z",
+  "updated_at": "2026-11-28T03:16:28.766Z",
+  "metrics": {
+    "github_stars": 14226,
+    "forks": 2713,
+    "archived": false,
+    "last_push_at": "2024-06-26T12:51:53Z"
+  },
+  "rank": {
+    "score": 83,
+    "reasons": [
+      "Verified Apache-2.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

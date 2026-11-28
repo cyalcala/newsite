@@ -1,0 +1,106 @@
+{
+  "stable_id": "github:Tencent-Hunyuan/HunyuanVideo",
+  "slug": "hunyuan-video",
+  "title": "HunyuanVideo",
+  "summary": "Open-weight video foundation model under Tencent Hunyuan Community License with regional exclusions.",
+  "canonical_url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "Tencent-Hunyuan",
+    "url": "https://github.com/Tencent-Hunyuan"
+  },
+  "resource_type": "model",
+  "journeys": [
+    "create",
+    "build"
+  ],
+  "categories": [
+    "ai-video",
+    "open-weights"
+  ],
+  "tags": [
+    "hunyuan-video",
+    "video-synthesis",
+    "source-available"
+  ],
+  "use_cases": [
+    "High-fidelity local video generation",
+    "Research on multimodal diffusion transformers"
+  ],
+  "skill_level": "advanced",
+  "audience": [
+    "researchers",
+    "engineers",
+    "filmmakers"
+  ],
+  "access": {
+    "class": "source_available",
+    "limits": "Source-available; commercial limits at 100M MAU; excluded in EU, UK, and South Korea.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": "Excluded in EU, UK, and South Korea per Tencent Hunyuan Community License",
+    "free_portion": "Public repository under Tencent Hunyuan Community License license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/Tencent-Hunyuan/HunyuanVideo/blob/main/LICENSE.txt"
+  },
+  "license": {
+    "spdx": null,
+    "code": "Tencent Hunyuan Community License",
+    "weights": "Tencent Hunyuan Community License (EU/UK/SK geo exclusion)",
+    "content": null,
+    "commercial_use": "restricted",
+    "evidence_url": "https://github.com/Tencent-Hunyuan/HunyuanVideo/blob/main/LICENSE.txt"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+    "gpu_required": true,
+    "phone_friendly": false,
+    "setup": "local_python_weights"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:25.488Z",
+    "evidence_urls": [
+      "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+      "https://github.com/Tencent-Hunyuan/HunyuanVideo/blob/main/LICENSE.txt"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:25.488Z",
+  "upstream_updated_at": "2026-10-08T08:57:37Z",
+  "first_published_at": "2026-11-28T03:16:25.488Z",
+  "updated_at": "2026-11-28T03:16:25.488Z",
+  "metrics": {
+    "github_stars": 12840,
+    "forks": 1410,
+    "archived": false,
+    "last_push_at": "2026-10-08T08:57:37Z"
+  },
+  "rank": {
+    "score": 85,
+    "reasons": [
+      "Verified upstream license file",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [
+      "ai-filmmaking"
+    ],
+    "lab": [
+      "shot-list-composer"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

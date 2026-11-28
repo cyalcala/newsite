@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0.0",
+  "slug": "ai-agents-and-mcp",
+  "title": "AI Agents & Model Context Protocol (MCP) Track",
+  "summary": "Learn practical agent design, local LLM serving, read-only MCP tool servers, schema-enforced outputs, and deterministic evaluation without vendor lock-in.",
+  "topic": "ai_agents_mcp",
+  "journeys": [
+    "build",
+    "learn"
+  ],
+  "skill_level": "intermediate",
+  "prerequisites": [
+    "Comfort with Python or TypeScript/Node.js basics and command-line terminals",
+    "Familiarity with JSON schemas and HTTP APIs"
+  ],
+  "lessons": [
+    {
+      "lesson_number": 1,
+      "title": "Lesson 1: Agent Design Patterns & When NOT to Use an Agent",
+      "objective": "Distinguish deterministic pipelines from agentic loops and study MCP's standardized tool/resource/prompt primitives.",
+      "duration_estimate": "45 minutes",
+      "resource_stable_ids": [
+        "github:microsoft/ai-agents-for-beginners",
+        "curated:anthropic-courses",
+        "github:modelcontextprotocol/modelcontextprotocol"
+      ],
+      "official_sources": [
+        {
+          "label": "MCP Specification",
+          "url": "https://github.com/modelcontextprotocol/modelcontextprotocol"
+        },
+        {
+          "label": "Anthropic Academy Courses",
+          "url": "https://anthropic.skilljar.com/"
+        }
+      ],
+      "checklist": [
+        "Identify 3 sub-tasks best solved deterministically (parsing, validation, sorting)",
+        "Review MCP user-consent and untrusted-data security boundaries",
+        "Start Anthropic's free Introduction to MCP course"
+      ],
+      "phone_no_gpu_note": "All reading modules and Anthropic's Skilljar MCP course work on mobile browsers."
+    },
+    {
+      "lesson_number": 2,
+      "title": "Lesson 2: Local Model Serving & Read-Only MCP Reference Servers",
+      "objective": "Serve an open-weight model locally with Ollama or llama.cpp and inspect official reference MCP servers in a sandbox.",
+      "duration_estimate": "60 minutes",
+      "resource_stable_ids": [
+        "github:ollama/ollama",
+        "github:ggml-org/llama.cpp",
+        "github:modelcontextprotocol/servers"
+      ],
+      "official_sources": [
+        {
+          "label": "Ollama Repository",
+          "url": "https://github.com/ollama/ollama"
+        },
+        {
+          "label": "MCP Reference Servers",
+          "url": "https://github.com/modelcontextprotocol/servers"
+        }
+      ],
+      "checklist": [
+        "Run a quantized model sized cleanly for your available RAM",
+        "Scope filesystem MCP access strictly to a read-only sandbox folder",
+        "Verify zero private keys or home directories are exposed"
+      ],
+      "phone_no_gpu_note": "No GPU required for small quantized models on 8–16 GB laptops; on phone-only, study Hugging Face Learn's Agents course."
+    },
+    {
+      "lesson_number": 3,
+      "title": "Lesson 3: Typed SDKs, Schema Validation & Deterministic Evals",
+      "objective": "Implement a typed MCP tool server with Python/TypeScript SDKs and validate outputs via PydanticAI and Promptfoo.",
+      "duration_estimate": "75 minutes",
+      "resource_stable_ids": [
+        "github:modelcontextprotocol/python-sdk",
+        "github:pydantic/pydantic-ai",
+        "github:promptfoo/promptfoo"
+      ],
+      "official_sources": [
+        {
+          "label": "MCP Python SDK",
+          "url": "https://github.com/modelcontextprotocol/python-sdk"
+        },
+        {
+          "label": "PydanticAI",
+          "url": "https://github.com/pydantic/pydantic-ai"
+        }
+      ],
+      "checklist": [
+        "Validate all model tool outputs against an explicit JSON Schema",
+        "Write offline mock unit tests that run without network/API spend",
+        "Gate destructive actions behind explicit human confirmation (Cline pattern)"
+      ],
+      "phone_no_gpu_note": "Test tool JSON schemas in /freebies/lab/template-validator/ directly from a browser."
+    }
+  ],
+  "project": {
+    "title": "Read-Only Local Docs MCP Assistant with Schema-Checked Output",
+    "brief": "Build a small read-only MCP server over a sample docs folder, connect it to a local Ollama model or mock runner, and verify JSON outputs with deterministic tests.",
+    "deliverables": [
+      "1 read-only MCP server (Python or TypeScript SDK)",
+      "1 JSON schema validated in /freebies/lab/template-validator/",
+      "1 offline unit test suite proving prompt-injection strings inside docs are treated as data"
+    ],
+    "verification_checklist": [
+      "Path traversal outside sandbox directory is rejected",
+      "Tests pass completely offline without live LLM calls",
+      "License and hardware requirements documented"
+    ]
+  },
+  "checklists": [
+    "Never grant an unreviewed agent write or shell permissions on your main workspace.",
+    "Always separate deterministic validation from probabilistic generation.",
+    "Inspect MCP server permissions and license transitions (MIT to Apache-2.0) before adopting."
+  ],
+  "official_sources": [
+    {
+      "label": "Model Context Protocol (MCP)",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+      "attribution": "Model Context Protocol maintainers"
+    },
+    {
+      "label": "Hugging Face Learn",
+      "url": "https://huggingface.co/learn",
+      "attribution": "Hugging Face"
+    },
+    {
+      "label": "DeepLearning.AI Short Courses",
+      "url": "https://www.deeplearning.ai/courses",
+      "attribution": "DeepLearning.AI"
+    }
+  ],
+  "limitations": [
+    "Local tool-calling quality varies widely on small (<7B) quantized models.",
+    "DeepLearning.AI graded labs/certificates require Pro, though short-course videos are free."
+  ],
+  "next_actions": [
+    {
+      "label": "Open AI Agent & MCP Starter Kit",
+      "href": "/freebies/kits/ai-agent-and-mcp-starter/",
+      "kind": "kit"
+    },
+    {
+      "label": "Test JSON Schemas in AI Lab",
+      "href": "/freebies/lab/template-validator/",
+      "kind": "lab"
+    }
+  ],
+  "editorial_origin": "editorial",
+  "last_reviewed_at": "2026-11-28T03:25:00Z"
+}

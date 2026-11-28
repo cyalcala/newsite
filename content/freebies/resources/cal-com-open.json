@@ -1,0 +1,106 @@
+{
+  "stable_id": "github:calcom/cal.diy",
+  "slug": "cal-com-open",
+  "title": "Cal.com Open Scheduling",
+  "summary": "MIT-licensed open-source scheduling infrastructure (paired with a generous free hosted tier for solo freelancers).",
+  "canonical_url": "https://github.com/calcom/cal.diy",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "calcom",
+    "url": "https://github.com/calcom"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "earn",
+    "build"
+  ],
+  "categories": [
+    "freelancing",
+    "scheduling"
+  ],
+  "tags": [
+    "calcom",
+    "scheduling",
+    "client-booking",
+    "mit"
+  ],
+  "use_cases": [
+    "Book discovery calls cleanly without manual email tag",
+    "Self-host client booking calendars"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "virtual_assistants",
+    "freelancers",
+    "founders"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/calcom/cal.diy/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/calcom/cal.diy/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_or_self_hosted"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:48.408Z",
+    "evidence_urls": [
+      "https://github.com/calcom/cal.diy",
+      "https://github.com/calcom/cal.diy/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:48.408Z",
+  "upstream_updated_at": "2026-11-13T19:35:07Z",
+  "first_published_at": "2026-11-28T03:16:48.408Z",
+  "updated_at": "2026-11-28T03:16:48.408Z",
+  "metrics": {
+    "github_stars": 50437,
+    "forks": 15779,
+    "archived": false,
+    "last_push_at": "2026-11-13T19:35:07Z"
+  },
+  "rank": {
+    "score": 91,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-powered-va-workflow",
+      "filipino-starter-path"
+    ],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

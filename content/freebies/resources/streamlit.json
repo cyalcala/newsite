@@ -1,0 +1,103 @@
+{
+  "stable_id": "github:streamlit/streamlit",
+  "slug": "streamlit",
+  "title": "Streamlit",
+  "summary": "Apache-2.0 framework for turning Python data scripts and calculators into interactive web apps quickly.",
+  "canonical_url": "https://github.com/streamlit/streamlit",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "streamlit",
+    "url": "https://github.com/streamlit"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build",
+    "earn"
+  ],
+  "categories": [
+    "ui-prototyping",
+    "data-apps"
+  ],
+  "tags": [
+    "streamlit",
+    "python-apps",
+    "dashboards",
+    "apache-2.0"
+  ],
+  "use_cases": [
+    "Build internal operations calculators for clients",
+    "Deploy free Community Cloud prototypes"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "engineers",
+    "founders",
+    "students"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Apache-2.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/streamlit/streamlit/blob/develop/LICENSE"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "code": "Apache-2.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/streamlit/streamlit/blob/develop/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "local_python_pkg"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:43.118Z",
+    "evidence_urls": [
+      "https://github.com/streamlit/streamlit",
+      "https://github.com/streamlit/streamlit/blob/develop/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:43.118Z",
+  "upstream_updated_at": "2026-11-27T23:42:27Z",
+  "first_published_at": "2026-11-28T03:16:43.118Z",
+  "updated_at": "2026-11-28T03:16:43.118Z",
+  "metrics": {
+    "github_stars": 46527,
+    "forks": 4464,
+    "archived": false,
+    "last_push_at": "2026-11-27T23:42:27Z"
+  },
+  "rank": {
+    "score": 89,
+    "reasons": [
+      "Verified Apache-2.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

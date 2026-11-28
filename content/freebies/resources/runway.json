@@ -1,0 +1,100 @@
+{
+  "stable_id": "curated:runway",
+  "slug": "runway",
+  "title": "Runway (Free Tier)",
+  "summary": "Cloud AI video studio offering a one-time 125-credit free allocation to test camera-controlled video shots.",
+  "canonical_url": "https://runway.com/",
+  "source_id": "curated_creative_web",
+  "contributor": {
+    "name": "Runway",
+    "url": "https://runway.com/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "ai-video",
+    "video-editing"
+  ],
+  "tags": [
+    "runway",
+    "gen-3",
+    "ai-video",
+    "free-credits"
+  ],
+  "use_cases": [
+    "Test one-time free credits on camera-controlled video shots",
+    "Use browser video tools without local GPU"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "filmmakers"
+  ],
+  "access": {
+    "class": "free_credits_expiring",
+    "limits": "Free plan grants a one-time 125-credit allocation (non-renewing) with 720p/watermarked limits.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "One-time 125 free credits; ongoing generation requires a paid plan.",
+    "region": null,
+    "free_portion": "125 one-time credits and basic browser editor access.",
+    "upsell": "Standard, Pro, and Unlimited monthly plans.",
+    "evidence_url": "https://runway.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "allowed",
+    "evidence_url": "https://runway.com/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:23.996Z",
+    "evidence_urls": [
+      "https://runway.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:23.996Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:23.996Z",
+  "updated_at": "2026-11-28T03:16:23.996Z",
+  "metrics": null,
+  "rank": {
+    "score": 85,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "cinematic-video-prompt-toolkit"
+    ],
+    "tracks": [
+      "ai-filmmaking"
+    ],
+    "lab": [
+      "production-budget-planner"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

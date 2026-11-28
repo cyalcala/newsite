@@ -1,0 +1,103 @@
+{
+  "stable_id": "curated:notion-free",
+  "slug": "notion-free",
+  "title": "Notion (Free Plan)",
+  "summary": "Collaborative workspace and wiki builder with a free individual tier for SOPs, trackers, and public sample portfolios.",
+  "canonical_url": "https://www.notion.com/",
+  "source_id": "curated_earn_web",
+  "contributor": {
+    "name": "Notion Labs",
+    "url": "https://www.notion.com/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "earn",
+    "create"
+  ],
+  "categories": [
+    "knowledge-management",
+    "va-tools"
+  ],
+  "tags": [
+    "notion",
+    "portfolio",
+    "sop",
+    "client-portal",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Build a clean VA sample portfolio and SOP hub shareable via public link",
+    "Manage client task boards"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "virtual_assistants",
+    "freelancers",
+    "students",
+    "founders"
+  ],
+  "access": {
+    "class": "freemium",
+    "limits": "Free plan allows unlimited personal blocks and up to 10 guests, with 5 MB file upload limit and capped Notion AI trial uses.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free individual workspace; Notion AI and multi-member Teamspaces are paid add-ons.",
+    "region": null,
+    "free_portion": "Unlimited pages/blocks for individual workspaces and shareable read-only portfolio pages.",
+    "upsell": "Plus/Business plans and Notion AI add-on.",
+    "evidence_url": "https://www.notion.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "allowed",
+    "evidence_url": "https://www.notion.com/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:27.475Z",
+    "evidence_urls": [
+      "https://www.notion.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:27.475Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:27.475Z",
+  "updated_at": "2026-11-28T03:16:27.475Z",
+  "metrics": null,
+  "rank": {
+    "score": 90,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "filipino-starter-path",
+      "ai-powered-va-workflow"
+    ],
+    "tracks": [
+      "practical-ai-for-va"
+    ],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

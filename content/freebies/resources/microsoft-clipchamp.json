@@ -1,0 +1,95 @@
+{
+  "stable_id": "curated:microsoft-clipchamp",
+  "slug": "microsoft-clipchamp",
+  "title": "Microsoft Clipchamp",
+  "summary": "Browser-based video editor offering unlimited 1080p exports without watermarks on its free plan.",
+  "canonical_url": "https://clipchamp.com/en/",
+  "source_id": "curated_creative_web",
+  "contributor": {
+    "name": "Microsoft",
+    "url": "https://clipchamp.com/en/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create",
+    "earn"
+  ],
+  "categories": [
+    "video-editing"
+  ],
+  "tags": [
+    "clipchamp",
+    "browser-video",
+    "1080p",
+    "no-watermark"
+  ],
+  "use_cases": [
+    "Assemble 1080p presentation and social clips in a browser",
+    "Add built-in text overlays cleanly"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "beginners",
+    "virtual_assistants",
+    "educators"
+  ],
+  "access": {
+    "class": "freemium",
+    "limits": "Microsoft account required; 4K export and premium stock/filters require paid plan.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free plan exports up to 1080p without watermark.",
+    "region": null,
+    "free_portion": "Unlimited 1080p exports, basic trimming, and browser timeline editing.",
+    "upsell": "Clipchamp Premium / Microsoft 365 plans.",
+    "evidence_url": "https://clipchamp.com/en/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "allowed",
+    "evidence_url": "https://clipchamp.com/en/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "windows",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:23.741Z",
+    "evidence_urls": [
+      "https://clipchamp.com/en/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:23.741Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:23.741Z",
+  "updated_at": "2026-11-28T03:16:23.741Z",
+  "metrics": null,
+  "rank": {
+    "score": 85,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

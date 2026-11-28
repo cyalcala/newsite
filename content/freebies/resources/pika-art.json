@@ -1,0 +1,99 @@
+{
+  "stable_id": "curated:pika-art",
+  "slug": "pika-art",
+  "title": "Pika",
+  "summary": "Cloud AI video generator providing starter free credits for mobile and browser short-clip experiments.",
+  "canonical_url": "https://pika.art/",
+  "source_id": "curated_creative_web",
+  "contributor": {
+    "name": "Pika Labs",
+    "url": "https://pika.art/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "ai-video"
+  ],
+  "tags": [
+    "pika",
+    "ai-video",
+    "cloud-video",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Test short stylized video clips from a phone browser",
+    "Animate product stills quickly"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "beginners"
+  ],
+  "access": {
+    "class": "free_credits_expiring",
+    "limits": "Free plan includes limited starter/monthly credits with watermarked exports and slower queue.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "No credit card required for basic free credits; paid subscriptions unlock more credits and watermark removal.",
+    "region": null,
+    "free_portion": "Starter free credits for short image-to-video and text-to-video tests.",
+    "upsell": "Standard, Pro, and Fancy monthly subscriptions.",
+    "evidence_url": "https://pika.art/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "restricted",
+    "evidence_url": "https://pika.art/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:23.770Z",
+    "evidence_urls": [
+      "https://pika.art/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:23.770Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:23.770Z",
+  "updated_at": "2026-11-28T03:16:23.770Z",
+  "metrics": null,
+  "rank": {
+    "score": 84,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "cinematic-video-prompt-toolkit"
+    ],
+    "tracks": [
+      "ai-filmmaking"
+    ],
+    "lab": [
+      "production-budget-planner"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

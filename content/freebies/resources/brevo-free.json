@@ -1,0 +1,95 @@
+{
+  "stable_id": "curated:brevo-free",
+  "slug": "brevo-free",
+  "title": "Brevo (Free Email Plan)",
+  "summary": "Email marketing and CRM platform offering a free plan for up to 300 emails/day for small operations.",
+  "canonical_url": "https://www.brevo.com/",
+  "source_id": "curated_earn_web",
+  "contributor": {
+    "name": "Brevo",
+    "url": "https://www.brevo.com/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "earn"
+  ],
+  "categories": [
+    "marketing",
+    "email-ops"
+  ],
+  "tags": [
+    "brevo",
+    "email-marketing",
+    "crm",
+    "free-tier"
+  ],
+  "use_cases": [
+    "Practice newsletter setup and transactional email workflows for clients",
+    "Manage small subscriber lists free"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "virtual_assistants",
+    "founders",
+    "creators"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "Free plan caps sending at 300 emails/day and carries Brevo branding.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free tier up to 300 emails/day; paid plans remove limits and branding.",
+    "region": null,
+    "free_portion": "Up to 300 emails/day, drag-and-drop email builder, and basic CRM.",
+    "upsell": "Starter and Business monthly email plans.",
+    "evidence_url": "https://www.brevo.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "allowed",
+    "evidence_url": "https://www.brevo.com/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:27.921Z",
+    "evidence_urls": [
+      "https://www.brevo.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:27.921Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:27.921Z",
+  "updated_at": "2026-11-28T03:16:27.921Z",
+  "metrics": null,
+  "rank": {
+    "score": 84,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

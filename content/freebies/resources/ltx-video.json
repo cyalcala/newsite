@@ -1,0 +1,109 @@
+{
+  "stable_id": "github:Lightricks/LTX-Video",
+  "slug": "ltx-video",
+  "title": "LTX-Video",
+  "summary": "Fast DiT-based video generation model with open weights under Apache-2.0.",
+  "canonical_url": "https://github.com/Lightricks/LTX-Video",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "Lightricks",
+    "url": "https://github.com/Lightricks"
+  },
+  "resource_type": "model",
+  "journeys": [
+    "create",
+    "build"
+  ],
+  "categories": [
+    "ai-video",
+    "open-weights"
+  ],
+  "tags": [
+    "ltx-video",
+    "video-generation",
+    "comfyui",
+    "apache-2.0"
+  ],
+  "use_cases": [
+    "Rapid local video storyboarding",
+    "Image-to-video prototyping in ComfyUI"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "creators",
+    "filmmakers",
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Apache-2.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/Lightricks/LTX-Video/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0",
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/Lightricks/LTX-Video/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+    "gpu_required": true,
+    "phone_friendly": false,
+    "setup": "local_python_weights"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:25.967Z",
+    "evidence_urls": [
+      "https://github.com/Lightricks/LTX-Video",
+      "https://github.com/Lightricks/LTX-Video/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:25.967Z",
+  "upstream_updated_at": "2026-11-02T19:25:43Z",
+  "first_published_at": "2026-11-28T03:16:25.967Z",
+  "updated_at": "2026-11-28T03:16:25.967Z",
+  "metrics": {
+    "github_stars": 11515,
+    "forks": 1259,
+    "archived": false,
+    "last_push_at": "2026-11-02T19:25:43Z"
+  },
+  "rank": {
+    "score": 89,
+    "reasons": [
+      "Verified Apache-2.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-filmmaking-on-a-budget"
+    ],
+    "tracks": [
+      "ai-filmmaking"
+    ],
+    "lab": [
+      "shot-list-composer"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

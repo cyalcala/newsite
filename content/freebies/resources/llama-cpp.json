@@ -1,0 +1,106 @@
+{
+  "stable_id": "github:ggml-org/llama.cpp",
+  "slug": "llama-cpp",
+  "title": "llama.cpp",
+  "summary": "MIT-licensed C/C++ LLM inference engine enabling fast quantized GGUF models on CPU, Apple Silicon, and GPUs.",
+  "canonical_url": "https://github.com/ggml-org/llama.cpp",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "ggml-org",
+    "url": "https://github.com/ggml-org"
+  },
+  "resource_type": "repo",
+  "journeys": [
+    "build"
+  ],
+  "categories": [
+    "local-llm",
+    "offline-ai"
+  ],
+  "tags": [
+    "llama-cpp",
+    "gguf",
+    "inference",
+    "c++",
+    "mit"
+  ],
+  "use_cases": [
+    "Run quantized LLMs on CPU-only machines",
+    "Embed lightweight local inference servers"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "researchers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/ggml-org/llama.cpp/blob/master/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/ggml-org/llama.cpp/blob/master/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "8 GB+ RAM (CPU or GPU)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "local_cli"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:35.616Z",
+    "evidence_urls": [
+      "https://github.com/ggml-org/llama.cpp",
+      "https://github.com/ggml-org/llama.cpp/blob/master/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:35.616Z",
+  "upstream_updated_at": "2026-11-28T03:16:30Z",
+  "first_published_at": "2026-11-28T03:16:35.616Z",
+  "updated_at": "2026-11-28T03:16:35.616Z",
+  "metrics": {
+    "github_stars": 136459,
+    "forks": 26190,
+    "archived": false,
+    "last_push_at": "2026-11-28T03:16:30Z"
+  },
+  "rank": {
+    "score": 95,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [
+      "ai-agents-and-mcp"
+    ],
+    "lab": [
+      "ai-stack-matcher"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,97 @@
+{
+  "stable_id": "curated:clockify-free",
+  "slug": "clockify-free",
+  "title": "Clockify (Free Time Tracker)",
+  "summary": "Free forever time-tracking and weekly timesheet reporting tool for solo freelancers and VA teams.",
+  "canonical_url": "https://clockify.me/",
+  "source_id": "curated_earn_web",
+  "contributor": {
+    "name": "COING / Clockify",
+    "url": "https://clockify.me/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "earn"
+  ],
+  "categories": [
+    "time-tracking",
+    "freelancing"
+  ],
+  "tags": [
+    "clockify",
+    "time-tracking",
+    "freelance-ops",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Track billable client hours and generate transparent weekly PDF timesheets",
+    "Log project time accurately on mobile"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "virtual_assistants",
+    "freelancers",
+    "founders"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Free forever for unlimited users/tracking; advanced features like invoicing, GPS, and labor rates require paid tiers.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Core time tracker and reports are free with unlimited users.",
+    "region": null,
+    "free_portion": "Unlimited time tracking, projects, and summary/weekly reports.",
+    "upsell": "Basic, Standard, Pro, and Enterprise add-ons.",
+    "evidence_url": "https://clockify.me/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "allowed",
+    "evidence_url": "https://clockify.me/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:28.940Z",
+    "evidence_urls": [
+      "https://clockify.me/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:28.940Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:28.940Z",
+  "updated_at": "2026-11-28T03:16:28.940Z",
+  "metrics": null,
+  "rank": {
+    "score": 89,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "filipino-starter-path"
+    ],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,98 @@
+{
+  "stable_id": "curated:github-pages",
+  "slug": "github-pages",
+  "title": "GitHub Pages",
+  "summary": "Free static HTTPS hosting directly from public GitHub repositories for portfolios and project documentation.",
+  "canonical_url": "https://pages.github.com/",
+  "source_id": "curated_earn_web",
+  "contributor": {
+    "name": "GitHub",
+    "url": "https://pages.github.com/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build",
+    "earn",
+    "learn"
+  ],
+  "categories": [
+    "hosting",
+    "static-sites"
+  ],
+  "tags": [
+    "github-pages",
+    "portfolio",
+    "static-hosting",
+    "free-tier"
+  ],
+  "use_cases": [
+    "Publish a free static portfolio or project documentation site from a public repo",
+    "Host HTML/CSS/JS demos cleanly"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "students",
+    "engineers",
+    "freelancers",
+    "educators"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "Free GitHub account required; public repos only on free plan, 1 GB site cap, 100 GB/month soft bandwidth limit, non-commercial terms apply.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free for public repositories on github.io.",
+    "region": null,
+    "free_portion": "Static HTTPS hosting directly from GitHub repositories.",
+    "upsell": "GitHub Pro for private repository GitHub Pages.",
+    "evidence_url": "https://pages.github.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "restricted",
+    "evidence_url": "https://pages.github.com/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:28.176Z",
+    "evidence_urls": [
+      "https://pages.github.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:28.176Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:28.176Z",
+  "updated_at": "2026-11-28T03:16:28.176Z",
+  "metrics": null,
+  "rank": {
+    "score": 91,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

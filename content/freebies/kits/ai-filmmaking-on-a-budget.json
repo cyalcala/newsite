@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "slug": "ai-filmmaking-on-a-budget",
+  "title": "AI Filmmaking on a Budget",
+  "summary": "Assemble a complete short product or story film using verified open-weight models, free audio cleanup, and open-source editors—with a phone-only browser fallback at every step.",
+  "goal": "Produce a 15-to-30-second edited short film with clean dialogue, sound design, captions, and color without paid SaaS subscriptions.",
+  "audience": [
+    "Independent filmmakers",
+    "Content creators",
+    "Small business storytellers",
+    "Phone-only beginners"
+  ],
+  "journeys": [
+    "create",
+    "build"
+  ],
+  "prerequisites": [
+    "A 3-shot story outline before opening any generator",
+    "For local rendering: 8–16 GB VRAM GPU; for phone/no-GPU: a mobile or desktop browser"
+  ],
+  "editorial_origin": "editorial",
+  "authored_by": "Cyrus Alcala (AI Freebies River Editorial)",
+  "update_policy": {
+    "cadence": "monthly",
+    "last_reviewed_at": "2026-11-28T03:25:00Z",
+    "notes": "Re-verify free-tier quotas on cloud fallbacks and open-weight licensing monthly."
+  },
+  "resource_choices": [
+    {
+      "stable_id": "github:Comfy-Org/ComfyUI",
+      "role_in_kit": "Local visual AI workflow engine",
+      "why_chosen": "GPL-3.0 reproducible node graphs supporting Wan2.2 and LTX-Video locally without per-clip cloud fees.",
+      "fallback_alternative": "curated:huggingface-spaces"
+    },
+    {
+      "stable_id": "github:Wan-Video/Wan2.2",
+      "role_in_kit": "Open-weight video generation model",
+      "why_chosen": "Apache-2.0 open weights supporting text-to-video and image-to-video workflows.",
+      "fallback_alternative": "curated:huggingface-spaces"
+    },
+    {
+      "stable_id": "github:Lightricks/LTX-Video",
+      "role_in_kit": "Fast local video prototyping model",
+      "why_chosen": "Apache-2.0 lightweight diffusion transformer well suited to rapid storyboarding.",
+      "fallback_alternative": "curated:luma-dream-machine"
+    },
+    {
+      "stable_id": "curated:adobe-podcast-enhance",
+      "role_in_kit": "Voiceover noise removal",
+      "why_chosen": "Removes room echo from phone-recorded voiceovers on a free tier (daily duration cap applies).",
+      "fallback_alternative": "github:audacity/audacity"
+    },
+    {
+      "stable_id": "github:openai/whisper",
+      "role_in_kit": "Local subtitle and transcript generation",
+      "why_chosen": "MIT-licensed speech-to-text producing accurate SRT captions offline.",
+      "fallback_alternative": "curated:capcut-web"
+    },
+    {
+      "stable_id": "github:KDE/kdenlive",
+      "role_in_kit": "Open-source multi-track video assembly",
+      "why_chosen": "GPL-3.0 editor with zero watermarks or export caps on Linux, Windows, and macOS.",
+      "fallback_alternative": "curated:davinci-resolve-free"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Draft a locked 3-shot story and shot list",
+      "instruction": "Define subject, camera angle, movement, lighting, and duration for 3 short shots before generating any video frames so free compute or GPU time is not wasted on vague prompts.",
+      "resource_stable_ids": [
+        "curated:huggingface-spaces"
+      ],
+      "actionable_output": "A structured 3-shot JSON or Markdown shot list",
+      "next_action": "Open /freebies/lab/shot-list/ to export your shot list",
+      "phone_no_gpu_alternative": "Draft the 3-shot list directly in /freebies/lab/shot-list/ on your phone browser."
+    },
+    {
+      "step_number": 2,
+      "title": "Generate B-roll or animated product keyframes",
+      "instruction": "Run Wan2.2 or LTX-Video locally inside ComfyUI if you have a GPU, keeping clips to 3–5 seconds per shot for cleaner motion consistency.",
+      "resource_stable_ids": [
+        "github:Comfy-Org/ComfyUI",
+        "github:Wan-Video/Wan2.2",
+        "github:Lightricks/LTX-Video"
+      ],
+      "actionable_output": "3–5 short video clips ready for timeline selection",
+      "next_action": "Record or synthesize clean dialogue and ambient sound",
+      "phone_no_gpu_alternative": "Use public Hugging Face Spaces video demos or free-tier browser clips in CapCut/Luma on mobile without a GPU."
+    },
+    {
+      "step_number": 3,
+      "title": "Record, clean voiceover, and generate SRT captions",
+      "instruction": "Record dialogue in a quiet room, remove fan/room noise with Audacity or Adobe Podcast Enhance, and generate an SRT caption track with Whisper.",
+      "resource_stable_ids": [
+        "curated:adobe-podcast-enhance",
+        "github:audacity/audacity",
+        "github:openai/whisper"
+      ],
+      "actionable_output": "Normalized WAV voiceover + validated .srt caption file",
+      "next_action": "Validate caption timing in /freebies/lab/caption-validator/",
+      "phone_no_gpu_alternative": "Record voice memo on phone, run Adobe Podcast Enhance in mobile browser, and format captions in /freebies/lab/caption-validator/."
+    },
+    {
+      "step_number": 4,
+      "title": "Assemble, color-match, and export without watermarks",
+      "instruction": "Combine clips, cleaned voiceover, and SRT subtitles in Kdenlive or DaVinci Resolve Free, using FFmpeg for final aspect-ratio crops if publishing vertically.",
+      "resource_stable_ids": [
+        "github:KDE/kdenlive",
+        "curated:davinci-resolve-free",
+        "github:FFmpeg/FFmpeg"
+      ],
+      "actionable_output": "Finished 1080p MP4 cut with burned-in or sidecar captions",
+      "next_action": "Review licensing on any cloud-generated clips before commercial posting",
+      "phone_no_gpu_alternative": "Edit and export on mobile using CapCut's free basic timeline (watch Pro-only tag exclusions)."
+    }
+  ],
+  "free_limitations": [
+    "Local ComfyUI + Wan2.2/LTX-Video requires an 8–16 GB+ VRAM GPU and electricity/hardware cost (never zero total cost).",
+    "Hosted free tiers (Adobe Podcast Enhance, Hugging Face Spaces, CapCut) enforce daily queues, duration caps, or Pro-feature locks.",
+    "Always check separate model-weight licenses vs. inference code licenses before commercial client delivery."
+  ],
+  "alternatives": [
+    {
+      "name": "DaVinci Resolve Free Edition",
+      "stable_id": "curated:davinci-resolve-free",
+      "when_to_use": "When you need studio-grade color grading and Fairlight audio on desktop.",
+      "limitations": "4K 60fps export cap; neural AI Studio tools require paid upgrade; requires registration."
+    },
+    {
+      "name": "Upscayl + Real-ESRGAN",
+      "stable_id": "github:upscayl/upscayl",
+      "when_to_use": "When still keyframes need sharpening before image-to-video animation.",
+      "limitations": "Requires Vulkan-capable GPU on desktop."
+    }
+  ],
+  "phone_no_gpu_options": [
+    {
+      "title": "Browser Shot Planning + Cloud Sandbox + Mobile Cut",
+      "stable_id": "curated:capcut-web",
+      "notes": "Plan shots in /freebies/lab/shot-list/, test short generations via Hugging Face Spaces, clean voice on Adobe Podcast Enhance, and assemble in CapCut mobile free timeline."
+    }
+  ],
+  "prompts": [
+    {
+      "id": "product-film-3shot",
+      "title": "3-Shot Cinematic Product Sequence Builder",
+      "prompt_text": "Write a 3-shot visual sequence for {{product}} aimed at {{audience}} in {{aspect_ratio}}.\nFor each shot provide: Shot Size, Camera Movement, Lighting, Single Physical Action (3-5s), and Audio Cue.\nKeep transitions grounded and avoid surreal morphing.",
+      "placeholders": [
+        {
+          "name": "product",
+          "description": "Product or subject being filmed",
+          "example": "handmade ceramic pour-over dripper"
+        },
+        {
+          "name": "audience",
+          "description": "Viewer group",
+          "example": "specialty coffee drinkers"
+        },
+        {
+          "name": "aspect_ratio",
+          "description": "Target frame format",
+          "example": "9:16"
+        }
+      ],
+      "example_input": "product=handmade ceramic pour-over dripper, audience=specialty coffee drinkers, aspect_ratio=9:16",
+      "example_output": "Shot 1 (Wide, slow push-in, morning window light): Sunlit wooden counter as kettle enters frame. Audio: quiet cafe room tone.\nShot 2 (Macro, locked frame, warm side light): Hot water blooms freshly ground coffee, steam rising. Audio: close pour & gentle crackle.\nShot 3 (Medium, slight tilt up, balanced fill): Finished amber cup beside ceramic dripper. Audio: cup set gently on saucer.",
+      "iteration_guidance": "Test Shot 2 first with a still image-to-video pass; lock lighting words across all 3 shots for visual continuity.",
+      "origin": "original_river"
+    }
+  ],
+  "external_links": [
+    {
+      "label": "ComfyUI Official Community Forum",
+      "url": "https://forum.comfy.org/",
+      "note": "Publicly readable troubleshooting threads; free account needed to post."
+    }
+  ],
+  "related_lab_tools": [
+    "shot-list-composer",
+    "caption-srt-formatter",
+    "production-budget-planner"
+  ]
+}

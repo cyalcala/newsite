@@ -1,0 +1,99 @@
+{
+  "stable_id": "curated:deeplearning-ai-courses",
+  "slug": "deeplearning-ai-courses",
+  "title": "DeepLearning.AI Short Courses",
+  "summary": "Focused practitioner short courses on MCP, RAG, and agent evaluation with free video lesson access.",
+  "canonical_url": "https://www.deeplearning.ai/courses",
+  "source_id": "deeplearning_ai",
+  "contributor": {
+    "name": "DeepLearning.AI",
+    "url": "https://www.deeplearning.ai/courses"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "ai-agents",
+    "mcp",
+    "rag"
+  ],
+  "tags": [
+    "deeplearning-ai",
+    "short-courses",
+    "mcp",
+    "agents"
+  ],
+  "use_cases": [
+    "Watch concise 1-hour technical courses on MCP, RAG, and agent evaluation",
+    "Follow industry partner walkthroughs"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "students",
+    "founders"
+  ],
+  "access": {
+    "class": "free_public_with_optional_paid",
+    "limits": "Free account required; short-course videos are free to watch, while graded labs, certificates, and specializations require Pro/Coursera.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Video lessons on short courses are free; Pro subscription unlocks labs and certificates.",
+    "region": null,
+    "free_portion": "Free video access across short courses.",
+    "upsell": "DeepLearning.AI Pro subscription and Coursera certificates.",
+    "evidence_url": "https://www.deeplearning.ai/courses"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://www.deeplearning.ai/courses"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:25.634Z",
+    "evidence_urls": [
+      "https://www.deeplearning.ai/courses"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:25.634Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:25.634Z",
+  "updated_at": "2026-11-28T03:16:25.634Z",
+  "metrics": null,
+  "rank": {
+    "score": 89,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [
+      "ai-agents-and-mcp"
+    ],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

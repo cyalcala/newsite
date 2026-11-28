@@ -1,0 +1,380 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-11-28T03:25:00Z",
+  "journeys": [
+    {
+      "slug": "learn",
+      "title": "Learn",
+      "motif": "Riverside Library",
+      "promise": "Free university courses, open curricula, and verified beginner-to-advanced certificates without tuition paywalls.",
+      "featured_track": "ai-agents-and-mcp",
+      "featured_kit": "cinematic-video-prompt-toolkit",
+      "guided_steps": [
+        {
+          "step_number": 1,
+          "title": "Start without coding or math prerequisites",
+          "summary": "Build clear AI literacy on any phone or laptop before touching frameworks.",
+          "recommendations": [
+            {
+              "stable_id": "curated:elements-of-ai",
+              "reason": "Free non-coding course from University of Helsinki with a free Part 1 certificate."
+            },
+            {
+              "stable_id": "github:microsoft/AI-For-Beginners",
+              "reason": "MIT-licensed 12-week open curriculum covering symbolic AI, vision, NLP, and ethics."
+            },
+            {
+              "stable_id": "curated:grow-with-google-ai",
+              "reason": "No-cost practical AI workshops for educators, students, and everyday workplace tasks."
+            }
+          ]
+        },
+        {
+          "step_number": 2,
+          "title": "Build programming and ML intuition step by step",
+          "summary": "Combine structured lectures with free browser notebooks.",
+          "recommendations": [
+            {
+              "stable_id": "curated:cs50-ai",
+              "reason": "Harvard OpenCourseWare AI with Python (CC BY-NC-SA 4.0) with free lectures and problem sets."
+            },
+            {
+              "stable_id": "curated:kaggle-learn",
+              "reason": "Bite-sized interactive Python and ML micro-courses with free certificates and hosted compute."
+            },
+            {
+              "stable_id": "curated:fast-ai-course",
+              "reason": "Free top-down PyTorch deep learning course requiring no login or subscription."
+            }
+          ]
+        },
+        {
+          "step_number": 3,
+          "title": "Master prompting, open models, and MCP fundamentals",
+          "summary": "Move into modern generative AI and tool-use architectures.",
+          "recommendations": [
+            {
+              "stable_id": "curated:huggingface-learn",
+              "reason": "Apache-2.0 open courses across NLP, Diffusion, Audio, and AI Agents."
+            },
+            {
+              "stable_id": "github:dair-ai/Prompt-Engineering-Guide",
+              "reason": "MIT-licensed reference guide for structured, reproducible prompting."
+            },
+            {
+              "stable_id": "curated:anthropic-courses",
+              "reason": "Free official Skilljar courses covering Introduction to MCP and AI fluency."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "create",
+      "title": "Create",
+      "motif": "Artist's Garden",
+      "promise": "AI video, audio cleanup, storyboarding, and open editors—including phone-only and zero-GPU pathways.",
+      "featured_track": "ai-filmmaking",
+      "featured_kit": "ai-filmmaking-on-a-budget",
+      "guided_steps": [
+        {
+          "step_number": 1,
+          "title": "Plan shots and test prompts from any browser",
+          "summary": "Lock shot composition and pacing before spending GPU time or limited cloud credits.",
+          "recommendations": [
+            {
+              "stable_id": "curated:google-ai-studio",
+              "reason": "Phone-friendly browser workbench to test multimodal prompts without a local GPU."
+            },
+            {
+              "stable_id": "curated:huggingface-spaces",
+              "reason": "Try thousands of public open image, audio, and video model demos in a browser."
+            },
+            {
+              "stable_id": "github:dair-ai/Prompt-Engineering-Guide",
+              "reason": "Clear structured prompting syntax you can adapt to visual and script workflows."
+            }
+          ]
+        },
+        {
+          "step_number": 2,
+          "title": "Generate video clips and animated keyframes",
+          "summary": "Pick open-weight local pipelines on desktop GPUs or free-tier cloud tools on mobile.",
+          "recommendations": [
+            {
+              "stable_id": "github:Comfy-Org/ComfyUI",
+              "reason": "GPL-3.0 reproducible node graphs for local image, video, and upscaling workflows."
+            },
+            {
+              "stable_id": "github:Wan-Video/Wan2.2",
+              "reason": "Apache-2.0 open-weight text-to-video and image-to-video models for local rendering."
+            },
+            {
+              "stable_id": "curated:luma-dream-machine",
+              "reason": "Phone-accessible cloud keyframe animation with a monthly free non-commercial tier."
+            }
+          ]
+        },
+        {
+          "step_number": 3,
+          "title": "Remove noise, generate SRT captions, and edit watermark-free",
+          "summary": "Finish audio and picture cleanly with transparent open tools.",
+          "recommendations": [
+            {
+              "stable_id": "curated:adobe-podcast-enhance",
+              "reason": "Browser speech cleanup removing background fan and room noise within daily free caps."
+            },
+            {
+              "stable_id": "github:openai/whisper",
+              "reason": "MIT speech recognition model for accurate local transcription and SRT captions."
+            },
+            {
+              "stable_id": "github:KDE/kdenlive",
+              "reason": "GPL-3.0 multi-track video editor with zero watermarks or subscription locks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "build",
+      "title": "Build",
+      "motif": "Inventor's Workshop",
+      "promise": "Open-source repositories, local offline LLMs, MCP servers, and workflow automation with verified licenses and hardware notes.",
+      "featured_track": "ai-agents-and-mcp",
+      "featured_kit": "ai-agent-and-mcp-starter",
+      "guided_steps": [
+        {
+          "step_number": 1,
+          "title": "Run open-weight models locally on your own hardware",
+          "summary": "Eliminate per-token API bills and keep sensitive drafts offline.",
+          "recommendations": [
+            {
+              "stable_id": "github:ollama/ollama",
+              "reason": "MIT local model runner with an OpenAI-compatible API and straightforward CLI."
+            },
+            {
+              "stable_id": "github:ggml-org/llama.cpp",
+              "reason": "MIT C/C++ quantized GGUF inference engine supporting CPU-only and GPU machines."
+            },
+            {
+              "stable_id": "github:janhq/jan",
+              "reason": "Apache-2.0 desktop chat client running models 100% offline with clean local storage."
+            }
+          ]
+        },
+        {
+          "step_number": 2,
+          "title": "Build schema-checked agents and MCP tool servers",
+          "summary": "Standardize context connections with read-first permissions and human confirmation.",
+          "recommendations": [
+            {
+              "stable_id": "github:modelcontextprotocol/servers",
+              "reason": "Official MCP reference servers for filesystem, fetch, and git tool patterns."
+            },
+            {
+              "stable_id": "github:modelcontextprotocol/python-sdk",
+              "reason": "MIT Python SDK for building typed, schema-validated MCP servers."
+            },
+            {
+              "stable_id": "github:cline/cline",
+              "reason": "Apache-2.0 VS Code coding agent with MCP support and explicit per-action approval."
+            }
+          ]
+        },
+        {
+          "step_number": 3,
+          "title": "Ship reliable automation and local document RAG",
+          "summary": "Combine deterministic triggers with transparent fair-code or MIT automation engines.",
+          "recommendations": [
+            {
+              "stable_id": "github:n8n-io/n8n",
+              "reason": "Visual automation platform with 400+ integrations (free internal self-hosting under SUL)."
+            },
+            {
+              "stable_id": "github:activepieces/activepieces",
+              "reason": "MIT-core open-source automation alternative with clean TypeScript pieces."
+            },
+            {
+              "stable_id": "github:Mintplex-Labs/anything-llm",
+              "reason": "MIT desktop and Docker RAG app connecting local documents to Ollama."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "earn",
+      "title": "Earn",
+      "motif": "Riverside Marketplace",
+      "promise": "Reputable free VA training, practical AI work tools, honest portfolio building, and direct links to VA Freelance Hub.",
+      "featured_track": "practical-ai-for-va",
+      "featured_kit": "filipino-starter-path",
+      "guided_steps": [
+        {
+          "step_number": 1,
+          "title": "Ground yourself in VA fundamentals and free training",
+          "summary": "Avoid paid hype; start with official Philippine and free global skill portals.",
+          "recommendations": [
+            {
+              "stable_id": "curated:tesda-ph",
+              "reason": "Official Philippine TESDA portal linking to free government-backed digital and AI training."
+            },
+            {
+              "stable_id": "curated:boboto-va-community",
+              "reason": "No-hype Filipino VA webinars and Stage 1 work discipline (optional paid tiers clearly separated)."
+            },
+            {
+              "stable_id": "curated:hubspot-academy",
+              "reason": "Free CRM, email marketing, and inbound operations courses with recognized certificates."
+            }
+          ]
+        },
+        {
+          "step_number": 2,
+          "title": "Prepare SOPs, sample portfolios, and QA checklists",
+          "summary": "Show concrete proof of work using free tools without exposing private data.",
+          "recommendations": [
+            {
+              "stable_id": "curated:obsidian",
+              "reason": "Free local-first Markdown SOP vault for desktop and mobile (commercial use included)."
+            },
+            {
+              "stable_id": "curated:notion-free",
+              "reason": "Free individual workspace to publish clean read-only sample portfolio pages."
+            },
+            {
+              "stable_id": "github:languagetool-org/languagetool",
+              "reason": "LGPL-2.1 grammar and clarity checker to polish client emails and deliverables."
+            }
+          ]
+        },
+        {
+          "step_number": 3,
+          "title": "Explore real remote opportunities and client ops tools",
+          "summary": "River equips your skills; VA Freelance Hub connects you directly to active remote openings.",
+          "recommendations": [
+            {
+              "stable_id": "curated:va-freelance-hub",
+              "reason": "Verified free Filipino remote VA & freelance opportunity board at remotejobs-ph.pages.dev."
+            },
+            {
+              "stable_id": "github:calcom/cal.diy",
+              "reason": "MIT open scheduling tool with a free solo hosted tier for client booking."
+            },
+            {
+              "stable_id": "github:invoiceninja/invoiceninja",
+              "reason": "Source-available invoicing and time-tracking tool with a 5-client free tier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "connect",
+      "title": "Connect",
+      "motif": "Gathering Place",
+      "promise": "Verified free peer communities, technical forums, and open Q&A spaces—with honest account and upsell disclosures upfront.",
+      "featured_track": "practical-ai-for-va",
+      "featured_kit": "no-code-automation-starter",
+      "guided_steps": [
+        {
+          "step_number": 1,
+          "title": "Join open technical forums readable without a login",
+          "summary": "Browse solutions publicly first; register a free account only when ready to ask.",
+          "recommendations": [
+            {
+              "stable_id": "curated:huggingface-discussions",
+              "reason": "Public Discourse community for open models, Spaces, and Hugging Face courses."
+            },
+            {
+              "stable_id": "curated:comfyui-official-forum",
+              "reason": "Official public forum for debugging ComfyUI nodes and open video workflows."
+            },
+            {
+              "stable_id": "curated:n8n-community-forum",
+              "reason": "Public Q&A and workflow sharing for n8n builders and operations assistants."
+            }
+          ]
+        },
+        {
+          "step_number": 2,
+          "title": "Connect with automation and Filipino VA peer communities",
+          "summary": "Review external account, approval, and optional paid-tier disclosures before clicking.",
+          "recommendations": [
+            {
+              "stable_id": "curated:nate-herk-ai-automation-society",
+              "reason": "Free public Skool community for n8n and AI automation (Skool account required; optional Plus tier)."
+            },
+            {
+              "stable_id": "curated:ai-automation-agency-hub",
+              "reason": "Approval-gated free Skool group by Morningside / Liam Ottley (account + approval required)."
+            },
+            {
+              "stable_id": "curated:boboto-va-community",
+              "reason": "Grounded Filipino VA webinars and peer community with transparent paid boundaries."
+            }
+          ]
+        },
+        {
+          "step_number": 3,
+          "title": "Explore open research collectives and creator publications",
+          "summary": "Follow ongoing public research and practical creator notes.",
+          "recommendations": [
+            {
+              "stable_id": "curated:eleutherai-community",
+              "reason": "Non-profit open AI research collective sharing open evaluation harnesses and Discord groups."
+            },
+            {
+              "stable_id": "curated:kaggle-discussions",
+              "reason": "Public peer-learning discussions covering datasets, baselines, and beginner ML help."
+            },
+            {
+              "stable_id": "curated:sifu-yik-substack",
+              "reason": "Public Substack posts on AI tips and creative prompts (optional paid tier disclosed)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "starter_outcomes_c9": {
+    "student": {
+      "label": "Student",
+      "summary": "Find a free, structured university or open-source AI course with clear prerequisites.",
+      "primary_stable_id": "curated:cs50-ai",
+      "secondary_href": "/freebies/learn/"
+    },
+    "virtual_assistant": {
+      "label": "Virtual Assistant",
+      "summary": "Follow practical free VA training, build an honest sample portfolio, and browse VA Freelance Hub.",
+      "primary_stable_id": "curated:va-freelance-hub",
+      "secondary_href": "/freebies/kits/filipino-starter-path/"
+    },
+    "creator": {
+      "label": "Creator",
+      "summary": "Follow a repeatable budget filmmaking or prompting workflow with phone-only fallbacks.",
+      "primary_stable_id": "github:Comfy-Org/ComfyUI",
+      "secondary_href": "/freebies/kits/ai-filmmaking-on-a-budget/"
+    },
+    "engineer": {
+      "label": "Engineer",
+      "summary": "Inspect verified open-source repos with exact SPDX licenses, hardware specs, and MCP patterns.",
+      "primary_stable_id": "github:ollama/ollama",
+      "secondary_href": "/freebies/kits/ai-agent-and-mcp-starter/"
+    },
+    "founder": {
+      "label": "Founder",
+      "summary": "Launch a feasible no-code or self-hosted automation workflow without SaaS lock-in.",
+      "primary_stable_id": "github:activepieces/activepieces",
+      "secondary_href": "/freebies/kits/no-code-automation-starter/"
+    },
+    "educator": {
+      "label": "Educator",
+      "summary": "Share open-licensed curricula and no-cost educator AI workshops with students.",
+      "primary_stable_id": "github:microsoft/AI-For-Beginners",
+      "secondary_href": "/freebies/tracks/ai-filmmaking/"
+    },
+    "recruiter_note": "Recruiter & hiring-manager evidence lives in the separate M6 case study (/work/ai-freebies-river/), keeping public River journeys clutter-free."
+  }
+}

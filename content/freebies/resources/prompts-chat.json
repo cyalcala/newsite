@@ -1,0 +1,106 @@
+{
+  "stable_id": "github:f/prompts.chat",
+  "slug": "prompts-chat",
+  "title": "prompts.chat (Awesome ChatGPT Prompts)",
+  "summary": "Dual-licensed (MIT code / CC0-1.0 prompts) open community repository of role and task prompts.",
+  "canonical_url": "https://github.com/f/prompts.chat",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "f",
+    "url": "https://github.com/f"
+  },
+  "resource_type": "prompt",
+  "journeys": [
+    "create",
+    "earn",
+    "learn"
+  ],
+  "categories": [
+    "prompts",
+    "templates"
+  ],
+  "tags": [
+    "prompts",
+    "cc0",
+    "mit",
+    "role-prompts"
+  ],
+  "use_cases": [
+    "Browse CC0 role-based prompt structures",
+    "Adapt clean prompt templates for writing and ops"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "beginners",
+    "creators",
+    "virtual_assistants"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/f/prompts.chat/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT (code) / CC0-1.0 (prompts)",
+    "weights": null,
+    "content": "CC0-1.0",
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/f/prompts.chat/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_docs"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:46.318Z",
+    "evidence_urls": [
+      "https://github.com/f/prompts.chat",
+      "https://github.com/f/prompts.chat/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:46.318Z",
+  "upstream_updated_at": "2026-11-28T03:12:48Z",
+  "first_published_at": "2026-11-28T03:16:46.318Z",
+  "updated_at": "2026-11-28T03:16:46.318Z",
+  "metrics": {
+    "github_stars": 178710,
+    "forks": 22768,
+    "archived": false,
+    "last_push_at": "2026-11-28T03:12:48Z"
+  },
+  "rank": {
+    "score": 88,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": [
+      "structured-prompt-builder"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

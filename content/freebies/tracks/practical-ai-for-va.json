@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0.0",
+  "slug": "practical-ai-for-va",
+  "title": "Practical AI for Virtual Assistants Track",
+  "summary": "Grounded training for Virtual Assistants: client privacy boundaries, deterministic quality checks, SOP documentation, basic automation, and connecting to real opportunities via VA Freelance Hub.",
+  "topic": "practical_ai_for_va",
+  "journeys": [
+    "earn",
+    "learn",
+    "connect"
+  ],
+  "skill_level": "beginner",
+  "prerequisites": [
+    "No coding required",
+    "Commitment to client data privacy and honest representation of self-directed sample work"
+  ],
+  "lessons": [
+    {
+      "lesson_number": 1,
+      "title": "Lesson 1: VA Fundamentals, Discipline & Free Accredited Training",
+      "objective": "Build core administrative, CRM, and client-communication habits using free Filipino and global training portals.",
+      "duration_estimate": "60 minutes",
+      "resource_stable_ids": [
+        "curated:tesda-ph",
+        "curated:boboto-va-community",
+        "curated:hubspot-academy"
+      ],
+      "official_sources": [
+        {
+          "label": "TESDA Philippines Official Portal",
+          "url": "https://tesda.gov.ph/"
+        },
+        {
+          "label": "HubSpot Academy",
+          "url": "https://academy.hubspot.com/"
+        }
+      ],
+      "checklist": [
+        "Review free TESDA Online Program and Bobo To VA Stage 1 fundamentals",
+        "Enroll in 1 free HubSpot Academy CRM or Inbound course",
+        "Write down 3 non-negotiable client communication standards"
+      ],
+      "phone_no_gpu_note": "All 3 resources open in standard mobile browsers."
+    },
+    {
+      "lesson_number": 2,
+      "title": "Lesson 2: Privacy-Safe AI Drafting & Deterministic QA",
+      "objective": "Learn when to use local or anonymized AI drafts versus deterministic grammar, math, and caption tools.",
+      "duration_estimate": "45 minutes",
+      "resource_stable_ids": [
+        "curated:obsidian",
+        "github:languagetool-org/languagetool",
+        "github:janhq/jan"
+      ],
+      "official_sources": [
+        {
+          "label": "Obsidian",
+          "url": "https://obsidian.md/"
+        },
+        {
+          "label": "LanguageTool Repository",
+          "url": "https://github.com/languagetool-org/languagetool"
+        }
+      ],
+      "checklist": [
+        "Replace all client names, emails, and figures with {{placeholders}} before prompting",
+        "Run LanguageTool on every outgoing email or SOP draft",
+        "Keep local Markdown SOPs organized in Obsidian or Notion"
+      ],
+      "phone_no_gpu_note": "Phone-only VAs can pair Obsidian/Notion mobile + LanguageTool web + /freebies/lab/prompt-builder/."
+    },
+    {
+      "lesson_number": 3,
+      "title": "Lesson 3: Sample Portfolio Packaging & Peer Communities",
+      "objective": "Publish 2 honest self-directed SOP/automation samples and connect with grounded peer automation groups.",
+      "duration_estimate": "60 minutes",
+      "resource_stable_ids": [
+        "curated:notion-free",
+        "curated:nate-herk-ai-automation-society",
+        "curated:va-freelance-hub"
+      ],
+      "official_sources": [
+        {
+          "label": "Notion",
+          "url": "https://www.notion.com/"
+        },
+        {
+          "label": "VA & Freelance Hub",
+          "url": "https://remotejobs-ph.pages.dev/"
+        }
+      ],
+      "checklist": [
+        "Label every sample clearly as a self-directed practice project",
+        "Include 1 clean SOP document and 1 short walkthrough clip",
+        "Browse verified remote openings directly on VA Freelance Hub"
+      ],
+      "phone_no_gpu_note": "Notion, Skool, and VA Freelance Hub are fully accessible on mobile."
+    }
+  ],
+  "project": {
+    "title": "Anonymized Client Operations Starter Kit (2 Sample Deliverables)",
+    "brief": "Build an honest, self-directed Notion portfolio page containing 1 Inbox/Support Triage SOP and 1 Content-Caption Formatting workflow.",
+    "deliverables": [
+      "1 structured Markdown/Notion SOP document",
+      "1 proofread sample client update email",
+      "1 formatted SRT caption sample checked in /freebies/lab/caption-validator/"
+    ],
+    "verification_checklist": [
+      "Zero real client names or fabricated metrics",
+      "Zero grammar errors flagged by LanguageTool",
+      "Clear disclosure of free tools used"
+    ]
+  },
+  "checklists": [
+    "Always verify client policy before putting client data into hosted AI tools.",
+    "Do not pay for expensive VA mentorships before exhausting free TESDA, HubSpot, and community resources.",
+    "Apply thoughtfully with relevant samples—never mass-spam generic AI cover letters."
+  ],
+  "official_sources": [
+    {
+      "label": "TESDA Philippines",
+      "url": "https://tesda.gov.ph/",
+      "attribution": "Technical Education and Skills Development Authority (Philippines)"
+    },
+    {
+      "label": "Bobo To VA Community ni Ante",
+      "url": "https://bobotovacommunity.com/homepage",
+      "attribution": "Ante Tracey"
+    },
+    {
+      "label": "VA & Freelance Hub",
+      "url": "https://remotejobs-ph.pages.dev/",
+      "attribution": "Cyrus Alcala"
+    }
+  ],
+  "limitations": [
+    "Completing free courses or communities does not guarantee job offers or specific freelance rates.",
+    "External accounts are required for HubSpot Academy, TESDA TOP, Notion, and Skool communities."
+  ],
+  "next_actions": [
+    {
+      "label": "Open Filipino Starter Path Kit",
+      "href": "/freebies/kits/filipino-starter-path/",
+      "kind": "kit"
+    },
+    {
+      "label": "Visit VA & Freelance Hub",
+      "href": "https://remotejobs-ph.pages.dev/",
+      "kind": "external"
+    }
+  ],
+  "editorial_origin": "editorial",
+  "last_reviewed_at": "2026-11-28T03:25:00Z"
+}

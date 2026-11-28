@@ -1,0 +1,96 @@
+{
+  "stable_id": "curated:kaggle-discussions",
+  "slug": "kaggle-discussions",
+  "title": "Kaggle Discussions",
+  "summary": "Public peer-learning forum for machine learning datasets, competition solutions, and beginner Q&A.",
+  "canonical_url": "https://www.kaggle.com/discussions",
+  "source_id": "kaggle_learn",
+  "contributor": {
+    "name": "Kaggle Community",
+    "url": "https://www.kaggle.com/discussions"
+  },
+  "resource_type": "free_community",
+  "journeys": [
+    "connect",
+    "learn"
+  ],
+  "categories": [
+    "communities",
+    "machine-learning"
+  ],
+  "tags": [
+    "kaggle",
+    "competitions",
+    "peer-learning",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Read winning competition writeups and feature engineering discussions",
+    "Ask beginner ML questions"
+  ],
+  "skill_level": "all_levels",
+  "audience": [
+    "students",
+    "engineers",
+    "beginners"
+  ],
+  "access": {
+    "class": "genuinely_free_membership",
+    "limits": "Threads readable publicly; free Kaggle account required to post or upvote.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "100% free community.",
+    "region": null,
+    "free_portion": "All public competition writeups, Q&A, and starter notebooks.",
+    "upsell": null,
+    "evidence_url": "https://www.kaggle.com/discussions"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "allowed",
+    "evidence_url": "https://www.kaggle.com/discussions"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:30.281Z",
+    "evidence_urls": [
+      "https://www.kaggle.com/discussions"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:30.281Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:30.281Z",
+  "updated_at": "2026-11-28T03:16:30.281Z",
+  "metrics": null,
+  "rank": {
+    "score": 88,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

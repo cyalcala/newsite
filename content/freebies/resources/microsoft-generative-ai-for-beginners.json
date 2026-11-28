@@ -1,0 +1,104 @@
+{
+  "stable_id": "github:microsoft/generative-ai-for-beginners",
+  "slug": "microsoft-generative-ai-for-beginners",
+  "title": "Microsoft Generative AI for Beginners",
+  "summary": "21-lesson MIT-licensed hands-on course covering LLMs, prompt engineering, RAG, image apps, and agents.",
+  "canonical_url": "https://github.com/microsoft/generative-ai-for-beginners",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "microsoft",
+    "url": "https://github.com/microsoft"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "generative-ai",
+    "curricula"
+  ],
+  "tags": [
+    "microsoft",
+    "generative-ai",
+    "rag",
+    "mit"
+  ],
+  "use_cases": [
+    "Learn practical GenAI application patterns step by step",
+    "Build starter Python/TypeScript AI demos"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "students",
+    "beginners",
+    "engineers",
+    "educators"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/microsoft/generative-ai-for-beginners/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": "MIT",
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/microsoft/generative-ai-for-beginners/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_or_notebooks"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:44.500Z",
+    "evidence_urls": [
+      "https://github.com/microsoft/generative-ai-for-beginners",
+      "https://github.com/microsoft/generative-ai-for-beginners/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:44.500Z",
+  "upstream_updated_at": "2026-11-26T03:43:40Z",
+  "first_published_at": "2026-11-28T03:16:44.500Z",
+  "updated_at": "2026-11-28T03:16:44.500Z",
+  "metrics": {
+    "github_stars": 124446,
+    "forks": 67152,
+    "archived": false,
+    "last_push_at": "2026-11-26T03:43:40Z"
+  },
+  "rank": {
+    "score": 94,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,103 @@
+{
+  "stable_id": "github:promptfoo/promptfoo",
+  "slug": "promptfoo",
+  "title": "Promptfoo",
+  "summary": "MIT-licensed CLI and library for testing, evaluating, and red-teaming prompts and LLM applications locally.",
+  "canonical_url": "https://github.com/promptfoo/promptfoo",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "promptfoo",
+    "url": "https://github.com/promptfoo"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build"
+  ],
+  "categories": [
+    "evals",
+    "prompts"
+  ],
+  "tags": [
+    "promptfoo",
+    "evals",
+    "testing",
+    "mit"
+  ],
+  "use_cases": [
+    "Run regression tests on prompt templates",
+    "Compare outputs across local and API models deterministically"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "researchers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/promptfoo/promptfoo/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/promptfoo/promptfoo/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "local_cli"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:38.713Z",
+    "evidence_urls": [
+      "https://github.com/promptfoo/promptfoo",
+      "https://github.com/promptfoo/promptfoo/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:38.713Z",
+  "upstream_updated_at": "2026-11-28T00:15:28Z",
+  "first_published_at": "2026-11-28T03:16:38.713Z",
+  "updated_at": "2026-11-28T03:16:38.713Z",
+  "metrics": {
+    "github_stars": 27766,
+    "forks": 2869,
+    "archived": false,
+    "last_push_at": "2026-11-28T00:15:28Z"
+  },
+  "rank": {
+    "score": 91,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": [
+      "prompt-json-validator"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

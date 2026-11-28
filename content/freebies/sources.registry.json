@@ -1,0 +1,798 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-11-28T03:16:52.226Z",
+  "sources": [
+    {
+      "source_id": "github_api",
+      "name": "GitHub REST API & Public Repositories",
+      "kind": "github_api",
+      "allowed_hosts": [
+        "api.github.com",
+        "github.com"
+      ],
+      "terms_evidence": {
+        "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+        "sha256": "fdd258fdc29006dd2e75b671beca24bb32168f8331b5eb06bc874daa4471cf7f",
+        "captured_at": "2026-11-28T03:16:30.932Z",
+        "robots_checked": true,
+        "notes": "Metadata-only via authenticated GitHub REST API; never clones or executes repo code."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 120,
+        "requests_per_run": 30,
+        "min_interval_seconds": 1
+      },
+      "cadence": "hourly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "huggingface",
+      "name": "Hugging Face Learn, Spaces & Discussions",
+      "kind": "huggingface",
+      "allowed_hosts": [
+        "huggingface.co",
+        "discuss.huggingface.co"
+      ],
+      "terms_evidence": {
+        "url": "https://huggingface.co/terms-of-service",
+        "sha256": "96e7cd7fa90e1ba66a30127d257f1b55f156d44a87de8015fbb83981dd2d1aff",
+        "captured_at": "2026-11-28T03:16:30.995Z",
+        "robots_checked": true,
+        "notes": "Public course, interactive Spaces directory, and community forum links."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 30,
+        "requests_per_run": 10,
+        "min_interval_seconds": 1
+      },
+      "cadence": "daily",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "harvard_cs50",
+      "name": "Harvard CS50 OpenCourseWare",
+      "kind": "university_course",
+      "allowed_hosts": [
+        "cs50.harvard.edu"
+      ],
+      "terms_evidence": {
+        "url": "https://cs50.harvard.edu/ai/",
+        "sha256": "6e485883520f6dafffa6ed87f4cb540a2273099d61654081dba9c1ee72c17ad2",
+        "captured_at": "2026-11-28T03:16:24.778Z",
+        "robots_checked": true,
+        "notes": "OpenCourseWare materials under CC BY-NC-SA 4.0."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "mit_6s191",
+      "name": "MIT 6.S191 Introduction to Deep Learning",
+      "kind": "university_course",
+      "allowed_hosts": [
+        "introtodeeplearning.com"
+      ],
+      "terms_evidence": {
+        "url": "https://introtodeeplearning.com/",
+        "sha256": "1b57e8e92da712f3d44b650d625d1613ce67b6d3716e81fb6097912d53ed1625",
+        "captured_at": "2026-11-28T03:16:24.881Z",
+        "robots_checked": true,
+        "notes": "Public lecture videos, slides, and labs from MIT."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "stanford_cs229",
+      "name": "Stanford CS229 Machine Learning",
+      "kind": "university_course",
+      "allowed_hosts": [
+        "cs229.stanford.edu"
+      ],
+      "terms_evidence": {
+        "url": "https://cs229.stanford.edu/",
+        "sha256": "bb8878d763416ce5085785d57af17b9c53b7db5c6dc2a35adeee79aacbdecf7e",
+        "captured_at": "2026-11-28T03:16:24.945Z",
+        "robots_checked": true,
+        "notes": "Public Stanford syllabus, lecture notes, and problem sets."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "elements_of_ai",
+      "name": "Elements of AI (University of Helsinki & MinnaLearn)",
+      "kind": "university_course",
+      "allowed_hosts": [
+        "www.elementsofai.com"
+      ],
+      "terms_evidence": {
+        "url": "https://www.elementsofai.com/",
+        "sha256": "fc684c4794e40008161db5b38060e33510ede32ebbb60137f0f2b83396c7e5ba",
+        "captured_at": "2026-11-28T03:16:25.133Z",
+        "robots_checked": true,
+        "notes": "Free online intro AI course; Intro certificate free, Building AI cert paid."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "fast_ai",
+      "name": "fast.ai Practical Deep Learning",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "course.fast.ai"
+      ],
+      "terms_evidence": {
+        "url": "https://course.fast.ai/",
+        "sha256": "90ff0312a92eaa9dadf39c936e975b55ec16115bae8a7f0d0782957ac7c03126",
+        "captured_at": "2026-11-28T03:16:25.691Z",
+        "robots_checked": true,
+        "notes": "Free practical deep learning video course and notebooks."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "kaggle_learn",
+      "name": "Kaggle Learn & Discussions",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "www.kaggle.com"
+      ],
+      "terms_evidence": {
+        "url": "https://www.kaggle.com/learn",
+        "sha256": "8c019b48c853c0232f8938280fc019bc62e5417f94b7fa28656fc3d94effbe31",
+        "captured_at": "2026-11-28T03:16:25.401Z",
+        "robots_checked": true,
+        "notes": "Free micro-courses and public ML community discussions."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 20,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "daily",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "microsoft_learn",
+      "name": "Microsoft Learn Training Portal",
+      "kind": "official_docs",
+      "allowed_hosts": [
+        "learn.microsoft.com"
+      ],
+      "terms_evidence": {
+        "url": "https://learn.microsoft.com/en-us/training/",
+        "sha256": "cfc1265dbe0716b40bb5975adee715db15810e81d8f94f73da3cf5b4ef5025ab",
+        "captured_at": "2026-11-28T03:16:26.439Z",
+        "robots_checked": true,
+        "notes": "Official free self-paced AI and cloud learning paths."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 20,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "deeplearning_ai",
+      "name": "DeepLearning.AI Free Courses",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "www.deeplearning.ai"
+      ],
+      "terms_evidence": {
+        "url": "https://www.deeplearning.ai/courses",
+        "sha256": "4236e777430693749534322b98a780259f33063d8b19713253f168e79240d6e5",
+        "captured_at": "2026-11-28T03:16:25.634Z",
+        "robots_checked": true,
+        "notes": "Short courses with free video access; graded labs/certs may require Pro."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 20,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "daily",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "google_ai",
+      "name": "Google AI Studio, Colab, Grow & Skills",
+      "kind": "official_docs",
+      "allowed_hosts": [
+        "aistudio.google.com",
+        "colab.research.google.com",
+        "grow.google",
+        "www.skills.google"
+      ],
+      "terms_evidence": {
+        "url": "https://grow.google/ai/",
+        "sha256": "652f66ba4d36fea7e733ad7af7ce0b23300c8465392145c92929ed7659f717e3",
+        "captured_at": "2026-11-28T03:16:25.825Z",
+        "robots_checked": true,
+        "notes": "Google public AI developer sandboxes, notebooks, and free training."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 20,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "daily",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "anthropic_learn",
+      "name": "Anthropic Academy & Claude Documentation",
+      "kind": "official_docs",
+      "allowed_hosts": [
+        "anthropic.skilljar.com",
+        "platform.claude.com"
+      ],
+      "terms_evidence": {
+        "url": "https://anthropic.skilljar.com/",
+        "sha256": "8e69aacc540fcde44a01557f20ac07daed6f0f538b37068c57e6d80c897e392c",
+        "captured_at": "2026-11-28T03:16:26.059Z",
+        "robots_checked": true,
+        "notes": "Official free Anthropic Skilljar courses and Claude developer docs."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 20,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "daily",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "ibm_skillsbuild",
+      "name": "IBM SkillsBuild",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "skillsbuild.org"
+      ],
+      "terms_evidence": {
+        "url": "https://skillsbuild.org/",
+        "sha256": "da245fa5f31f9bce087d58462280b77eb90d98aae12019dfed15d3af30f62d5d",
+        "captured_at": "2026-11-28T03:16:25.748Z",
+        "robots_checked": true,
+        "notes": "Free AI and workplace fundamentals courses and digital badges."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "learn_prompting",
+      "name": "Learn Prompting Public Curriculum",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "learnprompting.org"
+      ],
+      "terms_evidence": {
+        "url": "https://learnprompting.org/",
+        "sha256": "c68b87b8746aaac5549c13cb8982008d9b1d2ce757e30efcfdf31d2b92ab7cbb",
+        "captured_at": "2026-11-28T03:16:25.701Z",
+        "robots_checked": true,
+        "notes": "Open-access prompt engineering curriculum with optional paid tiers."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "comfy_org",
+      "name": "ComfyUI Official Forum & Docs",
+      "kind": "community",
+      "allowed_hosts": [
+        "comfy.org",
+        "forum.comfy.org"
+      ],
+      "terms_evidence": {
+        "url": "https://comfy.org/",
+        "sha256": "0a8734d18ccfe39e94b80efb1458748bbc44e8d621a4c333e15860c2f2a0ad57",
+        "captured_at": "2026-11-28T03:16:31.025Z",
+        "robots_checked": true,
+        "notes": "Official ComfyUI community forum and visual AI documentation."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 20,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "daily",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "n8n_official",
+      "name": "n8n Official Community & Legal Docs",
+      "kind": "community",
+      "allowed_hosts": [
+        "n8n.io",
+        "community.n8n.io"
+      ],
+      "terms_evidence": {
+        "url": "https://n8n.io/legal/",
+        "sha256": "425696207de608364da7b7e1ecc5fa36116f7e4cd5ad42e76f50eb06a514d9c9",
+        "captured_at": "2026-11-28T03:16:31.040Z",
+        "robots_checked": true,
+        "notes": "Official n8n public community forum and Sustainable Use License docs."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 20,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "daily",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "tesda_ph",
+      "name": "TESDA Philippines Official Portal",
+      "kind": "official_docs",
+      "allowed_hosts": [
+        "tesda.gov.ph"
+      ],
+      "terms_evidence": {
+        "url": "https://tesda.gov.ph/",
+        "sha256": "cfedd7f5aff93da6cf2259259e73bc0873b4af7074dd7f164504aa0f4e229b12",
+        "captured_at": "2026-11-28T03:16:26.588Z",
+        "robots_checked": true,
+        "notes": "Philippine Technical Education and Skills Development Authority; e-tesda TOP requires local registration."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "hubspot_academy",
+      "name": "HubSpot Academy Free Courses",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "academy.hubspot.com"
+      ],
+      "terms_evidence": {
+        "url": "https://academy.hubspot.com/",
+        "sha256": "dc7e13f1d858677875a481cbf2aaf721cd78663e45a1fa59e505d74af7ff3124",
+        "captured_at": "2026-11-28T03:16:26.669Z",
+        "robots_checked": true,
+        "notes": "Free marketing, CRM, and digital operations courses and certifications."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "boboto_va",
+      "name": "Bobo To VA Community ni Ante",
+      "kind": "community",
+      "allowed_hosts": [
+        "bobotovacommunity.com"
+      ],
+      "terms_evidence": {
+        "url": "https://bobotovacommunity.com/homepage",
+        "sha256": "672c3c474e5afab48dc2072cbccecdcb2c3eb1ffb6fc0be859a7c2cc76ec9613",
+        "captured_at": "2026-11-28T03:16:29.330Z",
+        "robots_checked": true,
+        "notes": "Filipino VA fundamentals, free webinars, and optional paid deep dives."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "dan_koe",
+      "name": "Dan Koe Public Letters Archive",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "thedankoe.com",
+        "letters.thedankoe.com"
+      ],
+      "terms_evidence": {
+        "url": "https://thedankoe.com/letters/",
+        "sha256": "16d8fea8da3dd7805f7c5d9ac1528d85f41884b4d29c52d5333da360be9a84ec",
+        "captured_at": "2026-11-28T03:16:29.096Z",
+        "robots_checked": true,
+        "notes": "Public creator-economy essays and newsletters; links.thedankoe.com excluded after TLS failure."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "skool_nate_herk",
+      "name": "AI Automation Society (Nate Herk on Skool)",
+      "kind": "community",
+      "allowed_hosts": [
+        "www.skool.com"
+      ],
+      "terms_evidence": {
+        "url": "https://www.skool.com/ai-automation-society/about",
+        "sha256": "3a0f5d52689d80b7264da7d64fcd91306e7fcd0975d85b1d337059677e5dc08d",
+        "captured_at": "2026-11-28T03:16:30.536Z",
+        "robots_checked": true,
+        "notes": "Free public Skool group; external Skool account required; optional Plus tier."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 3,
+        "min_interval_seconds": 1
+      },
+      "cadence": "daily",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "skool_morningside",
+      "name": "AI Automation Agency Hub (Morningside / Liam Ottley on Skool)",
+      "kind": "community",
+      "allowed_hosts": [
+        "www.skool.com"
+      ],
+      "terms_evidence": {
+        "url": "https://www.skool.com/learn-ai/about",
+        "sha256": "140899785a4527e483e63f01954465969c36b42ee46aa4cffb9dd49e23dd11b0",
+        "captured_at": "2026-11-28T03:16:30.678Z",
+        "robots_checked": true,
+        "notes": "Approval-gated free Skool group; external Skool account required; optional AAA Accelerator."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 3,
+        "min_interval_seconds": 1
+      },
+      "cadence": "daily",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "sifu_yik",
+      "name": "Sifu Yik Chan Public Substack",
+      "kind": "community",
+      "allowed_hosts": [
+        "sifuyik.substack.com"
+      ],
+      "terms_evidence": {
+        "url": "https://sifuyik.substack.com/",
+        "sha256": "971d48593be1eb7aeaf8322f2781c78d9c8b820147a01bf519e61c57e91e086a",
+        "captured_at": "2026-11-28T03:16:30.864Z",
+        "robots_checked": true,
+        "notes": "Public Substack AI tips and prompt posts free; optional paid annual upgrade."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 3,
+        "min_interval_seconds": 1
+      },
+      "cadence": "daily",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "vafh",
+      "name": "VA & Freelance Hub (Filipino Remote Opportunities)",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "remotejobs-ph.pages.dev"
+      ],
+      "terms_evidence": {
+        "url": "https://remotejobs-ph.pages.dev/",
+        "sha256": "3766e0be8de5ca4d2d2f0d5946bbedb29dc06b6a26b7ad4890eb7a4298bd00fb",
+        "captured_at": "2026-11-28T03:16:29.017Z",
+        "robots_checked": true,
+        "notes": "Read-only outbound destination for remote VA/freelance job opportunities; no job import."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 3,
+        "min_interval_seconds": 1
+      },
+      "cadence": "daily",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "curated_creative_web",
+      "name": "Curated Creative & AI Video Web Tools",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "www.blackmagicdesign.com",
+        "www.photopea.com",
+        "www.capcut.com",
+        "podcast.adobe.com",
+        "www.descript.com",
+        "clipchamp.com",
+        "pika.art",
+        "lumalabs.ai",
+        "runway.com",
+        "kling.ai",
+        "suno.com",
+        "elevenlabs.io",
+        "www.krea.ai",
+        "www.gimp.org",
+        "lmstudio.ai"
+      ],
+      "terms_evidence": {
+        "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+        "sha256": "455bfa16cf04ed2940da6bac9d0e2007ec2c26ad726ce70430b119de59a25058",
+        "captured_at": "2026-11-28T03:16:22.790Z",
+        "robots_checked": true,
+        "notes": "Allowlisted web and desktop creative tools with verified free tiers or free editions."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 30,
+        "requests_per_run": 10,
+        "min_interval_seconds": 1
+      },
+      "cadence": "daily",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "curated_earn_web",
+      "name": "Curated Freelance, Operations & Productivity Tools",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "zapier.com",
+        "www.airtable.com",
+        "obsidian.md",
+        "www.notion.com",
+        "www.brevo.com",
+        "www.cloudflare.com",
+        "pages.github.com",
+        "www.grammarly.com",
+        "www.loom.com",
+        "trello.com",
+        "clockify.me"
+      ],
+      "terms_evidence": {
+        "url": "https://zapier.com/",
+        "sha256": "51c53d394e9d3e3f529f27b801f067e9ea04705c93350f804c142ac2599d1d1c",
+        "captured_at": "2026-11-28T03:16:27.160Z",
+        "robots_checked": true,
+        "notes": "Allowlisted operations, automation, writing, and hosting tools with documented free tiers."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 30,
+        "requests_per_run": 10,
+        "min_interval_seconds": 1
+      },
+      "cadence": "daily",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "curated_communities_web",
+      "name": "Curated Open AI Communities & Q&A Forums",
+      "kind": "community",
+      "allowed_hosts": [
+        "eleuther.ai",
+        "ai.stackexchange.com",
+        "community.openai.com",
+        "discuss.pytorch.org"
+      ],
+      "terms_evidence": {
+        "url": "https://eleuther.ai/",
+        "sha256": "dd2c51cacc8e9bd42970a91a498c26bedeec46148e669d33ba8e74d814d96006",
+        "captured_at": "2026-11-28T03:16:30.049Z",
+        "robots_checked": true,
+        "notes": "Publicly readable AI research and engineering communities."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 20,
+        "requests_per_run": 8,
+        "min_interval_seconds": 1
+      },
+      "cadence": "daily",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    }
+  ]
+}

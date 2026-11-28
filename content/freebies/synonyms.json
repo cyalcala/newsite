@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-11-28T03:25:00Z",
+  "outcome_intents": [
+    {
+      "phrase": "remove background noise",
+      "aliases": ["noise removal", "clean audio", "voice cleanup", "podcast audio", "echo removal", "denoise"],
+      "target_tags": ["noise-removal", "voice-cleanup", "noise-reduction", "ai-audio"],
+      "recommended_stable_ids": ["curated:adobe-podcast-enhance", "github:audacity/audacity", "github:FFmpeg/FFmpeg"],
+      "suggested_journey": "create"
+    },
+    {
+      "phrase": "make product videos",
+      "aliases": ["product video", "promo video", "commercial reel", "video ads", "short film", "ai video"],
+      "target_tags": ["ai-video", "video-generation", "text-to-video", "image-to-video", "video-editing"],
+      "recommended_stable_ids": ["github:Comfy-Org/ComfyUI", "github:Wan-Video/Wan2.2", "curated:capcut-web"],
+      "suggested_journey": "create",
+      "suggested_kit": "ai-filmmaking-on-a-budget"
+    },
+    {
+      "phrase": "AI video on my phone",
+      "aliases": ["video on phone", "mobile ai video", "smartphone video", "no pc video", "android video", "ios video"],
+      "target_tags": ["phone-friendly", "mobile-video", "cloud-video", "ai-video"],
+      "recommended_stable_ids": ["curated:huggingface-spaces", "curated:luma-dream-machine", "curated:capcut-web"],
+      "suggested_filters": { "journey": "create", "device": "phone_friendly" },
+      "suggested_kit": "cinematic-video-prompt-toolkit"
+    },
+    {
+      "phrase": "no GPU",
+      "aliases": ["without gpu", "cpu only", "low spec", "no graphics card", "chromebook", "cloud free"],
+      "target_tags": ["no-gpu", "cpu-inference", "cpu-friendly", "phone-friendly", "cloud-demos"],
+      "recommended_stable_ids": ["curated:google-ai-studio", "curated:huggingface-spaces", "github:ggml-org/llama.cpp"],
+      "suggested_filters": { "device": "no_gpu" }
+    },
+    {
+      "phrase": "free alternatives to paid tools",
+      "aliases": ["open source alternative", "free alternative", "replace paid saas", "no subscription", "photoshop alternative", "zapier alternative", "premiere alternative"],
+      "target_tags": ["open-source", "osi_open_source", "free-edition", "no-watermark"],
+      "recommended_stable_ids": ["github:KDE/kdenlive", "curated:photopea", "github:activepieces/activepieces"],
+      "suggested_journey": "build"
+    },
+    {
+      "phrase": "virtual assistant training",
+      "aliases": ["filipino va", "va starter", "become a va", "remote work philippines", "freelance va", "tesda", "vafh"],
+      "target_tags": ["filipino-va", "va-fundamentals", "tesda", "vafh", "remote-jobs"],
+      "recommended_stable_ids": ["curated:tesda-ph", "curated:boboto-va-community", "curated:va-freelance-hub"],
+      "suggested_journey": "earn",
+      "suggested_kit": "filipino-starter-path"
+    },
+    {
+      "phrase": "run local LLM offline",
+      "aliases": ["local ai", "offline llm", "private chatgpt", "gguf", "ollama", "no api key"],
+      "target_tags": ["local-llm", "offline-ai", "ollama", "gguf", "privacy"],
+      "recommended_stable_ids": ["github:ollama/ollama", "github:ggml-org/llama.cpp", "github:janhq/jan"],
+      "suggested_journey": "build"
+    },
+    {
+      "phrase": "build AI agent with MCP",
+      "aliases": ["mcp server", "model context protocol", "ai agents", "tool calling", "structured output"],
+      "target_tags": ["mcp", "model-context-protocol", "ai-agents", "typed-agents"],
+      "recommended_stable_ids": ["github:modelcontextprotocol/servers", "github:modelcontextprotocol/python-sdk", "github:pydantic/pydantic-ai"],
+      "suggested_journey": "build",
+      "suggested_kit": "ai-agent-and-mcp-starter"
+    },
+    {
+      "phrase": "add subtitles and captions",
+      "aliases": ["srt captions", "transcribe video", "speech to text", "whisper subtitles", "caption formatter"],
+      "target_tags": ["transcription", "subtitles", "srt", "whisper"],
+      "recommended_stable_ids": ["github:openai/whisper", "github:SYSTRAN/faster-whisper", "github:ggml-org/whisper.cpp"],
+      "suggested_journey": "create"
+    },
+    {
+      "phrase": "automate business workflows",
+      "aliases": ["no-code automation", "workflow automation", "webhook automation", "connect apps"],
+      "target_tags": ["automation", "no-code", "workflow-automation"],
+      "recommended_stable_ids": ["github:n8n-io/n8n", "github:activepieces/activepieces", "curated:zapier-free"],
+      "suggested_journey": "build",
+      "suggested_kit": "no-code-automation-starter"
+    },
+    {
+      "phrase": "free AI certificate",
+      "aliases": ["free certification", "ai course certificate", "free badge", "university ai course"],
+      "target_tags": ["free-certificate", "free-badges", "certifications", "curricula"],
+      "recommended_stable_ids": ["curated:elements-of-ai", "curated:kaggle-learn", "curated:anthropic-courses"],
+      "suggested_journey": "learn"
+    },
+    {
+      "phrase": "free AI communities",
+      "aliases": ["join community", "skool ai", "ai forum", "peer learning", "troubleshooting forum"],
+      "target_tags": ["communities", "forum", "skool", "peer-learning"],
+      "recommended_stable_ids": ["curated:huggingface-discussions", "curated:nate-herk-ai-automation-society", "curated:n8n-community-forum"],
+      "suggested_journey": "connect"
+    }
+  ],
+  "synonyms": {
+    "video": ["ai-video", "video-generation", "text-to-video", "image-to-video", "video-editing", "filmmaking"],
+    "audio": ["ai-audio", "noise-removal", "voice-cleanup", "tts", "transcription", "podcast"],
+    "noise": ["noise-removal", "noise-reduction", "voice-cleanup", "audacity", "adobe-podcast"],
+    "phone": ["phone-friendly", "mobile-video", "android", "ios", "no-gpu"],
+    "mobile": ["phone-friendly", "mobile-video", "android", "ios"],
+    "cpu": ["no-gpu", "cpu-inference", "cpu-friendly", "gguf"],
+    "offline": ["offline-ai", "local-llm", "local-ai", "privacy"],
+    "va": ["filipino-va", "va-tools", "va-fundamentals", "virtual-assistant", "remote-jobs"],
+    "filipino": ["filipino-va", "philippines", "tesda", "vafh"],
+    "jobs": ["remote-jobs", "vafh", "va-opportunities", "freelancing"],
+    "agents": ["ai-agents", "mcp", "multi-agent", "tool-calling"],
+    "mcp": ["model-context-protocol", "mcp-servers", "ai-agents"],
+    "automation": ["no-code", "workflow-automation", "n8n", "activepieces", "zapier"],
+    "captions": ["srt", "subtitles", "transcription", "whisper"],
+    "course": ["curricula", "public-course", "free-certificate", "tutorials"],
+    "community": ["communities", "forum", "skool", "q-and-a"]
+  }
+}

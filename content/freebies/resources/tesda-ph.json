@@ -1,0 +1,103 @@
+{
+  "stable_id": "curated:tesda-ph",
+  "slug": "tesda-ph",
+  "title": "TESDA Philippines — Official Portal & Digital/AI Training",
+  "summary": "Official Philippine government portal linking to free TESDA Online Program (TOP) digital, VA, and AI skills training.",
+  "canonical_url": "https://tesda.gov.ph/",
+  "source_id": "tesda_ph",
+  "contributor": {
+    "name": "TESDA (Technical Education and Skills Development Authority)",
+    "url": "https://tesda.gov.ph/"
+  },
+  "resource_type": "professional_pathway",
+  "journeys": [
+    "earn",
+    "learn"
+  ],
+  "categories": [
+    "filipino-va",
+    "certifications",
+    "career-prep"
+  ],
+  "tags": [
+    "tesda",
+    "philippines",
+    "free-training",
+    "digital-skills",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Access official Philippine government-backed free digital, VA, and AI skills programs",
+    "Verify accredited regional training centers"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "virtual_assistants",
+    "beginners",
+    "students",
+    "freelancers"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "e-TESDA Online Program (TOP) requires free learner registration; automated bots/foreign proxies may hit CloudFront checks on e-tesda.gov.ph, so start from tesda.gov.ph.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free government-funded training and online modules for Filipino learners.",
+    "region": "Philippines (primary mandate; online TOP open broadly)",
+    "free_portion": "TESDA Online Program courses, digital career pathways, and accredited assessments.",
+    "upsell": null,
+    "evidence_url": "https://tesda.gov.ph/Media/NewsDetail/21500"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "allowed",
+    "evidence_url": "https://tesda.gov.ph/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:26.588Z",
+    "evidence_urls": [
+      "https://tesda.gov.ph/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:26.588Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:26.588Z",
+  "updated_at": "2026-11-28T03:16:26.588Z",
+  "metrics": null,
+  "rank": {
+    "score": 95,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "filipino-starter-path"
+    ],
+    "tracks": [
+      "practical-ai-for-va"
+    ],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

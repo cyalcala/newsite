@@ -1,0 +1,103 @@
+{
+  "stable_id": "github:blender/blender",
+  "slug": "blender",
+  "title": "Blender",
+  "summary": "Industry-standard open-source 3D creation, VFX compositing, and video sequence editing suite.",
+  "canonical_url": "https://github.com/blender/blender",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "blender",
+    "url": "https://github.com/blender"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "3d-vfx",
+    "video-editing"
+  ],
+  "tags": [
+    "blender",
+    "3d",
+    "compositing",
+    "gpl"
+  ],
+  "use_cases": [
+    "Render 3D product scenes and camera passes",
+    "Composite AI textures onto 3D geometry"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "creators",
+    "filmmakers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under GPL-3.0-or-later license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/blender/blender/blob/main/COPYING"
+  },
+  "license": {
+    "spdx": "GPL-3.0-or-later",
+    "code": "GPL-2.0-or-later / GPL-3.0-or-later",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/blender/blender/blob/main/COPYING"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "8 GB+ RAM (GPU optional for Cycles)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "desktop_installer"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:31.660Z",
+    "evidence_urls": [
+      "https://github.com/blender/blender",
+      "https://github.com/blender/blender/blob/main/COPYING"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:31.660Z",
+  "upstream_updated_at": "2026-11-28T02:49:55Z",
+  "first_published_at": "2026-11-28T03:16:31.660Z",
+  "updated_at": "2026-11-28T03:16:31.660Z",
+  "metrics": {
+    "github_stars": 22635,
+    "forks": 3703,
+    "archived": false,
+    "last_push_at": "2026-11-28T02:49:55Z"
+  },
+  "rank": {
+    "score": 92,
+    "reasons": [
+      "Verified GPL-3.0-or-later license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [
+      "ai-filmmaking"
+    ],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

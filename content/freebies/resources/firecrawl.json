@@ -1,0 +1,100 @@
+{
+  "stable_id": "github:firecrawl/firecrawl",
+  "slug": "firecrawl",
+  "title": "Firecrawl",
+  "summary": "AGPL-3.0 self-hostable web-to-markdown and structured extraction engine for clean LLM ingestion.",
+  "canonical_url": "https://github.com/firecrawl/firecrawl",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "firecrawl",
+    "url": "https://github.com/firecrawl"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build"
+  ],
+  "categories": [
+    "rag",
+    "data-extraction"
+  ],
+  "tags": [
+    "firecrawl",
+    "markdown",
+    "rag-ingestion",
+    "agpl-3.0"
+  ],
+  "use_cases": [
+    "Convert allowlisted documentation sites to clean Markdown",
+    "Extract structured JSON from public pages"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under AGPL-3.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/firecrawl/firecrawl/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "AGPL-3.0",
+    "code": "AGPL-3.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/firecrawl/firecrawl/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "docker_self_hosted"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:40.752Z",
+    "evidence_urls": [
+      "https://github.com/firecrawl/firecrawl",
+      "https://github.com/firecrawl/firecrawl/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:40.752Z",
+  "upstream_updated_at": "2026-11-28T02:42:39Z",
+  "first_published_at": "2026-11-28T03:16:40.752Z",
+  "updated_at": "2026-11-28T03:16:40.752Z",
+  "metrics": {
+    "github_stars": 211745,
+    "forks": 11149,
+    "archived": false,
+    "last_push_at": "2026-11-28T02:42:39Z"
+  },
+  "rank": {
+    "score": 89,
+    "reasons": [
+      "Verified AGPL-3.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

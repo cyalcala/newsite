@@ -1,0 +1,96 @@
+{
+  "stable_id": "curated:elements-of-ai",
+  "slug": "elements-of-ai",
+  "title": "Elements of AI",
+  "summary": "Accessible non-coding AI introduction by University of Helsinki & MinnaLearn with a free Part 1 certificate.",
+  "canonical_url": "https://www.elementsofai.com/",
+  "source_id": "elements_of_ai",
+  "contributor": {
+    "name": "University of Helsinki & MinnaLearn",
+    "url": "https://www.elementsofai.com/"
+  },
+  "resource_type": "free_certification_opportunity",
+  "journeys": [
+    "learn"
+  ],
+  "categories": [
+    "ai-fundamentals",
+    "certifications"
+  ],
+  "tags": [
+    "elements-of-ai",
+    "beginner-friendly",
+    "free-certificate",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Understand AI concepts with zero coding or math prerequisites",
+    "Earn a free verified Intro certificate"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "beginners",
+    "students",
+    "virtual_assistants",
+    "educators"
+  ],
+  "access": {
+    "class": "free_public_with_optional_paid",
+    "limits": "Free account required to track progress; Part 1 (Introduction to AI) certificate is free, while Part 2 (Building AI) certificate has a fee.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Introduction to AI course and certificate are completely free.",
+    "region": null,
+    "free_portion": "Full Introduction to AI course + free completion certificate; Building AI exercises are free to read.",
+    "upsell": "Optional paid certificate for Part 2 (Building AI).",
+    "evidence_url": "https://www.elementsofai.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://www.elementsofai.com/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:25.133Z",
+    "evidence_urls": [
+      "https://www.elementsofai.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:25.133Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:25.133Z",
+  "updated_at": "2026-11-28T03:16:25.133Z",
+  "metrics": null,
+  "rank": {
+    "score": 95,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,112 @@
+{
+  "stable_id": "github:Comfy-Org/ComfyUI",
+  "slug": "comfyui",
+  "title": "ComfyUI",
+  "summary": "Node-based local visual AI workflow engine for image, video, and audio generation pipelines.",
+  "canonical_url": "https://github.com/Comfy-Org/ComfyUI",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "Comfy-Org",
+    "url": "https://github.com/Comfy-Org"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create",
+    "build"
+  ],
+  "categories": [
+    "ai-video",
+    "ai-image",
+    "workflows"
+  ],
+  "tags": [
+    "comfyui",
+    "node-graph",
+    "diffusion",
+    "video-generation",
+    "local-ai"
+  ],
+  "use_cases": [
+    "Build reproducible image-to-video workflows",
+    "Chain upscalers and frame interpolation locally"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "creators",
+    "filmmakers",
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under GPL-3.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/Comfy-Org/ComfyUI/blob/master/LICENSE"
+  },
+  "license": {
+    "spdx": "GPL-3.0",
+    "code": "GPL-3.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/Comfy-Org/ComfyUI/blob/master/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+    "gpu_required": true,
+    "phone_friendly": false,
+    "setup": "local_python_ui"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:25.673Z",
+    "evidence_urls": [
+      "https://github.com/Comfy-Org/ComfyUI",
+      "https://github.com/Comfy-Org/ComfyUI/blob/master/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:25.673Z",
+  "upstream_updated_at": "2026-11-28T02:20:26Z",
+  "first_published_at": "2026-11-28T03:16:25.673Z",
+  "updated_at": "2026-11-28T03:16:25.673Z",
+  "metrics": {
+    "github_stars": 148937,
+    "forks": 17755,
+    "archived": false,
+    "last_push_at": "2026-11-28T02:20:26Z"
+  },
+  "rank": {
+    "score": 94,
+    "reasons": [
+      "Verified GPL-3.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-filmmaking-on-a-budget"
+    ],
+    "tracks": [
+      "ai-filmmaking"
+    ],
+    "lab": [
+      "shot-list-composer",
+      "ai-stack-matcher"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

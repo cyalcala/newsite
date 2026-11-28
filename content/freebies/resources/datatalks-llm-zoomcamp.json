@@ -1,0 +1,102 @@
+{
+  "stable_id": "github:DataTalksClub/llm-zoomcamp",
+  "slug": "datatalks-llm-zoomcamp",
+  "title": "DataTalksClub LLM Zoomcamp",
+  "summary": "Free community-driven practical course on RAG, evaluation, open-source LLMs, and agentic search.",
+  "canonical_url": "https://github.com/DataTalksClub/llm-zoomcamp",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "DataTalksClub",
+    "url": "https://github.com/DataTalksClub"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "llm-engineering",
+    "rag"
+  ],
+  "tags": [
+    "datatalksclub",
+    "zoomcamp",
+    "llm",
+    "rag"
+  ],
+  "use_cases": [
+    "Build an end-to-end evaluated RAG project for a portfolio",
+    "Learn practical LLM engineering free"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "students"
+  ],
+  "access": {
+    "class": "free_public_with_optional_paid",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "All video lectures, homework, and repos are free; optional certificate requires cohort peer review.",
+    "upsell": null,
+    "evidence_url": "https://github.com/DataTalksClub/llm-zoomcamp/blob/main/README.md"
+  },
+  "license": {
+    "spdx": null,
+    "code": "Public GitHub curriculum (no top-level LICENSE file)",
+    "weights": null,
+    "content": "See upstream LICENSE",
+    "commercial_use": "unknown",
+    "evidence_url": "https://github.com/DataTalksClub/llm-zoomcamp/blob/main/README.md"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_or_docker"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:45.655Z",
+    "evidence_urls": [
+      "https://github.com/DataTalksClub/llm-zoomcamp",
+      "https://github.com/DataTalksClub/llm-zoomcamp/blob/main/README.md"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:45.655Z",
+  "upstream_updated_at": "2026-11-26T16:55:59Z",
+  "first_published_at": "2026-11-28T03:16:45.655Z",
+  "updated_at": "2026-11-28T03:16:45.655Z",
+  "metrics": {
+    "github_stars": 7775,
+    "forks": 1440,
+    "archived": false,
+    "last_push_at": "2026-11-26T16:55:59Z"
+  },
+  "rank": {
+    "score": 89,
+    "reasons": [
+      "Verified upstream license file",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

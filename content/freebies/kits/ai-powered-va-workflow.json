@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0.0",
+  "slug": "ai-powered-va-workflow",
+  "title": "AI-Powered Virtual Assistant Workflow",
+  "summary": "Practical, privacy-first workflow helping Virtual Assistants draft cleaner SOPs, proofread client communications, manage bookings, and organize deliverables using free tools.",
+  "goal": "Cut repetitive admin friction while protecting client confidentiality and maintaining human-reviewed accuracy.",
+  "audience": [
+    "Virtual Assistants",
+    "Executive & Operations Assistants",
+    "Freelancers building repeatable SOPs"
+  ],
+  "journeys": [
+    "earn",
+    "create",
+    "build"
+  ],
+  "prerequisites": [
+    "Never paste confidential client PII or credentials into free hosted AI tools",
+    "Use placeholders like {{client_name}} before drafting"
+  ],
+  "editorial_origin": "editorial",
+  "authored_by": "Cyrus Alcala (AI Freebies River Editorial)",
+  "update_policy": {
+    "cadence": "monthly",
+    "last_reviewed_at": "2026-11-28T03:25:00Z",
+    "notes": "Keep free-tier caps for Notion, Loom, and LanguageTool current."
+  },
+  "resource_choices": [
+    {
+      "stable_id": "curated:obsidian",
+      "role_in_kit": "Local-first SOP & prompt library vault",
+      "why_chosen": "Free for commercial use on desktop and mobile; keeps client SOP notes local in plain Markdown.",
+      "fallback_alternative": "curated:notion-free"
+    },
+    {
+      "stable_id": "github:languagetool-org/languagetool",
+      "role_in_kit": "Deterministic grammar & clarity verification",
+      "why_chosen": "LGPL-2.1 open grammar checker catches typos without rewriting tone into generic AI prose.",
+      "fallback_alternative": "curated:grammarly-free"
+    },
+    {
+      "stable_id": "github:Mintplex-Labs/anything-llm",
+      "role_in_kit": "Private offline document Q&A (laptop/desktop)",
+      "why_chosen": "MIT-licensed desktop app allowing VAs to query long PDFs locally without cloud uploads.",
+      "fallback_alternative": "curated:google-ai-studio"
+    },
+    {
+      "stable_id": "curated:loom-free",
+      "role_in_kit": "Async SOP walkthrough recording",
+      "why_chosen": "Free Starter tier records up to 25 5-minute walkthroughs for clear client handoffs.",
+      "fallback_alternative": "github:obsproject/obs-studio"
+    },
+    {
+      "stable_id": "github:calcom/cal.diy",
+      "role_in_kit": "Client discovery & calendar booking",
+      "why_chosen": "MIT open scheduling stack with a free hosted solo plan.",
+      "fallback_alternative": null
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Sanitize inputs and store reusable SOPs locally",
+      "instruction": "Create a structured SOP vault in Obsidian (or Notion free workspace) and strip real client identifiers before using any cloud prompt assistant.",
+      "resource_stable_ids": [
+        "curated:obsidian",
+        "curated:notion-free"
+      ],
+      "actionable_output": "Sanitized SOP template folder with 3 core workflows",
+      "next_action": "Build reusable prompt frames in /freebies/lab/prompt-builder/",
+      "phone_no_gpu_alternative": "Obsidian and Notion both run smoothly on Android and iOS without a GPU."
+    },
+    {
+      "step_number": 2,
+      "title": "Draft and proofread client updates with deterministic checks",
+      "instruction": "Draft structured summaries using anonymized inputs (offline in AnythingLLM/Jan if on desktop, or Google AI Studio with placeholders), then run LanguageTool to verify grammar and punctuation.",
+      "resource_stable_ids": [
+        "github:Mintplex-Labs/anything-llm",
+        "github:janhq/jan",
+        "github:languagetool-org/languagetool"
+      ],
+      "actionable_output": "Error-free, concise client update or meeting recap",
+      "next_action": "Record a 3-minute async walkthrough if handing off a new process",
+      "phone_no_gpu_alternative": "Draft in Google AI Studio with anonymized placeholders and check grammar in LanguageTool web on mobile."
+    },
+    {
+      "step_number": 3,
+      "title": "Standardize handoffs, captions, and booking links",
+      "instruction": "Attach a short Loom walkthrough (or OBS clip) for visual clarity, format any video captions in /freebies/lab/caption-validator/, and use Cal.com for scheduling.",
+      "resource_stable_ids": [
+        "curated:loom-free",
+        "github:calcom/cal.diy"
+      ],
+      "actionable_output": "Complete client-ready SOP package with async video + booking link",
+      "next_action": "Add a redacted sample version to your VA portfolio",
+      "phone_no_gpu_alternative": "Loom mobile/web and Cal.com booking management work directly from a phone."
+    }
+  ],
+  "free_limitations": [
+    "Loom Starter Free caps at 25 videos and 5 minutes per video; use OBS Studio locally for longer recordings.",
+    "AnythingLLM and Jan require 8 GB+ laptop RAM for local models; phone-only VAs should use Google AI Studio strictly with anonymized placeholder inputs.",
+    "Always verify dates, prices, and client policies manually—never trust an LLM draft unverified."
+  ],
+  "alternatives": [
+    {
+      "name": "Photopea",
+      "stable_id": "curated:photopea",
+      "when_to_use": "When VA deliverables include resizing client social graphics or thumbnails.",
+      "limitations": "Ad-supported in browser unless upgraded."
+    },
+    {
+      "name": "HubSpot Academy",
+      "stable_id": "curated:hubspot-academy",
+      "when_to_use": "When learning CRM hygiene and email marketing ops for client retainers.",
+      "limitations": "Requires free HubSpot Academy account."
+    }
+  ],
+  "phone_no_gpu_options": [
+    {
+      "title": "Mobile VA Operations Stack",
+      "stable_id": "curated:notion-free",
+      "notes": "Combine Notion mobile + LanguageTool web + Google AI Studio (anonymized text only) + Cal.com without a laptop GPU."
+    }
+  ],
+  "prompts": [
+    {
+      "id": "va-meeting-to-sop",
+      "title": "Anonymized Meeting Notes to Actionable SOP",
+      "prompt_text": "Turn the anonymized meeting notes below into a clean Standard Operating Procedure for {{role}}.\nNotes:\n{{notes}}\n\nRequirements:\n- Include Purpose, Tools Required, Numbered Steps, and Quality Checklist.\n- Flag any missing details as [NEEDS CLARIFICATION] instead of guessing.",
+      "placeholders": [
+        {
+          "name": "role",
+          "description": "Target operator role",
+          "example": "Executive Virtual Assistant"
+        },
+        {
+          "name": "notes",
+          "description": "Anonymized rough notes without client PII",
+          "example": "Every Monday export weekly support tickets CSV, tag billing vs bug items, send 3-bullet summary to Ops Lead by 10am."
+        }
+      ],
+      "example_input": "role=Executive Virtual Assistant, notes=Every Monday export weekly support tickets CSV, tag billing vs bug items, send 3-bullet summary to Ops Lead by 10am.",
+      "example_output": "Title: Weekly Support Ticket Triage SOP\nPurpose: Categorize weekly incoming tickets and deliver a Monday 10:00 AM summary.\nTools Required: Helpdesk CSV export, Tracker Sheet, Team Messaging.\nSteps:\n1. Export last 7 days of tickets as CSV.\n2. Tag each row as 'Billing', 'Bug', or [NEEDS CLARIFICATION: define tag for feature requests].\n3. Send a 3-bullet summary (totals, urgent blockers, unresolved count) before 10:00 AM.\nChecklist: [ ] Zero PII exposed [ ] Counts match CSV row count.",
+      "iteration_guidance": "Verify every [NEEDS CLARIFICATION] item with the client during your weekly check-in before finalizing.",
+      "origin": "original_river"
+    }
+  ],
+  "related_lab_tools": [
+    "structured-prompt-builder",
+    "caption-srt-formatter",
+    "ai-stack-matcher"
+  ]
+}

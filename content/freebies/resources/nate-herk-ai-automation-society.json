@@ -1,0 +1,105 @@
+{
+  "stable_id": "curated:nate-herk-ai-automation-society",
+  "slug": "nate-herk-ai-automation-society",
+  "title": "AI Automation Society (Nate Herk on Skool)",
+  "summary": "Free public Skool community by Nate Herk focused on practical n8n and AI workflow automation (Skool account required; optional Plus tier).",
+  "canonical_url": "https://www.skool.com/ai-automation-society/about",
+  "source_id": "skool_nate_herk",
+  "contributor": {
+    "name": "Nate Herk",
+    "url": "https://www.skool.com/ai-automation-society/about"
+  },
+  "resource_type": "free_community",
+  "journeys": [
+    "connect",
+    "earn",
+    "build"
+  ],
+  "categories": [
+    "communities",
+    "automation",
+    "filipino-va"
+  ],
+  "tags": [
+    "nate-herk",
+    "skool",
+    "n8n",
+    "ai-automation",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Join a public free AI & n8n automation community",
+    "Study shared workflow templates and peer Q&A"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "founders",
+    "virtual_assistants",
+    "freelancers",
+    "beginners"
+  ],
+  "access": {
+    "class": "free_public_with_optional_paid",
+    "limits": "Free public Skool group; requires creating an external Skool account. Separate paid Plus tier is optional.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free public membership; optional paid AI Automation Society Plus tier exists separately.",
+    "region": null,
+    "free_portion": "Public Skool community feed, beginner automation discussions, and free resources.",
+    "upsell": "AI Automation Society Plus (paid tier on Skool).",
+    "evidence_url": "https://www.skool.com/ai-automation-society/about"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://www.skool.com/ai-automation-society/about"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:30.536Z",
+    "evidence_urls": [
+      "https://www.skool.com/ai-automation-society/about"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:30.536Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:30.536Z",
+  "updated_at": "2026-11-28T03:16:30.536Z",
+  "metrics": null,
+  "rank": {
+    "score": 89,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "filipino-starter-path",
+      "no-code-automation-starter"
+    ],
+    "tracks": [
+      "practical-ai-for-va"
+    ],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

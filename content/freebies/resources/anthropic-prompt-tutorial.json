@@ -1,0 +1,106 @@
+{
+  "stable_id": "github:anthropics/prompt-eng-interactive-tutorial",
+  "slug": "anthropic-prompt-tutorial",
+  "title": "Anthropic Prompt Engineering Interactive Tutorial",
+  "summary": "9-chapter interactive notebook tutorial teaching clear, structured prompting, XML tags, and hallucination reduction.",
+  "canonical_url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+  },
+  "resource_type": "tutorial",
+  "journeys": [
+    "learn",
+    "create"
+  ],
+  "categories": [
+    "prompts",
+    "curricula"
+  ],
+  "tags": [
+    "anthropic",
+    "prompting",
+    "tutorial",
+    "notebooks"
+  ],
+  "use_cases": [
+    "Practice structured prompting step by step",
+    "Reduce prompt ambiguity and formatting errors"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "beginners",
+    "students",
+    "virtual_assistants",
+    "engineers"
+  ],
+  "access": {
+    "class": "free_public_with_optional_paid",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "All 9 lesson notebooks and exercises are public and free to read.",
+    "upsell": "Running live API cells requires an Anthropic API key (paid usage); reading/adapting concepts is free.",
+    "evidence_url": "https://github.com/anthropics/prompt-eng-interactive-tutorial/blob/master/README.md"
+  },
+  "license": {
+    "spdx": null,
+    "code": "Public tutorial notebooks (no top-level LICENSE file; API usage billed if run live)",
+    "weights": null,
+    "content": null,
+    "commercial_use": "unknown",
+    "evidence_url": "https://github.com/anthropics/prompt-eng-interactive-tutorial/blob/master/README.md"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_or_notebooks"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:46.476Z",
+    "evidence_urls": [
+      "https://github.com/anthropics/prompt-eng-interactive-tutorial",
+      "https://github.com/anthropics/prompt-eng-interactive-tutorial/blob/master/README.md"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:46.476Z",
+  "upstream_updated_at": "2026-08-28T05:31:39Z",
+  "first_published_at": "2026-11-28T03:16:46.476Z",
+  "updated_at": "2026-11-28T03:16:46.476Z",
+  "metrics": {
+    "github_stars": 39930,
+    "forks": 4463,
+    "archived": false,
+    "last_push_at": "2026-08-28T05:31:39Z"
+  },
+  "rank": {
+    "score": 90,
+    "reasons": [
+      "Verified upstream license file",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": [
+      "structured-prompt-builder"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}
