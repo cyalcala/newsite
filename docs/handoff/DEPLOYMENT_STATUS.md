@@ -31,3 +31,9 @@ Public checks verified the new homepage, exact desktop/mobile artwork and CSS, c
 ## AI Pocket Guide · November 28, 2026
 
 The owner approved publication. Source revision `af3c102` is live on the existing River routes as Worker version `29c9d7eb-af3c-44f4-8a21-dcf1c203a8ce`. The prior version `4d279320-3672-4e07-b0fe-478c04b066c6` is the rollback target. The [interactive guide](https://cyrusalcala.com/freebies/lab/prompt-builder/pocket-guide/), PDF, offline ZIP, script, stylesheet, homepage and case study matched the release files over public HTTPS. The studio homepage also responded successfully.
+
+## River Field Kit · November 28, 2026
+
+After explicit owner approval, release commit `4e29104` was published as static Worker version `b9548cbe-566d-43cc-a979-85103299594b` on the existing River and case-study routes. Rollback version is `29c9d7eb-af3c-44f4-8a21-dcf1c203a8ce`. The collection and five individual apps were installed and launched from public HTTPS in a temporary Chromium profile. The collection also reopened offline and recalculated a changed quote.
+
+Twenty-nine public endpoints matched the release bytes, including the six manifests, six HTML downloads with the expected attachment filenames, homepage, Lab, case study and sitemap. The FRAME / FORM homepage responded with the expected title; its full HTML hash differed from the historical baseline. The studio stylesheet and hero image matched that baseline exactly. [Live collection](https://cyrusalcala.com/freebies/toolkit/).
