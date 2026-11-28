@@ -1,0 +1,90 @@
+{
+  "stable_id": "curated:mcstumble-word-counter",
+  "slug": "mcstumble-word-counter",
+  "title": "Word Counter · McStumble",
+  "summary": "Check whether a workshop description fits its word limit before publishing.",
+  "canonical_url": "https://mcstumble.com/tools/word-counter",
+  "source_id": "mcstumble",
+  "contributor": {
+    "name": "Matty McTech / McStumble",
+    "url": "https://mcstumble.com/about"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "learn",
+    "earn"
+  ],
+  "categories": [
+    "text-resources"
+  ],
+  "tags": [
+    "text",
+    "mcstumble"
+  ],
+  "use_cases": [
+    "Check whether a workshop description fits its word limit before publishing."
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "educators",
+    "freelancers"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+    "region": null,
+    "free_portion": "Check whether a workshop description fits its word limit before publishing.",
+    "upsell": null,
+    "evidence_url": "https://mcstumble.com/tools"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": null,
+    "commercial_use": "unknown",
+    "evidence_url": "https://mcstumble.com/tools/word-counter"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": null,
+    "gpu_required": null,
+    "phone_friendly": null,
+    "setup": "web browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T14:28:20.596Z",
+    "evidence_urls": [
+      "https://mcstumble.com/tools/word-counter",
+      "https://mcstumble.com/tools"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T14:28:20.596Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T14:28:20.596Z",
+  "updated_at": "2026-11-28T14:28:20.596Z",
+  "metrics": null,
+  "rank": {
+    "score": 0,
+    "reasons": [
+      "Publisher and free access checked; refinery computes the publication score."
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

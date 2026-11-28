@@ -84,6 +84,16 @@ function emitStaticArtifacts(rootDir = process.cwd(), options = {}) {
   fs.writeFileSync(path.join(dataDir, 'version.json'), JSON.stringify(versionPayload, null, 2) + '\n');
   fs.writeFileSync(path.join(dataDir, 'catalog.json'), JSON.stringify(catalogPayload, null, 2) + '\n');
   fs.writeFileSync(path.join(outFreebiesDir, 'feed.xml'), rssXml);
+  const { assessUsefulness } = require('./library/usefulness.cjs');
+  const rankings = data.defaultVisibleResources.map(resource => {
+    const factors = assessUsefulness(resource, data.evalNow, data.kits);
+    return { title: resource.title, slug: resource.slug, source: resource.canonical_url,
+      access: resource.access.class, score: factors.reduce((total, item) => total + item.value, 0), factors };
+  }).sort((a,b) => b.score - a.score || a.slug.localeCompare(b.slug));
+  fs.writeFileSync(path.join(dataDir, 'usefulness.json'), JSON.stringify({
+    as_of: data.evalNow, maximum: 20, method: 'Documented evidence in ten dimensions; ties ordered by slug.',
+    resources: rankings
+  }, null, 2) + '\n');
 
   return generateOgImages(data, ogDir, options).then((ogFiles) => ({
     versionPath: path.join(dataDir, 'version.json'),

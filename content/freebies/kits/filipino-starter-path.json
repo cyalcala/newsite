@@ -234,6 +234,22 @@
       "example_output": "Hi — I saw your Part-time Podcast & Newsletter VA opening and put together a short self-directed sample showing how I organize episode notes, clean SRT captions, and proofread newsletter drafts before scheduling.\n\nYou can review the 2-minute SOP walkthrough here: https://notion.so/sample-sop-portfolio.\n\nIf clean turnaround and documented checklists would help your weekly publishing cadence, I would be glad to answer any questions or complete a short paid/test task.",
       "iteration_guidance": "Verify spelling with LanguageTool and customize the first sentence to match the actual job post on VA Freelance Hub.",
       "origin": "original_river"
+    },
+    {
+      "id": "filipino-starter-path-practice",
+      "title": "Make a proof-of-work sample",
+      "prompt_text": "Write a two-sentence portfolio caption using {{brief}}. Name the deliverable, the check and its limit. Identify fictional practice data.",
+      "placeholders": [
+        {
+          "name": "brief",
+          "description": "Practice facts or your own anonymized brief",
+          "example": "Practice print quote: 80 copies. A costs 12 pesos each. B costs 9 pesos each plus 200 delivery."
+        }
+      ],
+      "example_input": "Practice print quote: 80 copies. A costs 12 pesos each. B costs 9 pesos each plus 200 delivery.",
+      "example_output": "Practice sample: I compared two quotes for 80 programmes and checked the totals of ₱960 and ₱920. Supplier availability still needs confirmation.",
+      "iteration_guidance": "Recalculate for 66 and 67 copies. Explain which supplier wins at each quantity.",
+      "origin": "original_river"
     }
   ],
   "external_links": [

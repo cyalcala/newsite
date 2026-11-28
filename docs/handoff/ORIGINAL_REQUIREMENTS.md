@@ -241,3 +241,7 @@ The owner supplied the original v8 document again and clarified that this freebi
 ## River Field Kit · November 28, 2026
 
 The owner requested the five ranked freebies in an installable, downloadable format and explicitly approved publication to the existing River route after verification.
+
+## Supplemental mandate · democratize AI knowledge
+
+Keep v8 and its publication gates. Research public offers in the Philippines and abroad to identify practical outcomes and independently author free alternatives. Cover film, image generation, prompts, automation, coding, freelancing, marketing, audio, learning and credentials, open repositories, workflows, and free infrastructure. Make the first task achievable on a modest device, with setup, original input, expected output and a way to check it. Disclose true cost, quota, eligibility, licence, commercial rights, regional and hardware limits. Evaluate usefulness, cost, accessibility, reliability, commercial application, learning, documentation, recency, reproducibility and demonstrated advantage. Unknown comparisons earn no credit. Use positive public positioning and source attribution. Review a bounded supply at sustainable intervals and keep the last approved static snapshot.

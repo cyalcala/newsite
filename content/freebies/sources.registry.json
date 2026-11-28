@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-11-28T03:16:52.226Z",
+  "updated_at": "2026-11-28T14:28:20.596Z",
   "sources": [
     {
       "source_id": "github_api",
@@ -791,6 +791,258 @@
         "min_interval_seconds": 1
       },
       "cadence": "daily",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "mcstumble",
+      "name": "McStumble · Matty McTech",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "mcstumble.com"
+      ],
+      "terms_evidence": {
+        "url": "https://mcstumble.com/about",
+        "sha256": "4d6b0e4e676f1f68093087b1731e949933363d78f979d355f6d5b882b1d196ca",
+        "captured_at": "2026-11-28T14:28:20.596Z",
+        "robots_checked": true,
+        "notes": "Public publisher metadata and external links. Descriptions and practice tasks are original River editorial material."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 12,
+        "requests_per_run": 4,
+        "min_interval_seconds": 3
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "classic_inkscape",
+      "name": "Inkscape · official publisher",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "inkscape.org"
+      ],
+      "terms_evidence": {
+        "url": "https://inkscape.org/",
+        "sha256": "d2ab1c498fa9eba4805958eea450888eed54ed4cd643b9d2b4685db9e70509ca",
+        "captured_at": "2026-11-28T14:28:20.596Z",
+        "robots_checked": true,
+        "notes": "Public publisher metadata and external links. Descriptions and practice tasks are original River editorial material."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 12,
+        "requests_per_run": 4,
+        "min_interval_seconds": 3
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "classic_krita",
+      "name": "Krita · official publisher",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "krita.org"
+      ],
+      "terms_evidence": {
+        "url": "https://krita.org/en/",
+        "sha256": "ab106b0961ebcd14d8d87ee4e485d5371790047b4a8fa9f52c45e6fea1870a0d",
+        "captured_at": "2026-11-28T14:28:20.596Z",
+        "robots_checked": true,
+        "notes": "Public publisher metadata and external links. Descriptions and practice tasks are original River editorial material."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 12,
+        "requests_per_run": 4,
+        "min_interval_seconds": 3
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "classic_handbrake",
+      "name": "HandBrake · official publisher",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "handbrake.fr"
+      ],
+      "terms_evidence": {
+        "url": "https://handbrake.fr/",
+        "sha256": "d4763efbc157ddc74d9a557b32a8bc52e2d2ac2e9c1d964c421e01131caeec86",
+        "captured_at": "2026-11-28T14:28:20.596Z",
+        "robots_checked": true,
+        "notes": "Public publisher metadata and external links. Descriptions and practice tasks are original River editorial material."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 12,
+        "requests_per_run": 4,
+        "min_interval_seconds": 3
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "classic_vlc",
+      "name": "VLC media player · official publisher",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "www.videolan.org"
+      ],
+      "terms_evidence": {
+        "url": "https://www.videolan.org/vlc/",
+        "sha256": "074ddc5ad2e8b32ce95f8a41c910d44e8552095cebf7631461b9803a249316f0",
+        "captured_at": "2026-11-28T14:28:20.596Z",
+        "robots_checked": true,
+        "notes": "Public publisher metadata and external links. Descriptions and practice tasks are original River editorial material."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 12,
+        "requests_per_run": 4,
+        "min_interval_seconds": 3
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "classic_libreoffice",
+      "name": "LibreOffice · official publisher",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "www.libreoffice.org"
+      ],
+      "terms_evidence": {
+        "url": "https://www.libreoffice.org/",
+        "sha256": "bfe39ef1a65e709abd741fb5f5090ae8a897353098126a7071a7910808f08c6a",
+        "captured_at": "2026-11-28T14:28:20.596Z",
+        "robots_checked": true,
+        "notes": "Public publisher metadata and external links. Descriptions and practice tasks are original River editorial material."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 12,
+        "requests_per_run": 4,
+        "min_interval_seconds": 3
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "classic_zotero",
+      "name": "Zotero · official publisher",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "www.zotero.org"
+      ],
+      "terms_evidence": {
+        "url": "https://www.zotero.org/",
+        "sha256": "9ce41c778b470c867d3deb53e845052e7bdccfcdbe10f7f092dec7c92fdcb9f5",
+        "captured_at": "2026-11-28T14:28:20.596Z",
+        "robots_checked": true,
+        "notes": "Public publisher metadata and external links. Descriptions and practice tasks are original River editorial material."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 12,
+        "requests_per_run": 4,
+        "min_interval_seconds": 3
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "classic_drawio",
+      "name": "draw.io · official publisher",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "www.drawio.com"
+      ],
+      "terms_evidence": {
+        "url": "https://www.drawio.com/",
+        "sha256": "e72e7783530e070de006105226c3f9c0b41c1291942f8313497a3534c87ffb4a",
+        "captured_at": "2026-11-28T14:28:20.596Z",
+        "robots_checked": true,
+        "notes": "Public publisher metadata and external links. Descriptions and practice tasks are original River editorial material."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 12,
+        "requests_per_run": 4,
+        "min_interval_seconds": 3
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "classic_mit_ocw",
+      "name": "MIT OpenCourseWare · official publisher",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "ocw.mit.edu"
+      ],
+      "terms_evidence": {
+        "url": "https://ocw.mit.edu/",
+        "sha256": "98010ae95792295a035e093f2ce380d96cff167234727ec2e5878a7053e2f2dd",
+        "captured_at": "2026-11-28T14:28:20.596Z",
+        "robots_checked": true,
+        "notes": "Public publisher metadata and external links. Descriptions and practice tasks are original River editorial material."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 12,
+        "requests_per_run": 4,
+        "min_interval_seconds": 3
+      },
+      "cadence": "weekly",
       "kill_switch": false,
       "lease_expires_at": "2027-05-27T00:00:00Z"
     }

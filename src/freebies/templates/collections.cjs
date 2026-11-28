@@ -171,6 +171,7 @@ function renderCollectionsIndexPage(data) {
   <div class="river-container">
     <p class="river-kicker">Curated Pathways · Kits &amp; Tracks</p>
     <h1 id="river-collections-heading">Outcome Kits &amp; Learning Tracks</h1>
+    <p><a href="/freebies/library/">Find a downloadable practice file</a></p>
     <p class="river-lead">Step-by-step pathways and structured lessons combining verified free resources, phone/no-GPU alternatives, and original River prompts.</p>
   </div>
 </section>
@@ -273,6 +274,7 @@ function renderKitDetailPage(kit, data) {
     </div>
     <h1 id="river-kit-heading">${escapeHtml(kit.title)}</h1>
     <p class="river-lead">${escapeHtml(kit.summary)}</p>
+    ${require('../library/page.cjs').renderPack(kit.slug)}
     <p class="river-kit-goal"><strong>Goal:</strong> ${escapeHtml(kit.goal)}</p>
     <div class="river-detail-actions">
       <button type="button" class="river-btn river-btn-primary" data-share-url="${escapeAttr(shareUrl)}" data-share-title="${escapeAttr(kit.title)}">Share this kit</button>

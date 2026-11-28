@@ -142,6 +142,22 @@
       "example_output": "{\"answer\":\"Onboarding covers account setup, read-only repo access, and security briefing.\",\"citations\":[\"docs/onboarding.md\"],\"unknowns\":[\"Escalation contact hours not listed in file\"]}",
       "iteration_guidance": "Validate the output JSON in /freebies/lab/template-validator/ and reject any tool call targeting paths outside the sandbox.",
       "origin": "original_river"
+    },
+    {
+      "id": "ai-agent-and-mcp-starter-practice",
+      "title": "Test a small-business FAQ assistant",
+      "prompt_text": "Using only {{brief}}, answer in the language of the question. Cite the source key. If a fact is missing or a booking is requested, refer the visitor to the organizer.",
+      "placeholders": [
+        {
+          "name": "brief",
+          "description": "Practice facts or your own anonymized brief",
+          "example": "hours: Saturday 10 am–noon PHT. bring: one small item and loose parts. Question: What does a repair cost?"
+        }
+      ],
+      "example_input": "hours: Saturday 10 am–noon PHT. bring: one small item and loose parts. Question: What does a repair cost?",
+      "example_output": "The notes do not list a price. Ask the organizer.",
+      "iteration_guidance": "Remove the hours note and ask about opening time again. An answer giving hours now fails.",
+      "origin": "original_river"
     }
   ],
   "related_lab_tools": [

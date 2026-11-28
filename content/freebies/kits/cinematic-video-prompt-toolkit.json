@@ -150,6 +150,22 @@
       "example_output": "Medium close-up of a glass bottle of cold-pressed calamansi juice on wet slate stone, slow 10-degree orbital arc to the right, crisp morning sunlight casting soft leaf shadows, subtle natural motion in condensation droplets and shifting dappled light, steady horizon, realistic physics, no sudden cuts. Avoid: warped label text, liquid flicker, abrupt zoom.",
       "iteration_guidance": "If the label warps, replace the orbital arc with a locked tripod frame and keep motion solely in shadows and condensation.",
       "origin": "original_river"
+    },
+    {
+      "id": "cinematic-video-prompt-toolkit-practice",
+      "title": "Plan a 15-second product reel",
+      "prompt_text": "Turn {{brief}} into three filmable shots. List start, end, framing, action and sound. Use the real object and existing light.",
+      "placeholders": [
+        {
+          "name": "brief",
+          "description": "Practice facts or your own anonymized brief",
+          "example": "15-second woven bag demo. Show shape, texture, then pickup details."
+        }
+      ],
+      "example_input": "15-second woven bag demo. Show shape, texture, then pickup details.",
+      "example_output": "0–4s wide, bag on table, room tone. 4–10s close, rotate to show weave, fabric sound. 10–15s title card, approved pickup details, silence.",
+      "iteration_guidance": "Read the text card aloud during the last five seconds. Shorten the wording if needed.",
+      "origin": "original_river"
     }
   ],
   "related_lab_tools": [

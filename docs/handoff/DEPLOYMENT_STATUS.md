@@ -37,3 +37,7 @@ The owner approved publication. Source revision `af3c102` is live on the existin
 After explicit owner approval, release commit `4e29104` was published as static Worker version `b9548cbe-566d-43cc-a979-85103299594b` on the existing River and case-study routes. Rollback version is `29c9d7eb-af3c-44f4-8a21-dcf1c203a8ce`. The collection and five individual apps were installed and launched from public HTTPS in a temporary Chromium profile. The collection also reopened offline and recalculated a changed quote.
 
 Twenty-nine public endpoints matched the release bytes, including the six manifests, six HTML downloads with the expected attachment filenames, homepage, Lab, case study and sitemap. The FRAME / FORM homepage responded with the expected title; its full HTML hash differed from the historical baseline. The studio stylesheet and hero image matched that baseline exactly. [Live collection](https://cyrusalcala.com/freebies/toolkit/).
+
+## Public resource library checkpoint
+
+The River-only production target was checked before release. Its preceding version was b9548cbe-566d-43cc-a979-85103299594b at 100 percent. See the [verification record](../freebies/library-verification.md) for the release checks.

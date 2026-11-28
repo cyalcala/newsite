@@ -156,7 +156,7 @@ function renderHomePage(data) {
         ${renderLatestDiscoveries(data)}
         <nav class="river-reference-explore" aria-label="Explore the River">
           <span>Explore the River</span>
-          <a href="${catalog}">Full Catalog</a><a href="/freebies/collections/">Collections</a>
+          <a href="/freebies/library/">Free tools &amp; kits</a><a href="${catalog}">Full Catalog</a><a href="/freebies/collections/">Collections</a>
           <a href="/freebies/latest/">Latest</a><a href="/freebies/lab/">AI Lab</a><a href="/freebies/lab/prompt-builder/pocket-guide/">AI Pocket Guide</a>
           <a href="/freebies/earn/">Earn</a><a href="/freebies/connect/">Connect</a>
         </nav>

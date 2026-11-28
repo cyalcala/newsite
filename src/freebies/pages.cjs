@@ -51,6 +51,7 @@ function buildFreebiesPages(options = {}) {
     renderHomePage(data),
     require('./pocket/page.cjs').page,
     ...require('./toolkit/pages.cjs').pages,
+    require('./library/page.cjs').renderLibrary(data),
     renderCatalogPage(data),
     renderStartHerePage(data),
     renderCollectionsIndexPage(data),

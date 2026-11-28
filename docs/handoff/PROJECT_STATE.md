@@ -18,3 +18,7 @@ The approved release adds the live AI Pocket Guide under the existing Prompt Bui
 ## River Field Kit · November 28, 2026
 
 The five working Field Kit tools produce source-linked briefs, editable messages, practice decks, square PNG posters and price comparisons. The homepage and Lab link to the collection. Each tool also has an individual install page and standalone download.
+
+## Public resource library · 28 November 2026
+
+Snapshot v2 holds 247 resources. All 162 prior records match the previous snapshot field for field. Added 77 utilities from Matty McTech’s public toolbox plus eight established resources. Six original download-and-check exercises extend six existing kits. The library presents twelve skill areas, the Field Kit and an export of the ten-factor evidence for eligible resources. The [market review](../freebies/public-offer-research.md) maps advertised outcomes to the free exercises and records the limits of each comparison.

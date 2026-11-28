@@ -1,0 +1,90 @@
+{
+  "stable_id": "curated:handbrake",
+  "slug": "handbrake",
+  "title": "HandBrake",
+  "summary": "Encode a smaller viewing copy of your own finished video and compare playback with the master.",
+  "canonical_url": "https://handbrake.fr/",
+  "source_id": "classic_handbrake",
+  "contributor": {
+    "name": "HandBrake Team",
+    "url": "https://handbrake.fr/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "learn",
+    "earn"
+  ],
+  "categories": [
+    "productivity-resources"
+  ],
+  "tags": [
+    "productivity",
+    "free-classics"
+  ],
+  "use_cases": [
+    "Encode a smaller viewing copy of your own finished video and compare playback with the master."
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "educators",
+    "freelancers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free desktop software. Install on your own computer; processing uses your hardware.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware.",
+    "region": null,
+    "free_portion": "Encode a smaller viewing copy of your own finished video and compare playback with the master.",
+    "upsell": null,
+    "evidence_url": "https://handbrake.fr/"
+  },
+  "license": {
+    "spdx": "GPL-2.0",
+    "code": "Most source is GPL version 2, with BSD portions and separately licensed libraries. Source media must be yours to process.",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://handbrake.fr/features.php"
+  },
+  "requirements": {
+    "os": [
+      "cross_platform"
+    ],
+    "hardware": null,
+    "gpu_required": null,
+    "phone_friendly": null,
+    "setup": "desktop installer"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T14:28:20.596Z",
+    "evidence_urls": [
+      "https://handbrake.fr/",
+      "https://handbrake.fr/features.php"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T14:28:20.596Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T14:28:20.596Z",
+  "updated_at": "2026-11-28T14:28:20.596Z",
+  "metrics": null,
+  "rank": {
+    "score": 0,
+    "reasons": [
+      "Publisher and free access checked; refinery computes the publication score."
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

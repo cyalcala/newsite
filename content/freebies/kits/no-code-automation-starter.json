@@ -130,6 +130,22 @@
       "example_output": "{\"category\":\"billing\",\"urgency\":\"high\",\"summary\":\"Customer reports double tax on invoice #402 and requests review before Friday.\",\"needs_human\":true}",
       "iteration_guidance": "Always validate the returned JSON with /freebies/lab/template-validator/ or an n8n JSON schema check before routing.",
       "origin": "original_river"
+    },
+    {
+      "id": "no-code-automation-starter-practice",
+      "title": "Clean three customer enquiries",
+      "prompt_text": "Review {{brief}} as an intake list. Trim spaces, compare emails without case, and label each row ready, needs email, or duplicate in input order.",
+      "placeholders": [
+        {
+          "name": "brief",
+          "description": "Practice facts or your own anonymized brief",
+          "example": " ANA@example.invalid | blank | ana@example.invalid"
+        }
+      ],
+      "example_input": " ANA@example.invalid | blank | ana@example.invalid",
+      "example_output": "ready | needs email | duplicate",
+      "iteration_guidance": "Change the third email to jo@example.invalid. The last status should become ready.",
+      "origin": "original_river"
     }
   ],
   "related_lab_tools": [

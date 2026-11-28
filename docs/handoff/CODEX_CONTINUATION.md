@@ -15,3 +15,7 @@ The AI Pocket Guide is live from the reviewed branch. See DEPLOYMENT_STATUS.md f
 ## River Field Kit · November 28, 2026
 
 Field Kit source lives in src/freebies/toolkit. The ordinary site build generates the manifests, worker and self-contained HTML files. The .txt download URLs serve an HTML filename via Content-Disposition. Run tests/e2e/field-kit.spec.mjs for editable inputs, exports, manifests and offline behavior.
+
+## Public resource library
+
+See [the market review](../freebies/public-offer-research.md) and [library verification](../freebies/library-verification.md). For recurring review use Node 22 and run `npm run river:public-intake` from the repository root with outbound HTTPS available. Retain .river-local/public-intake/history.sqlite between runs. The command prints review candidates and reserves at most one attempt per seven days. On failure inspect the recorded reason. Re-review changed source terms before editing their fingerprint. For approved new candidates add editorial records, use the documented ingest/refine/publish/export sequence and compare the last known good snapshot before proposing publication. A weekly editorial task was registered separately. The database-backed production scheduler needs the existing provider rehearsal.

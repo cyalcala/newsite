@@ -61,6 +61,7 @@
     </div>
     <h1 id="river-kit-heading">No-Code Automation Starter</h1>
     <p class="river-lead">Design and ship reliable form-to-sheet, notification, and AI-assisted triage workflows using open-source n8n or Activepieces—plus a zero-setup Zapier browser path.</p>
+    <aside class="river-editorial-panel"><h2>Clean three customer enquiries</h2><p>On a computer with local n8n, import the JSON from a file and run Start example. The three rows should read ready, needs email and duplicate. On a phone, inspect the sample rows and predict each status.</p><a class="river-btn river-btn-primary" download href="/freebies/sharing/river-library/enquiry-workflow.json">Download practice file · JSON</a></aside>
     <p class="river-kit-goal"><strong>Goal:</strong> Automate a repetitive intake or reporting task end-to-end with deterministic validation, error notifications, and clear human handoff.</p>
     <div class="river-detail-actions">
       <button type="button" class="river-btn river-btn-primary" data-share-url="https://cyrusalcala.com/freebies/kits/no-code-automation-starter/" data-share-title="No-Code Automation Starter">Share this kit</button>
@@ -276,6 +277,29 @@ Return JSON only. Do not invent order numbers or customer details.</code></pre>
     <div>
       <h4>Example output</h4>
       <pre class="river-prompt-io">{&quot;category&quot;:&quot;billing&quot;,&quot;urgency&quot;:&quot;high&quot;,&quot;summary&quot;:&quot;Customer reports double tax on invoice #402 and requests review before Friday.&quot;,&quot;needs_human&quot;:true}</pre>
+    </div>
+  </div>
+</article><article class="river-prompt-panel">
+  <div class="river-prompt-header">
+    <div>
+      <span class="river-badge river-badge-free">Original River Prompt</span>
+      <h3>Clean three customer enquiries</h3>
+    </div>
+    <button type="button" class="river-btn river-btn-secondary" data-copy-prompt="Review {{brief}} as an intake list. Trim spaces, compare emails without case, and label each row ready, needs email, or duplicate in input order.">Copy prompt</button>
+  </div>
+  <pre class="river-prompt-code"><code>Review {{brief}} as an intake list. Trim spaces, compare emails without case, and label each row ready, needs email, or duplicate in input order.</code></pre>
+  <div class="river-copy-status" data-copy-status aria-live="polite"></div>
+  <dl class="river-prompt-legend">
+  <div><dt><code>{{brief}}</code></dt><dd>Practice facts or your own anonymized brief (e.g. <em> ANA@example.invalid | blank | ana@example.invalid</em>)</dd></div>
+</dl>
+  <div class="river-prompt-examples">
+    <div>
+      <h4>Example input</h4>
+      <pre class="river-prompt-io"> ANA@example.invalid | blank | ana@example.invalid</pre>
+    </div>
+    <div>
+      <h4>Example output</h4>
+      <pre class="river-prompt-io">ready | needs email | duplicate</pre>
     </div>
   </div>
 </article>

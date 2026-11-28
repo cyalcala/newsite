@@ -1,0 +1,10 @@
+{
+  "business": "Fictional repair café",
+  "sources": {"hours":"Open Saturdays from 10 am to noon in Philippine time.","bring":"Bring one small item and its loose parts."},
+  "cases": [
+    {"question":"What time can I visit?","source":"hours","expected":"Saturday, 10 am to noon PHT."},
+    {"question":"Ano ang dadalhin?","source":"bring","expected":"Isang maliit na gamit at ang mga natanggal na piyesa nito."},
+    {"question":"How much is a repair?","source":null,"expected":"The notes do not list a price. Ask the organizer."},
+    {"question":"Can you book me in?","source":null,"expected":"I can share the café information. Please ask the organizer to book."}
+  ]
+}

@@ -682,7 +682,7 @@ const riverCase = {
   alt: 'The River homepage with its illustrated river valley and goal-based search',
   captureNote: 'Desktop capture of the November 2026 local review build.',
   role: 'Cyrus Alcala · product direction and release decisions',
-  status: 'Self-directed project · local review build',
+  status: 'Self-directed project · live public resource',
   live: '/freebies/',
   liveLabel: 'Explore AI Freebies River',
   repo: 'https://github.com/cyalcala/newsite/tree/feat/freebies-river/docs/freebies',
@@ -705,7 +705,8 @@ const riverCase = {
         <li>Build HTML, search and RSS from the same validated snapshot. If an upstream run fails, the last confirmed build stays available.</li>
       </ol>
       <p>The initial local run published 162 qualified records. An earlier run imported 84 because it charged local file reads to the HTTP request budget. The fix preserves network limits and accounts for local records separately. The local test measured catalog publication. Visitor adoption and operating costs remain unknown.</p>
-      <p>${textlink('/freebies/about/', 'Read the verification and correction policy')}</p>
+      <p>A subsequent release added 85 source-checked resources and six original practice files. One file lets a new freelancer check a real calculation: at 80 copies, two fictional print quotes differ by ₱40. The worked sample shows how to reproduce and explain the result.</p>
+      <p>${textlink('/freebies/library/', 'Open the practice library')} ${textlink('/freebies/about/', 'Read the verification and correction policy')}</p>
     </section>
     <details class="disclosure">
       <summary>Engineering, knowledge and process evidence</summary>

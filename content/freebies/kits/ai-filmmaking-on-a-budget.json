@@ -167,6 +167,22 @@
       "example_output": "Shot 1 (Wide, slow push-in, morning window light): Sunlit wooden counter as kettle enters frame. Audio: quiet cafe room tone.\nShot 2 (Macro, locked frame, warm side light): Hot water blooms freshly ground coffee, steam rising. Audio: close pour & gentle crackle.\nShot 3 (Medium, slight tilt up, balanced fill): Finished amber cup beside ceramic dripper. Audio: cup set gently on saucer.",
       "iteration_guidance": "Test Shot 2 first with a still image-to-video pass; lock lighting words across all 3 shots for visual continuity.",
       "origin": "original_river"
+    },
+    {
+      "id": "ai-filmmaking-on-a-budget-practice",
+      "title": "Caption a 12-second repair demo",
+      "prompt_text": "Draft Tagalog subtitles for {{brief}}. Return three lines, one for each four-second beat. Use plain words that fit on a phone.",
+      "placeholders": [
+        {
+          "name": "brief",
+          "description": "Practice facts or your own anonymized brief",
+          "example": "A torn tote, sewing the handle, then gently pulling to check the repair."
+        }
+      ],
+      "example_input": "A torn tote, sewing the handle, then gently pulling to check the repair.",
+      "example_output": "May baon kang lumang tote bag? / Tahiin natin ang punit na hawakan. / Hila nang marahan. Handa na!",
+      "iteration_guidance": "Read the lines on a phone with sound muted. Time the cues against your actual footage.",
+      "origin": "original_river"
     }
   ],
   "external_links": [

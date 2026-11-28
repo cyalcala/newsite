@@ -19,3 +19,7 @@ The owner approved the guide for release and the public downloads passed verific
 ## River Field Kit · November 28, 2026
 
 Native install and launch were verified using a clean Chromium desktop profile. Physical iPhone/Android home-screen installation and observation of real visitors remain open.
+
+## Public resource library
+
+Observe the first scheduled editorial review and check retention of local intake state across environments. Verify corrections against the original public source before the next edition. Per-device and per-file testing of 77 third-party utilities is incomplete. The public PAKS profile identifies its community; a public price and syllabus could not be established. No paid teaching or hands-on coaching equivalence has been established. Production D1/Turso capacity, physical-device use and independent human sign-off remain open.

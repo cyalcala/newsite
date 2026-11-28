@@ -61,3 +61,9 @@ The Pocket Guide is a companion to the existing Prompt Builder. HTML, six printa
 ## River Field Kit · November 28, 2026
 
 The Field Kit uses separate web app manifests for the collection and its five tools, sharing a versioned service worker scoped to /freebies/toolkit/. It caches only an explicit list of public assets. Single-file HTML editions embed the illustration, scripts and styles. The brief uses suggested categories and editable source-linked lines, the message and study tools use structured input, and AI prompts are optional.
+
+## Public source intelligence and practice files
+
+The original publication rubric and single gateway remain authoritative. The library uses default-visible catalog records and builds an additional ten-factor evidence breakdown from the same snapshot. Its ranked JSON is a separate download, outside the landing page’s network path. Six original fixtures extend six existing kits. Provider comparisons live in the [dated research](../freebies/public-offer-research.md).
+
+The weekly monitor in river/public-intake.ts reads one approved public index with two bounded HTTP requests including robots. A changed robots fingerprint, redirect, unexpected MIME, excessive body, expired authority, partial listing or exhausted budget stops collection. Atomic SQLite reservations enforce cadence after failed or concurrent attempts. Added and missing URLs prompt editorial review. Only the original gateway may publish a qualified record.

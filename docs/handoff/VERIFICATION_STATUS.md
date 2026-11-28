@@ -36,3 +36,7 @@ The 213-page build, site and catalog validation, scoped stylesheet lint and 110 
 All six app entry pages passed Chrome installability checks and the sampled Axe WCAG A/AA checks. Chromium installed and launched the collection in a temporary desktop profile. All six downloaded HTML editions opened and exported on a disconnected browser without making network requests. Custom photo selection, app identities, attachment filenames, a 1080-pixel PNG, source citations and quote break-even arithmetic were checked. [Desktop](../freebies/evidence/field-kit-desktop.webp) · [Mobile](../freebies/evidence/field-kit-mobile.webp).
 
 Production verification confirmed six separate native Chromium installations/launches from the public domain and a successful offline reload and calculation. Physical mobile home-screen installation remains untested.
+
+## Public resource library
+
+The [library verification record](../freebies/library-verification.md) covers 85 new publications, parity of all 162 prior records, the second no-change publish, six downloadable practice assets, the live two-request discovery check and ten-factor assessment output. See the dated record for browser, performance and live release outcomes.

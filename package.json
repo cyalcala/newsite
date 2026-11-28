@@ -18,7 +18,8 @@
     "judge": "node scripts/judge.cjs",
     "test:jev": "node scripts/test-jev.cjs",
     "test:jev:offline": "node --test scripts/test-jev-offline.cjs",
-    "install:jev:codex": "node scripts/install-jev-codex.cjs"
+    "install:jev:codex": "node scripts/install-jev-codex.cjs",
+    "river:public-intake": "node river/public-intake.ts"
   },
   "dependencies": {
     "@typesafe-ai/sdk": "0.6.0"

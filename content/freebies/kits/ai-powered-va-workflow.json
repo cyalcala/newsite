@@ -143,6 +143,22 @@
       "example_output": "Title: Weekly Support Ticket Triage SOP\nPurpose: Categorize weekly incoming tickets and deliver a Monday 10:00 AM summary.\nTools Required: Helpdesk CSV export, Tracker Sheet, Team Messaging.\nSteps:\n1. Export last 7 days of tickets as CSV.\n2. Tag each row as 'Billing', 'Bug', or [NEEDS CLARIFICATION: define tag for feature requests].\n3. Send a 3-bullet summary (totals, urgent blockers, unresolved count) before 10:00 AM.\nChecklist: [ ] Zero PII exposed [ ] Counts match CSV row count.",
       "iteration_guidance": "Verify every [NEEDS CLARIFICATION] item with the client during your weekly check-in before finalizing.",
       "origin": "original_river"
+    },
+    {
+      "id": "ai-powered-va-workflow-practice",
+      "title": "Write a client handoff",
+      "prompt_text": "Write a short Taglish handoff from {{brief}}. Keep the quantity and pickup time. Name the owner of the open question.",
+      "placeholders": [
+        {
+          "name": "brief",
+          "description": "Practice facts or your own anonymized brief",
+          "example": "24 bags approved, Friday 3 pm pickup. Jo checks courier fee Thursday before noon."
+        }
+      ],
+      "example_input": "24 bags approved, Friday 3 pm pickup. Jo checks courier fee Thursday before noon.",
+      "example_output": "Confirmed ang 24 bags for Friday pickup, 3 pm. Jo will check the courier fee before noon Thursday.",
+      "iteration_guidance": "Circle every promise and trace it to a note.",
+      "origin": "original_river"
     }
   ],
   "related_lab_tools": [

@@ -327,7 +327,7 @@ ${bodyOpenTag}
 fs.writeFileSync('build/site.css', fs.readFileSync('src/fonts.css', 'utf8') + '\n' + fs.readFileSync('src/site.css', 'utf8'));
 fs.copyFileSync('src/site.js', 'build/site.js');
 
-for (const stylesheet of ['river.css', 'home.css']) {
+for (const stylesheet of ['river.css', 'home.css', 'library.css']) {
   const source = `src/freebies/${stylesheet}`;
   if (fs.existsSync(source)) {
     fs.mkdirSync('build/freebies', { recursive: true });

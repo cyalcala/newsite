@@ -48,6 +48,8 @@ function renderActiveDetailPage(resource, data) {
   const req = resource.requirements || {};
   const ver = resource.verification || {};
   const metrics = resource.metrics || null;
+  const assessment = require('../library/usefulness.cjs').assessUsefulness(resource, data.evalNow, data.kits);
+  const points = assessment.reduce((sum, item) => sum + item.value, 0);
 
   const relatedKits = (resource.related && Array.isArray(resource.related.kits) ? resource.related.kits : [])
     .map((slug) => {
@@ -178,6 +180,9 @@ function renderActiveDetailPage(resource, data) {
           </dl>
           <h4>Practical use cases</h4>
           ${useCasesHtml}
+          <details><summary>Usefulness evidence · ${points}/20 points documented</summary>
+          <p>Each factor earns up to two points for documented evidence. A zero means an advantage has yet to be established. This is an editorial evidence score.</p>
+          <dl>${assessment.map(item => `<dt>${escapeHtml(item.label)} · ${item.value}/2</dt><dd>${escapeHtml(item.evidence)}</dd>`).join('')}</dl></details>
         </div>
 
         <div class="river-detail-panel">

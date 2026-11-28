@@ -10,3 +10,9 @@ Evidence is from the self-directed November 28, 2026 review build. Cyrus Alcala 
 | Product delivery, technical writing and automation | [Live-in-build AI Lab](../../build/freebies/lab/index.html), [browser scenarios](../../tests/e2e/tier4-scenarios.spec.mjs), [sharing pack](sharing/README.md), [setup](setup.md) | Six local tools, mobile pathways, release checks, and steps for independent operation. The choice of deterministic tools keeps automation usable without an inference API. | Paid conversion, external user feedback, or qualification for a particular vacancy. |
 
 The public path runs from the River’s methodology page to the case study. The case study uses the portfolio’s existing inquiry flow.
+
+## Resource-library evidence
+
+- Knowledge curation and research — the [dated public-offer matrix](public-offer-research.md) connects public descriptions to independently written examples and records unknown prices and terms.
+- Technical writing and product delivery — six [original practice files](../../assets/freebies-sharing/river-library) pair a worked input with a result that the reader can check. The comparison worksheet uses pesos, and the client brief and subtitles use Taglish or Tagalog.
+- Workflow automation — [the restricted public-intake command](../../river/public-intake.ts) detects source changes within a hard budget. The [download checks](../../tests/unit/content/library.test.cjs) exercise the shipped intake logic. Changes must pass the existing publication gateway.
