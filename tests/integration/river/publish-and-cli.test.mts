@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { runRiverCli } from '../../../river/cli.ts';
 import { openLakeDb } from '../../../river/lake/db.ts';
 import { migrateLake } from '../../../river/lake/migrator.ts';
-import { applyRefinementDecision, recordSightingAndCandidate } from '../../../river/lake/repository.ts';
+import { acquireLease, applyRefinementDecision, recordSightingAndCandidate, releaseLease } from '../../../river/lake/repository.ts';
 import { openCatalogDb } from '../../../river/publish/catalog-db.ts';
 import {
   GATEWAY_AUTHORITY,
@@ -365,5 +365,42 @@ test('a changed access observation behind the replay cursor withdraws a previous
     assert.ok(revised.unavailable.some((item) => item.slug === resource.slug && item.reason === 'withdrawn'));
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('publication overlaps and a failed catalog batch preserve the prior validated snapshot', async () => {
+  const lake = await openLakeDb({ driver: 'node-sqlite', url: ':memory:' });
+  const catalog = await openCatalogDb({ url: ':memory:' });
+  const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'river-failed-batch-'));
+  const options = { authority: GATEWAY_AUTHORITY, sourceRegistry, now: '2026-11-28T08:00:00Z' };
+  try {
+    await migrateLake(lake);
+    await migrateCatalogDb(catalog);
+    await seedQualifiedCandidate(lake, makeValidResource());
+    await publishResources(lake, catalog, options);
+    const before = await exportCatalogSnapshot(catalog, lake, { outDir, schemasDir: SCHEMAS_DIR, now: options.now });
+    const prior = fs.readFileSync(before.snapshotPath);
+
+    await seedQualifiedCandidate(lake, makeValidResource({ stable_id: 'curated:second-tool', slug: 'second-tool' }));
+    const lease = await acquireLease(lake, 'catalog-publication', 'overlap-test', 30);
+    assert.equal((await publishResources(lake, catalog, options)).status, 'lock_held');
+    await releaseLease(lake, 'catalog-publication', 'overlap-test', lease.fencingToken);
+
+    const failingCatalog = { ...catalog, batch: async () => { throw new Error('Catalog temporarily unavailable'); } };
+    await assert.rejects(() => publishResources(lake, failingCatalog, options), /batch failed/);
+    assert.deepEqual(fs.readFileSync(before.snapshotPath), prior);
+    const pending = await lake.executeRead("SELECT state FROM lake_publication_intents WHERE state = 'uncertain'");
+    assert.equal(pending.rows.length, 1);
+
+    const recovered = await publishResources(lake, catalog, options);
+    assert.equal(recovered.reconciled.requeued, 1);
+    assert.equal(recovered.confirmed, 1);
+    const after = await exportCatalogSnapshot(catalog, lake, { outDir, schemasDir: SCHEMAS_DIR, now: options.now });
+    assert.equal(after.snapshot.resources.length, 2);
+    assert.equal(after.snapshot.catalog_version, before.snapshot.catalog_version + 1);
+  } finally {
+    await lake.close();
+    await catalog.close();
+    fs.rmSync(outDir, { recursive: true, force: true });
   }
 });

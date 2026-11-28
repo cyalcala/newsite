@@ -1,7 +1,5 @@
 import { defineConfig, devices } from '@playwright/test';
 
-process.env.PLAYWRIGHT_BROWSERS_PATH ||= '/opt/ms-playwright';
-
 let parsedBaseUrl = null;
 if (process.env.E2E_BASE_URL) {
   parsedBaseUrl = new URL(process.env.E2E_BASE_URL);
