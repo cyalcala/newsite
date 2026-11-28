@@ -21,3 +21,9 @@ Cloudflare showed that FRAME / FORM was deployed from `6bbf335`, which was unava
 - The live River checks covered the canonical redirect, HTML, catalog with 162 entries, RSS, sitemap, QR, OG image, cache and security headers, case study, and expected 404. Production DNS and billing settings stayed in place. The PR remains a draft.
 
 The [static release procedure](../freebies/setup.md#publish-the-static-river) records how to update and roll back the scoped routes.
+
+## Reference-aligned homepage update, 2026-11-28
+
+The live `ai-freebies-river-static` Worker serves version `4d279320-3672-4e07-b0fe-478c04b066c6` from source/build commit `ee40058`. The prior version `9c407545-13d6-4914-b4bb-159246718f7b` is the rollback target. The same four River and case study routes remain active.
+
+Public checks verified the new homepage, exact desktop/mobile artwork and CSS, catalog version 1 with 162 resources, RSS, sitemap, QR, case study and key FRAME / FORM routes. Two studio assets matched their pre-launch hashes. [Design and verification evidence](../freebies/final-review.md#reference-aligned-homepage-revision).
