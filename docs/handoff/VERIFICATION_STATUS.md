@@ -47,4 +47,8 @@ The hosted Firefox polling test exposed a response-disposal race in the simulati
 
 ## M1 source ingestion · 29 November 2026
 
-Node 22.23.5. `npm run build` built 311 pages. `npm run validate` and `npm run lint:css` passed. `npm test` passed 117 of 117 before the new test file and 124 of 124 with its seven checks. Static validation covers 259 active resources. Catalog v5 was produced with `river:ingest`, `river:refine`, `river:publish` (three runs because one run publishes at most 250) and `river:export` on a fresh local lake seeded at catalog version 3. Browser, Lighthouse and hosted CI runs were not repeated for this change.
+Node 22.23.5. `npm run build` built 311 pages. `npm run validate` and `npm run lint:css` passed. `npm test` passed 117 of 117 before the new test file and 124 of 124 with its seven checks. Static validation covers 259 active resources. Catalog v7 was produced with `river:ingest`, `river:refine`, `river:publish` (three runs because one run publishes at most 250) and `river:export` on a fresh local lake seeded at catalog version 3. Browser, Lighthouse and hosted CI runs were not repeated for this change.
+
+## M1 review fixes · 29 November 2026
+
+`npm run build` (311 pages), `npm run validate` (ok), `npm run lint:css` and `npm test` (125 of 125, including a new boilerplate-duplication test that fails when the ComfyUI hardware text is restored to two or more unrelated records) passed. Snapshot regenerated with `scripts/regenerate-snapshot.cjs HEAD`: 0 records added, 9 updated, catalog_version 7. commercial_use counts: allowed 124, restricted 17, noncommercial_only 24, unknown 94.

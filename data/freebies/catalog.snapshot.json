@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": 5,
-  "generated_at": "2026-11-29T06:29:37.324Z",
-  "last_success_at": "2026-11-29T06:28:48.439Z",
-  "last_attempt_at": "2026-11-29T06:28:49.320Z",
+  "catalog_version": 7,
+  "generated_at": "2026-11-29T06:37:19.921Z",
+  "last_success_at": "2026-11-29T06:37:13.741Z",
+  "last_attempt_at": "2026-11-29T06:37:19.236Z",
   "pipeline_status": "ok",
   "counts": {
     "active": 259,
@@ -15,7 +15,7 @@
     "withdrawn": 0,
     "expired": 0,
     "first_published": 259,
-    "updated": 5,
+    "updated": 9,
     "replayed": 259
   },
   "resources": [
@@ -24533,8 +24533,8 @@
         "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware. Optional online file storage has separate limits.",
         "region": null,
         "free_portion": "Collect three sources into one library and export an attributed bibliography.",
-        "upsell": null,
-        "evidence_url": "https://www.zotero.org/"
+        "upsell": "Optional paid Zotero Storage: 2 GB $20/yr, 6 GB $60/yr, unlimited $120/yr (300 MB free), per zotero.org/storage on 2026-11-29",
+        "evidence_url": "https://www.zotero.org/storage"
       },
       "license": {
         "spdx": "AGPL-3.0",
@@ -24565,7 +24565,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:37:19.921Z",
       "metrics": null,
       "rank": {
         "score": 53.6,
@@ -24581,7 +24581,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -24641,7 +24641,7 @@
         "os": [
           "web"
         ],
-        "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+        "hardware": "Web browser to read",
         "gpu_required": false,
         "phone_friendly": null,
         "setup": "web_browser"
@@ -24658,7 +24658,7 @@
       "first_discovered_at": "2026-11-29T06:30:00.000Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-29T06:28:44.367Z",
-      "updated_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:37:19.921Z",
       "metrics": null,
       "rank": {
         "score": 64.5,
@@ -24675,7 +24675,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -24922,7 +24922,7 @@
         "os": [
           "web"
         ],
-        "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+        "hardware": "Web browser to read",
         "gpu_required": false,
         "phone_friendly": null,
         "setup": "web_browser"
@@ -24938,7 +24938,7 @@
       "first_discovered_at": "2026-11-29T06:30:00.000Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-29T06:28:44.367Z",
-      "updated_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:37:19.921Z",
       "metrics": null,
       "rank": {
         "score": 53.6,
@@ -24954,7 +24954,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -25006,15 +25006,15 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Per-sound CC0 / CC BY 4.0 / CC BY-NC 4.0",
-        "commercial_use": "restricted",
+        "content": "Per-sound CC0 / CC BY 4.0 / CC BY-NC 4.0 — commercial use depends on each sound'",
+        "commercial_use": "unknown",
         "evidence_url": "https://freesound.org/help/faq"
       },
       "requirements": {
         "os": [
           "web"
         ],
-        "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+        "hardware": "Web browser to search and download",
         "gpu_required": false,
         "phone_friendly": null,
         "setup": "web_browser"
@@ -25030,7 +25030,7 @@
       "first_discovered_at": "2026-11-29T06:30:00.000Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-29T06:28:44.367Z",
-      "updated_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:37:19.921Z",
       "metrics": null,
       "rank": {
         "score": 57.1,
@@ -25046,7 +25046,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -25194,8 +25194,8 @@
         "spdx": "MIT",
         "code": "MIT",
         "weights": null,
-        "content": "Docs: not separately licensed in what was read",
-        "commercial_use": "allowed",
+        "content": "Docs: no separate licence stated in what was read; MIT applies to the code repos",
+        "commercial_use": "unknown",
         "evidence_url": "https://github.com/langflow-ai/langflow/blob/main/LICENSE"
       },
       "requirements": {
@@ -25219,7 +25219,7 @@
       "first_discovered_at": "2026-11-29T06:30:00.000Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-29T06:28:44.367Z",
-      "updated_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:37:19.921Z",
       "metrics": null,
       "rank": {
         "score": 63.1,
@@ -25236,7 +25236,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -25287,15 +25287,15 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Mixkit licences per item type (Free / Restricted)",
-        "commercial_use": "allowed",
+        "content": "Mixkit licences per item type (Free / Restricted); commercial use depends on the",
+        "commercial_use": "unknown",
         "evidence_url": "https://mixkit.co/license"
       },
       "requirements": {
         "os": [
           "web"
         ],
-        "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+        "hardware": "Web browser to browse and download",
         "gpu_required": false,
         "phone_friendly": null,
         "setup": "web_browser"
@@ -25312,7 +25312,7 @@
       "first_discovered_at": "2026-11-29T06:30:00.000Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-29T06:28:44.367Z",
-      "updated_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:37:19.921Z",
       "metrics": null,
       "rank": {
         "score": 65.2,
@@ -25329,7 +25329,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -25392,7 +25392,7 @@
         "os": [
           "web"
         ],
-        "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+        "hardware": "Web browser to read",
         "gpu_required": false,
         "phone_friendly": null,
         "setup": "web_browser"
@@ -25409,7 +25409,7 @@
       "first_discovered_at": "2026-11-29T06:30:00.000Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-29T06:28:44.367Z",
-      "updated_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:37:19.921Z",
       "metrics": null,
       "rank": {
         "score": 64.5,
@@ -25426,7 +25426,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -25584,7 +25584,7 @@
         "os": [
           "web"
         ],
-        "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+        "hardware": "Web browser to read",
         "gpu_required": false,
         "phone_friendly": null,
         "setup": "web_browser"
@@ -25601,7 +25601,7 @@
       "first_discovered_at": "2026-11-29T06:30:00.000Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-29T06:28:44.367Z",
-      "updated_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:37:19.921Z",
       "metrics": null,
       "rank": {
         "score": 55,
@@ -25617,7 +25617,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -25680,7 +25680,7 @@
         "os": [
           "web"
         ],
-        "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+        "hardware": "Web browser to read",
         "gpu_required": false,
         "phone_friendly": null,
         "setup": "web_browser"
@@ -25696,7 +25696,7 @@
       "first_discovered_at": "2026-11-29T06:30:00.000Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-29T06:28:44.367Z",
-      "updated_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:37:19.921Z",
       "metrics": null,
       "rank": {
         "score": 55,
@@ -25712,12 +25712,66 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     }
   ],
   "unavailable": [],
   "changes": [
+    {
+      "stable_id": "curated:bens-bites",
+      "action": "updated",
+      "at": "2026-11-29T06:37:13.741Z",
+      "catalog_version": 7
+    },
+    {
+      "stable_id": "curated:mixkit",
+      "action": "updated",
+      "at": "2026-11-29T06:37:13.741Z",
+      "catalog_version": 7
+    },
+    {
+      "stable_id": "curated:openai-academy",
+      "action": "updated",
+      "at": "2026-11-29T06:37:13.741Z",
+      "catalog_version": 7
+    },
+    {
+      "stable_id": "curated:langflow",
+      "action": "updated",
+      "at": "2026-11-29T06:37:13.741Z",
+      "catalog_version": 7
+    },
+    {
+      "stable_id": "curated:freesound",
+      "action": "updated",
+      "at": "2026-11-29T06:37:13.741Z",
+      "catalog_version": 7
+    },
+    {
+      "stable_id": "curated:the-rundown-ai-guides",
+      "action": "updated",
+      "at": "2026-11-29T06:37:13.741Z",
+      "catalog_version": 7
+    },
+    {
+      "stable_id": "curated:vibe-coders-ph",
+      "action": "updated",
+      "at": "2026-11-29T06:37:13.741Z",
+      "catalog_version": 7
+    },
+    {
+      "stable_id": "curated:curious-refuge",
+      "action": "updated",
+      "at": "2026-11-29T06:37:13.741Z",
+      "catalog_version": 7
+    },
+    {
+      "stable_id": "curated:zotero",
+      "action": "updated",
+      "at": "2026-11-29T06:37:13.741Z",
+      "catalog_version": 7
+    },
     {
       "stable_id": "curated:comfyui-docs",
       "action": "published",

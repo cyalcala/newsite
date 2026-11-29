@@ -103,7 +103,10 @@ test('volatile quota claims quote their official source and carry a verification
 });
 
 test('mixed-licence media sources never claim unrestricted commercial reuse', () => {
-  assert.equal(bySlug.get('freesound').license.commercial_use, 'restricted');
+  // The schema has no 'mixed' value, so per-item licensing is recorded as 'unknown' with explanatory text.
+  assert.equal(bySlug.get('freesound').license.commercial_use, 'unknown');
+  assert.equal(bySlug.get('mixkit').license.commercial_use, 'unknown');
+  assert.equal(bySlug.get('langflow').license.commercial_use, 'unknown');
   assert.equal(bySlug.get('freesound').access.account_required, true);
   // Mixkit has a restricted video licence, so the record must say so.
   assert.match(bySlug.get('mixkit').access.limits, /Restricted/);
@@ -114,4 +117,40 @@ test('unverifiable sources are not published: Pexels was blocked to automated ve
     resources.some((r) => /pexels\.com/.test(r.canonical_url)),
     false
   );
+});
+
+test('identical free-text boilerplate is not copy-pasted across unrelated records', () => {
+  // A ComfyUI-specific hardware sentence was once pasted into seven unrelated web resources.
+  const fields = {
+    hardware: (r) => r.requirements && r.requirements.hardware,
+    limits: (r) => r.access && r.access.limits,
+    cost_notes: (r) => r.access && r.access.cost_notes,
+    license_content: (r) => r.license && r.license.content
+  };
+  const generic = new Set(['Web browser', 'Web browser to read', 'Proprietary / Upstream Terms']);
+  for (const [name, get] of Object.entries(fields)) {
+    const groups = new Map();
+    for (const r of resources) {
+      const v = get(r);
+      // Install-your-own open-source records legitimately share templated limits/cost text; only
+      // web-only resources are checked for those two fields.
+      const webOnly = r.requirements && r.requirements.os && r.requirements.os.join() === 'web';
+      if ((name === 'limits' || name === 'cost_notes') && !webOnly) continue;
+      if (typeof v !== 'string' || v.length < 40 || generic.has(v)) continue;
+      groups.set(v, [...(groups.get(v) || []), r.slug]);
+    }
+    for (const [text, slugs] of groups) {
+      // Templated text is legitimate only among records of the same kind (same access class AND setup).
+      const kinds = new Set(slugs.map((s) => `${bySlug.get(s).access.class}|${bySlug.get(s).requirements.setup}`));
+      assert.ok(
+        slugs.length < 4 || kinds.size === 1,
+        `${name} text shared by ${slugs.length} unrelated records (${slugs.join(', ')}): ${text}`
+      );
+    }
+  }
+  for (const r of resources) {
+    if (r.slug !== 'comfyui-docs') {
+      assert.doesNotMatch(JSON.stringify(r.requirements), /ComfyUI itself/, `${r.slug} carries ComfyUI-only hardware text`);
+    }
+  }
 });

@@ -47,15 +47,15 @@
     "spdx": null,
     "code": null,
     "weights": null,
-    "content": "Per-sound CC0 / CC BY 4.0 / CC BY-NC 4.0",
-    "commercial_use": "restricted",
+    "content": "Per-sound CC0 / CC BY 4.0 / CC BY-NC 4.0 — commercial use depends on each sound's licence (the schema has no 'mixed' value)",
+    "commercial_use": "unknown",
     "evidence_url": "https://freesound.org/help/faq/"
   },
   "requirements": {
     "os": [
       "web"
     ],
-    "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+    "hardware": "Web browser to search and download",
     "gpu_required": false,
     "phone_friendly": null,
     "setup": "web_browser"

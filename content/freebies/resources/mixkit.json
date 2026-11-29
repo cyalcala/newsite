@@ -46,15 +46,15 @@
     "spdx": null,
     "code": null,
     "weights": null,
-    "content": "Mixkit licences per item type (Free / Restricted)",
-    "commercial_use": "allowed",
+    "content": "Mixkit licences per item type (Free / Restricted); commercial use depends on the licence shown on each item",
+    "commercial_use": "unknown",
     "evidence_url": "https://mixkit.co/license/"
   },
   "requirements": {
     "os": [
       "web"
     ],
-    "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+    "hardware": "Web browser to browse and download",
     "gpu_required": false,
     "phone_friendly": null,
     "setup": "web_browser"

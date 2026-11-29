@@ -55,7 +55,7 @@
     "os": [
       "web"
     ],
-    "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+    "hardware": "Web browser to read",
     "gpu_required": false,
     "phone_friendly": null,
     "setup": "web_browser"

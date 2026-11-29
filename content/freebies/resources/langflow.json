@@ -49,8 +49,8 @@
     "spdx": "MIT",
     "code": "MIT",
     "weights": null,
-    "content": "Docs: not separately licensed in what was read",
-    "commercial_use": "allowed",
+    "content": "Docs: no separate licence stated in what was read; MIT applies to the code repository only",
+    "commercial_use": "unknown",
     "evidence_url": "https://github.com/langflow-ai/langflow/blob/main/LICENSE"
   },
   "requirements": {

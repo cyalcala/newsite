@@ -38,8 +38,8 @@
     "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware. Optional online file storage has separate limits.",
     "region": null,
     "free_portion": "Collect three sources into one library and export an attributed bibliography.",
-    "upsell": null,
-    "evidence_url": "https://www.zotero.org/"
+    "upsell": "Optional paid Zotero Storage: 2 GB $20/yr, 6 GB $60/yr, unlimited $120/yr (300 MB free), per zotero.org/storage on 2026-11-29",
+    "evidence_url": "https://www.zotero.org/storage"
   },
   "license": {
     "spdx": "AGPL-3.0",
