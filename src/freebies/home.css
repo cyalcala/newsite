@@ -889,3 +889,23 @@
 }
 
 .river-pocket-link { color: inherit; text-decoration: underline; text-underline-offset: 0.18em; }
+
+.river-discovery-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2px 5px;
+}
+
+.river-discovery-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 40px;
+  color: #124d74;
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

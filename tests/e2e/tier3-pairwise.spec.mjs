@@ -54,6 +54,7 @@ test.describe('Tier 3 — Pairwise Cross-Feature Integration', () => {
     await expect(page).toHaveURL(/[?&]q=ai/i);
     const urlBeforeFilter = page.url();
 
+    await page.locator('summary').filter({ hasText: 'Filters and sorting' }).click();
     const filterControl = page.locator('main select, main input[type="checkbox"]').first();
     await expect(filterControl).toBeVisible();
     const tag = await filterControl.evaluate((el) => el.tagName.toLowerCase());

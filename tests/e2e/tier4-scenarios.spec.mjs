@@ -111,6 +111,7 @@ test.describe('Tier 4 — Real-World End-to-End Application Scenarios (v3/v5/v7/
     await page.goto('/freebies/catalog/');
     await assertNoHorizontalOverflow(page);
 
+    await page.locator('summary').filter({ hasText: 'Filters and sorting' }).click();
     const deviceSelect = page.locator('main select[name="device"], main select[id*="device" i]').first();
     const phoneCheckbox = page.getByLabel(/phone|no[- ]gpu|mobile/i).first();
     if ((await phoneCheckbox.count()) > 0 && (await phoneCheckbox.isVisible())) {
@@ -257,6 +258,7 @@ test.describe('Tier 4 — Real-World End-to-End Application Scenarios (v3/v5/v7/
       .filter({ hasText: /\bfree[- ]trial\b/i });
     await expect(trialBadges).toHaveCount(0);
 
+    await page.locator('summary').filter({ hasText: 'Filters and sorting' }).click();
     const trialToggle = page.getByRole('checkbox', { name: /trial|include trials/i }).first();
     await expect(trialToggle).toBeVisible();
     expect(await trialToggle.isChecked()).toBe(false);

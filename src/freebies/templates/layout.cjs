@@ -86,7 +86,7 @@ function getAccessToneClass(accessClass) {
   return 'river-badge-info';
 }
 
-function renderRiverHeader(currentPath, activeNav) {
+function renderRiverHeader(currentPath, activeNav, scene = false) {
   const isHome = currentPath === '/freebies/';
   const resolvedActive = activeNav || currentPath;
   const isCurrent = (item) =>
@@ -125,7 +125,7 @@ function renderRiverHeader(currentPath, activeNav) {
       </details>
     </div>`;
 
-  return `<header class="river-header${isHome ? ' river-header-home' : ''}">
+  return `<header class="river-header${isHome ? ' river-header-home' : scene ? ' river-header-scene' : ''}">
   <div class="river-header-inner">
     <a class="river-brand" href="/freebies/">
       <svg class="river-brand-mark" viewBox="0 0 36 24" width="32" height="22" aria-hidden="true">
@@ -199,6 +199,7 @@ function renderRiverPageShell({
   jsonLd,
   headExtra = '',
   activeNav,
+  scene,
   css,
   js
 }) {
@@ -225,13 +226,13 @@ function renderRiverPageShell({
     robots,
     jsonLd,
     headExtra: combinedHeadExtra,
-    headerHtml: renderRiverHeader(currentPath, activeNav),
+    headerHtml: renderRiverHeader(currentPath, activeNav, scene),
     footerHtml: renderRiverSubfooter(),
     body
   };
 }
 
-function renderAccessSummaryLine(access) {
+function renderAccessSummaryLine(access, accountOnly = false) {
   if (!access || typeof access !== 'object') return '';
   const parts = [];
   if (access.registration_required === true || access.account_required === true) {
@@ -239,6 +240,7 @@ function renderAccessSummaryLine(access) {
   } else if (access.registration_required === false && access.account_required === false) {
     parts.push('No account required');
   }
+  if (accountOnly) return parts.join(' · ');
   if (access.limits) {
     parts.push(access.limits);
   } else if (access.free_portion) {
@@ -266,7 +268,9 @@ function renderResourceGlanceCard(resource, opts = {}) {
     : null;
   const verifiedIso = formatDateIso(resource.verification && resource.verification.last_verified_at);
   const verifiedHuman = formatDateHuman(resource.verification && resource.verification.last_verified_at);
-  const accessSummary = renderAccessSummaryLine(resource.access);
+  const showLimitsBeforeAction = !opts.direct || accessClass === 'free_trial';
+  const accessSummary = renderAccessSummaryLine(resource.access, !showLimitsBeforeAction);
+  const accessLimit = !showLimitsBeforeAction && (resource.access?.limits || resource.access?.free_portion);
   const shareUrl = `https://cyrusalcala.com${detailHref}`;
   const reasonNote = opts.reason
     ? `<p class="river-card-reason"><strong>Why this pick:</strong> ${escapeHtml(opts.reason)}</p>`
@@ -279,26 +283,29 @@ function renderResourceGlanceCard(resource, opts = {}) {
       <div class="river-card-badges">
         <span class="river-badge ${escapeAttr(accessTone)}">${escapeHtml(accessLabel)}</span>
         <span class="river-badge river-badge-neutral">${escapeHtml(typeLabel)}</span>
-        <span class="river-badge river-badge-neutral">${escapeHtml(licenseLabel)}</span>
-        <span class="river-badge river-badge-ver">${escapeHtml(verLabel)}</span>
+        ${opts.direct ? '' : `<span class="river-badge river-badge-neutral">${escapeHtml(licenseLabel)}</span>
+        <span class="river-badge river-badge-ver">${escapeHtml(verLabel)}</span>`}
       </div>
       <h3 class="river-card-title"><a href="${escapeAttr(detailHref)}">${escapeHtml(resource.title)}</a></h3>
       <p class="river-card-contrib">By <a href="${escapeAttr(contribHref)}" target="_blank" rel="noopener noreferrer">${escapeHtml(resource.contributor.name)}</a></p>
     </div>
   </div>
-  <p class="river-card-summary">${escapeHtml(resource.summary)}</p>
+  ${opts.direct ? '' : `<p class="river-card-summary">${escapeHtml(resource.summary)}</p>`}
   ${reasonNote}
   <div class="river-card-meta">
     ${accessSummary ? `<span class="river-card-terms">${escapeHtml(accessSummary)}</span>` : ''}
     ${stars !== null ? `<span class="river-card-stars">GitHub stars: ${escapeHtml(stars)}</span>` : ''}
-    ${verifiedIso ? `<span class="river-card-verified">Verified <time datetime="${escapeAttr(verifiedIso)}">${escapeHtml(verifiedHuman)}</time></span>` : ''}
+    ${!opts.direct && verifiedIso ? `<span class="river-card-verified">Verified <time datetime="${escapeAttr(verifiedIso)}">${escapeHtml(verifiedHuman)}</time></span>` : ''}
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="${escapeAttr(originalHref)}" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="${escapeAttr(originalHref)}" target="_blank" rel="noopener noreferrer">${opts.direct ? 'Open original' : 'Visit original'} <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="${escapeAttr(detailHref)}">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="${escapeAttr(resource.stable_id)}" data-save-slug="${escapeAttr(resource.slug)}" data-save-title="${escapeAttr(resource.title)}" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="${escapeAttr(shareUrl)}" data-share-title="${escapeAttr(resource.title)}">Share</button>
-  </div>
+  </div>${opts.direct ? `
+  ${accessLimit ? `<p class="river-card-summary">${escapeHtml(accessLimit)}</p>` : ''}
+  <p class="river-card-summary">${escapeHtml(resource.summary)}</p>
+  ${verifiedIso ? `<div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="${escapeAttr(verifiedIso)}">${escapeHtml(verifiedHuman)}</time></span></div>` : ''}` : ''}
 </article>`;
 }
 

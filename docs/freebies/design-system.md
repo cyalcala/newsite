@@ -162,3 +162,7 @@ The November 28 revision uses the full-bleed art, central search, blue glass sur
 Today’s Flow uses publication ledger dates. The four discovery cards use the latest eligible publication records, same-batch editorial tie ordering, true access labels and original decorative illustrations. Category controls lead to the filtered catalog. The original mockup’s fake badges, ratings and alerts are excluded.
 
 The river’s optional shimmer plays once for 3.8 seconds when the device permits motion. Reduced-motion preferences disable it, and offscreen or backgrounded motion is paused. A stored pause preference sits below the homepage content. The control reports when the device setting already disables the shimmer.
+
+### Direct resource access
+
+The catalog and resource pages reuse the homepage river artwork, deep-water navigation and pale-blue reading surfaces. The catalog opens with a search row and collapsed native filters. An active-filter count, reset action and explicit results action preserve discoverability. The first card leads with the access class, account status and a direct publisher link. Opt-in trial limits stay ahead of the publisher link. River details keep licence, hardware, free-access and verification information. Returning from a resource uses the same-origin catalog query when present.

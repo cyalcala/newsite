@@ -1,6 +1,6 @@
 'use strict';
 
-const { escapeHtml, escapeAttr, formatDateHuman, formatDateIso } = require('../escape.cjs');
+const { escapeHtml, escapeAttr, safeHref, formatDateHuman, formatDateIso } = require('../escape.cjs');
 const { ACCESS_LABELS, RESOURCE_TYPE_LABELS } = require('../data.cjs');
 const { renderRiverPageShell, renderFreshnessSlots } = require('./layout.cjs');
 const { renderIcon } = require('./icons.cjs');
@@ -64,7 +64,10 @@ function renderDiscovery(resource) {
       <h3><a href="${href}">${escapeHtml(resource.title.replace(/ \(Black Forest Labs\)$/, ''))}</a></h3>
       <button type="button" class="river-discovery-save" aria-label="Save ${escapeAttr(resource.title)}" aria-pressed="false" data-save-id="${escapeAttr(resource.stable_id)}" data-save-slug="${escapeAttr(resource.slug)}" data-save-title="${escapeAttr(resource.title)}">Save</button>
       <p>${escapeHtml(resource.summary)}</p>
-      <span class="river-discovery-access">${escapeHtml(access)}</span>
+      <div class="river-discovery-links">
+        <span class="river-discovery-access">${escapeHtml(access)}</span>
+        <a class="river-discovery-open" href="${escapeAttr(safeHref(resource.canonical_url))}" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </article></li>`;
 }

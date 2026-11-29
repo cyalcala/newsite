@@ -23,7 +23,7 @@
 <body class="river-layout">
 
       <a class="skip" href="#main">Skip to content</a>
-      <header class="river-header">
+      <header class="river-header river-header-scene">
   <div class="river-header-inner">
     <a class="river-brand" href="/freebies/">
       <svg class="river-brand-mark" viewBox="0 0 36 24" width="32" height="22" aria-hidden="true">
@@ -48,11 +48,10 @@
   </div>
 </header>
       <main id="main">
-<section class="river-page-header" aria-labelledby="river-catalog-heading">
+<section class="river-page-header river-discovery-mast" aria-labelledby="river-catalog-heading">
   <div class="river-container">
-    <p class="river-kicker">Discover · Full Catalog</p>
-    <h1 id="river-catalog-heading">Search &amp; Filter AI Freebies</h1>
-    <p class="river-lead">Browse verified free AI tools, open-source repositories, courses, communities, and workflows. Free trials are excluded by default unless you opt in below.</p>
+    <h1 id="river-catalog-heading">Find your next freebie</h1>
+    <p class="river-lead">Search by name or task.</p>
   </div>
 </section>
 
@@ -61,102 +60,107 @@
     <form id="river-catalog-form" class="river-filter-panel" role="search" action="/freebies/catalog/" method="get">
       <div class="river-filter-search-row">
         <label class="river-sr-only" for="river-catalog-search">Search catalog</label>
-        <input id="river-catalog-search" class="river-search-input" type="search" name="q" placeholder="Search tools, outcomes (e.g. remove background noise, AI video on my phone, no GPU, VA)...">
+        <input id="river-catalog-search" class="river-search-input" type="search" name="q" placeholder="Try “remove a photo background”">
         <button class="river-btn river-btn-primary" type="submit">Search</button>
       </div>
 
-      <div class="river-filter-grid">
-        <div class="river-filter-field">
-          <label for="river-filter-journey">Journey</label>
-          <select id="river-filter-journey" name="journey">
-            <option value="">All journeys</option>
-            <option value="learn">Learn</option><option value="create">Create</option><option value="build">Build</option><option value="earn">Earn</option><option value="connect">Connect</option>
-          </select>
-        </div>
+      <details class="river-filter-disclosure">
+        <summary>Filters and sorting<span data-river-filter-count></span></summary>
+        <div class="river-filter-options">
+          <div class="river-filter-grid">
+            <div class="river-filter-field">
+              <label for="river-filter-journey">Journey</label>
+              <select id="river-filter-journey" name="journey">
+                <option value="">All journeys</option>
+                <option value="learn">Learn</option><option value="create">Create</option><option value="build">Build</option><option value="earn">Earn</option><option value="connect">Connect</option>
+              </select>
+            </div>
 
-        <div class="river-filter-field">
-          <label for="river-filter-type">Resource type</label>
-          <select id="river-filter-type" name="type">
-            <option value="">All types</option>
-            <option value="public_course">Public Course</option><option value="free_guide">Free Guide</option><option value="public_creator_resource">Creator Resource</option><option value="free_community">Free Community</option><option value="public_webinar_event">Webinar / Event</option><option value="professional_pathway">Professional Pathway</option><option value="free_certification_opportunity">Free Certification</option><option value="repo">Repository</option><option value="model">Model</option><option value="tool">Tool</option><option value="prompt">Prompt</option><option value="workflow">Workflow</option><option value="template">Template</option><option value="tutorial">Tutorial</option>
-          </select>
-        </div>
+            <div class="river-filter-field">
+              <label for="river-filter-type">Resource type</label>
+              <select id="river-filter-type" name="type">
+                <option value="">All types</option>
+                <option value="public_course">Public Course</option><option value="free_guide">Free Guide</option><option value="public_creator_resource">Creator Resource</option><option value="free_community">Free Community</option><option value="public_webinar_event">Webinar / Event</option><option value="professional_pathway">Professional Pathway</option><option value="free_certification_opportunity">Free Certification</option><option value="repo">Repository</option><option value="model">Model</option><option value="tool">Tool</option><option value="prompt">Prompt</option><option value="workflow">Workflow</option><option value="template">Template</option><option value="tutorial">Tutorial</option>
+              </select>
+            </div>
 
-        <div class="river-filter-field">
-          <label for="river-filter-access">Access class</label>
-          <select id="river-filter-access" name="access">
-            <option value="">Default free &amp; open</option>
-            <option value="osi_open_source">Open Source (OSI)</option><option value="source_available">Source Available</option><option value="free_hosted_no_expiry">Free Hosted (No Expiry)</option><option value="free_tier_limited">Free Tier (Limited)</option><option value="free_credits_expiring">Free Credits (Expiring)</option><option value="free_trial">Free Trial (Opt-in)</option><option value="self_hosted_compute_cost">Free Software (Own Compute)</option><option value="personal_noncommercial">Free Personal / Non-Commercial</option><option value="genuinely_free_membership">Free Public Community</option><option value="free_public_with_optional_paid">Free Public + Optional Paid</option><option value="application_gated_free">Free via Application</option><option value="freemium">Freemium (Core Free)</option><option value="time_limited_event">Time-Limited Public Event</option>
-          </select>
-        </div>
+            <div class="river-filter-field">
+              <label for="river-filter-access">Access class</label>
+              <select id="river-filter-access" name="access">
+                <option value="">Default free &amp; open</option>
+                <option value="osi_open_source">Open Source (OSI)</option><option value="source_available">Source Available</option><option value="free_hosted_no_expiry">Free Hosted (No Expiry)</option><option value="free_tier_limited">Free Tier (Limited)</option><option value="free_credits_expiring">Free Credits (Expiring)</option><option value="free_trial">Free Trial (Opt-in)</option><option value="self_hosted_compute_cost">Free Software (Own Compute)</option><option value="personal_noncommercial">Free Personal / Non-Commercial</option><option value="genuinely_free_membership">Free Public Community</option><option value="free_public_with_optional_paid">Free Public + Optional Paid</option><option value="application_gated_free">Free via Application</option><option value="freemium">Freemium (Core Free)</option><option value="time_limited_event">Time-Limited Public Event</option>
+              </select>
+            </div>
 
-        <div class="river-filter-field">
-          <label for="river-filter-level">Skill level</label>
-          <select id="river-filter-level" name="level">
-            <option value="">Any skill level</option>
-            <option value="beginner">Beginner</option>
-            <option value="intermediate">Intermediate</option>
-            <option value="advanced">Advanced</option>
-            <option value="all_levels">All levels</option>
-          </select>
-        </div>
+            <div class="river-filter-field">
+              <label for="river-filter-level">Skill level</label>
+              <select id="river-filter-level" name="level">
+                <option value="">Any skill level</option>
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advanced">Advanced</option>
+                <option value="all_levels">All levels</option>
+              </select>
+            </div>
 
-        <div class="river-filter-field">
-          <label for="river-filter-device">Device / hardware</label>
-          <select id="river-filter-device" name="device">
-            <option value="">Any device</option>
-            <option value="phone">Phone-friendly</option>
-            <option value="no-gpu">No GPU / low-spec PC</option>
-          </select>
-        </div>
+            <div class="river-filter-field">
+              <label for="river-filter-device">Device / hardware</label>
+              <select id="river-filter-device" name="device">
+                <option value="">Any device</option>
+                <option value="phone">Phone-friendly</option>
+                <option value="no-gpu">No GPU / low-spec PC</option>
+              </select>
+            </div>
 
-        <div class="river-filter-field">
-          <label for="river-filter-effort">Effort</label>
-          <select id="river-filter-effort" name="effort">
-            <option value="">Any effort</option>
-            <option value="instant">Instant — Open and use now</option><option value="five-minute">5-minute — Typically ~5 minutes</option><option value="hour">One hour — Typically ~1 hour setup</option><option value="weekend">Weekend — Multi-hour / weekend study</option><option value="project-agent">Project / agent — Project or agent build</option>
-          </select>
-        </div>
+            <div class="river-filter-field">
+              <label for="river-filter-effort">Effort</label>
+              <select id="river-filter-effort" name="effort">
+                <option value="">Any effort</option>
+                <option value="instant">Instant — Open and use now</option><option value="five-minute">5-minute — Typically ~5 minutes</option><option value="hour">One hour — Typically ~1 hour setup</option><option value="weekend">Weekend — Multi-hour / weekend study</option><option value="project-agent">Project / agent — Project or agent build</option>
+              </select>
+            </div>
 
-        <div class="river-filter-field">
-          <label for="river-filter-sort">Sort by</label>
-          <select id="river-filter-sort" name="sort">
-            <option value="latest">Latest published</option>
-            <option value="updated">Recently updated</option>
-            <option value="trending">GitHub momentum</option>
-            <option value="useful">Curated usefulness</option>
-          </select>
-        </div>
-      </div>
+            <div class="river-filter-field">
+              <label for="river-filter-sort">Sort by</label>
+              <select id="river-filter-sort" name="sort">
+                <option value="latest">Latest published</option>
+                <option value="updated">Recently updated</option>
+                <option value="trending">GitHub momentum</option>
+                <option value="useful">Curated usefulness</option>
+              </select>
+            </div>
+          </div>
 
-      <div class="river-filter-toolbar">
-        <div class="river-filter-checks">
-          <label class="river-checkbox-label">
-            <input type="checkbox" id="river-filter-no-account" name="no_account" value="1">
-            <span>No account</span>
-          </label>
-          <label class="river-checkbox-label">
-            <input type="checkbox" id="river-filter-no-code" name="no_code" value="1">
-            <span>No coding</span>
-          </label>
-          <label class="river-checkbox-label">
-            <input type="checkbox" id="river-filter-commercial" name="commercial" value="1">
-            <span>Commercial use allowed</span>
-          </label>
-          <label class="river-checkbox-label">
-            <input type="checkbox" id="river-filter-local" name="local" value="1">
-            <span>Download / self-host / offline</span>
-          </label>
-          <label class="river-checkbox-label">
-            <input type="checkbox" id="river-filter-trials" name="include_trials" value="1">
-            <span>Include opt-in free trials</span>
-          </label>
+          <div class="river-filter-toolbar">
+            <div class="river-filter-checks">
+              <label class="river-checkbox-label">
+                <input type="checkbox" id="river-filter-no-account" name="no_account" value="1">
+                <span>No account</span>
+              </label>
+              <label class="river-checkbox-label">
+                <input type="checkbox" id="river-filter-no-code" name="no_code" value="1">
+                <span>No coding</span>
+              </label>
+              <label class="river-checkbox-label">
+                <input type="checkbox" id="river-filter-commercial" name="commercial" value="1">
+                <span>Commercial use allowed</span>
+              </label>
+              <label class="river-checkbox-label">
+                <input type="checkbox" id="river-filter-local" name="local" value="1">
+                <span>Download / self-host / offline</span>
+              </label>
+              <label class="river-checkbox-label">
+                <input type="checkbox" id="river-filter-trials" name="include_trials" value="1">
+                <span>Include opt-in free trials</span>
+              </label>
+            </div>
+            <div class="river-filter-actions">
+              <button type="button" class="river-btn river-btn-secondary" data-river-view-toggle aria-pressed="false">Compact list</button>
+            </div>
+          </div>
+          <button type="submit" class="river-btn river-btn-primary" data-river-show-results>Show results</button>
         </div>
-        <div class="river-filter-actions">
-          <button type="button" class="river-btn river-btn-secondary" data-river-view-toggle aria-pressed="false">Compact list</button>
-          <button type="button" class="river-btn river-btn-ghost" data-river-reset>Reset filters</button>
-        </div>
-      </div>
+      </details>
     </form>
 
     <div class="river-live-slots">
@@ -167,7 +171,8 @@
 
     <h2 class="river-sr-only">Catalog results</h2>
     <div class="river-catalog-status-bar">
-      <p id="river-catalog-count" class="river-results-count" data-river-results-count>Showing 24 of 262 verified resources</p>
+      <p id="river-catalog-count" tabindex="-1" class="river-results-count" data-river-results-count>Showing 24 of 262 verified resources</p>
+      <button type="button" class="river-btn river-btn-ghost" data-river-reset data-river-catalog-reset hidden>Reset filters</button>
       <div id="river-catalog-live" class="river-sr-only" aria-live="polite"></div>
     </div>
     <p class="river-panel-meta" data-river-index-status role="status" hidden></p>
@@ -180,26 +185,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-free">Free Hosted (No Expiry)</span>
         <span class="river-badge river-badge-neutral">Creator Resource</span>
-        <span class="river-badge river-badge-neutral">See license</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/pexels/">Pexels · free stock photos and video</a></h3>
       <p class="river-card-contrib">By <a href="https://www.pexels.com/" target="_blank" rel="noopener noreferrer">Pexels</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Find free photos and clips for an edited project. Review the depicted people, brands and other third-party rights before publishing.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">Stock photos and clips can be used in edited projects. Standalone distribution or sale, stock-site redistribution and implied endorsement are prohibited.</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span>
+
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://www.pexels.com/" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://www.pexels.com/" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/pexels/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:pexels" data-save-slug="pexels" data-save-title="Pexels · free stock photos and video" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/pexels/" data-share-title="Pexels · free stock photos and video">Share</button>
   </div>
+  <p class="river-card-summary">Stock photos and clips can be used in edited projects. Standalone distribution or sale, stock-site redistribution and implied endorsement are prohibited.</p>
+  <p class="river-card-summary">Find free photos and clips for an edited project. Review the depicted people, brands and other third-party rights before publishing.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:fullstack-deep-learning" data-resource-slug="fullstack-deep-learning">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-course.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -207,26 +214,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-free">Free Hosted (No Expiry)</span>
         <span class="river-badge river-badge-neutral">Public Course</span>
-        <span class="river-badge river-badge-neutral">See license</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/fullstack-deep-learning/">Full Stack Deep Learning (LLM Bootcamp &amp; Course)</a></h3>
       <p class="river-card-contrib">By <a href="https://fullstackdeeplearning.com/" target="_blank" rel="noopener noreferrer">Full Stack Deep Learning</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Public LLM Bootcamp, Deep Learning Course, and AI agent engineering lectures and materials published online at fullstackdeeplearning.com.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">No account required · Lectures and web notes are public without registration; external cloud GPUs or LLM APIs used in labs are separate user costs.</span>
+    <span class="river-card-terms">No account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://fullstackdeeplearning.com/" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://fullstackdeeplearning.com/" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/fullstack-deep-learning/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:fullstack-deep-learning" data-save-slug="fullstack-deep-learning" data-save-title="Full Stack Deep Learning (LLM Bootcamp &amp; Course)" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/fullstack-deep-learning/" data-share-title="Full Stack Deep Learning (LLM Bootcamp &amp; Course)">Share</button>
   </div>
+  <p class="river-card-summary">Lectures and web notes are public without registration; external cloud GPUs or LLM APIs used in labs are separate user costs.</p>
+  <p class="river-card-summary">Public LLM Bootcamp, Deep Learning Course, and AI agent engineering lectures and materials published online at fullstackdeeplearning.com.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="github:n8n-io/self-hosted-ai-starter-kit" data-resource-slug="n8n-self-hosted-ai-starter-kit">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-repo.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -234,26 +243,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-free">Open Source (OSI)</span>
         <span class="river-badge river-badge-neutral">Repository</span>
-        <span class="river-badge river-badge-neutral">Apache-2.0</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/n8n-self-hosted-ai-starter-kit/">n8n Self-Hosted AI Starter Kit</a></h3>
       <p class="river-card-contrib">By <a href="https://github.com/n8n-io" target="_blank" rel="noopener noreferrer">n8n-io</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Apache-2.0 Docker Compose starter kit bundling self-hosted n8n with Ollama, Qdrant, and PostgreSQL for local AI workflows.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">No account required · Starter kit code is Apache-2.0; bundled n8n core remains governed by n8n&#39;s Sustainable Use License and requires your own hardware.</span>
+    <span class="river-card-terms">No account required</span>
     <span class="river-card-stars">GitHub stars: 15,404</span>
-    <span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://github.com/n8n-io/self-hosted-ai-starter-kit" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://github.com/n8n-io/self-hosted-ai-starter-kit" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/n8n-self-hosted-ai-starter-kit/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="github:n8n-io/self-hosted-ai-starter-kit" data-save-slug="n8n-self-hosted-ai-starter-kit" data-save-title="n8n Self-Hosted AI Starter Kit" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/n8n-self-hosted-ai-starter-kit/" data-share-title="n8n Self-Hosted AI Starter Kit">Share</button>
   </div>
+  <p class="river-card-summary">Starter kit code is Apache-2.0; bundled n8n core remains governed by n8n&#39;s Sustainable Use License and requires your own hardware.</p>
+  <p class="river-card-summary">Apache-2.0 Docker Compose starter kit bundling self-hosted n8n with Ollama, Qdrant, and PostgreSQL for local AI workflows.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:openai-developers" data-resource-slug="openai-developers">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-course.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -261,26 +272,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-free">Free Hosted (No Expiry)</span>
         <span class="river-badge river-badge-neutral">Free Guide</span>
-        <span class="river-badge river-badge-neutral">See license</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/openai-developers/">OpenAI Developers — Official Docs &amp; llms.txt</a></h3>
       <p class="river-card-contrib">By <a href="https://developers.openai.com/" target="_blank" rel="noopener noreferrer">OpenAI</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Official OpenAI developer documentation covering APIs, Agents, tool calling, audio/voice, and machine-readable Markdown/llms.txt docs.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">No account required · Documentation is free to read with no sign-in; calling OpenAI hosted API endpoints requires an API account and paid usage.</span>
+    <span class="river-card-terms">No account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://developers.openai.com/" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://developers.openai.com/" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/openai-developers/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:openai-developers" data-save-slug="openai-developers" data-save-title="OpenAI Developers — Official Docs &amp; llms.txt" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/openai-developers/" data-share-title="OpenAI Developers — Official Docs &amp; llms.txt">Share</button>
   </div>
+  <p class="river-card-summary">Documentation is free to read with no sign-in; calling OpenAI hosted API endpoints requires an API account and paid usage.</p>
+  <p class="river-card-summary">Official OpenAI developer documentation covering APIs, Agents, tool calling, audio/voice, and machine-readable Markdown/llms.txt docs.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:bens-bites" data-resource-slug="bens-bites">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-tool.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -288,26 +301,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-free">Free Hosted (No Expiry)</span>
         <span class="river-badge river-badge-neutral">Creator Resource</span>
-        <span class="river-badge river-badge-neutral">See license</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/bens-bites/">Ben&#39;s Bites — AI newsletter archive</a></h3>
       <p class="river-card-contrib">By <a href="https://www.bensbites.com/" target="_blank" rel="noopener noreferrer">Ben&#39;s Bites</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Substack newsletter on AI products and founders (publication states 119,000+ subscribers). In a 25-post archive sample on 2026-11-29 every post was marked audience &#39;everyone&#39; (publicly readable).</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">No account required · Newest 25 archive posts were all public (audience &#39;everyone&#39;) on 2026-11-29; whether a paid tier exists was not verified. Email subscription is optional for reading.</span>
+    <span class="river-card-terms">No account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://www.bensbites.com/" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://www.bensbites.com/" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/bens-bites/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:bens-bites" data-save-slug="bens-bites" data-save-title="Ben&#39;s Bites — AI newsletter archive" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/bens-bites/" data-share-title="Ben&#39;s Bites — AI newsletter archive">Share</button>
   </div>
+  <p class="river-card-summary">Newest 25 archive posts were all public (audience &#39;everyone&#39;) on 2026-11-29; whether a paid tier exists was not verified. Email subscription is optional for reading.</p>
+  <p class="river-card-summary">Substack newsletter on AI products and founders (publication states 119,000+ subscribers). In a 25-post archive sample on 2026-11-29 every post was marked audience &#39;everyone&#39; (publicly readable).</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:cloudflare-workers-ai-free-tier" data-resource-slug="cloudflare-workers-ai-free-tier">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-tool.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -315,26 +330,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-info">Free Tier (Limited)</span>
         <span class="river-badge river-badge-neutral">Tool</span>
-        <span class="river-badge river-badge-neutral">See license</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/cloudflare-workers-ai-free-tier/">Cloudflare Workers AI — 10,000 free Neurons per day</a></h3>
       <p class="river-card-contrib">By <a href="https://developers.cloudflare.com/workers-ai" target="_blank" rel="noopener noreferrer">Cloudflare</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Workers AI is included in the Free and Paid Workers plans. The pricing page states a free allocation of 10,000 Neurons per day, resetting at 00:00 UTC, and $0.011 per 1,000 Neurons above that on the Paid plan.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">External account required · Free allocation of 10,000 Neurons per day; usage beyond that requires the Workers Paid plan, and further operations fail with an error when a limit is hit. A Cloudflare account is needed.</span>
+    <span class="river-card-terms">External account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://developers.cloudflare.com/workers-ai/platform/pricing" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://developers.cloudflare.com/workers-ai/platform/pricing" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/cloudflare-workers-ai-free-tier/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:cloudflare-workers-ai-free-tier" data-save-slug="cloudflare-workers-ai-free-tier" data-save-title="Cloudflare Workers AI — 10,000 free Neurons per day" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/cloudflare-workers-ai-free-tier/" data-share-title="Cloudflare Workers AI — 10,000 free Neurons per day">Share</button>
   </div>
+  <p class="river-card-summary">Free allocation of 10,000 Neurons per day; usage beyond that requires the Workers Paid plan, and further operations fail with an error when a limit is hit. A Cloudflare account is needed.</p>
+  <p class="river-card-summary">Workers AI is included in the Free and Paid Workers plans. The pricing page states a free allocation of 10,000 Neurons per day, resetting at 00:00 UTC, and $0.011 per 1,000 Neurons above that on the Paid plan.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:comfyui-docs" data-resource-slug="comfyui-docs">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-course.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -342,26 +359,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-free">Free Hosted (No Expiry)</span>
         <span class="river-badge river-badge-neutral">Tutorial</span>
-        <span class="river-badge river-badge-neutral">GPL-3.0</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/comfyui-docs/">ComfyUI Official Documentation</a></h3>
       <p class="river-card-contrib">By <a href="https://www.comfy.org/" target="_blank" rel="noopener noreferrer">Comfy Org</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Official docs for ComfyUI, an open-source node-based interface and inference engine for image, video, audio and 3D generation. Covers install on Windows, macOS and Linux, first generation, concepts and custom nodes.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">No account required · Docs are public. Running ComfyUI locally needs your own hardware; Comfy also has hosted products whose terms were not reviewed here.</span>
+    <span class="river-card-terms">No account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://docs.comfy.org/" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://docs.comfy.org/" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/comfyui-docs/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:comfyui-docs" data-save-slug="comfyui-docs" data-save-title="ComfyUI Official Documentation" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/comfyui-docs/" data-share-title="ComfyUI Official Documentation">Share</button>
   </div>
+  <p class="river-card-summary">Docs are public. Running ComfyUI locally needs your own hardware; Comfy also has hosted products whose terms were not reviewed here.</p>
+  <p class="river-card-summary">Official docs for ComfyUI, an open-source node-based interface and inference engine for image, video, audio and 3D generation. Covers install on Windows, macOS and Linux, first generation, concepts and custom nodes.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:curious-refuge" data-resource-slug="curious-refuge">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-video.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -369,26 +388,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-info">Freemium (Core Free)</span>
         <span class="river-badge river-badge-neutral">Creator Resource</span>
-        <span class="river-badge river-badge-neutral">See license</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/curious-refuge/">Curious Refuge — AI filmmaking school (free newsletter, paid courses)</a></h3>
       <p class="river-card-contrib">By <a href="https://curiousrefuge.com/" target="_blank" rel="noopener noreferrer">Curious Refuge</a></p>
     </div>
   </div>
-  <p class="river-card-summary">AI storytelling school describing itself as based in a working Hollywood studio. Courses are sold as a paid membership; the site offers a free weekly newsletter and a &#39;Try Free&#39; entry whose terms were not detailed on the page.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">External account required · Free: weekly newsletter sign-up (&#39;Sign up for free&#39;). Courses and coaching are in a paid membership with a 7-day happiness guarantee. What &#39;Try Free&#39; includes was not stated on the home page, so it is not described here.</span>
+    <span class="river-card-terms">External account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://curiousrefuge.com/" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://curiousrefuge.com/" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/curious-refuge/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:curious-refuge" data-save-slug="curious-refuge" data-save-title="Curious Refuge — AI filmmaking school (free newsletter, paid courses)" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/curious-refuge/" data-share-title="Curious Refuge — AI filmmaking school (free newsletter, paid courses)">Share</button>
   </div>
+  <p class="river-card-summary">Free: weekly newsletter sign-up (&#39;Sign up for free&#39;). Courses and coaching are in a paid membership with a 7-day happiness guarantee. What &#39;Try Free&#39; includes was not stated on the home page, so it is not described here.</p>
+  <p class="river-card-summary">AI storytelling school describing itself as based in a working Hollywood studio. Courses are sold as a paid membership; the site offers a free weekly newsletter and a &#39;Try Free&#39; entry whose terms were not detailed on the page.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:freesound" data-resource-slug="freesound">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-tool.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -396,26 +417,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-free">Free Public Community</span>
         <span class="river-badge river-badge-neutral">Creator Resource</span>
-        <span class="river-badge river-badge-neutral">See license</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/freesound/">Freesound — collaborative database of CC-licensed sounds</a></h3>
       <p class="river-card-contrib">By <a href="https://freesound.org/" target="_blank" rel="noopener noreferrer">Freesound (Music Technology Group, UPF)</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Collaborative sound library run since 2005 from Universitat Pompeu Fabra. Each sound carries CC0, CC BY or CC BY-NC; BY requires credit and BY-NC excludes commercial use. Downloads require a registered, logged-in account.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">External account required · Free account needed to download. Licence varies per sound (CC0 / CC BY 4.0 / CC BY-NC 4.0); credit is needed for BY and NC sounds cannot be used commercially. AI-training use is allowed only if each sound&#39;s licence is respected.</span>
+    <span class="river-card-terms">External account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://freesound.org/" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://freesound.org/" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/freesound/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:freesound" data-save-slug="freesound" data-save-title="Freesound — collaborative database of CC-licensed sounds" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/freesound/" data-share-title="Freesound — collaborative database of CC-licensed sounds">Share</button>
   </div>
+  <p class="river-card-summary">Free account needed to download. Licence varies per sound (CC0 / CC BY 4.0 / CC BY-NC 4.0); credit is needed for BY and NC sounds cannot be used commercially. AI-training use is allowed only if each sound&#39;s licence is respected.</p>
+  <p class="river-card-summary">Collaborative sound library run since 2005 from Universitat Pompeu Fabra. Each sound carries CC0, CC BY or CC BY-NC; BY requires credit and BY-NC excludes commercial use. Downloads require a registered, logged-in account.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:gemini-api-free-tier" data-resource-slug="gemini-api-free-tier">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-tool.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -423,26 +446,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-info">Free Tier (Limited)</span>
         <span class="river-badge river-badge-neutral">Tool</span>
-        <span class="river-badge river-badge-neutral">See license</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/gemini-api-free-tier/">Gemini Developer API — free tier pricing and limits</a></h3>
       <p class="river-card-contrib">By <a href="https://aistudio.google.com/" target="_blank" rel="noopener noreferrer">Google</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Google&#39;s Gemini API pricing page says you can start building free of charge with limited access to certain models; some newer models are not on the Free tier. Free-tier content may be used to improve Google products.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">External account required · Free tier: limited access to certain models, free input and output tokens, AI Studio access; rate limits apply and a Google Cloud project or free trial is needed. Some models are Paid-only. Free-tier content may be used to improve Google products. Limits change; see the rate-limits page.</span>
+    <span class="river-card-terms">External account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://aistudio.google.com/docs/pricing" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://aistudio.google.com/docs/pricing" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/gemini-api-free-tier/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:gemini-api-free-tier" data-save-slug="gemini-api-free-tier" data-save-title="Gemini Developer API — free tier pricing and limits" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/gemini-api-free-tier/" data-share-title="Gemini Developer API — free tier pricing and limits">Share</button>
   </div>
+  <p class="river-card-summary">Free tier: limited access to certain models, free input and output tokens, AI Studio access; rate limits apply and a Google Cloud project or free trial is needed. Some models are Paid-only. Free-tier content may be used to improve Google products. Limits change; see the rate-limits page.</p>
+  <p class="river-card-summary">Google&#39;s Gemini API pricing page says you can start building free of charge with limited access to certain models; some newer models are not on the Free tier. Free-tier content may be used to improve Google products.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:langflow" data-resource-slug="langflow">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-tool.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -450,26 +475,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-free">Open Source (OSI)</span>
         <span class="river-badge river-badge-neutral">Tool</span>
-        <span class="river-badge river-badge-neutral">MIT</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/langflow/">Langflow — open-source visual builder for AI agents and RAG</a></h3>
       <p class="river-card-contrib">By <a href="https://docs.langflow.org/" target="_blank" rel="noopener noreferrer">Langflow</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Open-source, Python-based framework with a visual editor for building AI applications, agents and MCP flows. Docs state it does not force a specific LLM or vector store.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">No account required · Free software you run yourself; model API keys and compute are your own cost. Langflow Desktop and hosted options exist but were not reviewed.</span>
+    <span class="river-card-terms">No account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://docs.langflow.org/" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://docs.langflow.org/" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/langflow/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:langflow" data-save-slug="langflow" data-save-title="Langflow — open-source visual builder for AI agents and RAG" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/langflow/" data-share-title="Langflow — open-source visual builder for AI agents and RAG">Share</button>
   </div>
+  <p class="river-card-summary">Free software you run yourself; model API keys and compute are your own cost. Langflow Desktop and hosted options exist but were not reviewed.</p>
+  <p class="river-card-summary">Open-source, Python-based framework with a visual editor for building AI applications, agents and MCP flows. Docs state it does not force a specific LLM or vector store.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:mixkit" data-resource-slug="mixkit">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-video.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -477,26 +504,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-free">Free Hosted (No Expiry)</span>
         <span class="river-badge river-badge-neutral">Creator Resource</span>
-        <span class="river-badge river-badge-neutral">See license</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/mixkit/">Mixkit — free stock video, music and sound effects</a></h3>
       <p class="river-card-contrib">By <a href="https://mixkit.co/" target="_blank" rel="noopener noreferrer">Mixkit (Envato)</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Envato-run library of free stock video, music, sound effects and templates. The licence page says items can be used in commercial and non-commercial projects, with a separate licence per item type, including a &#39;Stock Video Restricted License&#39;.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">Free items under per-type Mixkit licences; some video falls under a &#39;Restricted&#39; licence. Check the licence shown on each item. Whether downloads need an account was not verified.</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span>
+
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://mixkit.co/" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://mixkit.co/" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/mixkit/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:mixkit" data-save-slug="mixkit" data-save-title="Mixkit — free stock video, music and sound effects" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/mixkit/" data-share-title="Mixkit — free stock video, music and sound effects">Share</button>
   </div>
+  <p class="river-card-summary">Free items under per-type Mixkit licences; some video falls under a &#39;Restricted&#39; licence. Check the licence shown on each item. Whether downloads need an account was not verified.</p>
+  <p class="river-card-summary">Envato-run library of free stock video, music, sound effects and templates. The licence page says items can be used in commercial and non-commercial projects, with a separate licence per item type, including a &#39;Stock Video Restricted License&#39;.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:openai-academy" data-resource-slug="openai-academy">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-course.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -504,26 +533,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-free">Free Hosted (No Expiry)</span>
         <span class="river-badge river-badge-neutral">Public Course</span>
-        <span class="river-badge river-badge-neutral">See license</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/openai-academy/">OpenAI Academy — public courses, events and collections</a></h3>
       <p class="river-card-contrib">By <a href="https://openai.com/" target="_blank" rel="noopener noreferrer">OpenAI</a></p>
     </div>
   </div>
-  <p class="river-card-summary">OpenAI&#39;s learning hub with live and on-demand events and topic collections for work, builders, education and public service. Public collection pages are readable without signing in; pages fetched did not state a price.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">Public collection pages load without sign-in. No price statement found on pages fetched 2026-11-29; individual courses and events were not each checked, and event registration is required. Using ChatGPT or the API for the exercises may have its own limits and costs.</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span>
+
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://academy.openai.com/" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://academy.openai.com/" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/openai-academy/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:openai-academy" data-save-slug="openai-academy" data-save-title="OpenAI Academy — public courses, events and collections" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/openai-academy/" data-share-title="OpenAI Academy — public courses, events and collections">Share</button>
   </div>
+  <p class="river-card-summary">Public collection pages load without sign-in. No price statement found on pages fetched 2026-11-29; individual courses and events were not each checked, and event registration is required. Using ChatGPT or the API for the exercises may have its own limits and costs.</p>
+  <p class="river-card-summary">OpenAI&#39;s learning hub with live and on-demand events and topic collections for work, builders, education and public service. Public collection pages are readable without signing in; pages fetched did not state a price.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:openrouter-free-models" data-resource-slug="openrouter-free-models">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-tool.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -531,26 +562,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-info">Free Tier (Limited)</span>
         <span class="river-badge river-badge-neutral">Tool</span>
-        <span class="river-badge river-badge-neutral">See license</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/openrouter-free-models/">OpenRouter — free model variants (:free)</a></h3>
       <p class="river-card-contrib">By <a href="https://openrouter.ai/" target="_blank" rel="noopener noreferrer">OpenRouter</a></p>
     </div>
   </div>
-  <p class="river-card-summary">OpenRouter lists models whose ID ends in &#39;:free&#39;. Docs state 20 requests per minute and 50 or 1,000 requests per day depending on credits ever purchased. On 2026-11-29 the public models API listed 10 &#39;:free&#39; IDs, while the pricing page said &#39;25+ free models&#39;; check the live list.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">External account required · Free variants only: 20 requests/min; 50 requests/day if under 10 credits purchased all time, 1,000/day at 10 or more. Needs an OpenRouter account and API key. Which models are free changes; the live models API returned 10 &#39;:free&#39; IDs on 2026-11-29.</span>
+    <span class="river-card-terms">External account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://openrouter.ai/docs/api-reference/limits" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://openrouter.ai/docs/api-reference/limits" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/openrouter-free-models/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:openrouter-free-models" data-save-slug="openrouter-free-models" data-save-title="OpenRouter — free model variants (:free)" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/openrouter-free-models/" data-share-title="OpenRouter — free model variants (:free)">Share</button>
   </div>
+  <p class="river-card-summary">Free variants only: 20 requests/min; 50 requests/day if under 10 credits purchased all time, 1,000/day at 10 or more. Needs an OpenRouter account and API key. Which models are free changes; the live models API returned 10 &#39;:free&#39; IDs on 2026-11-29.</p>
+  <p class="river-card-summary">OpenRouter lists models whose ID ends in &#39;:free&#39;. Docs state 20 requests per minute and 50 or 1,000 requests per day depending on credits ever purchased. On 2026-11-29 the public models API listed 10 &#39;:free&#39; IDs, while the pricing page said &#39;25+ free models&#39;; check the live list.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:the-rundown-ai-guides" data-resource-slug="the-rundown-ai-guides">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-course.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -558,26 +591,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-info">Free Public + Optional Paid</span>
         <span class="river-badge river-badge-neutral">Free Guide</span>
-        <span class="river-badge river-badge-neutral">See license</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/the-rundown-ai-guides/">The Rundown AI — free step-by-step AI guides</a></h3>
       <p class="river-card-contrib">By <a href="https://www.therundown.ai/" target="_blank" rel="noopener noreferrer">The Rundown AI</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Guide library from The Rundown University. Its guides page states &#39;227 free step-by-step guides&#39; and that guides are free. Courses are free to start; recordings and the rest of each course need Pro.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">Guides are labelled Free. Courses are &#39;Free to start&#39;; Pro opens the rest of each course and every recording. Whether guides need a login to read was not tested beyond the listing page.</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span>
+
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://app.therundown.ai/guides" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://app.therundown.ai/guides" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/the-rundown-ai-guides/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:the-rundown-ai-guides" data-save-slug="the-rundown-ai-guides" data-save-title="The Rundown AI — free step-by-step AI guides" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/the-rundown-ai-guides/" data-share-title="The Rundown AI — free step-by-step AI guides">Share</button>
   </div>
+  <p class="river-card-summary">Guides are labelled Free. Courses are &#39;Free to start&#39;; Pro opens the rest of each course and every recording. Whether guides need a login to read was not tested beyond the listing page.</p>
+  <p class="river-card-summary">Guide library from The Rundown University. Its guides page states &#39;227 free step-by-step guides&#39; and that guides are free. Courses are free to start; recordings and the rest of each course need Pro.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:vibe-coders-ph" data-resource-slug="vibe-coders-ph">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-community.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -585,26 +620,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-info">Free Public + Optional Paid</span>
         <span class="river-badge river-badge-neutral">Free Community</span>
-        <span class="river-badge river-badge-neutral">See license</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/vibe-coders-ph/">Vibe Coders PH — Filipino AI builder community</a></h3>
       <p class="river-card-contrib">By <a href="https://www.vibecoders.ph/" target="_blank" rel="noopener noreferrer">Vibe Coders PH</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Filipino, remote-first community for building with AI tools. Its FAQ says the Discord community, blog and guides are free and that the AI Builder Cohort is a paid, mentor-led program (Cohort 2 waitlist; pricing not announced).</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">External account required · Community, blog and guides free per the site FAQ. The AI Builder Cohort is paid with unannounced pricing. Joining Discord requires a Discord account; in-person events occur in Metro Manila.</span>
+    <span class="river-card-terms">External account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://www.vibecoders.ph/" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://www.vibecoders.ph/" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/vibe-coders-ph/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:vibe-coders-ph" data-save-slug="vibe-coders-ph" data-save-title="Vibe Coders PH — Filipino AI builder community" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/vibe-coders-ph/" data-share-title="Vibe Coders PH — Filipino AI builder community">Share</button>
   </div>
+  <p class="river-card-summary">Community, blog and guides free per the site FAQ. The AI Builder Cohort is paid with unannounced pricing. Joining Discord requires a Discord account; in-person events occur in Metro Manila.</p>
+  <p class="river-card-summary">Filipino, remote-first community for building with AI tools. Its FAQ says the Discord community, blog and guides are free and that the AI Builder Cohort is a paid, mentor-led program (Cohort 2 waitlist; pricing not announced).</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:mit-ocw" data-resource-slug="mit-ocw">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-course.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -612,26 +649,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-free">Free Hosted (No Expiry)</span>
         <span class="river-badge river-badge-neutral">Free Guide</span>
-        <span class="river-badge river-badge-neutral">See license</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/mit-ocw/">MIT OpenCourseWare</a></h3>
       <p class="river-card-contrib">By <a href="https://ocw.mit.edu/" target="_blank" rel="noopener noreferrer">Massachusetts Institute of Technology</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Open course materials published by MIT OpenCourseWare.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">No account required · Course materials are free to read; this does not confer MIT credit or a credential.</span>
+    <span class="river-card-terms">No account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-28">Nov 28, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://ocw.mit.edu/" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://ocw.mit.edu/" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/mit-ocw/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:mit-ocw" data-save-slug="mit-ocw" data-save-title="MIT OpenCourseWare" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/mit-ocw/" data-share-title="MIT OpenCourseWare">Share</button>
   </div>
+  <p class="river-card-summary">Course materials are free to read; this does not confer MIT credit or a credential.</p>
+  <p class="river-card-summary">Open course materials published by MIT OpenCourseWare.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-28">Nov 28, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:handbrake" data-resource-slug="handbrake">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-tool.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -639,26 +678,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-free">Open Source (OSI)</span>
         <span class="river-badge river-badge-neutral">Tool</span>
-        <span class="river-badge river-badge-neutral">GPL-2.0</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/handbrake/">HandBrake</a></h3>
       <p class="river-card-contrib">By <a href="https://handbrake.fr/" target="_blank" rel="noopener noreferrer">HandBrake Team</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Free desktop video transcoder.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">No account required · Free desktop software. Install on your own computer; processing uses your hardware.</span>
+    <span class="river-card-terms">No account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-28">Nov 28, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://handbrake.fr/" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://handbrake.fr/" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/handbrake/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:handbrake" data-save-slug="handbrake" data-save-title="HandBrake" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/handbrake/" data-share-title="HandBrake">Share</button>
   </div>
+  <p class="river-card-summary">Free desktop software. Install on your own computer; processing uses your hardware.</p>
+  <p class="river-card-summary">Free desktop video transcoder.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-28">Nov 28, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:inkscape" data-resource-slug="inkscape">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-tool.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -666,26 +707,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-free">Open Source (OSI)</span>
         <span class="river-badge river-badge-neutral">Tool</span>
-        <span class="river-badge river-badge-neutral">GPL-2.0</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/inkscape/">Inkscape</a></h3>
       <p class="river-card-contrib">By <a href="https://inkscape.org/" target="_blank" rel="noopener noreferrer">Inkscape Project</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Free desktop vector graphics editor.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">No account required · Free desktop software. Install on your own computer; processing uses your hardware.</span>
+    <span class="river-card-terms">No account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-28">Nov 28, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://inkscape.org/" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://inkscape.org/" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/inkscape/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:inkscape" data-save-slug="inkscape" data-save-title="Inkscape" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/inkscape/" data-share-title="Inkscape">Share</button>
   </div>
+  <p class="river-card-summary">Free desktop software. Install on your own computer; processing uses your hardware.</p>
+  <p class="river-card-summary">Free desktop vector graphics editor.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-28">Nov 28, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:krita" data-resource-slug="krita">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-tool.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -693,26 +736,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-free">Open Source (OSI)</span>
         <span class="river-badge river-badge-neutral">Tool</span>
-        <span class="river-badge river-badge-neutral">GPL-3.0</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/krita/">Krita</a></h3>
       <p class="river-card-contrib">By <a href="https://krita.org/en" target="_blank" rel="noopener noreferrer">Krita Foundation</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Free desktop digital painting application.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">No account required · Free desktop software. Install on your own computer; processing uses your hardware.</span>
+    <span class="river-card-terms">No account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-28">Nov 28, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://krita.org/en" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://krita.org/en" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/krita/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:krita" data-save-slug="krita" data-save-title="Krita" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/krita/" data-share-title="Krita">Share</button>
   </div>
+  <p class="river-card-summary">Free desktop software. Install on your own computer; processing uses your hardware.</p>
+  <p class="river-card-summary">Free desktop digital painting application.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-28">Nov 28, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:libreoffice" data-resource-slug="libreoffice">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-tool.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -720,26 +765,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-free">Open Source (OSI)</span>
         <span class="river-badge river-badge-neutral">Tool</span>
-        <span class="river-badge river-badge-neutral">MPL-2.0</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/libreoffice/">LibreOffice</a></h3>
       <p class="river-card-contrib">By <a href="https://www.libreoffice.org/" target="_blank" rel="noopener noreferrer">The Document Foundation</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Free desktop office suite that includes the Calc spreadsheet.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">No account required · Free desktop software. Install on your own computer; processing uses your hardware.</span>
+    <span class="river-card-terms">No account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-28">Nov 28, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://www.libreoffice.org/" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://www.libreoffice.org/" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/libreoffice/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:libreoffice" data-save-slug="libreoffice" data-save-title="LibreOffice" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/libreoffice/" data-share-title="LibreOffice">Share</button>
   </div>
+  <p class="river-card-summary">Free desktop software. Install on your own computer; processing uses your hardware.</p>
+  <p class="river-card-summary">Free desktop office suite that includes the Calc spreadsheet.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-28">Nov 28, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:vlc" data-resource-slug="vlc">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-tool.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -747,26 +794,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-free">Open Source (OSI)</span>
         <span class="river-badge river-badge-neutral">Tool</span>
-        <span class="river-badge river-badge-neutral">GPL-2.0-or-later</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/vlc/">VLC media player</a></h3>
       <p class="river-card-contrib">By <a href="https://www.videolan.org/vlc" target="_blank" rel="noopener noreferrer">VideoLAN</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Free desktop media player.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">No account required · Free desktop software. Install on your own computer; processing uses your hardware.</span>
+    <span class="river-card-terms">No account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-28">Nov 28, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://www.videolan.org/vlc" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://www.videolan.org/vlc" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/vlc/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:vlc" data-save-slug="vlc" data-save-title="VLC media player" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/vlc/" data-share-title="VLC media player">Share</button>
   </div>
+  <p class="river-card-summary">Free desktop software. Install on your own computer; processing uses your hardware.</p>
+  <p class="river-card-summary">Free desktop media player.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-28">Nov 28, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:mcstumble-ascii-art" data-resource-slug="mcstumble-ascii-art">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-tool.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -774,26 +823,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-free">Free Hosted (No Expiry)</span>
         <span class="river-badge river-badge-neutral">Tool</span>
-        <span class="river-badge river-badge-neutral">See license</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/mcstumble-ascii-art/">ASCII Art Generator · McStumble</a></h3>
       <p class="river-card-contrib">By <a href="https://mcstumble.com/about" target="_blank" rel="noopener noreferrer">Matty McTech / McStumble</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Free browser tool from the McStumble toolbox: ASCII Art Generator.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">No account required · Fine details may disappear when reduced to text characters.</span>
+    <span class="river-card-terms">No account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-28">Nov 28, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://mcstumble.com/tools/ascii-art" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://mcstumble.com/tools/ascii-art" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/mcstumble-ascii-art/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:mcstumble-ascii-art" data-save-slug="mcstumble-ascii-art" data-save-title="ASCII Art Generator · McStumble" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/mcstumble-ascii-art/" data-share-title="ASCII Art Generator · McStumble">Share</button>
   </div>
+  <p class="river-card-summary">Fine details may disappear when reduced to text characters.</p>
+  <p class="river-card-summary">Free browser tool from the McStumble toolbox: ASCII Art Generator.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-28">Nov 28, 2026</time></span></div>
 </article></li><li><article class="river-card" data-resource-id="curated:mcstumble-aspect-ratio-calculator" data-resource-slug="mcstumble-aspect-ratio-calculator">
   <div class="river-card-head">
     <img class="river-card-thumb" src="/freebies/assets/fallback-tool.svg" alt="" width="120" height="96" loading="lazy" decoding="async">
@@ -801,26 +852,28 @@
       <div class="river-card-badges">
         <span class="river-badge river-badge-free">Free Hosted (No Expiry)</span>
         <span class="river-badge river-badge-neutral">Tool</span>
-        <span class="river-badge river-badge-neutral">See license</span>
-        <span class="river-badge river-badge-ver">Source verified</span>
+
       </div>
       <h3 class="river-card-title"><a href="/freebies/r/mcstumble-aspect-ratio-calculator/">Aspect Ratio Calculator · McStumble</a></h3>
       <p class="river-card-contrib">By <a href="https://mcstumble.com/about" target="_blank" rel="noopener noreferrer">Matty McTech / McStumble</a></p>
     </div>
   </div>
-  <p class="river-card-summary">Free browser tool from the McStumble toolbox: Aspect Ratio Calculator.</p>
+
 
   <div class="river-card-meta">
-    <span class="river-card-terms">No account required · Calculates proportional dimensions. Round to whole pixels and check for one-pixel drift.</span>
+    <span class="river-card-terms">No account required</span>
 
-    <span class="river-card-verified">Verified <time datetime="2026-11-28">Nov 28, 2026</time></span>
+
   </div>
   <div class="river-card-actions">
-    <a class="river-btn river-btn-primary" href="https://mcstumble.com/tools/aspect-ratio-calculator" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
+    <a class="river-btn river-btn-primary" href="https://mcstumble.com/tools/aspect-ratio-calculator" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
     <a class="river-btn river-btn-secondary" href="/freebies/r/mcstumble-aspect-ratio-calculator/">Details</a>
     <button type="button" class="river-btn river-btn-ghost" data-save-id="curated:mcstumble-aspect-ratio-calculator" data-save-slug="mcstumble-aspect-ratio-calculator" data-save-title="Aspect Ratio Calculator · McStumble" aria-pressed="false">Save</button>
     <button type="button" class="river-btn river-btn-ghost" data-share-url="https://cyrusalcala.com/freebies/r/mcstumble-aspect-ratio-calculator/" data-share-title="Aspect Ratio Calculator · McStumble">Share</button>
   </div>
+  <p class="river-card-summary">Calculates proportional dimensions. Round to whole pixels and check for one-pixel drift.</p>
+  <p class="river-card-summary">Free browser tool from the McStumble toolbox: Aspect Ratio Calculator.</p>
+  <div class="river-card-meta"><span class="river-card-verified">Verified <time datetime="2026-11-28">Nov 28, 2026</time></span></div>
 </article></li>
     </ul>
 

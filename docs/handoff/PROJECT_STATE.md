@@ -53,3 +53,7 @@ Catalog v13 preserves all 262 resources and adds two source-backed licence updat
 ## 29 November follow-up · catalog v15
 
 Catalog v15 retains 262 active resources and one unavailable page. Pexels joined after publisher terms were verified. Pika moved out of free discovery because generation currently requires paid credits. The build has 358 static pages. [Follow-up evidence](../freebies/antigravity-continuation.md).
+
+## Direct resource access · 29 November
+
+The homepage, catalog and active resource pages offer an explicit publisher link. The catalog puts results before the expanded filter inventory and carries the homepage scene into discovery and details. Shareable River detail URLs still carry the full access and licence evidence.

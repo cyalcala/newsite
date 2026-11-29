@@ -2146,3 +2146,191 @@ body.river-lite-mode .river-reference-collection img {
 body.river-lite-mode .river-hero-water {
   animation: none;
 }
+
+/* The catalog and resource pages use the same illustrated river as the home. */
+.river-header-scene {
+  background: #082945;
+  border-color: #325e7e;
+}
+
+.river-header-scene :where(.river-brand-title, .river-brand-byline, .river-nav-link, .river-nav-utility-link, .river-mobile-summary) {
+  color: #f4fbff;
+}
+
+.river-header-scene :where(.river-brand-mark) {
+  color: #73e6f5;
+}
+
+.river-header-scene .river-mobile-summary {
+  background: #123f60;
+  border-color: #91bdd5;
+}
+
+.river-header-scene :where(.river-nav-link, .river-nav-utility-link):hover {
+  background: #18486c;
+  color: #f4fbff;
+}
+
+.river-header-scene :where(a, summary):focus-visible {
+  outline: 3px solid #79e7f4;
+  outline-offset: 2px;
+}
+
+.river-discovery-mast {
+  --river-mast-art: url("/freebies/assets/reference-river.avif");
+
+  background:
+    linear-gradient(92deg, rgb(7 30 58 / 96%), rgb(7 36 63 / 79%) 54%, rgb(6 46 70 / 35%)),
+    var(--river-mast-art) center 53% / cover #0b3657;
+  border-bottom: 1px solid #74b6d1;
+}
+
+.river-page-header.river-discovery-mast {
+  padding-block: clamp(24px, 5vw, 56px);
+}
+
+.river-discovery-mast #river-catalog-heading {
+  color: #f5fcff;
+  margin-block-end: 5px;
+}
+
+.river-discovery-mast .river-lead {
+  color: #d9f4ff;
+}
+
+.river-catalog-section {
+  padding-block-start: clamp(14px, 2.4vw, 30px);
+  background: linear-gradient(160deg, #c6edf3, #e6f5f4 28rem, #f3faff 64rem);
+}
+
+.river-catalog-section .river-filter-panel {
+  margin-bottom: 12px;
+  padding: 10px;
+  border-color: #9bcedb;
+  background: #eefaff;
+}
+
+.river-catalog-section .river-filter-search-row {
+  flex-direction: row;
+  gap: 6px;
+  margin: 0;
+}
+
+.river-catalog-section .river-filter-search-row input {
+  flex: 1 1 0;
+  min-width: 0;
+  background: #fff;
+}
+
+.river-catalog-section .river-filter-search-row .river-btn {
+  width: auto;
+  flex: none;
+}
+
+.river-filter-disclosure > summary {
+  display: list-item;
+  color: #10496b;
+  font-weight: 650;
+  min-height: 44px;
+  padding: 9px 6px;
+  cursor: pointer;
+}
+
+.river-filter-options {
+  padding: 10px 6px 4px;
+  border-top: 1px solid #b3d6e1;
+}
+
+.river-filter-options > [data-river-show-results] {
+  margin-top: 10px;
+}
+
+.river-catalog-section :is(.river-card-grid, #river-catalog-results) .river-card {
+  background: linear-gradient(145deg, #f8fdff, #eaf8fd);
+  border-color: #9ac9da;
+  box-shadow: 0 3px 12px rgb(15 68 95 / 10%);
+}
+
+.river-catalog-section :is(.river-card-grid, #river-catalog-results) .river-card-actions {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.river-catalog-section .river-card-actions > a:first-child {
+  background: #07547e;
+}
+
+.river-detail-glance.river-discovery-mast {
+  padding-block: clamp(16px, 3.5vw, 38px);
+}
+
+.river-discovery-mast .river-detail-hero-card {
+  background: #f0faff;
+  border-color: #a3d9e8;
+}
+
+.river-discovery-mast .river-detail-actions {
+  margin-block: 12px 20px;
+}
+
+@media (width <= 640px) {
+  .river-discovery-mast {
+    --river-mast-art: url("/freebies/assets/reference-river-mobile.avif");
+
+    background-position: center, center 38%;
+  }
+
+  .river-catalog-section :is(.river-card-grid, #river-catalog-results) .river-card {
+    gap: 9px;
+    padding: 14px;
+  }
+
+  .river-catalog-section .river-catalog-status-bar {
+    margin-bottom: 10px;
+  }
+
+  .river-catalog-section .river-card-thumb {
+    width: 45px;
+    height: 44px;
+  }
+
+  .river-discovery-mast .river-detail-hero-top {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .river-discovery-mast .river-detail-thumb {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+.river-lite-mode .river-discovery-mast {
+  --river-mast-art: none;
+}
+
+.river-catalog-status-bar [data-river-catalog-reset] {
+  flex: none;
+  white-space: nowrap;
+}
+
+.river-detail-crumb {
+  padding-block: 0 9px;
+}
+
+.river-discovery-mast [data-river-back-catalog] {
+  color: #edfbff;
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+}
+
+@media (width <= 360px) {
+  .river-catalog-section .river-card-thumb {
+    display: none;
+  }
+
+  .river-page-header.river-discovery-mast {
+    padding-block: 18px;
+  }
+}

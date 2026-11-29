@@ -59,6 +59,7 @@ test.describe('M2-M4 Discovery, Accessibility, Filipino, Lite Mode & Agent Endpo
 
     await page.goto(`${BASE_URL}/freebies/catalog/`, { waitUntil: 'domcontentloaded' });
     await expect(page.locator('body')).toHaveClass(/river-lite-mode/);
+    await page.locator('summary').filter({ hasText: 'Filters and sorting' }).click();
     await page.locator('#river-filter-no-account').check();
     await page.locator('#river-filter-commercial').check();
     await expect(page).toHaveURL(/no_account=1/);

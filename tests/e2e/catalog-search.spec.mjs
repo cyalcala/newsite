@@ -111,6 +111,7 @@ test.describe('Catalog & Search — Tier 1 (Happy Path)', () => {
       .poll(async () => (await getUniqueResourcePaths(page)).length)
       .toBeGreaterThan(0);
 
+    await page.locator('summary').filter({ hasText: 'Filters and sorting' }).click();
     const journeySelect = page.locator('select[name="journey"], [data-filter="journey"] select').first();
     const journeyChip = page.locator('a[href*="journey="], button[data-filter="journey"]').first();
 
@@ -225,6 +226,7 @@ test.describe('Catalog & Search — Tier 1 (Happy Path)', () => {
     expect(page1Hrefs.length).toBeGreaterThan(0);
 
     // Sort control (select or role button/tab)
+    await page.locator('summary').filter({ hasText: 'Filters and sorting' }).click();
     const sortSelect = page.locator('select[name="sort"]').first();
     const sortTabOrBtn = page.getByRole('button', { name: /sort/i }).first();
     if (await sortSelect.isVisible()) {
@@ -367,6 +369,7 @@ test.describe('Catalog & Search — Tier 1 (Happy Path)', () => {
     await expect(page.locator('main#main')).not.toContainText('Simulated Time-Limited Trial Tool');
 
     // Locate access/trial opt-in control (fail loudly if missing)
+    await page.locator('summary').filter({ hasText: 'Filters and sorting' }).click();
     const accessSelect = page.locator('select[name*="access" i]').first();
     const trialToggle = page
       .locator('input[type="checkbox"][name*="trial" i], input[value*="trial" i], button, label')

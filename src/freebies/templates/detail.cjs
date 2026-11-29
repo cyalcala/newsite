@@ -116,13 +116,12 @@ function renderActiveDetailPage(resource, data) {
     : '/freebies/og/catalog.png';
 
   const body = `
-<div class="river-container river-breadcrumbs">
-  <a href="/freebies/catalog/">← Back to catalog</a>
-</div>
-
 <article class="river-detail-article">
-  <section class="river-detail-glance" aria-labelledby="river-detail-heading">
+  <section class="river-detail-glance river-discovery-mast" aria-labelledby="river-detail-heading">
     <div class="river-container">
+      <div class="river-breadcrumbs river-detail-crumb">
+        <a data-river-back-catalog href="/freebies/catalog/">← Back to catalog</a>
+      </div>
       <div class="river-detail-hero-card">
         <div class="river-detail-hero-top">
           <img class="river-detail-thumb" src="${escapeAttr(fallbackAsset)}" alt="" width="120" height="96">
@@ -141,6 +140,14 @@ function renderActiveDetailPage(resource, data) {
 
         ${trialBanner}
 
+        <div class="river-detail-actions">
+          <a class="river-btn river-btn-primary" href="${escapeAttr(originalHref)}" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
+          <button type="button" class="river-btn river-btn-secondary" data-save-id="${escapeAttr(resource.stable_id)}" data-save-slug="${escapeAttr(resource.slug)}" data-save-title="${escapeAttr(resource.title)}" aria-pressed="false">Save</button>
+          <button type="button" class="river-btn river-btn-secondary" data-copy-text="${escapeAttr(originalHref !== '#' ? originalHref : shareUrl)}" data-copy-label="Upstream address copied to clipboard.">Copy upstream address</button>
+          <button type="button" class="river-btn river-btn-secondary" data-share-url="${escapeAttr(shareUrl)}" data-share-title="${escapeAttr(resource.title)}">Share</button>
+          <span class="river-share-status" data-river-share-status aria-live="polite"></span>
+        </div>
+
         <div class="river-access-disclosure">
           <h2>Access &amp; eligibility upfront</h2>
           <dl class="river-dl-grid">
@@ -156,13 +163,7 @@ function renderActiveDetailPage(resource, data) {
           </dl>
         </div>
 
-        <div class="river-detail-actions">
-          <a class="river-btn river-btn-primary" href="${escapeAttr(originalHref)}" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
-          <button type="button" class="river-btn river-btn-secondary" data-save-id="${escapeAttr(resource.stable_id)}" data-save-slug="${escapeAttr(resource.slug)}" data-save-title="${escapeAttr(resource.title)}" aria-pressed="false">Save</button>
-          <button type="button" class="river-btn river-btn-secondary" data-copy-text="${escapeAttr(originalHref !== '#' ? originalHref : shareUrl)}" data-copy-label="Upstream address copied to clipboard.">Copy upstream address</button>
-          <button type="button" class="river-btn river-btn-secondary" data-share-url="${escapeAttr(shareUrl)}" data-share-title="${escapeAttr(resource.title)}">Share</button>
-          <span class="river-share-status" data-river-share-status aria-live="polite"></span>
-        </div>
+
       </div>
     </div>
   </section>
@@ -252,6 +253,7 @@ function renderActiveDetailPage(resource, data) {
 
   return renderRiverPageShell({
     currentPath: detailPath,
+    scene: true,
     activeNav: resource.journeys && resource.journeys[0] ? resource.journeys[0] : 'discover',
     title: resource.title,
     description: resource.summary,
@@ -316,6 +318,7 @@ function renderUnavailableDetailPage(item, data) {
   return renderRiverPageShell({
     currentPath: detailPath,
     activeNav: 'discover',
+    scene: true,
     title: `${item.title} (${reasonLabel})`,
     description: `${item.title} has been ${item.reason} and is no longer listed in the active AI Freebies River catalog.`,
     robots: 'noindex, follow',

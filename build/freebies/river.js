@@ -69,13 +69,6 @@
     tutorial: 'Tutorial'
   };
 
-  const VERIFICATION_LABELS = {
-    discovered: 'Discovered',
-    source_verified: 'Source verified',
-    editorially_curated: 'Editorially curated',
-    hands_on_tested: 'Hands-on tested'
-  };
-
   function isSafeKey(key) {
     return typeof key === 'string' && key.length > 0 && !UNSAFE_KEYS.has(key);
   }
@@ -653,13 +646,8 @@
     const accessClass = item.access_class || 'unknown';
     const accessLabel = Object.hasOwn(ACCESS_LABELS, accessClass) ? ACCESS_LABELS[accessClass] : accessClass;
     const typeLabel = Object.hasOwn(RESOURCE_TYPE_LABELS, item.resource_type) ? RESOURCE_TYPE_LABELS[item.resource_type] : (item.resource_type || 'Resource');
-    const verLevel = item.verification_level || 'discovered';
-    const verLabel = Object.hasOwn(VERIFICATION_LABELS, verLevel) ? VERIFICATION_LABELS[verLevel] : verLevel;
-
     badges.appendChild(makeEl('span', 'river-badge ' + getAccessToneClass(accessClass), accessLabel));
     badges.appendChild(makeEl('span', 'river-badge river-badge-neutral', typeLabel));
-    badges.appendChild(makeEl('span', 'river-badge river-badge-neutral', item.license_spdx || 'See license'));
-    badges.appendChild(makeEl('span', 'river-badge river-badge-ver', verLabel));
     heading.appendChild(badges);
 
     const titleH3 = makeEl('h3', 'river-card-title');
@@ -679,8 +667,6 @@
     head.appendChild(heading);
     article.appendChild(head);
 
-    article.appendChild(makeEl('p', 'river-card-summary', item.summary || ''));
-
     const meta = makeEl('div', 'river-card-meta');
     const termsParts = [];
     if (item.registration_required === true || item.account_required === true) {
@@ -688,26 +674,29 @@
     } else if (item.registration_required === false && item.account_required === false) {
       termsParts.push('No account required');
     }
-    if (item.access_limits) termsParts.push(item.access_limits);
-    else if (item.free_portion) termsParts.push(item.free_portion);
+    const accessLimit = item.access_limits || item.free_portion;
+    const showLimitsBeforeAction = accessClass === 'free_trial';
+    if (showLimitsBeforeAction && accessLimit) termsParts.push(accessLimit);
     if (termsParts.length > 0) {
       meta.appendChild(makeEl('span', 'river-card-terms', termsParts.join(' · ')));
     }
     if (item.github_stars !== null && item.github_stars !== undefined) {
       meta.appendChild(makeEl('span', 'river-card-stars', 'GitHub stars: ' + Number(item.github_stars).toLocaleString('en-US')));
     }
+    if (meta.childElementCount) article.appendChild(meta);
+
+    const dateMeta = makeEl('div', 'river-card-meta');
     const verDate = formatHumanDate(item.last_verified_at);
     if (verDate) {
       const verSpan = makeEl('span', 'river-card-verified', 'Verified ');
       const timeEl = makeEl('time', '', verDate.human);
       timeEl.setAttribute('datetime', verDate.iso);
       verSpan.appendChild(timeEl);
-      meta.appendChild(verSpan);
+      dateMeta.appendChild(verSpan);
     }
-    article.appendChild(meta);
 
     const actions = makeEl('div', 'river-card-actions');
-    const origBtn = makeEl('a', 'river-btn river-btn-primary', 'Visit original ');
+    const origBtn = makeEl('a', 'river-btn river-btn-primary', 'Open original ');
     origBtn.href = originalHref;
     origBtn.target = '_blank';
     origBtn.rel = 'noopener noreferrer';
@@ -736,6 +725,9 @@
     actions.appendChild(shareBtn);
 
     article.appendChild(actions);
+    if (!showLimitsBeforeAction && accessLimit) article.appendChild(makeEl('p', 'river-card-summary', accessLimit));
+    article.appendChild(makeEl('p', 'river-card-summary', item.summary || ''));
+    if (verDate) article.appendChild(dateMeta);
     return article;
   }
 
@@ -953,6 +945,9 @@
     const commercialCheckbox = document.getElementById('river-filter-commercial');
     const localCheckbox = document.getElementById('river-filter-local');
     const viewToggleBtn = form.querySelector('[data-river-view-toggle]');
+    const filterDisclosure = form.querySelector('.river-filter-disclosure');
+    const filterCount = form.querySelector('[data-river-filter-count]');
+    const catalogReset = document.querySelector('[data-river-catalog-reset]');
     const countEl = document.getElementById('river-catalog-count');
     const liveEl = document.getElementById('river-catalog-live');
     const emptyEl = document.getElementById('river-catalog-empty');
@@ -1046,6 +1041,15 @@
     }
 
     function applyAndRender(syncUrl) {
+      if (filterCount) {
+        const activeCount = [
+          state.journey, state.type, state.access, state.level, state.device, state.effort,
+          state.sort !== 'latest', state.include_trials, state.no_account,
+          state.no_code, state.commercial, state.local
+        ].filter(Boolean).length;
+        filterCount.textContent = activeCount ? ' (' + activeCount + ' active)' : '';
+        if (catalogReset) catalogReset.hidden = !activeCount && !state.q && state.view !== 'compact';
+      }
       const filtered = filterCatalogItems(catalogItems, state, synonymsMap);
       const sorted = state.q && state.sort === 'latest' ? filtered : sortCatalogItems(filtered, state.sort);
       const paged = paginateItems(sorted, state.page, PAGE_SIZE);
@@ -1093,6 +1097,10 @@
       clearTimeout(searchTimer);
       readStateFromControls(true);
       applyAndRender(true);
+      if (e.submitter?.hasAttribute('data-river-show-results') && filterDisclosure) {
+        filterDisclosure.open = false;
+        countEl?.focus();
+      }
     });
 
     const changeControls = [
@@ -1500,6 +1508,13 @@
     initLiteToggle();
     initMotionToggle();
     initCatalog();
+    const backToCatalog = document.querySelector('[data-river-back-catalog]');
+    if (backToCatalog && document.referrer) {
+      const previousPage = new URL(document.referrer);
+      if (previousPage.origin === window.location.origin && previousPage.pathname === '/freebies/catalog/') {
+        backToCatalog.href = previousPage.pathname + previousPage.search;
+      }
+    }
     initAlternativesSearch();
     initDelegatedInteractions();
     syncSaveButtons();
