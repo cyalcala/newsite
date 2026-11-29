@@ -1,0 +1,96 @@
+{
+  "stable_id": "curated:comfyui-docs",
+  "slug": "comfyui-docs",
+  "title": "ComfyUI Official Documentation",
+  "summary": "Official docs for ComfyUI, an open-source node-based interface and inference engine for image, video, audio and 3D generation. Covers install on Windows, macOS and Linux, first generation, concepts and custom nodes.",
+  "canonical_url": "https://docs.comfy.org/",
+  "source_id": "comfy_docs",
+  "contributor": {
+    "name": "Comfy Org",
+    "url": "https://www.comfy.org/"
+  },
+  "resource_type": "tutorial",
+  "journeys": [
+    "learn",
+    "create",
+    "build"
+  ],
+  "categories": [
+    "ai-image",
+    "ai-video"
+  ],
+  "tags": [
+    "comfyui",
+    "node-based",
+    "docs",
+    "open-source"
+  ],
+  "use_cases": [
+    "Install ComfyUI and run a first workflow",
+    "Learn nodes, workflows and custom nodes"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "builders"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Docs are public. Running ComfyUI locally needs your own hardware; Comfy also has hosted products whose terms were not reviewed here.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Documentation free to read; local compute is the reader's cost.",
+    "region": null,
+    "free_portion": "Official documentation pages.",
+    "upsell": null,
+    "evidence_url": "https://docs.comfy.org/"
+  },
+  "license": {
+    "spdx": "GPL-3.0",
+    "code": "GPL-3.0 (docs repository Comfy-Org/docs, per GitHub API)",
+    "weights": null,
+    "content": "GPL-3.0 per GitHub repository metadata",
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/Comfy-Org/docs/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+    "gpu_required": false,
+    "phone_friendly": null,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-29T06:30:00.000Z",
+    "evidence_urls": [
+      "https://docs.comfy.org/",
+      "https://github.com/Comfy-Org/docs"
+    ]
+  },
+  "first_discovered_at": "2026-11-29T06:30:00.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-29T06:30:00.000Z",
+  "updated_at": "2026-11-29T06:30:00.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 84,
+    "reasons": [
+      "Docs fetched with HTTP 200",
+      "Docs repo licence read from GitHub API (GPL-3.0)",
+      "Link-only: GPL text not copied"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

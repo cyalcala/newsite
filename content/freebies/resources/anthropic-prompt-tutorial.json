@@ -50,7 +50,7 @@
     "spdx": null,
     "code": "Public tutorial notebooks (no top-level LICENSE file; API usage billed if run live)",
     "weights": null,
-    "content": null,
+    "content": "No licence declared: GitHub API reports license null for anthropics/prompt-eng-interactive-tutorial and no root LICENSE file was found (checked 2026-11-29). Reuse rights not granted; link only.",
     "commercial_use": "unknown",
     "evidence_url": "https://github.com/anthropics/prompt-eng-interactive-tutorial/blob/master/README.md"
   },

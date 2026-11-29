@@ -1,0 +1,96 @@
+{
+  "stable_id": "curated:openrouter-free-models",
+  "slug": "openrouter-free-models",
+  "title": "OpenRouter — free model variants (:free)",
+  "summary": "OpenRouter lists models whose ID ends in ':free'. Docs state 20 requests per minute and 50 or 1,000 requests per day depending on credits ever purchased. On 2026-11-29 the public models API listed 10 ':free' IDs, while the pricing page said '25+ free models'; check the live list.",
+  "canonical_url": "https://openrouter.ai/docs/api-reference/limits",
+  "source_id": "openrouter",
+  "contributor": {
+    "name": "OpenRouter",
+    "url": "https://openrouter.ai/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build",
+    "learn"
+  ],
+  "categories": [
+    "developer-resources",
+    "ai-agents"
+  ],
+  "tags": [
+    "openrouter",
+    "api",
+    "free-models",
+    "llm"
+  ],
+  "use_cases": [
+    "Try LLMs through one API without spending credits",
+    "Prototype agents under daily request caps"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "developers",
+    "builders"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "Free variants only: 20 requests/min; 50 requests/day if under 10 credits purchased all time, 1,000/day at 10 or more. Needs an OpenRouter account and API key. Which models are free changes; the live models API returned 10 ':free' IDs on 2026-11-29.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "No charge for :free models within limits; other models are paid.",
+    "region": null,
+    "free_portion": "Models whose ID ends in :free.",
+    "upsell": "Paid models and higher limits by purchasing credits.",
+    "evidence_url": "https://openrouter.ai/docs/api-reference/limits"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Each model has its own licence and provider terms; OpenRouter terms apply",
+    "commercial_use": "unknown",
+    "evidence_url": "https://openrouter.ai/terms"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": "Internet connection and an API key; no local GPU",
+    "gpu_required": false,
+    "phone_friendly": null,
+    "setup": "account_and_api_key"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-29T06:30:00.000Z",
+    "evidence_urls": [
+      "https://openrouter.ai/docs/api-reference/limits",
+      "https://openrouter.ai/pricing",
+      "https://openrouter.ai/api/v1/models"
+    ]
+  },
+  "first_discovered_at": "2026-11-29T06:30:00.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-29T06:30:00.000Z",
+  "updated_at": "2026-11-29T06:30:00.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 83,
+    "reasons": [
+      "Limits quoted from official docs (checked 2026-11-29)",
+      "Live API count of ':free' IDs recorded with date, not hardcoded",
+      "Volatile: re-verify before relying on limits"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

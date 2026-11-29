@@ -48,7 +48,7 @@
     "spdx": null,
     "code": "Public GitHub curriculum (no top-level LICENSE file)",
     "weights": null,
-    "content": "See upstream LICENSE",
+    "content": "No licence declared: GitHub API reports license null for DataTalksClub/llm-zoomcamp and no root LICENSE file was found (checked 2026-11-29). Reuse rights not granted; link only.",
     "commercial_use": "unknown",
     "evidence_url": "https://github.com/DataTalksClub/llm-zoomcamp/blob/main/README.md"
   },

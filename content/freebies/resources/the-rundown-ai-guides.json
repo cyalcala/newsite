@@ -1,0 +1,97 @@
+{
+  "stable_id": "curated:the-rundown-ai-guides",
+  "slug": "the-rundown-ai-guides",
+  "title": "The Rundown AI — free step-by-step AI guides",
+  "summary": "Guide library from The Rundown University. Its guides page states '227 free step-by-step guides' and that guides are free. Courses are free to start; recordings and the rest of each course need Pro.",
+  "canonical_url": "https://app.therundown.ai/guides",
+  "source_id": "therundown_ai",
+  "contributor": {
+    "name": "The Rundown AI",
+    "url": "https://www.therundown.ai/"
+  },
+  "resource_type": "free_guide",
+  "journeys": [
+    "learn",
+    "earn"
+  ],
+  "categories": [
+    "generative-ai",
+    "ai-fundamentals"
+  ],
+  "tags": [
+    "guides",
+    "how-to",
+    "chatgpt",
+    "claude",
+    "gemini"
+  ],
+  "use_cases": [
+    "Follow task-based guides for ChatGPT, Claude, Gemini and Perplexity",
+    "Learn practical AI workflows for work"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "beginners",
+    "professionals",
+    "students"
+  ],
+  "access": {
+    "class": "free_public_with_optional_paid",
+    "limits": "Guides are labelled Free. Courses are 'Free to start'; Pro opens the rest of each course and every recording. Whether guides need a login to read was not tested beyond the listing page.",
+    "registration_required": null,
+    "account_required": null,
+    "cost_notes": "Guides free; Pro plan is optional and priced separately.",
+    "region": null,
+    "free_portion": "227 free step-by-step guides (count as stated on the guides page, 2026-11-29).",
+    "upsell": "Pro: remaining course lessons, workshop recordings, Workflow Hub for teams.",
+    "evidence_url": "https://app.therundown.ai/guides"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "unknown",
+    "evidence_url": "https://www.therundown.ai/"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+    "gpu_required": false,
+    "phone_friendly": null,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-29T06:30:00.000Z",
+    "evidence_urls": [
+      "https://app.therundown.ai/guides",
+      "https://www.therundown.ai/guides"
+    ]
+  },
+  "first_discovered_at": "2026-11-29T06:30:00.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-29T06:30:00.000Z",
+  "updated_at": "2026-11-29T06:30:00.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 82,
+    "reasons": [
+      "Guides page states guides are free and counts 227",
+      "Optional paid Pro tier disclosed",
+      "Link-only: guide text is not copied"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

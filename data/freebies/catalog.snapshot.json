@@ -1,22 +1,22 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": 3,
-  "generated_at": "2026-11-28T15:00:55.438Z",
-  "last_success_at": "2026-11-28T15:00:55.116Z",
-  "last_attempt_at": "2026-11-28T15:00:55.116Z",
+  "catalog_version": 5,
+  "generated_at": "2026-11-29T06:29:37.324Z",
+  "last_success_at": "2026-11-29T06:28:48.439Z",
+  "last_attempt_at": "2026-11-29T06:28:49.320Z",
   "pipeline_status": "ok",
   "counts": {
-    "active": 247,
-    "fetched": 980,
-    "observed": 247,
-    "qualified": 247,
+    "active": 259,
+    "fetched": 259,
+    "observed": 259,
+    "qualified": 259,
     "held": 0,
     "quarantined": 0,
     "withdrawn": 0,
     "expired": 0,
-    "first_published": 247,
-    "updated": 1,
-    "replayed": 248
+    "first_published": 259,
+    "updated": 5,
+    "replayed": 259
   },
   "resources": [
     {
@@ -8771,7 +8771,7 @@
         "spdx": null,
         "code": "Public GitHub curriculum (no top-level LICENSE file)",
         "weights": null,
-        "content": "See upstream LICENSE",
+        "content": "No licence declared: GitHub API reports license null for DataTalksClub/data-engi",
         "commercial_use": "unknown",
         "evidence_url": "https://github.com/DataTalksClub/data-engineering-zoomcamp/blob/main/README.md"
       },
@@ -8798,7 +8798,7 @@
       "first_discovered_at": "2026-11-28T03:16:46.079Z",
       "upstream_updated_at": "2026-11-26T16:24:21Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:29:37.324Z",
       "metrics": {
         "github_stars": 47123,
         "forks": 9097,
@@ -8822,7 +8822,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -8875,7 +8875,7 @@
         "spdx": null,
         "code": "Public GitHub curriculum (no top-level LICENSE file)",
         "weights": null,
-        "content": "See upstream LICENSE",
+        "content": "No licence declared: GitHub API reports license null for DataTalksClub/llm-zoomc",
         "commercial_use": "unknown",
         "evidence_url": "https://github.com/DataTalksClub/llm-zoomcamp/blob/main/README.md"
       },
@@ -8902,7 +8902,7 @@
       "first_discovered_at": "2026-11-28T03:16:45.655Z",
       "upstream_updated_at": "2026-11-26T16:55:59Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:29:37.324Z",
       "metrics": {
         "github_stars": 7775,
         "forks": 1440,
@@ -8926,7 +8926,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -8977,7 +8977,7 @@
         "spdx": null,
         "code": "Public GitHub curriculum (no top-level LICENSE file)",
         "weights": null,
-        "content": "See upstream LICENSE",
+        "content": "No licence declared: GitHub API reports license null for DataTalksClub/machine-l",
         "commercial_use": "unknown",
         "evidence_url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/main/README.md"
       },
@@ -9004,7 +9004,7 @@
       "first_discovered_at": "2026-11-28T03:16:45.941Z",
       "upstream_updated_at": "2026-11-26T16:24:29Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:29:37.324Z",
       "metrics": {
         "github_stars": 15033,
         "forks": 3322,
@@ -9028,7 +9028,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -10665,7 +10665,7 @@
         "spdx": null,
         "code": "Public tutorial notebooks (no top-level LICENSE file; API usage billed if run li",
         "weights": null,
-        "content": null,
+        "content": "No licence declared: GitHub API reports license null for anthropics/prompt-eng-i",
         "commercial_use": "unknown",
         "evidence_url": "https://github.com/anthropics/prompt-eng-interactive-tutorial/blob/master/README.md"
       },
@@ -10692,7 +10692,7 @@
       "first_discovered_at": "2026-11-28T03:16:46.476Z",
       "upstream_updated_at": "2026-08-28T05:31:39Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:29:37.324Z",
       "metrics": {
         "github_stars": 39930,
         "forks": 4463,
@@ -10718,7 +10718,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -24349,7 +24349,7 @@
         "spdx": null,
         "code": "No explicit LICENSE file in repository (link only, do not redistribute)",
         "weights": null,
-        "content": null,
+        "content": "No licence declared: GitHub API reports license null for fastai/course22 and no",
         "commercial_use": "unknown",
         "evidence_url": "https://github.com/fastai/course22/blob/master/README.md"
       },
@@ -24376,7 +24376,7 @@
       "first_discovered_at": "2026-11-28T03:16:45.067Z",
       "upstream_updated_at": "2024-10-08T01:46:50Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:29:37.324Z",
       "metrics": {
         "github_stars": 3768,
         "forks": 1350,
@@ -24399,7 +24399,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -24583,10 +24583,1243 @@
       "suppressed": false,
       "content_version": 1,
       "safety_flags": []
+    },
+    {
+      "stable_id": "curated:bens-bites",
+      "slug": "bens-bites",
+      "title": "Ben's Bites — AI newsletter archive",
+      "summary": "Substack newsletter on AI products and founders (publication states 119,000+ subscribers). In a 25-post archive sample on 2026-11-29 every post was marked audience 'everyone' (publicly readable).",
+      "canonical_url": "https://www.bensbites.com/",
+      "source_id": "bens_bites",
+      "contributor": {
+        "name": "Ben's Bites",
+        "url": "https://www.bensbites.com/"
+      },
+      "resource_type": "public_creator_resource",
+      "journeys": [
+        "learn",
+        "connect"
+      ],
+      "categories": [
+        "generative-ai",
+        "communities"
+      ],
+      "tags": [
+        "newsletter",
+        "ai-news",
+        "substack"
+      ],
+      "use_cases": [
+        "Follow AI product launches and commentary"
+      ],
+      "skill_level": "all_levels",
+      "audience": [
+        "beginners",
+        "builders",
+        "creators"
+      ],
+      "access": {
+        "class": "free_hosted_no_expiry",
+        "limits": "Newest 25 archive posts were all public (audience 'everyone') on 2026-11-29; whether a paid tier exists was not verified. Email subscription is optional for reading.",
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "Reading public posts costs nothing; Substack subscribe form is by email.",
+        "region": null,
+        "free_portion": "Public newsletter posts on bensbites.com.",
+        "upsell": null,
+        "evidence_url": "https://www.bensbites.com/api/v1/archive?limit=25&sort=new"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Proprietary / Upstream Terms",
+        "commercial_use": "unknown",
+        "evidence_url": "https://substack.com/tos"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+        "gpu_required": false,
+        "phone_friendly": null,
+        "setup": "web_browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-11-29T06:30:00.000Z",
+        "evidence_urls": [
+          "https://www.bensbites.com/",
+          "https://www.bensbites.com/api/v1/archive?limit=25&sort=new"
+        ]
+      },
+      "first_discovered_at": "2026-11-29T06:30:00.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:28:44.367Z",
+      "metrics": null,
+      "rank": {
+        "score": 64.5,
+        "reasons": [
+          "Quality rubric 75/100",
+          "Verification level: source_verified",
+          "Permanent/open access (free_hosted_no_expiry)"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:cloudflare-workers-ai-free-tier",
+      "slug": "cloudflare-workers-ai-free-tier",
+      "title": "Cloudflare Workers AI — 10,000 free Neurons per day",
+      "summary": "Workers AI is included in the Free and Paid Workers plans. The pricing page states a free allocation of 10,000 Neurons per day, resetting at 00:00 UTC, and $0.011 per 1,000 Neurons above that on the Paid plan.",
+      "canonical_url": "https://developers.cloudflare.com/workers-ai/platform/pricing",
+      "source_id": "cloudflare_workers_ai",
+      "contributor": {
+        "name": "Cloudflare",
+        "url": "https://developers.cloudflare.com/workers-ai"
+      },
+      "resource_type": "tool",
+      "journeys": [
+        "build"
+      ],
+      "categories": [
+        "developer-resources",
+        "ai-agents"
+      ],
+      "tags": [
+        "cloudflare",
+        "workers-ai",
+        "inference",
+        "free-tier"
+      ],
+      "use_cases": [
+        "Run hosted open models from a Worker within the free daily allocation"
+      ],
+      "skill_level": "intermediate",
+      "audience": [
+        "developers",
+        "builders"
+      ],
+      "access": {
+        "class": "free_tier_limited",
+        "limits": "Free allocation of 10,000 Neurons per day; usage beyond that requires the Workers Paid plan, and further operations fail with an error when a limit is hit. A Cloudflare account is needed.",
+        "registration_required": true,
+        "account_required": true,
+        "cost_notes": "Free up to 10,000 Neurons/day; $0.011 per 1,000 Neurons on Paid.",
+        "region": null,
+        "free_portion": "10,000 Neurons per day on the Workers Free plan.",
+        "upsell": "Workers Paid plan for additional Neurons.",
+        "evidence_url": "https://developers.cloudflare.com/workers-ai/platform/pricing"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Proprietary / Upstream Terms",
+        "commercial_use": "unknown",
+        "evidence_url": "https://developers.cloudflare.com/workers-ai/platform/pricing"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": "Internet connection; no local GPU",
+        "gpu_required": false,
+        "phone_friendly": null,
+        "setup": "account_and_api_token"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-11-29T06:30:00.000Z",
+        "evidence_urls": [
+          "https://developers.cloudflare.com/workers-ai/platform/pricing"
+        ]
+      },
+      "first_discovered_at": "2026-11-29T06:30:00.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:28:44.367Z",
+      "metrics": null,
+      "rank": {
+        "score": 56.4,
+        "reasons": [
+          "Quality rubric 72/100",
+          "Verification level: source_verified"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:comfyui-docs",
+      "slug": "comfyui-docs",
+      "title": "ComfyUI Official Documentation",
+      "summary": "Official docs for ComfyUI, an open-source node-based interface and inference engine for image, video, audio and 3D generation. Covers install on Windows, macOS and Linux, first generation, concepts and custom nodes.",
+      "canonical_url": "https://docs.comfy.org/",
+      "source_id": "comfy_docs",
+      "contributor": {
+        "name": "Comfy Org",
+        "url": "https://www.comfy.org/"
+      },
+      "resource_type": "tutorial",
+      "journeys": [
+        "learn",
+        "create",
+        "build"
+      ],
+      "categories": [
+        "ai-image",
+        "ai-video"
+      ],
+      "tags": [
+        "comfyui",
+        "node-based",
+        "docs",
+        "open-source"
+      ],
+      "use_cases": [
+        "Install ComfyUI and run a first workflow",
+        "Learn nodes, workflows and custom nodes"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "creators",
+        "builders"
+      ],
+      "access": {
+        "class": "free_hosted_no_expiry",
+        "limits": "Docs are public. Running ComfyUI locally needs your own hardware; Comfy also has hosted products whose terms were not reviewed here.",
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "Documentation free to read; local compute is the reader's cost.",
+        "region": null,
+        "free_portion": "Official documentation pages.",
+        "upsell": null,
+        "evidence_url": "https://docs.comfy.org/"
+      },
+      "license": {
+        "spdx": "GPL-3.0",
+        "code": "GPL-3.0 (docs repository Comfy-Org/docs, per GitHub API)",
+        "weights": null,
+        "content": "GPL-3.0 per GitHub repository metadata",
+        "commercial_use": "allowed",
+        "evidence_url": "https://github.com/Comfy-Org/docs/blob/main/LICENSE"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+        "gpu_required": false,
+        "phone_friendly": null,
+        "setup": "web_browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-11-29T06:30:00.000Z",
+        "evidence_urls": [
+          "https://docs.comfy.org/",
+          "https://github.com/Comfy-Org/docs"
+        ]
+      },
+      "first_discovered_at": "2026-11-29T06:30:00.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:28:44.367Z",
+      "metrics": null,
+      "rank": {
+        "score": 65.2,
+        "reasons": [
+          "Quality rubric 76/100",
+          "Verification level: source_verified",
+          "Permanent/open access (free_hosted_no_expiry)"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:curious-refuge",
+      "slug": "curious-refuge",
+      "title": "Curious Refuge — AI filmmaking school (free newsletter, paid courses)",
+      "summary": "AI storytelling school describing itself as based in a working Hollywood studio. Courses are sold as a paid membership; the site offers a free weekly newsletter and a 'Try Free' entry whose terms were not detailed on the page.",
+      "canonical_url": "https://curiousrefuge.com/",
+      "source_id": "curious_refuge",
+      "contributor": {
+        "name": "Curious Refuge",
+        "url": "https://curiousrefuge.com/"
+      },
+      "resource_type": "public_creator_resource",
+      "journeys": [
+        "learn",
+        "create"
+      ],
+      "categories": [
+        "ai-video",
+        "generative-ai"
+      ],
+      "tags": [
+        "filmmaking",
+        "newsletter",
+        "paid-courses"
+      ],
+      "use_cases": [
+        "Follow a free weekly AI film news newsletter",
+        "Compare with paid course options before committing"
+      ],
+      "skill_level": "all_levels",
+      "audience": [
+        "creators",
+        "filmmakers"
+      ],
+      "access": {
+        "class": "freemium",
+        "limits": "Free: weekly newsletter sign-up ('Sign up for free'). Courses and coaching are in a paid membership with a 7-day happiness guarantee. What 'Try Free' includes was not stated on the home page, so it is not described here.",
+        "registration_required": true,
+        "account_required": null,
+        "cost_notes": "Membership pricing not captured; do not assume courses are free.",
+        "region": null,
+        "free_portion": "Weekly AI film news newsletter (email sign-up).",
+        "upsell": "Membership: courses, coaching, workshops, community.",
+        "evidence_url": "https://curiousrefuge.com/"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Proprietary / Upstream Terms",
+        "commercial_use": "unknown",
+        "evidence_url": "https://curiousrefuge.com/"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+        "gpu_required": false,
+        "phone_friendly": null,
+        "setup": "web_browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-11-29T06:30:00.000Z",
+        "evidence_urls": [
+          "https://curiousrefuge.com/"
+        ]
+      },
+      "first_discovered_at": "2026-11-29T06:30:00.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:28:44.367Z",
+      "metrics": null,
+      "rank": {
+        "score": 53.6,
+        "reasons": [
+          "Quality rubric 68/100",
+          "Verification level: source_verified"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:freesound",
+      "slug": "freesound",
+      "title": "Freesound — collaborative database of CC-licensed sounds",
+      "summary": "Collaborative sound library run since 2005 from Universitat Pompeu Fabra. Each sound carries CC0, CC BY or CC BY-NC; BY requires credit and BY-NC excludes commercial use. Downloads require a registered, logged-in account.",
+      "canonical_url": "https://freesound.org/",
+      "source_id": "freesound",
+      "contributor": {
+        "name": "Freesound (Music Technology Group, UPF)",
+        "url": "https://freesound.org/"
+      },
+      "resource_type": "public_creator_resource",
+      "journeys": [
+        "create"
+      ],
+      "categories": [
+        "ai-audio"
+      ],
+      "tags": [
+        "sound-effects",
+        "creative-commons",
+        "cc0",
+        "audio-samples"
+      ],
+      "use_cases": [
+        "Find sounds for video, games and music",
+        "Check each sound licence before reuse"
+      ],
+      "skill_level": "all_levels",
+      "audience": [
+        "creators",
+        "musicians",
+        "video_editors"
+      ],
+      "access": {
+        "class": "genuinely_free_membership",
+        "limits": "Free account needed to download. Licence varies per sound (CC0 / CC BY 4.0 / CC BY-NC 4.0); credit is needed for BY and NC sounds cannot be used commercially. AI-training use is allowed only if each sound's licence is respected.",
+        "registration_required": true,
+        "account_required": true,
+        "cost_notes": "No fee stated; some donations requested.",
+        "region": null,
+        "free_portion": "Sounds under CC0, CC BY and CC BY-NC licences.",
+        "upsell": null,
+        "evidence_url": "https://freesound.org/help/faq"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Per-sound CC0 / CC BY 4.0 / CC BY-NC 4.0",
+        "commercial_use": "restricted",
+        "evidence_url": "https://freesound.org/help/faq"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+        "gpu_required": false,
+        "phone_friendly": null,
+        "setup": "web_browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-11-29T06:30:00.000Z",
+        "evidence_urls": [
+          "https://freesound.org/help/faq"
+        ]
+      },
+      "first_discovered_at": "2026-11-29T06:30:00.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:28:44.367Z",
+      "metrics": null,
+      "rank": {
+        "score": 57.1,
+        "reasons": [
+          "Quality rubric 73/100",
+          "Verification level: source_verified"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:gemini-api-free-tier",
+      "slug": "gemini-api-free-tier",
+      "title": "Gemini Developer API — free tier pricing and limits",
+      "summary": "Google's Gemini API pricing page says you can start building free of charge with limited access to certain models; some newer models are not on the Free tier. Free-tier content may be used to improve Google products.",
+      "canonical_url": "https://aistudio.google.com/docs/pricing",
+      "source_id": "google_gemini_api",
+      "contributor": {
+        "name": "Google",
+        "url": "https://aistudio.google.com/"
+      },
+      "resource_type": "tool",
+      "journeys": [
+        "build",
+        "learn"
+      ],
+      "categories": [
+        "developer-resources",
+        "generative-ai"
+      ],
+      "tags": [
+        "gemini",
+        "api",
+        "free-tier",
+        "google-ai-studio"
+      ],
+      "use_cases": [
+        "Prototype with Gemini models at no cost within limits",
+        "Check which models are on the Free tier first"
+      ],
+      "skill_level": "intermediate",
+      "audience": [
+        "developers",
+        "builders"
+      ],
+      "access": {
+        "class": "free_tier_limited",
+        "limits": "Free tier: limited access to certain models, free input and output tokens, AI Studio access; rate limits apply and a Google Cloud project or free trial is needed. Some models are Paid-only. Free-tier content may be used to improve Google products. Limits change; see the rate-limits page.",
+        "registration_required": true,
+        "account_required": true,
+        "cost_notes": "Free tier has no per-token charge; Paid tier billed per 1M tokens.",
+        "region": null,
+        "free_portion": "Free tier on certain Gemini models plus Google AI Studio.",
+        "upsell": "Paid tier with higher limits and more models.",
+        "evidence_url": "https://aistudio.google.com/docs/pricing"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Proprietary / Upstream Terms",
+        "commercial_use": "unknown",
+        "evidence_url": "https://aistudio.google.com/docs/pricing"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": "Internet connection and an API key; no local GPU",
+        "gpu_required": false,
+        "phone_friendly": null,
+        "setup": "account_and_api_key"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-11-29T06:30:00.000Z",
+        "evidence_urls": [
+          "https://aistudio.google.com/docs/pricing",
+          "https://aistudio.google.com/docs/rate-limits"
+        ]
+      },
+      "first_discovered_at": "2026-11-29T06:30:00.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:28:44.367Z",
+      "metrics": null,
+      "rank": {
+        "score": 56.4,
+        "reasons": [
+          "Quality rubric 72/100",
+          "Verification level: source_verified"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:langflow",
+      "slug": "langflow",
+      "title": "Langflow — open-source visual builder for AI agents and RAG",
+      "summary": "Open-source, Python-based framework with a visual editor for building AI applications, agents and MCP flows. Docs state it does not force a specific LLM or vector store.",
+      "canonical_url": "https://docs.langflow.org/",
+      "source_id": "langflow_docs",
+      "contributor": {
+        "name": "Langflow",
+        "url": "https://docs.langflow.org/"
+      },
+      "resource_type": "tool",
+      "journeys": [
+        "build",
+        "learn"
+      ],
+      "categories": [
+        "ai-agents",
+        "no-code"
+      ],
+      "tags": [
+        "langflow",
+        "agents",
+        "mcp",
+        "rag",
+        "visual-builder"
+      ],
+      "use_cases": [
+        "Prototype agent and RAG flows visually",
+        "Serve flows as APIs or MCP tools"
+      ],
+      "skill_level": "intermediate",
+      "audience": [
+        "builders",
+        "developers"
+      ],
+      "access": {
+        "class": "osi_open_source",
+        "limits": "Free software you run yourself; model API keys and compute are your own cost. Langflow Desktop and hosted options exist but were not reviewed.",
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "No software fee; LLM provider and hosting costs may apply.",
+        "region": null,
+        "free_portion": "MIT-licensed open-source framework and public docs.",
+        "upsell": null,
+        "evidence_url": "https://github.com/langflow-ai/langflow/blob/main/LICENSE"
+      },
+      "license": {
+        "spdx": "MIT",
+        "code": "MIT",
+        "weights": null,
+        "content": "Docs: not separately licensed in what was read",
+        "commercial_use": "allowed",
+        "evidence_url": "https://github.com/langflow-ai/langflow/blob/main/LICENSE"
+      },
+      "requirements": {
+        "os": [
+          "cross_platform"
+        ],
+        "hardware": null,
+        "gpu_required": null,
+        "phone_friendly": false,
+        "setup": "pip_or_desktop_install"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-11-29T06:30:00.000Z",
+        "evidence_urls": [
+          "https://docs.langflow.org/",
+          "https://github.com/langflow-ai/langflow/blob/main/LICENSE"
+        ]
+      },
+      "first_discovered_at": "2026-11-29T06:30:00.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:28:44.367Z",
+      "metrics": null,
+      "rank": {
+        "score": 63.1,
+        "reasons": [
+          "Quality rubric 73/100",
+          "Verification level: source_verified",
+          "Permanent/open access (osi_open_source)"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:mixkit",
+      "slug": "mixkit",
+      "title": "Mixkit — free stock video, music and sound effects",
+      "summary": "Envato-run library of free stock video, music, sound effects and templates. The licence page says items can be used in commercial and non-commercial projects, with a separate licence per item type, including a 'Stock Video Restricted License'.",
+      "canonical_url": "https://mixkit.co/",
+      "source_id": "mixkit",
+      "contributor": {
+        "name": "Mixkit (Envato)",
+        "url": "https://mixkit.co/"
+      },
+      "resource_type": "public_creator_resource",
+      "journeys": [
+        "create"
+      ],
+      "categories": [
+        "video-editing",
+        "ai-audio"
+      ],
+      "tags": [
+        "stock-video",
+        "stock-music",
+        "sound-effects",
+        "royalty-free"
+      ],
+      "use_cases": [
+        "Find free clips, music and sound effects for edits"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "creators",
+        "video_editors"
+      ],
+      "access": {
+        "class": "free_hosted_no_expiry",
+        "limits": "Free items under per-type Mixkit licences; some video falls under a 'Restricted' licence. Check the licence shown on each item. Whether downloads need an account was not verified.",
+        "registration_required": null,
+        "account_required": null,
+        "cost_notes": "Free items only; Envato promotes a paid unlimited subscription separately.",
+        "region": null,
+        "free_portion": "Free stock video, music, sound effects, templates.",
+        "upsell": "Envato Elements subscription (paid).",
+        "evidence_url": "https://mixkit.co/license"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Mixkit licences per item type (Free / Restricted)",
+        "commercial_use": "allowed",
+        "evidence_url": "https://mixkit.co/license"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+        "gpu_required": false,
+        "phone_friendly": null,
+        "setup": "web_browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-11-29T06:30:00.000Z",
+        "evidence_urls": [
+          "https://mixkit.co/license",
+          "https://mixkit.co/"
+        ]
+      },
+      "first_discovered_at": "2026-11-29T06:30:00.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:28:44.367Z",
+      "metrics": null,
+      "rank": {
+        "score": 65.2,
+        "reasons": [
+          "Quality rubric 76/100",
+          "Verification level: source_verified",
+          "Permanent/open access (free_hosted_no_expiry)"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:openai-academy",
+      "slug": "openai-academy",
+      "title": "OpenAI Academy — public courses, events and collections",
+      "summary": "OpenAI's learning hub with live and on-demand events and topic collections for work, builders, education and public service. Public collection pages are readable without signing in; pages fetched did not state a price.",
+      "canonical_url": "https://academy.openai.com/",
+      "source_id": "openai_academy",
+      "contributor": {
+        "name": "OpenAI",
+        "url": "https://openai.com/"
+      },
+      "resource_type": "public_course",
+      "journeys": [
+        "learn",
+        "build"
+      ],
+      "categories": [
+        "ai-fundamentals",
+        "generative-ai"
+      ],
+      "tags": [
+        "openai",
+        "chatgpt",
+        "codex",
+        "events"
+      ],
+      "use_cases": [
+        "Learn ChatGPT and Codex workflows",
+        "Join livestream events and watch replays"
+      ],
+      "skill_level": "all_levels",
+      "audience": [
+        "beginners",
+        "professionals",
+        "educators",
+        "builders"
+      ],
+      "access": {
+        "class": "free_hosted_no_expiry",
+        "limits": "Public collection pages load without sign-in. No price statement found on pages fetched 2026-11-29; individual courses and events were not each checked, and event registration is required. Using ChatGPT or the API for the exercises may have its own limits and costs.",
+        "registration_required": null,
+        "account_required": null,
+        "cost_notes": "No fee stated on the public pages; product usage limits are separate.",
+        "region": null,
+        "free_portion": "Publicly readable collections, guides and recorded sessions.",
+        "upsell": null,
+        "evidence_url": "https://academy.openai.com/public/collections/government"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Proprietary / Upstream Terms",
+        "commercial_use": "unknown",
+        "evidence_url": "https://academy.openai.com/"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+        "gpu_required": false,
+        "phone_friendly": null,
+        "setup": "web_browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-11-29T06:30:00.000Z",
+        "evidence_urls": [
+          "https://academy.openai.com/",
+          "https://academy.openai.com/public/collections/government"
+        ]
+      },
+      "first_discovered_at": "2026-11-29T06:30:00.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:28:44.367Z",
+      "metrics": null,
+      "rank": {
+        "score": 64.5,
+        "reasons": [
+          "Quality rubric 75/100",
+          "Verification level: source_verified",
+          "Permanent/open access (free_hosted_no_expiry)"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:openrouter-free-models",
+      "slug": "openrouter-free-models",
+      "title": "OpenRouter — free model variants (:free)",
+      "summary": "OpenRouter lists models whose ID ends in ':free'. Docs state 20 requests per minute and 50 or 1,000 requests per day depending on credits ever purchased. On 2026-11-29 the public models API listed 10 ':free' IDs, while the pricing page said '25+ free models'; check the live list.",
+      "canonical_url": "https://openrouter.ai/docs/api-reference/limits",
+      "source_id": "openrouter",
+      "contributor": {
+        "name": "OpenRouter",
+        "url": "https://openrouter.ai/"
+      },
+      "resource_type": "tool",
+      "journeys": [
+        "build",
+        "learn"
+      ],
+      "categories": [
+        "developer-resources",
+        "ai-agents"
+      ],
+      "tags": [
+        "openrouter",
+        "api",
+        "free-models",
+        "llm"
+      ],
+      "use_cases": [
+        "Try LLMs through one API without spending credits",
+        "Prototype agents under daily request caps"
+      ],
+      "skill_level": "intermediate",
+      "audience": [
+        "developers",
+        "builders"
+      ],
+      "access": {
+        "class": "free_tier_limited",
+        "limits": "Free variants only: 20 requests/min; 50 requests/day if under 10 credits purchased all time, 1,000/day at 10 or more. Needs an OpenRouter account and API key. Which models are free changes; the live models API returned 10 ':free' IDs on 2026-11-29.",
+        "registration_required": true,
+        "account_required": true,
+        "cost_notes": "No charge for :free models within limits; other models are paid.",
+        "region": null,
+        "free_portion": "Models whose ID ends in :free.",
+        "upsell": "Paid models and higher limits by purchasing credits.",
+        "evidence_url": "https://openrouter.ai/docs/api-reference/limits"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Each model has its own licence and provider terms; OpenRouter terms apply",
+        "commercial_use": "unknown",
+        "evidence_url": "https://openrouter.ai/terms"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": "Internet connection and an API key; no local GPU",
+        "gpu_required": false,
+        "phone_friendly": null,
+        "setup": "account_and_api_key"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-11-29T06:30:00.000Z",
+        "evidence_urls": [
+          "https://openrouter.ai/docs/api-reference/limits",
+          "https://openrouter.ai/pricing",
+          "https://openrouter.ai/api/v1/models"
+        ]
+      },
+      "first_discovered_at": "2026-11-29T06:30:00.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:28:44.367Z",
+      "metrics": null,
+      "rank": {
+        "score": 56.4,
+        "reasons": [
+          "Quality rubric 72/100",
+          "Verification level: source_verified"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:the-rundown-ai-guides",
+      "slug": "the-rundown-ai-guides",
+      "title": "The Rundown AI — free step-by-step AI guides",
+      "summary": "Guide library from The Rundown University. Its guides page states '227 free step-by-step guides' and that guides are free. Courses are free to start; recordings and the rest of each course need Pro.",
+      "canonical_url": "https://app.therundown.ai/guides",
+      "source_id": "therundown_ai",
+      "contributor": {
+        "name": "The Rundown AI",
+        "url": "https://www.therundown.ai/"
+      },
+      "resource_type": "free_guide",
+      "journeys": [
+        "learn",
+        "earn"
+      ],
+      "categories": [
+        "generative-ai",
+        "ai-fundamentals"
+      ],
+      "tags": [
+        "guides",
+        "how-to",
+        "chatgpt",
+        "claude",
+        "gemini"
+      ],
+      "use_cases": [
+        "Follow task-based guides for ChatGPT, Claude, Gemini and Perplexity",
+        "Learn practical AI workflows for work"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "beginners",
+        "professionals",
+        "students"
+      ],
+      "access": {
+        "class": "free_public_with_optional_paid",
+        "limits": "Guides are labelled Free. Courses are 'Free to start'; Pro opens the rest of each course and every recording. Whether guides need a login to read was not tested beyond the listing page.",
+        "registration_required": null,
+        "account_required": null,
+        "cost_notes": "Guides free; Pro plan is optional and priced separately.",
+        "region": null,
+        "free_portion": "227 free step-by-step guides (count as stated on the guides page, 2026-11-29).",
+        "upsell": "Pro: remaining course lessons, workshop recordings, Workflow Hub for teams.",
+        "evidence_url": "https://app.therundown.ai/guides"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Proprietary / Upstream Terms",
+        "commercial_use": "unknown",
+        "evidence_url": "https://www.therundown.ai/"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+        "gpu_required": false,
+        "phone_friendly": null,
+        "setup": "web_browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-11-29T06:30:00.000Z",
+        "evidence_urls": [
+          "https://app.therundown.ai/guides",
+          "https://www.therundown.ai/guides"
+        ]
+      },
+      "first_discovered_at": "2026-11-29T06:30:00.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:28:44.367Z",
+      "metrics": null,
+      "rank": {
+        "score": 55,
+        "reasons": [
+          "Quality rubric 70/100",
+          "Verification level: source_verified"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:vibe-coders-ph",
+      "slug": "vibe-coders-ph",
+      "title": "Vibe Coders PH — Filipino AI builder community",
+      "summary": "Filipino, remote-first community for building with AI tools. Its FAQ says the Discord community, blog and guides are free and that the AI Builder Cohort is a paid, mentor-led program (Cohort 2 waitlist; pricing not announced).",
+      "canonical_url": "https://www.vibecoders.ph/",
+      "source_id": "vibecoders_ph",
+      "contributor": {
+        "name": "Vibe Coders PH",
+        "url": "https://www.vibecoders.ph/"
+      },
+      "resource_type": "free_community",
+      "journeys": [
+        "connect",
+        "learn",
+        "build"
+      ],
+      "categories": [
+        "communities",
+        "filipino-va"
+      ],
+      "tags": [
+        "philippines",
+        "vibe-coding",
+        "discord",
+        "community"
+      ],
+      "use_cases": [
+        "Join a Filipino AI builder community",
+        "Try the free 7-day challenge and beginner guides"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "beginners",
+        "filipino_builders",
+        "creators"
+      ],
+      "access": {
+        "class": "free_public_with_optional_paid",
+        "limits": "Community, blog and guides free per the site FAQ. The AI Builder Cohort is paid with unannounced pricing. Joining Discord requires a Discord account; in-person events occur in Metro Manila.",
+        "registration_required": null,
+        "account_required": true,
+        "cost_notes": "Free community and guides; cohort is paid.",
+        "region": "Philippines (remote-first; events in Metro Manila)",
+        "free_portion": "Discord community, blog, guides and a free 7-day challenge.",
+        "upsell": "AI Builder Cohort (paid, mentor-led).",
+        "evidence_url": "https://www.vibecoders.ph/"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Proprietary / Upstream Terms",
+        "commercial_use": "unknown",
+        "evidence_url": "https://www.vibecoders.ph/"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+        "gpu_required": false,
+        "phone_friendly": null,
+        "setup": "web_browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-11-29T06:30:00.000Z",
+        "evidence_urls": [
+          "https://www.vibecoders.ph/"
+        ]
+      },
+      "first_discovered_at": "2026-11-29T06:30:00.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-11-29T06:28:44.367Z",
+      "metrics": null,
+      "rank": {
+        "score": 55,
+        "reasons": [
+          "Quality rubric 70/100",
+          "Verification level: source_verified"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
     }
   ],
   "unavailable": [],
   "changes": [
+    {
+      "stable_id": "curated:comfyui-docs",
+      "action": "published",
+      "at": "2026-11-29T06:28:48.439Z",
+      "catalog_version": 5
+    },
+    {
+      "stable_id": "curated:mixkit",
+      "action": "published",
+      "at": "2026-11-29T06:28:48.439Z",
+      "catalog_version": 5
+    },
+    {
+      "stable_id": "curated:bens-bites",
+      "action": "published",
+      "at": "2026-11-29T06:28:48.439Z",
+      "catalog_version": 5
+    },
+    {
+      "stable_id": "curated:openai-academy",
+      "action": "published",
+      "at": "2026-11-29T06:28:48.439Z",
+      "catalog_version": 5
+    },
+    {
+      "stable_id": "curated:langflow",
+      "action": "published",
+      "at": "2026-11-29T06:28:48.439Z",
+      "catalog_version": 5
+    },
+    {
+      "stable_id": "curated:freesound",
+      "action": "published",
+      "at": "2026-11-29T06:28:48.439Z",
+      "catalog_version": 5
+    },
+    {
+      "stable_id": "curated:cloudflare-workers-ai-free-tier",
+      "action": "published",
+      "at": "2026-11-29T06:28:48.439Z",
+      "catalog_version": 5
+    },
+    {
+      "stable_id": "curated:gemini-api-free-tier",
+      "action": "published",
+      "at": "2026-11-29T06:28:48.439Z",
+      "catalog_version": 5
+    },
+    {
+      "stable_id": "curated:openrouter-free-models",
+      "action": "published",
+      "at": "2026-11-29T06:28:48.439Z",
+      "catalog_version": 5
+    },
+    {
+      "stable_id": "curated:the-rundown-ai-guides",
+      "action": "published",
+      "at": "2026-11-29T06:28:48.439Z",
+      "catalog_version": 5
+    },
+    {
+      "stable_id": "curated:vibe-coders-ph",
+      "action": "published",
+      "at": "2026-11-29T06:28:48.439Z",
+      "catalog_version": 5
+    },
+    {
+      "stable_id": "curated:curious-refuge",
+      "action": "published",
+      "at": "2026-11-29T06:28:48.439Z",
+      "catalog_version": 5
+    },
+    {
+      "stable_id": "github:DataTalksClub/data-engineering-zoomcamp",
+      "action": "updated",
+      "at": "2026-11-29T06:28:48.439Z",
+      "catalog_version": 5
+    },
+    {
+      "stable_id": "github:DataTalksClub/llm-zoomcamp",
+      "action": "updated",
+      "at": "2026-11-29T06:28:48.439Z",
+      "catalog_version": 5
+    },
+    {
+      "stable_id": "github:DataTalksClub/machine-learning-zoomcamp",
+      "action": "updated",
+      "at": "2026-11-29T06:28:48.439Z",
+      "catalog_version": 5
+    },
+    {
+      "stable_id": "github:anthropics/prompt-eng-interactive-tutorial",
+      "action": "updated",
+      "at": "2026-11-29T06:28:48.439Z",
+      "catalog_version": 5
+    },
+    {
+      "stable_id": "github:fastai/course22",
+      "action": "updated",
+      "at": "2026-11-29T06:28:48.439Z",
+      "catalog_version": 5
+    },
     {
       "stable_id": "curated:mit-ocw",
       "action": "updated",

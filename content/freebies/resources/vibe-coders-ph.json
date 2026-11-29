@@ -1,0 +1,96 @@
+{
+  "stable_id": "curated:vibe-coders-ph",
+  "slug": "vibe-coders-ph",
+  "title": "Vibe Coders PH — Filipino AI builder community",
+  "summary": "Filipino, remote-first community for building with AI tools. Its FAQ says the Discord community, blog and guides are free and that the AI Builder Cohort is a paid, mentor-led program (Cohort 2 waitlist; pricing not announced).",
+  "canonical_url": "https://www.vibecoders.ph/",
+  "source_id": "vibecoders_ph",
+  "contributor": {
+    "name": "Vibe Coders PH",
+    "url": "https://www.vibecoders.ph/"
+  },
+  "resource_type": "free_community",
+  "journeys": [
+    "connect",
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "communities",
+    "filipino-va"
+  ],
+  "tags": [
+    "philippines",
+    "vibe-coding",
+    "discord",
+    "community"
+  ],
+  "use_cases": [
+    "Join a Filipino AI builder community",
+    "Try the free 7-day challenge and beginner guides"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "beginners",
+    "filipino_builders",
+    "creators"
+  ],
+  "access": {
+    "class": "free_public_with_optional_paid",
+    "limits": "Community, blog and guides free per the site FAQ. The AI Builder Cohort is paid with unannounced pricing. Joining Discord requires a Discord account; in-person events occur in Metro Manila.",
+    "registration_required": null,
+    "account_required": true,
+    "cost_notes": "Free community and guides; cohort is paid.",
+    "region": "Philippines (remote-first; events in Metro Manila)",
+    "free_portion": "Discord community, blog, guides and a free 7-day challenge.",
+    "upsell": "AI Builder Cohort (paid, mentor-led).",
+    "evidence_url": "https://www.vibecoders.ph/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "unknown",
+    "evidence_url": "https://www.vibecoders.ph/"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+    "gpu_required": false,
+    "phone_friendly": null,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-29T06:30:00.000Z",
+    "evidence_urls": [
+      "https://www.vibecoders.ph/"
+    ]
+  },
+  "first_discovered_at": "2026-11-29T06:30:00.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-29T06:30:00.000Z",
+  "updated_at": "2026-11-29T06:30:00.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 85,
+    "reasons": [
+      "FAQ states community and guides are free",
+      "Paid cohort disclosed",
+      "Filipino community relevance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

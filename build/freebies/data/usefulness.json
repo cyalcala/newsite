@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-28T15:00:55.438Z",
+  "as_of": "2026-11-29T06:29:37.324Z",
   "maximum": 20,
   "method": "Documented evidence in ten dimensions; ties ordered by slug.",
   "resources": [
@@ -4179,6 +4179,65 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:40.791Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "ComfyUI Official Documentation",
+      "slug": "comfyui-docs",
+      "source": "https://docs.comfy.org/",
+      "access": "free_hosted_no_expiry",
+      "score": 9,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Install ComfyUI and run a first workflow"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Documentation free to read; local compute is the reader's cost."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "web_browser"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 2,
+          "evidence": "allowed"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 0,
+          "evidence": "2026-11-29T06:30:00.000Z"
         },
         {
           "label": "Reproducibility",
@@ -9680,6 +9739,65 @@
       ]
     },
     {
+      "title": "Langflow — open-source visual builder for AI agents and RAG",
+      "slug": "langflow",
+      "source": "https://docs.langflow.org/",
+      "access": "osi_open_source",
+      "score": 7,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Prototype agent and RAG flows visually"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "No software fee; LLM provider and hosting costs may apply."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "pip_or_desktop_install"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 2,
+          "evidence": "allowed"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 0,
+          "evidence": "2026-11-29T06:30:00.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "ASCII Art Generator · McStumble",
       "slug": "mcstumble-ascii-art",
       "source": "https://mcstumble.com/tools/ascii-art",
@@ -14223,6 +14341,65 @@
       ]
     },
     {
+      "title": "Mixkit — free stock video, music and sound effects",
+      "slug": "mixkit",
+      "source": "https://mixkit.co/",
+      "access": "free_hosted_no_expiry",
+      "score": 7,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Find free clips, music and sound effects for edits"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Free items only; Envato promotes a paid unlimited subscription separately."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "web_browser"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 2,
+          "evidence": "allowed"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 0,
+          "evidence": "2026-11-29T06:30:00.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "NocoDB",
       "slug": "nocodb",
       "source": "https://github.com/nocodb/nocodb",
@@ -14327,6 +14504,65 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:36.007Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "OpenAI Academy — public courses, events and collections",
+      "slug": "openai-academy",
+      "source": "https://academy.openai.com/",
+      "access": "free_hosted_no_expiry",
+      "score": 7,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Learn ChatGPT and Codex workflows"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "No fee stated on the public pages; product usage limits are separate."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "web_browser"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 0,
+          "evidence": "2026-11-29T06:30:00.000Z"
         },
         {
           "label": "Reproducibility",
@@ -14563,6 +14799,478 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:45.067Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "The Rundown AI — free step-by-step AI guides",
+      "slug": "the-rundown-ai-guides",
+      "source": "https://app.therundown.ai/guides",
+      "access": "free_public_with_optional_paid",
+      "score": 6,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Follow task-based guides for ChatGPT, Claude, Gemini and Perplexity"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Guides free; Pro plan is optional and priced separately."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "web_browser"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 0,
+          "evidence": "2026-11-29T06:30:00.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Ben's Bites — AI newsletter archive",
+      "slug": "bens-bites",
+      "source": "https://www.bensbites.com/",
+      "access": "free_hosted_no_expiry",
+      "score": 5,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Follow AI product launches and commentary"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Reading public posts costs nothing; Substack subscribe form is by email."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "web_browser"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 0,
+          "evidence": "2026-11-29T06:30:00.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Freesound — collaborative database of CC-licensed sounds",
+      "slug": "freesound",
+      "source": "https://freesound.org/",
+      "access": "genuinely_free_membership",
+      "score": 5,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Find sounds for video, games and music"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "No fee stated; some donations requested."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "web_browser"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 1,
+          "evidence": "restricted"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 0,
+          "evidence": "2026-11-29T06:30:00.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Cloudflare Workers AI — 10,000 free Neurons per day",
+      "slug": "cloudflare-workers-ai-free-tier",
+      "source": "https://developers.cloudflare.com/workers-ai/platform/pricing",
+      "access": "free_tier_limited",
+      "score": 4,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Run hosted open models from a Worker within the free daily allocation"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Free up to 10,000 Neurons/day; $0.011 per 1,000 Neurons on Paid."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "account_and_api_token"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 0,
+          "evidence": "2026-11-29T06:30:00.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Curious Refuge — AI filmmaking school (free newsletter, paid courses)",
+      "slug": "curious-refuge",
+      "source": "https://curiousrefuge.com/",
+      "access": "freemium",
+      "score": 4,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Follow a free weekly AI film news newsletter"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Membership pricing not captured; do not assume courses are free."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "web_browser"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 0,
+          "evidence": "2026-11-29T06:30:00.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Gemini Developer API — free tier pricing and limits",
+      "slug": "gemini-api-free-tier",
+      "source": "https://aistudio.google.com/docs/pricing",
+      "access": "free_tier_limited",
+      "score": 4,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Prototype with Gemini models at no cost within limits"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Free tier has no per-token charge; Paid tier billed per 1M tokens."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "account_and_api_key"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 0,
+          "evidence": "2026-11-29T06:30:00.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "OpenRouter — free model variants (:free)",
+      "slug": "openrouter-free-models",
+      "source": "https://openrouter.ai/docs/api-reference/limits",
+      "access": "free_tier_limited",
+      "score": 4,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Try LLMs through one API without spending credits"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "No charge for :free models within limits; other models are paid."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "account_and_api_key"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 0,
+          "evidence": "2026-11-29T06:30:00.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Vibe Coders PH — Filipino AI builder community",
+      "slug": "vibe-coders-ph",
+      "source": "https://www.vibecoders.ph/",
+      "access": "free_public_with_optional_paid",
+      "score": 4,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Join a Filipino AI builder community"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Free community and guides; cohort is paid."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "web_browser"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 0,
+          "evidence": "2026-11-29T06:30:00.000Z"
         },
         {
           "label": "Reproducibility",

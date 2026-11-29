@@ -1,0 +1,93 @@
+{
+  "stable_id": "curated:mixkit",
+  "slug": "mixkit",
+  "title": "Mixkit — free stock video, music and sound effects",
+  "summary": "Envato-run library of free stock video, music, sound effects and templates. The licence page says items can be used in commercial and non-commercial projects, with a separate licence per item type, including a 'Stock Video Restricted License'.",
+  "canonical_url": "https://mixkit.co/",
+  "source_id": "mixkit",
+  "contributor": {
+    "name": "Mixkit (Envato)",
+    "url": "https://mixkit.co/"
+  },
+  "resource_type": "public_creator_resource",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "video-editing",
+    "ai-audio"
+  ],
+  "tags": [
+    "stock-video",
+    "stock-music",
+    "sound-effects",
+    "royalty-free"
+  ],
+  "use_cases": [
+    "Find free clips, music and sound effects for edits"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "video_editors"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Free items under per-type Mixkit licences; some video falls under a 'Restricted' licence. Check the licence shown on each item. Whether downloads need an account was not verified.",
+    "registration_required": null,
+    "account_required": null,
+    "cost_notes": "Free items only; Envato promotes a paid unlimited subscription separately.",
+    "region": null,
+    "free_portion": "Free stock video, music, sound effects, templates.",
+    "upsell": "Envato Elements subscription (paid).",
+    "evidence_url": "https://mixkit.co/license/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Mixkit licences per item type (Free / Restricted)",
+    "commercial_use": "allowed",
+    "evidence_url": "https://mixkit.co/license/"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+    "gpu_required": false,
+    "phone_friendly": null,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-29T06:30:00.000Z",
+    "evidence_urls": [
+      "https://mixkit.co/license/",
+      "https://mixkit.co/"
+    ]
+  },
+  "first_discovered_at": "2026-11-29T06:30:00.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-29T06:30:00.000Z",
+  "updated_at": "2026-11-29T06:30:00.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 74,
+    "reasons": [
+      "Licence page fetched with HTTP 200",
+      "Restricted video licence disclosed",
+      "Link-only: no media mirrored"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

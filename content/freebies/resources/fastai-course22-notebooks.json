@@ -47,7 +47,7 @@
     "spdx": null,
     "code": "No explicit LICENSE file in repository (link only, do not redistribute)",
     "weights": null,
-    "content": null,
+    "content": "No licence declared: GitHub API reports license null for fastai/course22 and no root LICENSE file was found (checked 2026-11-29). Reuse rights not granted; link only.",
     "commercial_use": "unknown",
     "evidence_url": "https://github.com/fastai/course22/blob/master/README.md"
   },

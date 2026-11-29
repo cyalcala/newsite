@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-11-28T14:28:20.596Z",
+  "updated_at": "2026-11-29T06:30:00.000Z",
   "sources": [
     {
       "source_id": "github_api",
@@ -1041,6 +1041,343 @@
         "requests_per_hour": 12,
         "requests_per_run": 4,
         "min_interval_seconds": 3
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "bens_bites",
+      "name": "Ben's Bites",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "www.bensbites.com"
+      ],
+      "terms_evidence": {
+        "url": "https://www.bensbites.com/",
+        "sha256": "6ed18d33d49c538f1ab9c443e7eba4e175d578f6ae0137e0853778909366ae69",
+        "captured_at": "2026-11-29T06:30:00.000Z",
+        "robots_checked": true,
+        "notes": "Substack publication; robots.txt disallows /action/, /publish, /sign-in only. Link-only metadata; posts not copied."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "therundown_ai",
+      "name": "The Rundown AI",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "www.therundown.ai",
+        "app.therundown.ai"
+      ],
+      "terms_evidence": {
+        "url": "https://app.therundown.ai/guides",
+        "sha256": "e2dceb05a05a2bd06748242104ae317d597ab46c774ab62e62daa6715f3e32af",
+        "captured_at": "2026-11-29T06:30:00.000Z",
+        "robots_checked": true,
+        "notes": "app.therundown.ai robots.txt allows crawling; www disallows /api/, /landing/. Link-only metadata; guide text not copied."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "openai_academy",
+      "name": "OpenAI Academy",
+      "kind": "official_docs",
+      "allowed_hosts": [
+        "academy.openai.com"
+      ],
+      "terms_evidence": {
+        "url": "https://academy.openai.com/",
+        "sha256": "aad6b8fbc2124f5e43fa423348c8991c7a62702309c9c74b36c6c0887b7b885f",
+        "captured_at": "2026-11-29T06:30:00.000Z",
+        "robots_checked": true,
+        "notes": "robots.txt disallows /login, /events and similar; only the home and public collections are referenced. Link-only."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "curious_refuge",
+      "name": "Curious Refuge",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "curiousrefuge.com"
+      ],
+      "terms_evidence": {
+        "url": "https://curiousrefuge.com/",
+        "sha256": "34c897e9fb5664026cfcc45cf9488b3fea09809404f5a799801ccd6afb1a67dd",
+        "captured_at": "2026-11-29T06:30:00.000Z",
+        "robots_checked": true,
+        "notes": "Squarespace robots.txt blocks many AI crawlers; no crawling performed beyond a single human-style page read. Link-only; paid courses not described as free."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "comfy_docs",
+      "name": "ComfyUI Official Documentation",
+      "kind": "official_docs",
+      "allowed_hosts": [
+        "docs.comfy.org"
+      ],
+      "terms_evidence": {
+        "url": "https://docs.comfy.org/",
+        "sha256": "48c1205ccad9b688d1e14d50d1fc15bc006eeb0bd88c658ee0e9c8c7b0c48da5",
+        "captured_at": "2026-11-29T06:30:00.000Z",
+        "robots_checked": true,
+        "notes": "docs.comfy.org robots.txt declares Content-Signal search=yes. Docs repo GPL-3.0 per GitHub API; link-only."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "langflow_docs",
+      "name": "Langflow Documentation",
+      "kind": "official_docs",
+      "allowed_hosts": [
+        "docs.langflow.org"
+      ],
+      "terms_evidence": {
+        "url": "https://docs.langflow.org/",
+        "sha256": "8058def26acaa98adcd85da06ff4841baed07110b199468222eea018a8607cbd",
+        "captured_at": "2026-11-29T06:30:00.000Z",
+        "robots_checked": true,
+        "notes": "No robots.txt served (SPA fallback HTML). Repository MIT-licensed per GitHub API."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "mixkit",
+      "name": "Mixkit (Envato)",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "mixkit.co"
+      ],
+      "terms_evidence": {
+        "url": "https://mixkit.co/license/",
+        "sha256": "edccb99359a49705198cb00416035a27400efcc33a22d929a2fc7a6a9f27bfea",
+        "captured_at": "2026-11-29T06:30:00.000Z",
+        "robots_checked": true,
+        "notes": "robots.txt allows /. Link-only; no media mirrored."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "freesound",
+      "name": "Freesound",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "freesound.org"
+      ],
+      "terms_evidence": {
+        "url": "https://freesound.org/help/faq/",
+        "sha256": "1836576adec48debd24979f3e67de4123804f0516029e9304d389b86932e65b2",
+        "captured_at": "2026-11-29T06:30:00.000Z",
+        "robots_checked": true,
+        "notes": "robots.txt disallows /browse/, /search/, /api/; only the FAQ and home are referenced. Link-only; no sounds mirrored."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "openrouter",
+      "name": "OpenRouter",
+      "kind": "official_docs",
+      "allowed_hosts": [
+        "openrouter.ai"
+      ],
+      "terms_evidence": {
+        "url": "https://openrouter.ai/docs/api-reference/limits",
+        "sha256": "369ac156438e124b82a39b8701290ba71eeeec98ea0016cca2aa471de409af93",
+        "captured_at": "2026-11-29T06:30:00.000Z",
+        "robots_checked": true,
+        "notes": "robots.txt allows /. Free-model limits quoted from official docs; model list is volatile."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "google_gemini_api",
+      "name": "Gemini Developer API Pricing",
+      "kind": "official_docs",
+      "allowed_hosts": [
+        "aistudio.google.com"
+      ],
+      "terms_evidence": {
+        "url": "https://aistudio.google.com/docs/pricing",
+        "sha256": "2ba54567b683fdcf03b2f3e96347af9bd4a03810ef852e21a2b875ff85419283",
+        "captured_at": "2026-11-29T06:30:00.000Z",
+        "robots_checked": true,
+        "notes": "Official pricing page; limits change often so values are not copied."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "cloudflare_workers_ai",
+      "name": "Cloudflare Workers AI Pricing",
+      "kind": "official_docs",
+      "allowed_hosts": [
+        "developers.cloudflare.com"
+      ],
+      "terms_evidence": {
+        "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+        "sha256": "ae1ec25926d707c01fc6f58a3a0006f6f2ca0b99538df1c5ed30438f84966f3b",
+        "captured_at": "2026-11-29T06:30:00.000Z",
+        "robots_checked": true,
+        "notes": "Official pricing page; robots.txt Content-Signal allows search."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "vibecoders_ph",
+      "name": "Vibe Coders PH",
+      "kind": "community",
+      "allowed_hosts": [
+        "www.vibecoders.ph"
+      ],
+      "terms_evidence": {
+        "url": "https://www.vibecoders.ph/",
+        "sha256": "c1e6bf0ea4a8068d73e667cf7d4de9611d714506d39b19d57a52779c112445bb",
+        "captured_at": "2026-11-29T06:30:00.000Z",
+        "robots_checked": true,
+        "notes": "robots.txt allows /; disallows /api/, /publish. Link-only."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
       },
       "cadence": "weekly",
       "kill_switch": false,

@@ -1,0 +1,96 @@
+{
+  "stable_id": "curated:langflow",
+  "slug": "langflow",
+  "title": "Langflow — open-source visual builder for AI agents and RAG",
+  "summary": "Open-source, Python-based framework with a visual editor for building AI applications, agents and MCP flows. Docs state it does not force a specific LLM or vector store.",
+  "canonical_url": "https://docs.langflow.org/",
+  "source_id": "langflow_docs",
+  "contributor": {
+    "name": "Langflow",
+    "url": "https://docs.langflow.org/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build",
+    "learn"
+  ],
+  "categories": [
+    "ai-agents",
+    "no-code"
+  ],
+  "tags": [
+    "langflow",
+    "agents",
+    "mcp",
+    "rag",
+    "visual-builder"
+  ],
+  "use_cases": [
+    "Prototype agent and RAG flows visually",
+    "Serve flows as APIs or MCP tools"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "builders",
+    "developers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free software you run yourself; model API keys and compute are your own cost. Langflow Desktop and hosted options exist but were not reviewed.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; LLM provider and hosting costs may apply.",
+    "region": null,
+    "free_portion": "MIT-licensed open-source framework and public docs.",
+    "upsell": null,
+    "evidence_url": "https://github.com/langflow-ai/langflow/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": "Docs: not separately licensed in what was read",
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/langflow-ai/langflow/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "cross_platform"
+    ],
+    "hardware": null,
+    "gpu_required": null,
+    "phone_friendly": false,
+    "setup": "pip_or_desktop_install"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-29T06:30:00.000Z",
+    "evidence_urls": [
+      "https://docs.langflow.org/",
+      "https://github.com/langflow-ai/langflow/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-29T06:30:00.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-29T06:30:00.000Z",
+  "updated_at": "2026-11-29T06:30:00.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 86,
+    "reasons": [
+      "Docs fetched with HTTP 200",
+      "Repository licence MIT confirmed by GitHub API and LICENSE file",
+      "Hardware needs not verified"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

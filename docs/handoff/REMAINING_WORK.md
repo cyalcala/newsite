@@ -23,3 +23,12 @@ Native install and launch were verified using a clean Chromium desktop profile. 
 ## Public resource library
 
 Observe the first scheduled editorial review and check retention of local intake state across environments. Verify corrections against the original public source before the next edition. Per-device and per-file testing of 77 third-party utilities is incomplete. The public PAKS profile identifies its community; a public price and syllabus could not be established. No paid teaching or hands-on coaching equivalence has been established. Production D1/Turso capacity, physical-device use and independent human sign-off remain open.
+
+## M1 follow-ups · 29 November 2026
+
+- Pexels (license and API terms) could not be fetched by any automated route (HTTP 403); verify manually before adding.
+- OpenRouter and Gemini free-tier limits change often; re-verify on a schedule. The OpenRouter list of `:free` models was 10 IDs on 29 November, while its pricing page said "25+"; no static model list is published.
+- Per-course cost on OpenAI Academy, the contents of Curious Refuge "Try Free", and whether Rundown guides need a login were not established.
+- `commercial_use: unknown` still applies to 91 records (83 existing: 77 utilities with no stated terms, five repositories with no declared licence, Hugging Face Spaces; plus eight new records whose publishers state no reuse terms on the pages read). It fell for none of the existing records; the new Mixkit, Freesound, ComfyUI docs and Langflow records state their terms. Owners need to confirm those terms with the publishers.
+- Records `datatalks-*`, `drawio` and `zotero` are classed `free_public_with_optional_paid` with no `access.upsell`; verify the paid parts against the publishers and fill them in.
+- The local lake was rebuilt, so the snapshot was merged with the prior one to keep original `first_published_at`, ranks and change history. A persistent lake would remove that step.

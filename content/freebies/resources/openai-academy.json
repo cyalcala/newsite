@@ -1,0 +1,97 @@
+{
+  "stable_id": "curated:openai-academy",
+  "slug": "openai-academy",
+  "title": "OpenAI Academy — public courses, events and collections",
+  "summary": "OpenAI's learning hub with live and on-demand events and topic collections for work, builders, education and public service. Public collection pages are readable without signing in; pages fetched did not state a price.",
+  "canonical_url": "https://academy.openai.com/",
+  "source_id": "openai_academy",
+  "contributor": {
+    "name": "OpenAI",
+    "url": "https://openai.com/"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "ai-fundamentals",
+    "generative-ai"
+  ],
+  "tags": [
+    "openai",
+    "chatgpt",
+    "codex",
+    "events"
+  ],
+  "use_cases": [
+    "Learn ChatGPT and Codex workflows",
+    "Join livestream events and watch replays"
+  ],
+  "skill_level": "all_levels",
+  "audience": [
+    "beginners",
+    "professionals",
+    "educators",
+    "builders"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Public collection pages load without sign-in. No price statement found on pages fetched 2026-11-29; individual courses and events were not each checked, and event registration is required. Using ChatGPT or the API for the exercises may have its own limits and costs.",
+    "registration_required": null,
+    "account_required": null,
+    "cost_notes": "No fee stated on the public pages; product usage limits are separate.",
+    "region": null,
+    "free_portion": "Publicly readable collections, guides and recorded sessions.",
+    "upsell": null,
+    "evidence_url": "https://academy.openai.com/public/collections/government"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "unknown",
+    "evidence_url": "https://academy.openai.com/"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": "Web browser to read; ComfyUI itself needs your own computer (GPU needs not verified here)",
+    "gpu_required": false,
+    "phone_friendly": null,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-29T06:30:00.000Z",
+    "evidence_urls": [
+      "https://academy.openai.com/",
+      "https://academy.openai.com/public/collections/government"
+    ]
+  },
+  "first_discovered_at": "2026-11-29T06:30:00.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-29T06:30:00.000Z",
+  "updated_at": "2026-11-29T06:30:00.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 75,
+    "reasons": [
+      "Home and a public collection fetched with HTTP 200",
+      "No paywall seen on public collection",
+      "Per-course cost not verified"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}
