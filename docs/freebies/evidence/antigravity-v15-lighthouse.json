@@ -1,0 +1,162 @@
+{
+  "/freebies/": [
+    {
+      "accessibility": 100,
+      "cls": 0.008877542509314176,
+      "lcp_ms": 3316,
+      "performance": 91
+    },
+    {
+      "accessibility": 100,
+      "cls": 0.007987533094549411,
+      "lcp_ms": 3261,
+      "performance": 92
+    },
+    {
+      "accessibility": 100,
+      "cls": 0.008877542509314176,
+      "lcp_ms": 3313,
+      "performance": 91
+    }
+  ],
+  "/freebies/catalog/": [
+    {
+      "accessibility": 100,
+      "cls": 0,
+      "lcp_ms": 2109,
+      "performance": 97
+    },
+    {
+      "accessibility": 100,
+      "cls": 0,
+      "lcp_ms": 2109,
+      "performance": 97
+    },
+    {
+      "accessibility": 100,
+      "cls": 0,
+      "lcp_ms": 2109,
+      "performance": 97
+    }
+  ],
+  "/freebies/filipino/": [
+    {
+      "accessibility": 100,
+      "cls": 0,
+      "lcp_ms": 1503,
+      "performance": 100
+    },
+    {
+      "accessibility": 100,
+      "cls": 0,
+      "lcp_ms": 1507,
+      "performance": 100
+    },
+    {
+      "accessibility": 100,
+      "cls": 0,
+      "lcp_ms": 1507,
+      "performance": 100
+    }
+  ],
+  "/freebies/kits/filipino-starter-path/": [
+    {
+      "accessibility": 100,
+      "cls": 0.01438925770065391,
+      "lcp_ms": 1657,
+      "performance": 99
+    },
+    {
+      "accessibility": 100,
+      "cls": 0.01438925770065391,
+      "lcp_ms": 1657,
+      "performance": 99
+    },
+    {
+      "accessibility": 100,
+      "cls": 0.01438925770065391,
+      "lcp_ms": 1658,
+      "performance": 99
+    }
+  ],
+  "/freebies/lab/": [
+    {
+      "accessibility": 100,
+      "cls": 0.0768319086057575,
+      "lcp_ms": 1660,
+      "performance": 98
+    },
+    {
+      "accessibility": 100,
+      "cls": 0.0768319086057575,
+      "lcp_ms": 1660,
+      "performance": 98
+    },
+    {
+      "accessibility": 100,
+      "cls": 0.0768319086057575,
+      "lcp_ms": 1663,
+      "performance": 98
+    }
+  ],
+  "/freebies/library/": [
+    {
+      "accessibility": 100,
+      "cls": 5.568367974279095e-05,
+      "lcp_ms": 3611,
+      "performance": 89
+    },
+    {
+      "accessibility": 100,
+      "cls": 5.568367974279095e-05,
+      "lcp_ms": 3468,
+      "performance": 91
+    },
+    {
+      "accessibility": 100,
+      "cls": 5.568367974279095e-05,
+      "lcp_ms": 3462,
+      "performance": 90
+    }
+  ],
+  "/freebies/r/elements-of-ai/": [
+    {
+      "accessibility": 100,
+      "cls": 0.0004940639049555116,
+      "lcp_ms": 1657,
+      "performance": 99
+    },
+    {
+      "accessibility": 100,
+      "cls": 0.0004940639049555116,
+      "lcp_ms": 1658,
+      "performance": 99
+    },
+    {
+      "accessibility": 100,
+      "cls": 0.0004940639049555116,
+      "lcp_ms": 1655,
+      "performance": 99
+    }
+  ],
+  "/work/ai-freebies-river/": [
+    {
+      "accessibility": 100,
+      "cls": 0.0006166640820331294,
+      "lcp_ms": 1504,
+      "performance": 100
+    },
+    {
+      "accessibility": 100,
+      "cls": 0.0006166640820331294,
+      "lcp_ms": 1509,
+      "performance": 100
+    },
+    {
+      "accessibility": 100,
+      "cls": 0.0006166640820331294,
+      "lcp_ms": 1510,
+      "performance": 100
+    }
+  ]
+}

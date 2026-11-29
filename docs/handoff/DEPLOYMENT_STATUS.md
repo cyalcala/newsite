@@ -46,3 +46,7 @@ The public library is live at https://cyrusalcala.com/freebies/library/. Workers
 ## Catalog v13 release candidate
 
 The scoped static Worker bundle passed a local Wrangler dry run and route checks. Publication requires access to the existing Cloudflare account and a record of the currently serving Worker version for rollback. The root `/llms.txt` mirror belongs to the separate studio Pages release. The scoped Worker serves `/freebies/llms.txt` and the River discovery endpoints.
+
+## Live catalog v15 · 29 November
+
+The approved scoped Worker release from `30abc98` is live as `d884c0d3-69d0-4e71-9158-713ce9bd8d77`. Rollback target is `0786d2a1-1a89-4709-942d-db6c01acbb43`. The deployed scope is the same four River and case-study routes. [Release and rollback evidence](../freebies/antigravity-continuation.md#live-scoped-release).

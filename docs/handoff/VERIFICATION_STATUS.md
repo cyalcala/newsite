@@ -81,3 +81,7 @@ Verified on Node `22.23.5` against the final build (`357` static pages, Snapshot
 - The v13 snapshot preserves 262 active resources, all existing history rows, and all 260 unedited records byte for byte. A separate regeneration test preserved the SHA-256 of a seeded weekly intake database.
 - The local D1 emulator published all 262 resources across two batches and reported zero writes on the next publish. The scoped Worker dry run packaged 860 files. Local Wrangler served the new resource pages, the case study, the version and discovery endpoints, and the expected redirect and 404. Wrangler reported no Cloudflare authentication in this environment.
 - Lighthouse CI passed performance, accessibility and layout-shift assertions on all six configured routes (18 runs). Median performance ranged from 93 to 99, median accessibility was 100 on each route, and median layout shift stayed at or below 0.076.
+
+## Catalog v15 local and live verification · 29 November
+
+164 repository checks, eight offline Jev checks, River TypeScript, static validation, CSS lint and 24 focused six-profile browser checks passed. All eight routes met the Lighthouse gates. Local D1 published 262 entries and repeated with zero writes. The scoped release matched 30 packaged public endpoints and independently checked the studio HTML, canonical redirect and River 404. [Evidence and verification boundaries](../freebies/antigravity-continuation.md).
