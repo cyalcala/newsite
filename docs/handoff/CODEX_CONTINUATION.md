@@ -25,3 +25,17 @@ Continue from catalog version 3 and the live deployment in DEPLOYMENT_STATUS.md.
 ## Dedicated environment handoff
 
 Use the [dedicated environment guide](DEDICATED_ENVIRONMENT.md) for the GitHub checkout, offline backup restore, verification baseline and restart commands.
+
+## Continuation checkpoint · November 29, 2026 (Snapshot v11)
+
+- **Branch & PR:** `feat/freebies-river` on `cyalcala/newsite` ([Draft PR #1](https://github.com/cyalcala/newsite/pull/1)), backup tag `river-handoff-2026-11-29`.
+- **Completed since Snapshot v3:**
+  - M1 primary-source ingestion + Snapshot `v11` (`262` active resources across `357` static pages, including `fullstack-deep-learning`, `openai-developers`, and `n8n-self-hosted-ai-starter-kit`).
+  - M2 effort modes, `12` declarative quick-win collections (`content/freebies/quick-wins.json`), `21` free-alternative comparisons (`alternatives.json`), transparent ranking (`ranking.config.json` with strict `validateRankingConfig` bounds), and all M2 challenger fixes.
+  - M3 `/freebies/filipino/` bilingual guide, Tagalog/Taglish search synonyms, Data-saver / Lite mode (`Save-Data` / `2g` auto-detect + persistent toggle), `no_account` / `no_code` / `commercial` / `local` catalog filters, and `Copy upstream address` detail action.
+  - M4 `/llms.txt`, `/freebies/llms.txt`, `/freebies/data/agent-index.json`, `/freebies/data/licensing.json` (`authorization_status: "approved"` for `CC0-1.0` prompts, `CC-BY-4.0` guides, `MIT` templates; `relicensing_permitted: false` on third-party entries), and `docs/freebies/agent-access.md`.
+  - M5 [`docs/freebies/competitive-intelligence.md`](../freebies/competitive-intelligence.md), updated [`docs/freebies/budget.md`](../freebies/budget.md), and `283/283` Chromium Playwright + Axe verification across all 15 `tests/e2e/*.spec.mjs` files.
+- **Remaining work for Codex:**
+  1. Run full 6-browser Playwright (`chromium`, `firefox`, `webkit`) + `tsc --noEmit` + Lighthouse CI in an environment with Playwright browsers and `typescript` installed.
+  2. Manually verify Pexels (`pexels.com`, returned HTTP 403 to automated fetches), upgrade the 33 placeholder-license records with cited upstream license clauses, and enrich per-tool `limits`/`cost_notes` across the 77 McStumble entries.
+  3. After owner review of PR #1, run the authenticated Cloudflare release (`docs/freebies/setup.md#publish-the-static-river`) for `ai-freebies-river-static` and run the isolated D1/Turso rehearsal before enabling scheduled automation.

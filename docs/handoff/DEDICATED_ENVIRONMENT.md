@@ -1,6 +1,6 @@
 # Continue AI Freebies River in a dedicated environment
 
-Checkpoint date: 28 November 2026. The maintained repository is `cyalcala/newsite`, branch `feat/freebies-river`. The review remains in [draft PR #1](https://github.com/cyalcala/newsite/pull/1). The backup tag is `river-handoff-2026-11-28`.
+Checkpoint date: 29 November 2026. The maintained repository is `cyalcala/newsite`, branch `feat/freebies-river`. The review remains in [draft PR #1](https://github.com/cyalcala/newsite/pull/1). The backup tag is `river-handoff-2026-11-29` (superseding `river-handoff-2026-11-28`).
 
 ## Start here
 
@@ -28,24 +28,24 @@ Checkpoint date: 28 November 2026. The maintained repository is `cyalcala/newsit
 
    Follow [AGENTS.md](../../AGENTS.md) for incidental output from the build and validators. Inspect the working tree before committing. The browser suite uses a local test server and installed browsers.
 
-3. Read [project state](PROJECT_STATE.md), [continuation notes](CODEX_CONTINUATION.md), [remaining work](REMAINING_WORK.md), [verification evidence](../freebies/library-verification.md) and [deployment status](DEPLOYMENT_STATUS.md) before making changes.
+3. Read [project state](PROJECT_STATE.md), [continuation notes](CODEX_CONTINUATION.md), [remaining work](REMAINING_WORK.md), [verification status](VERIFICATION_STATUS.md) and [deployment status](DEPLOYMENT_STATUS.md) before making changes.
 
 ## Release and verification baseline
 
-Catalog v3 contains 247 entries. The public library serves six original downloads and a ten-factor evidence export. Production is already live on the existing River and case-study routes. See [deployment status](DEPLOYMENT_STATUS.md) for the live and rollback versions. A checkout, static build and local preview are sufficient to continue editorial and frontend work. Production access is a separate setup step described in [the release runbook](../freebies/setup.md).
+Catalog v11 contains 262 active entries across 357 static pages (including `12` quick-win collections, `21` free-alternative comparisons, `/freebies/filipino/`, Lite mode, `/llms.txt`, `agent-index.json`, and owner-approved `CC0-1.0` / `CC-BY-4.0` / `MIT` licensing in `licensing.json`). Production remains live on the earlier Snapshot v3 static-assets Worker; `feat/freebies-river` is ready for CI/full-browser verification and owner-approved static release. See [deployment status](DEPLOYMENT_STATUS.md) and [the release runbook](../freebies/setup.md).
 
-The [hosted verification on 36e2380](https://github.com/cyalcala/newsite/actions/runs/46159378619) passed after the polling test began waiting for the complete refresh response. The handoff commit adds documentation only. Physical-device reviews, visitor feedback, the first weekly editorial run and remote provider capacity remain open.
+All 164 repository tests, 8 offline Jev checks, Stylelint, static schema validation, and 283/283 Chromium Playwright + Axe cases passed on this baseline. Firefox/WebKit E2E, `tsc`, Lighthouse CI, physical-device reviews, Pexels/33-placeholder license verification, and remote D1/Turso rehearsal remain open for Codex.
 
 ## Restore from the offline backup
 
-Verify the checksum alongside the bundle with `sha256sum -c ai-freebies-river-2026-11-28.sha256`. Then run:
+Verify the checksum alongside the bundle with `sha256sum -c ai-freebies-river-2026-11-29.bundle.sha256`. Then run:
 
 ```sh
-git clone --branch feat/freebies-river ai-freebies-river-2026-11-28.bundle newsite
+git clone --branch feat/freebies-river ai-freebies-river-2026-11-29.bundle newsite
 cd newsite
 git rev-parse HEAD
-git show --no-patch river-handoff-2026-11-28
+git show --no-patch river-handoff-2026-11-29
 git remote set-url origin https://github.com/cyalcala/newsite.git
 ```
 
-The bundle contains branch history, the named checkpoint, committed source, the catalog snapshot, built assets and verification evidence. Local databases, installed dependencies, caches and account credentials are outside the bundle. Rebuild local pipeline state using the [local setup instructions](../freebies/setup.md). If moving an existing weekly intake run, transfer its local reservation history separately or wait until its seven-day interval has elapsed before running from the new checkout.
+The bundle contains branch history, the named checkpoint, committed source, the catalog snapshot, built assets and verification evidence. Local databases (`.river-local/`), installed dependencies, caches and account credentials are outside the bundle. Rebuild local pipeline state using the [local setup instructions](../freebies/setup.md). If moving an existing weekly intake run, transfer its local reservation history separately or wait until its seven-day interval has elapsed before running from the new checkout.
