@@ -38,8 +38,10 @@ Challenger fixes applied: tri-state `not` never flips unknown/null fields; `not_
 ## M3 (accessibility, Filipino guide, low-bandwidth Lite mode) - implemented on feat/freebies-river
 Added `/freebies/filipino/` (`src/freebies/templates/filipino.cjs`), Tagalog/Taglish search synonyms in `content/freebies/synonyms.json`, Data-saver / Lite mode (`Save-Data` / `2g` auto-detect + `data-river-lite-toggle` suppressing decorative images and polling), 1-click `Copy URL` on resource detail pages, subfooter `>= 44px` tap target widths, and catalog filters `no_account=1`, `no_code=1`, `commercial=1`, `local=1`.
 
-## M4 (AI-agent discovery & two-tier licensing) - implemented on feat/freebies-river
-Added `/llms.txt`, `/freebies/llms.txt`, `/freebies/data/agent-index.json`, `/freebies/data/licensing.json`, `/freebies/about/#agents-and-licensing`, and `docs/freebies/agent-access.md`. Documents explicit proposed open-reuse schedule (`CC0-1.0` original prompts, `CC-BY-4.0` original guides, `MIT` original templates, `proposed_pending_owner_signoff`) without relicensing third-party resources, and records static JSON + `llms.txt` preference over a live hosted MCP server.
+## M4 (AI-agent discovery & owner-approved two-tier licensing) - implemented on feat/freebies-river
+Added `/llms.txt`, `/freebies/llms.txt`, `/freebies/data/agent-index.json`, `/freebies/data/licensing.json`, `/freebies/about/#agents-and-licensing`, and `docs/freebies/agent-access.md`. Owner approved open-reuse schedule on 2026-11-29 (`authorization_status: "approved"`): `CC0-1.0` original prompts, `CC-BY-4.0` original guides, `MIT` original templates, without relicensing third-party resources; static JSON + `llms.txt` chosen over a live hosted MCP server.
 
-## M5 (competitive intelligence & budget protection) - documented on feat/freebies-river
-Added `docs/freebies/competitive-intelligence.md` (evidence-based public benchmark across global & Philippine educators) and updated `docs/freebies/budget.md` with M2–M4 static serving, Lite mode polling savings, and zero-paid-runtime-API guardrails.
+## M5 & Snapshot v11 expansion (262 active resources, 12 quick-win collections)
+- Added `docs/freebies/competitive-intelligence.md` and updated `docs/freebies/budget.md` with M2–M4 static serving, Lite mode polling savings, and zero-paid-runtime-API guardrails.
+- Verified and added the 3 remaining reachable Requirement 6 primary sources (`fullstack-deep-learning`, `openai-developers`, `n8n-self-hosted-ai-starter-kit`) into `content/freebies/` and regenerated `data/freebies/catalog.snapshot.json` via `scripts/regenerate-snapshot.cjs` -> Snapshot `v11` (`262` active resources, `357` static pages).
+- Expanded `content/freebies/quick-wins.json` from 7 to `12` declarative outcome-oriented collections (`learn-ai-from-zero`, `run-ai-locally`, `subtitles-and-audio`, `ai-video-filmmaking`, `build-first-ai-agent`).

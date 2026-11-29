@@ -76,13 +76,14 @@
           }
         ]
       },
-      "count": 88,
+      "count": 89,
       "stable_ids": [
         "github:modelcontextprotocol/modelcontextprotocol",
         "github:rohitg00/ai-engineering-from-scratch",
         "github:f/prompts.chat",
         "github:dair-ai/Prompt-Engineering-Guide",
         "curated:claude-developer-docs",
+        "curated:openai-developers",
         "curated:huggingface-spaces",
         "curated:comfyui-docs",
         "curated:photopea",
@@ -325,7 +326,7 @@
           }
         ]
       },
-      "count": 34,
+      "count": 35,
       "stable_ids": [
         "github:microsoft/ai-agents-for-beginners",
         "github:microsoft/AI-For-Beginners",
@@ -352,6 +353,7 @@
         "github:mlabonne/llm-course",
         "github:anthropics/prompt-eng-interactive-tutorial",
         "curated:stanford-cs229",
+        "curated:fullstack-deep-learning",
         "curated:comfyui-docs",
         "curated:cs50-ai",
         "curated:deeplearning-ai-courses",
@@ -400,7 +402,7 @@
           }
         ]
       },
-      "count": 67,
+      "count": 68,
       "stable_ids": [
         "github:calcom/cal.diy",
         "github:languagetool-org/languagetool",
@@ -427,6 +429,7 @@
         "github:BerriAI/litellm",
         "github:run-llama/llama_index",
         "github:mem0ai/mem0",
+        "github:n8n-io/self-hosted-ai-starter-kit",
         "github:OpenHands/OpenHands",
         "github:pgvector/pgvector",
         "github:qdrant/qdrant",

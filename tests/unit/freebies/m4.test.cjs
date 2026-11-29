@@ -26,7 +26,7 @@ test('M4 licensing manifest separates River-authored schedule from third-party l
   assert.ok(spdxSet.has('CC0-1.0'));
   assert.ok(spdxSet.has('CC-BY-4.0'));
   assert.ok(spdxSet.has('MIT'));
-  assert.equal(lic.owned_original_materials.authorization_status, 'proposed_pending_owner_signoff');
+  assert.equal(lic.owned_original_materials.authorization_status, 'approved');
 });
 
 test('M4 agent-index.json and llms.txt document machine-readable endpoints, verification states, and MCP decision', () => {

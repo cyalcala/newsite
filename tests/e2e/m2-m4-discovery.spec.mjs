@@ -89,7 +89,7 @@ test.describe('M2-M4 Discovery, Accessibility, Filipino, Lite Mode & Agent Endpo
     expect(licRes.ok()).toBe(true);
     const lic = await licRes.json();
     expect(lic.third_party_catalog_resources.relicensing_permitted).toBe(false);
-    expect(lic.owned_original_materials.authorization_status).toBe('proposed_pending_owner_signoff');
+    expect(lic.owned_original_materials.authorization_status).toBe('approved');
 
     await page.goto(`${BASE_URL}/freebies/about/`, { waitUntil: 'domcontentloaded' });
     await runAxeScan(page);

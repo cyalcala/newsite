@@ -76,6 +76,66 @@
       "summary": "Licence evidence records commercial use as allowed.",
       "caveat": "Unknown, restricted and non-commercial resources are excluded. This is not legal advice; read the linked licence.",
       "rule": { "field": "license.commercial_use", "op": "eq", "value": "allowed" }
+    },
+    {
+      "slug": "learn-ai-from-zero",
+      "title": "Learn AI from zero",
+      "summary": "Beginner and all-level public courses, guides, pathways, and free certification routes.",
+      "caveat": "Free courses do not guarantee free hosted compute if optional lab exercises use external APIs.",
+      "rule": {
+        "all": [
+          { "field": "resource_type", "op": "in", "value": ["public_course", "free_guide", "free_certification_opportunity", "professional_pathway"] },
+          { "field": "skill_level", "op": "in", "value": ["beginner", "all_levels"] }
+        ]
+      }
+    },
+    {
+      "slug": "run-ai-locally",
+      "title": "Run AI locally without subscriptions",
+      "summary": "Open-source or self-hosted software and local inference tools you install on your own machine.",
+      "caveat": "Free software still relies on your own CPU, RAM, or GPU hardware; check each resource's hardware notes.",
+      "rule": {
+        "all": [
+          { "field": "access.class", "op": "in", "value": ["osi_open_source", "self_hosted_compute_cost"] },
+          { "field": "requirements.setup", "op": "in", "value": ["local_cli", "local_python_pkg", "local_python_ui", "local_python_weights", "local_node", "docker_self_hosted", "desktop_installer", "desktop installer"] }
+        ]
+      }
+    },
+    {
+      "slug": "subtitles-and-audio",
+      "title": "Create subtitles & clean audio",
+      "summary": "Free tools, models, and workflows tagged for transcription, SRT captions, speech cleanup, and audio.",
+      "caveat": "Quality and language accuracy vary by recording noise and model size; verify exported captions before client delivery.",
+      "rule": {
+        "any": [
+          { "field": "tags", "op": "includes_any", "value": ["subtitles", "transcription", "srt", "whisper", "noise-removal", "voice-cleanup", "audio", "ai-audio"] },
+          { "field": "categories", "op": "includes_any", "value": ["audio", "transcription", "voice"] }
+        ]
+      }
+    },
+    {
+      "slug": "ai-video-filmmaking",
+      "title": "Make AI videos & filmmaking",
+      "summary": "Open-weight video models, editors, storyboarding tools, and tutorials for video creation.",
+      "caveat": "Local video generation often needs a dedicated GPU; use Kdenlive, Shotcut, or free web tiers on standard laptops or phones.",
+      "rule": {
+        "any": [
+          { "field": "tags", "op": "includes_any", "value": ["ai-video", "video-generation", "text-to-video", "image-to-video", "video-editing", "filmmaking"] },
+          { "field": "categories", "op": "includes_any", "value": ["video-generation", "ai-video", "filmmaking", "video-editing"] }
+        ]
+      }
+    },
+    {
+      "slug": "build-first-ai-agent",
+      "title": "Build your first AI agent & automation",
+      "summary": "Agent frameworks, MCP servers, workflow engines, and automation starter kits.",
+      "caveat": "Hosted LLM calls used inside agents may require your own API key or local Ollama runtime.",
+      "rule": {
+        "any": [
+          { "field": "tags", "op": "includes_any", "value": ["ai-agents", "mcp", "model-context-protocol", "workflow-automation", "no-code", "n8n", "automation"] },
+          { "field": "categories", "op": "includes_any", "value": ["ai-agents", "automation", "mcp"] }
+        ]
+      }
     }
   ]
 }

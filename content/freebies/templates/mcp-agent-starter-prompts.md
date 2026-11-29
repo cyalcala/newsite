@@ -2,7 +2,7 @@
 
 - **Version:** 1.0.0
 - **Date:** 2026-11-28
-- **License Notice:** owner-approval-pending
+- **License Notice:** owner-approved (`CC0-1.0`, 2026-11-29)
 - **Target Stack:** Local models via Ollama / llama.cpp + official Model Context Protocol (MCP) read-first servers
 
 ---

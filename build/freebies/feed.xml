@@ -5,8 +5,29 @@
     <link>https://cyrusalcala.com/freebies/</link>
     <description>Verified free AI tools, open-source repositories, public courses, and practical workflows curated by Cyrus Alcala.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:44:10 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:01:44 GMT</lastBuildDate>
     <atom:link href="https://cyrusalcala.com/freebies/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>n8n Self-Hosted AI Starter Kit</title>
+      <link>https://cyrusalcala.com/freebies/r/n8n-self-hosted-ai-starter-kit/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/n8n-self-hosted-ai-starter-kit/</guid>
+      <pubDate>Sun, 29 Nov 2026 08:01:42 GMT</pubDate>
+      <description>Apache-2.0 Docker Compose starter kit bundling self-hosted n8n with Ollama, Qdrant, and PostgreSQL for local AI workflows. (Access: osi_open_source; Contributor: n8n-io; Source: https://github.com/n8n-io/self-hosted-ai-starter-kit)</description>
+    </item>
+    <item>
+      <title>Full Stack Deep Learning (LLM Bootcamp &amp; Course)</title>
+      <link>https://cyrusalcala.com/freebies/r/fullstack-deep-learning/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/fullstack-deep-learning/</guid>
+      <pubDate>Sun, 29 Nov 2026 08:01:42 GMT</pubDate>
+      <description>Public LLM Bootcamp, Deep Learning Course, and AI agent engineering lectures and materials published online at fullstackdeeplearning.com. (Access: free_hosted_no_expiry; Contributor: Full Stack Deep Learning; Source: https://fullstackdeeplearning.com/)</description>
+    </item>
+    <item>
+      <title>OpenAI Developers — Official Docs &amp; llms.txt</title>
+      <link>https://cyrusalcala.com/freebies/r/openai-developers/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/openai-developers/</guid>
+      <pubDate>Sun, 29 Nov 2026 08:01:42 GMT</pubDate>
+      <description>Official OpenAI developer documentation covering APIs, Agents, tool calling, audio/voice, and machine-readable Markdown/llms.txt docs. (Access: free_hosted_no_expiry; Contributor: OpenAI; Source: https://developers.openai.com/)</description>
+    </item>
     <item>
       <title>DataTalksClub Data Engineering Zoomcamp</title>
       <link>https://cyrusalcala.com/freebies/r/datatalks-data-engineering-zoomcamp/</link>
@@ -335,27 +356,6 @@
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-fake-os-loading/</guid>
       <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: Fake Windows Update &amp; Blue Screen. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/fake-os-loading)</description>
-    </item>
-    <item>
-      <title>Fake Text Message Generator · McStumble</title>
-      <link>https://cyrusalcala.com/freebies/r/mcstumble-fake-text-message/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-fake-text-message/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Free browser tool from the McStumble toolbox: Fake Text Message Generator. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/fake-text-message)</description>
-    </item>
-    <item>
-      <title>File Corrupter · McStumble</title>
-      <link>https://cyrusalcala.com/freebies/r/mcstumble-file-corrupter/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-file-corrupter/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Free browser tool from the McStumble toolbox: File Corrupter. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/file-corrupter)</description>
-    </item>
-    <item>
-      <title>File Type Checker · McStumble</title>
-      <link>https://cyrusalcala.com/freebies/r/mcstumble-file-type-checker/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-file-type-checker/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Free browser tool from the McStumble toolbox: File Type Checker. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/file-type-checker)</description>
     </item>
   </channel>
 </rss>

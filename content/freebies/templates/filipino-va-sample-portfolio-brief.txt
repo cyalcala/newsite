@@ -1,7 +1,7 @@
 AI Freebies River — Sample Portfolio Project Brief (Original River Template)
 Version: 1.0.0
 Date: 2026-11-28
-License Notice: owner-approval-pending
+License Notice: owner-approved (CC-BY-4.0, 2026-11-29)
 Author: Cyrus Alcala (AI Freebies River Editorial)
 
 ========================================================================

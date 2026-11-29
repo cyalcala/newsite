@@ -1382,6 +1382,62 @@
       "cadence": "weekly",
       "kill_switch": false,
       "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "fullstack_deep_learning",
+      "name": "Full Stack Deep Learning",
+      "kind": "university_course",
+      "allowed_hosts": [
+        "fullstackdeeplearning.com"
+      ],
+      "terms_evidence": {
+        "url": "https://fullstackdeeplearning.com/",
+        "sha256": "e86509065bcf4f3e60fa6d32984a4c93dc755ad7cb121dfea153455e26ab3489",
+        "captured_at": "2026-11-29T08:00:00.000Z",
+        "robots_checked": true,
+        "notes": "robots.txt allows /. Public LLM Bootcamp and Deep Learning Course pages; link-only."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "openai_developers",
+      "name": "OpenAI Developers Documentation",
+      "kind": "official_docs",
+      "allowed_hosts": [
+        "developers.openai.com"
+      ],
+      "terms_evidence": {
+        "url": "https://developers.openai.com/",
+        "sha256": "dfa0f844879b7d629975627210274a9fa1acc3e2d5b5f4c5814c1c0f9878558d",
+        "captured_at": "2026-11-29T08:00:00.000Z",
+        "robots_checked": true,
+        "notes": "robots.txt allows /. Official developer docs and llms.txt index; API usage billed separately."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
     }
   ]
 }

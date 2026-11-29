@@ -2,7 +2,7 @@
 
 - **Version:** 1.0.0
 - **Date:** 2026-11-28
-- **License Notice:** owner-approval-pending
+- **License Notice:** owner-approved (`CC0-1.0`, 2026-11-29)
 - **Compatible Tools:** Wan2.1 / Wan2.2, LTX-Video, ComfyUI, Google AI Studio, Runway (free credits), Pika, Luma Dream Machine
 
 ---

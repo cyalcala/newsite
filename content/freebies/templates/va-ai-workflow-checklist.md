@@ -2,7 +2,7 @@
 
 - **Version:** 1.0.0
 - **Date:** 2026-11-28
-- **License Notice:** owner-approval-pending
+- **License Notice:** owner-approved (`CC-BY-4.0`, 2026-11-29)
 - **Audience:** Filipino VAs, administrative freelancers, and operations assistants
 
 ---

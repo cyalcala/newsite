@@ -16,7 +16,7 @@
           "five-minute"
         ]
       },
-      "count": 111,
+      "count": 112,
       "stable_ids": [
         "github:modelcontextprotocol/modelcontextprotocol",
         "github:rohitg00/ai-engineering-from-scratch",
@@ -24,6 +24,7 @@
         "curated:clockify-free",
         "github:dair-ai/Prompt-Engineering-Guide",
         "curated:claude-developer-docs",
+        "curated:openai-developers",
         "curated:adobe-podcast-enhance",
         "curated:google-ai-studio",
         "curated:google-colab",
@@ -159,7 +160,7 @@
           }
         ]
       },
-      "count": 108,
+      "count": 110,
       "stable_ids": [
         "github:modelcontextprotocol/modelcontextprotocol",
         "github:rohitg00/ai-engineering-from-scratch",
@@ -172,6 +173,8 @@
         "github:dair-ai/Prompt-Engineering-Guide",
         "curated:claude-developer-docs",
         "curated:stanford-cs229",
+        "curated:fullstack-deep-learning",
+        "curated:openai-developers",
         "curated:comfyui-official-forum",
         "curated:n8n-community-forum",
         "curated:huggingface-spaces",
@@ -326,7 +329,7 @@
           }
         ]
       },
-      "count": 54,
+      "count": 56,
       "stable_ids": [
         "curated:anthropic-courses",
         "curated:clockify-free",
@@ -340,6 +343,8 @@
         "curated:va-freelance-hub",
         "curated:claude-developer-docs",
         "curated:stanford-cs229",
+        "curated:fullstack-deep-learning",
+        "curated:openai-developers",
         "curated:adobe-podcast-enhance",
         "curated:comfyui-official-forum",
         "curated:google-ai-studio",
@@ -427,7 +432,7 @@
           }
         ]
       },
-      "count": 23,
+      "count": 25,
       "stable_ids": [
         "curated:fast-ai-course",
         "curated:huggingface-learn",
@@ -436,6 +441,8 @@
         "curated:va-freelance-hub",
         "curated:claude-developer-docs",
         "curated:stanford-cs229",
+        "curated:fullstack-deep-learning",
+        "curated:openai-developers",
         "curated:comfyui-official-forum",
         "curated:n8n-community-forum",
         "curated:huggingface-spaces",
@@ -469,7 +476,7 @@
           "genuinely_free_membership"
         ]
       },
-      "count": 201,
+      "count": 204,
       "stable_ids": [
         "github:calcom/cal.diy",
         "github:languagetool-org/languagetool",
@@ -519,6 +526,7 @@
         "github:rasbt/LLMs-from-scratch",
         "github:lmstudio-ai/lms",
         "github:mem0ai/mem0",
+        "github:n8n-io/self-hosted-ai-starter-kit",
         "github:obsproject/obs-studio",
         "github:anomalyco/opencode",
         "github:OpenHands/OpenHands",
@@ -563,6 +571,8 @@
         "curated:claude-developer-docs",
         "curated:stanford-cs229",
         "github:Aider-AI/aider",
+        "curated:fullstack-deep-learning",
+        "curated:openai-developers",
         "curated:comfyui-official-forum",
         "curated:n8n-community-forum",
         "curated:comfyui-docs",
@@ -685,7 +695,7 @@
         "op": "eq",
         "value": "allowed"
       },
-      "count": 94,
+      "count": 95,
       "stable_ids": [
         "github:calcom/cal.diy",
         "github:languagetool-org/languagetool",
@@ -735,6 +745,7 @@
         "github:rasbt/LLMs-from-scratch",
         "github:lmstudio-ai/lms",
         "github:mem0ai/mem0",
+        "github:n8n-io/self-hosted-ai-starter-kit",
         "github:obsproject/obs-studio",
         "github:anomalyco/opencode",
         "github:OpenHands/OpenHands",
@@ -781,6 +792,350 @@
         "curated:ai-stack-exchange",
         "curated:drawio",
         "curated:zotero"
+      ]
+    },
+    {
+      "slug": "learn-ai-from-zero",
+      "title": "Learn AI from zero",
+      "summary": "Beginner and all-level public courses, guides, pathways, and free certification routes.",
+      "caveat": "Free courses do not guarantee free hosted compute if optional lab exercises use external APIs.",
+      "criteria": "resource type is public course or free guide or free certification opportunity or professional pathway AND skill level is beginner or all levels",
+      "rule": {
+        "all": [
+          {
+            "field": "resource_type",
+            "op": "in",
+            "value": [
+              "public_course",
+              "free_guide",
+              "free_certification_opportunity",
+              "professional_pathway"
+            ]
+          },
+          {
+            "field": "skill_level",
+            "op": "in",
+            "value": [
+              "beginner",
+              "all_levels"
+            ]
+          }
+        ]
+      },
+      "count": 20,
+      "stable_ids": [
+        "github:microsoft/ai-agents-for-beginners",
+        "github:microsoft/AI-For-Beginners",
+        "github:microsoft/generative-ai-for-beginners",
+        "github:microsoft/ML-For-Beginners",
+        "curated:anthropic-courses",
+        "curated:hubspot-academy",
+        "curated:kaggle-learn",
+        "curated:tesda-ph",
+        "curated:va-freelance-hub",
+        "github:dair-ai/Prompt-Engineering-Guide",
+        "curated:openai-developers",
+        "curated:elements-of-ai",
+        "curated:grow-with-google-ai",
+        "curated:openai-academy",
+        "curated:mit-ocw",
+        "curated:ibm-skillsbuild",
+        "curated:google-skills",
+        "curated:learn-prompting",
+        "curated:microsoft-learn-ai",
+        "curated:the-rundown-ai-guides"
+      ]
+    },
+    {
+      "slug": "run-ai-locally",
+      "title": "Run AI locally without subscriptions",
+      "summary": "Open-source or self-hosted software and local inference tools you install on your own machine.",
+      "caveat": "Free software still relies on your own CPU, RAM, or GPU hardware; check each resource's hardware notes.",
+      "criteria": "access class is osi open source or self hosted compute cost AND setup type is local cli or local python pkg or local python ui or local python weights or local node or docker self hosted or desktop installer or desktop installer",
+      "rule": {
+        "all": [
+          {
+            "field": "access.class",
+            "op": "in",
+            "value": [
+              "osi_open_source",
+              "self_hosted_compute_cost"
+            ]
+          },
+          {
+            "field": "requirements.setup",
+            "op": "in",
+            "value": [
+              "local_cli",
+              "local_python_pkg",
+              "local_python_ui",
+              "local_python_weights",
+              "local_node",
+              "docker_self_hosted",
+              "desktop_installer",
+              "desktop installer"
+            ]
+          }
+        ]
+      },
+      "count": 72,
+      "stable_ids": [
+        "github:activepieces/activepieces",
+        "github:Mintplex-Labs/anything-llm",
+        "github:audacity/audacity",
+        "github:danielmiessler/Fabric",
+        "github:SYSTRAN/faster-whisper",
+        "github:FFmpeg/FFmpeg",
+        "github:janhq/jan",
+        "github:KDE/kdenlive",
+        "github:ggml-org/llama.cpp",
+        "github:modelcontextprotocol/python-sdk",
+        "github:modelcontextprotocol/servers",
+        "github:modelcontextprotocol/typescript-sdk",
+        "github:ollama/ollama",
+        "github:promptfoo/promptfoo",
+        "github:pydantic/pydantic-ai",
+        "github:Comfy-Org/ComfyUI",
+        "github:Lightricks/LTX-Video",
+        "github:upscayl/upscayl",
+        "github:agno-agi/agno",
+        "github:blender/blender",
+        "github:browser-use/browser-use",
+        "github:chaiNNer-org/chaiNNer",
+        "github:chroma-core/chroma",
+        "github:crewAIInc/crewAI",
+        "github:docusealco/docuseal",
+        "github:firecrawl/firecrawl",
+        "github:gradio-app/gradio",
+        "github:huggingface/transformers",
+        "github:langchain-ai/langgraph",
+        "github:BerriAI/litellm",
+        "github:run-llama/llama_index",
+        "github:lmstudio-ai/lms",
+        "github:mem0ai/mem0",
+        "github:n8n-io/self-hosted-ai-starter-kit",
+        "github:obsproject/obs-studio",
+        "github:anomalyco/opencode",
+        "github:OpenHands/OpenHands",
+        "github:OHF-Voice/piper1-gpl",
+        "github:qdrant/qdrant",
+        "github:mltframework/shotcut",
+        "github:streamlit/streamlit",
+        "github:twentyhq/twenty",
+        "github:vercel/ai",
+        "github:ggml-org/whisper.cpp",
+        "github:windmill-labs/windmill",
+        "github:openai/whisper",
+        "github:huggingface/diffusers",
+        "github:invoke-ai/InvokeAI",
+        "github:unslothai/unsloth",
+        "github:vllm-project/vllm",
+        "github:Wan-Video/Wan2.2",
+        "github:letta-ai/letta",
+        "github:genmoai/mochi",
+        "github:Zulko/moviepy",
+        "github:hexgrad/kokoro",
+        "github:KlingAIResearch/LivePortrait",
+        "github:Wan-Video/Wan2.1",
+        "github:Aider-AI/aider",
+        "curated:gimp",
+        "github:zai-org/CogVideo",
+        "github:coqui-ai/TTS",
+        "github:black-forest-labs/flux",
+        "github:lllyasviel/Fooocus",
+        "github:xinntao/Real-ESRGAN",
+        "github:OpenTalker/SadTalker",
+        "github:AUTOMATIC1111/stable-diffusion-webui",
+        "github:lllyasviel/stable-diffusion-webui-forge",
+        "curated:handbrake",
+        "curated:inkscape",
+        "curated:krita",
+        "curated:libreoffice",
+        "curated:vlc"
+      ]
+    },
+    {
+      "slug": "subtitles-and-audio",
+      "title": "Create subtitles & clean audio",
+      "summary": "Free tools, models, and workflows tagged for transcription, SRT captions, speech cleanup, and audio.",
+      "caveat": "Quality and language accuracy vary by recording noise and model size; verify exported captions before client delivery.",
+      "criteria": "tags includes subtitles or transcription or srt or whisper or noise-removal or voice-cleanup or audio or ai-audio OR categories includes audio or transcription or voice",
+      "rule": {
+        "any": [
+          {
+            "field": "tags",
+            "op": "includes_any",
+            "value": [
+              "subtitles",
+              "transcription",
+              "srt",
+              "whisper",
+              "noise-removal",
+              "voice-cleanup",
+              "audio",
+              "ai-audio"
+            ]
+          },
+          {
+            "field": "categories",
+            "op": "includes_any",
+            "value": [
+              "audio",
+              "transcription",
+              "voice"
+            ]
+          }
+        ]
+      },
+      "count": 5,
+      "stable_ids": [
+        "github:SYSTRAN/faster-whisper",
+        "github:ggml-org/whisper.cpp",
+        "github:openai/whisper",
+        "curated:adobe-podcast-enhance",
+        "curated:descript"
+      ]
+    },
+    {
+      "slug": "ai-video-filmmaking",
+      "title": "Make AI videos & filmmaking",
+      "summary": "Open-weight video models, editors, storyboarding tools, and tutorials for video creation.",
+      "caveat": "Local video generation often needs a dedicated GPU; use Kdenlive, Shotcut, or free web tiers on standard laptops or phones.",
+      "criteria": "tags includes ai-video or video-generation or text-to-video or image-to-video or video-editing or filmmaking OR categories includes video-generation or ai-video or filmmaking or video-editing",
+      "rule": {
+        "any": [
+          {
+            "field": "tags",
+            "op": "includes_any",
+            "value": [
+              "ai-video",
+              "video-generation",
+              "text-to-video",
+              "image-to-video",
+              "video-editing",
+              "filmmaking"
+            ]
+          },
+          {
+            "field": "categories",
+            "op": "includes_any",
+            "value": [
+              "video-generation",
+              "ai-video",
+              "filmmaking",
+              "video-editing"
+            ]
+          }
+        ]
+      },
+      "count": 29,
+      "stable_ids": [
+        "github:FFmpeg/FFmpeg",
+        "github:KDE/kdenlive",
+        "github:Comfy-Org/ComfyUI",
+        "github:Lightricks/LTX-Video",
+        "github:blender/blender",
+        "github:mltframework/shotcut",
+        "github:huggingface/diffusers",
+        "github:Wan-Video/Wan2.2",
+        "github:genmoai/mochi",
+        "github:remotion-dev/remotion",
+        "github:Zulko/moviepy",
+        "github:KlingAIResearch/LivePortrait",
+        "github:Wan-Video/Wan2.1",
+        "curated:comfyui-official-forum",
+        "curated:luma-dream-machine",
+        "curated:comfyui-docs",
+        "github:Tencent-Hunyuan/HunyuanVideo",
+        "curated:mixkit",
+        "github:zai-org/CogVideo",
+        "github:OpenTalker/SadTalker",
+        "curated:capcut-web",
+        "curated:pika-art",
+        "curated:runway",
+        "curated:kling-ai",
+        "curated:krea-ai",
+        "curated:davinci-resolve-free",
+        "curated:descript",
+        "curated:microsoft-clipchamp",
+        "curated:curious-refuge"
+      ]
+    },
+    {
+      "slug": "build-first-ai-agent",
+      "title": "Build your first AI agent & automation",
+      "summary": "Agent frameworks, MCP servers, workflow engines, and automation starter kits.",
+      "caveat": "Hosted LLM calls used inside agents may require your own API key or local Ollama runtime.",
+      "criteria": "tags includes ai-agents or mcp or model-context-protocol or workflow-automation or no-code or n8n or automation OR categories includes ai-agents or automation or mcp",
+      "rule": {
+        "any": [
+          {
+            "field": "tags",
+            "op": "includes_any",
+            "value": [
+              "ai-agents",
+              "mcp",
+              "model-context-protocol",
+              "workflow-automation",
+              "no-code",
+              "n8n",
+              "automation"
+            ]
+          },
+          {
+            "field": "categories",
+            "op": "includes_any",
+            "value": [
+              "ai-agents",
+              "automation",
+              "mcp"
+            ]
+          }
+        ]
+      },
+      "count": 41,
+      "stable_ids": [
+        "github:modelcontextprotocol/modelcontextprotocol",
+        "github:microsoft/ai-agents-for-beginners",
+        "github:activepieces/activepieces",
+        "github:cline/cline",
+        "github:modelcontextprotocol/python-sdk",
+        "github:modelcontextprotocol/servers",
+        "github:modelcontextprotocol/typescript-sdk",
+        "github:pydantic/pydantic-ai",
+        "github:rohitg00/ai-engineering-from-scratch",
+        "github:agno-agi/agno",
+        "github:browser-use/browser-use",
+        "github:crewAIInc/crewAI",
+        "github:langchain-ai/langgraph",
+        "github:run-llama/llama_index",
+        "github:mem0ai/mem0",
+        "github:n8n-io/self-hosted-ai-starter-kit",
+        "github:anomalyco/opencode",
+        "github:OpenHands/OpenHands",
+        "github:windmill-labs/windmill",
+        "github:letta-ai/letta",
+        "github:n8n-io/n8n",
+        "curated:anthropic-courses",
+        "curated:huggingface-learn",
+        "github:Significant-Gravitas/AutoGPT",
+        "github:langgenius/dify",
+        "github:NirDiamant/GenAI_Agents",
+        "github:nocodb/nocodb",
+        "github:Zulko/moviepy",
+        "curated:claude-developer-docs",
+        "github:Aider-AI/aider",
+        "curated:fullstack-deep-learning",
+        "curated:openai-developers",
+        "curated:n8n-community-forum",
+        "curated:zapier-free",
+        "curated:deeplearning-ai-courses",
+        "curated:nate-herk-ai-automation-society",
+        "curated:ai-automation-agency-hub",
+        "curated:langflow",
+        "curated:airtable-free",
+        "curated:cloudflare-workers-ai-free-tier",
+        "curated:openrouter-free-models"
       ]
     }
   ]

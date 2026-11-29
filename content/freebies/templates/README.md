@@ -3,7 +3,7 @@
 **Version:** 1.0.0  
 **Date:** 2026-11-28  
 **Author:** Cyrus Alcala (AI Freebies River Editorial)  
-**Redistribution License:** `owner-approval-pending` (Proposed open-reuse schedule pending final owner sign-off: `CC0-1.0` for original prompts [`cinematic-video-prompt-pack.md`, `mcp-agent-starter-prompts.md`], `CC-BY-4.0` for original guides [`va-ai-workflow-checklist.md`, `filipino-va-sample-portfolio-brief.txt`], and `MIT` for original JSON/workflow templates [`ai-filmmaking-shot-list.json`]. See `/freebies/data/licensing.json`.)
+**Redistribution License:** `owner-approved` (2026-11-29): `CC0-1.0` for original prompts (`cinematic-video-prompt-pack.md`, `mcp-agent-starter-prompts.md`), `CC-BY-4.0` for original guides (`va-ai-workflow-checklist.md`, `filipino-va-sample-portfolio-brief.txt`), and `MIT` for original JSON/workflow templates (`ai-filmmaking-shot-list.json`). See `/freebies/data/licensing.json`.
 
 ---
 

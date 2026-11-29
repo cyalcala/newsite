@@ -42,10 +42,10 @@ Observe the first scheduled editorial review and check retention of local intake
 - Not addressed (from challenger F2/F4): templated hardware strings ("Standard laptop/desktop (8 GB RAM)" x70, "Any modern phone or desktop browser" x55), identical content-level `rank.reasons`, and `canonical_url` trailing-slash normalisation in the snapshot.
 
 ## After M2–M5 (current state)
-- Owner sign-off remains pending on formally activating the proposed `CC0-1.0` / `CC-BY-4.0` / `MIT` license schedule for original River-authored templates (`content/freebies/templates/README.md`, `/freebies/data/licensing.json`).
+- Owner-approved open reuse (`CC0-1.0` original prompts, `CC-BY-4.0` original guides, `MIT` original templates) is now active (`authorization_status: "approved"`) across `content/freebies/templates/*`, `/freebies/data/licensing.json`, and `/freebies/about/`.
 - Effort bands remain estimates derived from setup/type/GPU fields rather than per-resource timed measurements (`effort.json` records 31 `unclassified_ids` rather than guessing).
 - `no-credit-card` collection remains deliberately narrow (1 verified match) because the catalog schema has no structured credit-card-required boolean; enrich via verified upstream evidence in future intake runs.
 - `alternatives.json` currently covers 21 editorial paid-tool comparisons; expand as new verified free catalog resources land.
-- Pexels remains excluded until manually verified (automated requests returned HTTP 403). 77 McStumble records still share generic `limits`/`cost_notes` and 33 placeholder-license records still await upstream clause verification.
-- E2E coverage: Chromium desktop & mobile (`chromium-desktop`, `chromium-mobile` using system Google Chrome) verified; Firefox & WebKit browsers are not installed in this VM (`~/.cache/ms-playwright` absent) and remain unverified locally until CI runs full 6-profile Playwright.
-- Deployment: Changes remain on local `feat/freebies-river` branch (`no merge / no deploy` without explicit owner authorization).
+- Pexels remains excluded until manually verified (automated requests still returned HTTP 403). 77 McStumble records still share generic `limits`/`cost_notes` and 33 placeholder-license records still await upstream clause verification.
+- E2E coverage: All 15 Chromium Playwright specs (`283/283` cases across `chromium-desktop` and `chromium-mobile` using system Google Chrome) passed on the final build; Firefox & WebKit browsers are not installed in this VM (`~/.cache/ms-playwright` absent) and await CI.
+- Deployment: `feat/freebies-river` pushed for Draft PR #1; Cloudflare Wrangler has no interactive auth token in this VM, so live Worker deployment (`ai-freebies-river-static`) requires running `docs/freebies/setup.md#publish-the-static-river` with owner Cloudflare credentials.

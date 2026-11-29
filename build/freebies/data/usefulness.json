@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29T06:44:10.135Z",
+  "as_of": "2026-11-29T08:01:44.309Z",
   "maximum": 20,
   "method": "Documented evidence in ten dimensions; ties ordered by slug.",
   "resources": [
@@ -3603,6 +3603,65 @@
       ]
     },
     {
+      "title": "Full Stack Deep Learning (LLM Bootcamp & Course)",
+      "slug": "fullstack-deep-learning",
+      "source": "https://fullstackdeeplearning.com/",
+      "access": "free_hosted_no_expiry",
+      "score": 10,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Study LLM application architecture, prompt engineering, and LLMOps lectures"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Course materials on fullstackdeeplearning.com are publicly readable with no fee."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-29T08:00:00.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Kaggle Learn",
       "slug": "kaggle-learn",
       "source": "https://www.kaggle.com/learn",
@@ -3707,6 +3766,65 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:24.881Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "OpenAI Developers — Official Docs & llms.txt",
+      "slug": "openai-developers",
+      "source": "https://developers.openai.com/",
+      "access": "free_hosted_no_expiry",
+      "score": 10,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Read official guides for tool calling, structured outputs, and agent SDKs"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Reading documentation is free; API calls to OpenAI models are billed separately."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-29T08:00:00.000Z"
         },
         {
           "label": "Reproducibility",
@@ -6244,6 +6362,65 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:29.113Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "n8n Self-Hosted AI Starter Kit",
+      "slug": "n8n-self-hosted-ai-starter-kit",
+      "source": "https://github.com/n8n-io/self-hosted-ai-starter-kit",
+      "access": "osi_open_source",
+      "score": 9,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Spin up a local n8n + Ollama + Qdrant stack with one Docker Compose command"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "No fee for the starter kit; runs on user-provided CPU or GPU hardware."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "docker_self_hosted"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 2,
+          "evidence": "allowed"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-29T08:00:00.000Z"
         },
         {
           "label": "Reproducibility",

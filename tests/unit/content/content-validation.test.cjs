@@ -328,6 +328,6 @@ test('journeys.json, synonyms.json, and templates/: complete guidance, intent co
     const raw = fs.readFileSync(path.join(templatesDir, tf), 'utf8');
     assert.ok(raw.includes('1.0.0'), `${tf} missing version 1.0.0`);
     assert.ok(raw.includes('2026-11-28'), `${tf} missing date 2026-11-28`);
-    assert.ok(raw.includes('owner-approval-pending'), `${tf} missing owner-approval-pending notice`);
+    assert.ok(raw.includes('owner-approved'), `${tf} missing owner-approved license notice`);
   }
 });

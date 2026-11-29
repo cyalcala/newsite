@@ -16,6 +16,8 @@ const FIELD_LABELS = Object.freeze({
   'requirements.phone_friendly': 'phone friendly',
   'requirements.gpu_required': 'GPU required',
   'license.commercial_use': 'commercial use',
+  categories: 'categories',
+  tags: 'tags',
   resource_type: 'resource type',
   skill_level: 'skill level',
   effort: 'effort mode'

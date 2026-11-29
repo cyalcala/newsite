@@ -1,9 +1,9 @@
 {
-  "catalog_version": 9,
-  "generated_at": "2026-11-29T06:44:10.135Z",
-  "last_success_at": "2026-11-29T06:44:08.631Z",
+  "catalog_version": 11,
+  "generated_at": "2026-11-29T08:01:44.309Z",
+  "last_success_at": "2026-11-29T08:01:42.772Z",
   "pipeline_status": "ok",
-  "count": 259,
+  "count": 262,
   "resources": [
     {
       "stable_id": "github:calcom/cal.diy",
@@ -16661,6 +16661,208 @@
       "effort": [],
       "default_visible": true,
       "search_text": "vibe coders ph — filipino ai builder community filipino, remote-first community for building with ai tools. its faq says the discord community, blog and guides are free and that the ai builder cohort is a paid, mentor-led program (cohort 2 waitlist; pricing not announced). vibe coders ph free_community connect learn build communities filipino-va philippines vibe-coding discord community join a filipino ai builder community try the free 7-day challenge and beginner guides beginners filipino_builders creators free_public_with_optional_paid"
+    },
+    {
+      "stable_id": "curated:fullstack-deep-learning",
+      "slug": "fullstack-deep-learning",
+      "title": "Full Stack Deep Learning (LLM Bootcamp & Course)",
+      "summary": "Public LLM Bootcamp, Deep Learning Course, and AI agent engineering lectures and materials published online at fullstackdeeplearning.com.",
+      "canonical_url": "https://fullstackdeeplearning.com/",
+      "contributor": {
+        "name": "Full Stack Deep Learning",
+        "url": "https://fullstackdeeplearning.com/"
+      },
+      "resource_type": "public_course",
+      "journeys": [
+        "learn",
+        "build"
+      ],
+      "categories": [
+        "generative-ai",
+        "curricula"
+      ],
+      "tags": [
+        "llm-bootcamp",
+        "deep-learning",
+        "ai-agents",
+        "llmops"
+      ],
+      "use_cases": [
+        "Study LLM application architecture, prompt engineering, and LLMOps lectures",
+        "Review practical Deep Learning Course modules on training and deployment"
+      ],
+      "skill_level": "intermediate",
+      "audience": [
+        "builders",
+        "students",
+        "engineers"
+      ],
+      "access_class": "free_hosted_no_expiry",
+      "access_limits": "Lectures and web notes are public without registration; external cloud GPUs or LLM APIs used in labs are separate user costs.",
+      "registration_required": false,
+      "account_required": false,
+      "cost_notes": "Course materials on fullstackdeeplearning.com are publicly readable with no fee.",
+      "region": null,
+      "free_portion": "Public LLM Bootcamp, Working with AI Agents, and FSDL 2022 Deep Learning Course materials.",
+      "upsell": null,
+      "license_spdx": null,
+      "commercial_use": "unknown",
+      "os": [
+        "web"
+      ],
+      "hardware": "Web browser for lectures; laptop/cloud GPU for optional coding labs",
+      "gpu_required": false,
+      "phone_friendly": true,
+      "setup": "web_browser",
+      "verification_level": "source_verified",
+      "last_verified_at": "2026-11-29T08:00:00.000Z",
+      "first_published_at": "2026-11-29T08:01:38.580Z",
+      "updated_at": "2026-11-29T08:01:38.580Z",
+      "github_stars": null,
+      "momentum_score": null,
+      "rank_score": 66.6,
+      "effort": [
+        "weekend"
+      ],
+      "default_visible": true,
+      "search_text": "full stack deep learning (llm bootcamp & course) public llm bootcamp, deep learning course, and ai agent engineering lectures and materials published online at fullstackdeeplearning.com. full stack deep learning public_course learn build generative-ai curricula llm-bootcamp deep-learning ai-agents llmops study llm application architecture, prompt engineering, and llmops lectures review practical deep learning course modules on training and deployment builders students engineers free_hosted_no_expiry"
+    },
+    {
+      "stable_id": "github:n8n-io/self-hosted-ai-starter-kit",
+      "slug": "n8n-self-hosted-ai-starter-kit",
+      "title": "n8n Self-Hosted AI Starter Kit",
+      "summary": "Apache-2.0 Docker Compose starter kit bundling self-hosted n8n with Ollama, Qdrant, and PostgreSQL for local AI workflows.",
+      "canonical_url": "https://github.com/n8n-io/self-hosted-ai-starter-kit",
+      "contributor": {
+        "name": "n8n-io",
+        "url": "https://github.com/n8n-io"
+      },
+      "resource_type": "repo",
+      "journeys": [
+        "build",
+        "earn"
+      ],
+      "categories": [
+        "automation",
+        "ai-agents",
+        "local-ai"
+      ],
+      "tags": [
+        "n8n",
+        "self-hosted",
+        "docker",
+        "ollama",
+        "local-llm",
+        "workflow-automation"
+      ],
+      "use_cases": [
+        "Spin up a local n8n + Ollama + Qdrant stack with one Docker Compose command",
+        "Run private AI workflow automations without cloud API fees"
+      ],
+      "skill_level": "intermediate",
+      "audience": [
+        "builders",
+        "engineers",
+        "founders"
+      ],
+      "access_class": "osi_open_source",
+      "access_limits": "Starter kit code is Apache-2.0; bundled n8n core remains governed by n8n's Sustainable Use License and requires your own hardware.",
+      "registration_required": false,
+      "account_required": false,
+      "cost_notes": "No fee for the starter kit; runs on user-provided CPU or GPU hardware.",
+      "region": null,
+      "free_portion": "Full Docker Compose repository and example workflows on GitHub.",
+      "upsell": null,
+      "license_spdx": "Apache-2.0",
+      "commercial_use": "allowed",
+      "os": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "hardware": "Standard laptop/desktop (8 GB+ RAM; GPU optional for Ollama)",
+      "gpu_required": false,
+      "phone_friendly": false,
+      "setup": "docker_self_hosted",
+      "verification_level": "source_verified",
+      "last_verified_at": "2026-11-29T08:00:00.000Z",
+      "first_published_at": "2026-11-29T08:01:38.580Z",
+      "updated_at": "2026-11-29T08:01:38.580Z",
+      "github_stars": 15404,
+      "momentum_score": null,
+      "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
+      "default_visible": true,
+      "search_text": "n8n self-hosted ai starter kit apache-2.0 docker compose starter kit bundling self-hosted n8n with ollama, qdrant, and postgresql for local ai workflows. n8n-io repo build earn automation ai-agents local-ai n8n self-hosted docker ollama local-llm workflow-automation spin up a local n8n + ollama + qdrant stack with one docker compose command run private ai workflow automations without cloud api fees builders engineers founders apache-2.0 osi_open_source"
+    },
+    {
+      "stable_id": "curated:openai-developers",
+      "slug": "openai-developers",
+      "title": "OpenAI Developers — Official Docs & llms.txt",
+      "summary": "Official OpenAI developer documentation covering APIs, Agents, tool calling, audio/voice, and machine-readable Markdown/llms.txt docs.",
+      "canonical_url": "https://developers.openai.com/",
+      "contributor": {
+        "name": "OpenAI",
+        "url": "https://developers.openai.com/"
+      },
+      "resource_type": "free_guide",
+      "journeys": [
+        "build",
+        "learn"
+      ],
+      "categories": [
+        "documentation",
+        "ai-agents",
+        "apis"
+      ],
+      "tags": [
+        "openai",
+        "api-docs",
+        "ai-agents",
+        "llms-txt",
+        "tool-calling"
+      ],
+      "use_cases": [
+        "Read official guides for tool calling, structured outputs, and agent SDKs",
+        "Fetch Markdown or llms.txt documentation directly for coding agents"
+      ],
+      "skill_level": "all_levels",
+      "audience": [
+        "builders",
+        "engineers",
+        "students"
+      ],
+      "access_class": "free_hosted_no_expiry",
+      "access_limits": "Documentation is free to read with no sign-in; calling OpenAI hosted API endpoints requires an API account and paid usage.",
+      "registration_required": false,
+      "account_required": false,
+      "cost_notes": "Reading documentation is free; API calls to OpenAI models are billed separately.",
+      "region": null,
+      "free_portion": "Public API overview, agent guides, Markdown doc exports, and llms.txt.",
+      "upsell": "OpenAI API token usage is billed per provider pricing.",
+      "license_spdx": null,
+      "commercial_use": "unknown",
+      "os": [
+        "web"
+      ],
+      "hardware": "Any modern web browser",
+      "gpu_required": false,
+      "phone_friendly": true,
+      "setup": "web_docs",
+      "verification_level": "source_verified",
+      "last_verified_at": "2026-11-29T08:00:00.000Z",
+      "first_published_at": "2026-11-29T08:01:38.580Z",
+      "updated_at": "2026-11-29T08:01:38.580Z",
+      "github_stars": null,
+      "momentum_score": null,
+      "rank_score": 66.6,
+      "effort": [
+        "instant"
+      ],
+      "default_visible": true,
+      "search_text": "openai developers — official docs & llms.txt official openai developer documentation covering apis, agents, tool calling, audio/voice, and machine-readable markdown/llms.txt docs. openai free_guide build learn documentation ai-agents apis openai api-docs ai-agents llms-txt tool-calling read official guides for tool calling, structured outputs, and agent sdks fetch markdown or llms.txt documentation directly for coding agents builders engineers students free_hosted_no_expiry"
     }
   ]
 }

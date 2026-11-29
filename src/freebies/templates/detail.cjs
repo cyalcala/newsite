@@ -159,7 +159,7 @@ function renderActiveDetailPage(resource, data) {
         <div class="river-detail-actions">
           <a class="river-btn river-btn-primary" href="${escapeAttr(originalHref)}" target="_blank" rel="noopener noreferrer">Visit original <span aria-hidden="true">↗</span></a>
           <button type="button" class="river-btn river-btn-secondary" data-save-id="${escapeAttr(resource.stable_id)}" data-save-slug="${escapeAttr(resource.slug)}" data-save-title="${escapeAttr(resource.title)}" aria-pressed="false">Save</button>
-          <button type="button" class="river-btn river-btn-secondary" data-copy-text="${escapeAttr(originalHref !== '#' ? originalHref : shareUrl)}" data-copy-label="Original link copied to clipboard.">Copy URL</button>
+          <button type="button" class="river-btn river-btn-secondary" data-copy-text="${escapeAttr(originalHref !== '#' ? originalHref : shareUrl)}" data-copy-label="Upstream address copied to clipboard.">Copy upstream address</button>
           <button type="button" class="river-btn river-btn-secondary" data-share-url="${escapeAttr(shareUrl)}" data-share-title="${escapeAttr(resource.title)}">Share</button>
           <span class="river-share-status" data-river-share-status aria-live="polite"></span>
         </div>

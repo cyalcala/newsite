@@ -36,7 +36,7 @@ All endpoints live under `https://cyrusalcala.com/freebies/` as static edge-cach
 ## Commercial Reuse & Licensing Boundaries
 
 - **Third-party catalog entries:** Never relicensed by River. Each record preserves its upstream `license_spdx`, `commercial_use`, `evidence_url`, and `contributor`.
-- **Owned original River materials:** Proposed open-reuse schedule (recorded in `/freebies/data/licensing.json`, currently `proposed_pending_owner_signoff`):
+- **Owned original River materials:** Owner-approved open reuse (2026-11-29, recorded in `/freebies/data/licensing.json`, status `approved`):
   - `CC0-1.0` for original prompts and prompt packs
   - `CC-BY-4.0` for original educational guides, checklists, and worked examples
   - `MIT` for original code, Field Kit HTML tools, and structured workflow templates

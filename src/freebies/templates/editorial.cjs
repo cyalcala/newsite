@@ -250,7 +250,7 @@ function renderAboutPage() {
       <h2>Commercial Reuse &amp; Licensing Boundaries</h2>
       <ul>
         <li><strong>Third-party resources:</strong> Never relicensed by River. Always follow the upstream license and commercial-use status recorded on each resource page.</li>
-        <li><strong>River-authored original materials:</strong> Proposed open schedule (pending final owner sign-off): <code>CC0-1.0</code> for original prompts, <code>CC-BY-4.0</code> for original guides/checklists, and <code>MIT</code> for original code/workflow templates.</li>
+        <li><strong>River-authored original materials:</strong> Owner-approved open reuse (2026-11-29): <code>CC0-1.0</code> for original prompts, <code>CC-BY-4.0</code> for original guides/checklists, and <code>MIT</code> for original code/workflow templates.</li>
         <li>Inspect the machine-readable manifest at <a href="/freebies/data/licensing.json"><code>/freebies/data/licensing.json</code></a>.</li>
       </ul>
     </div>

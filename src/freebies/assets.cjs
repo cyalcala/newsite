@@ -81,13 +81,14 @@ function buildLicensingPayload(data) {
     generated_at: data.snapshot.generated_at,
     owned_original_materials: {
       author: 'Cyrus Alcala (AI Freebies River Editorial)',
-      authorization_status: 'proposed_pending_owner_signoff',
-      commercial_reuse_policy: 'Legitimate commercial reuse, adaptation, teaching, and redistribution are welcomed for River-authored materials once owner sign-off is finalized; see individual pack headers.',
+      authorization_status: 'approved',
+      approved_at: '2026-11-29T08:00:00Z',
+      commercial_reuse_policy: 'Owner-approved open reuse: legitimate copying, adaptation, teaching, commercial use, and redistribution are permitted for River-authored materials under the SPDX license assigned to each category below.',
       license_schedule: [
         {
           category: 'Original prompts & prompt packs',
           proposed_spdx: 'CC0-1.0',
-          status: 'proposed_pending_owner_signoff',
+          status: 'approved',
           paths: [
             '/freebies/lab/prompt-builder/pocket-guide/',
             'content/freebies/templates/cinematic-video-prompt-pack.md',
@@ -97,7 +98,7 @@ function buildLicensingPayload(data) {
         {
           category: 'Original educational guides, checklists & worked examples',
           proposed_spdx: 'CC-BY-4.0',
-          status: 'proposed_pending_owner_signoff',
+          status: 'approved',
           paths: [
             '/freebies/filipino/',
             '/freebies/start/',
@@ -109,7 +110,7 @@ function buildLicensingPayload(data) {
         {
           category: 'Original code, Field Kit HTML tools & workflow templates',
           proposed_spdx: 'MIT',
-          status: 'proposed_pending_owner_signoff',
+          status: 'approved',
           paths: [
             '/freebies/toolkit/',
             '/freebies/lab/',
