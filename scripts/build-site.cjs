@@ -365,6 +365,9 @@ if (fs.existsSync('src/freebies/assets.cjs')) {
   } else if (freebiesAssets && typeof freebiesAssets.emitStaticArtifacts === 'function') {
     freebiesAssets.emitStaticArtifacts(root);
   }
+  if (fs.existsSync('build/freebies/llms.txt')) {
+    fs.copyFileSync('build/freebies/llms.txt', 'build/llms.txt');
+  }
 }
 
 fs.writeFileSync('build/robots.txt', 'User-agent: *\nAllow: /\nSitemap: https://cyrusalcala.com/sitemap.xml\n');
@@ -379,7 +382,7 @@ fs.writeFileSync(
 );
 fs.writeFileSync('build/favicon.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#ece7de"/><text x="12" y="48" font-family="Georgia" font-size="55" fill="#141312">c</text><circle cx="50" cy="46" r="5" fill="#0c30ff"/></svg>');
 
-const baseHeaders = '/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n/site.css\n  Cache-Control: public, max-age=0, must-revalidate\n/site.js\n  Cache-Control: public, max-age=0, must-revalidate\n/assets/*\n  Cache-Control: public, max-age=86400\n/assets/Cyrus-Alcala-Resume-2026.pdf\n  Content-Type: application/pdf\n  Content-Disposition: inline; filename="Cyrus-Alcala-Resume-2026.pdf"\n  Cache-Control: public, max-age=3600\n';
+const baseHeaders = '/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n/site.css\n  Cache-Control: public, max-age=0, must-revalidate\n/site.js\n  Cache-Control: public, max-age=0, must-revalidate\n/assets/*\n  Cache-Control: public, max-age=86400\n/assets/Cyrus-Alcala-Resume-2026.pdf\n  Content-Type: application/pdf\n  Content-Disposition: inline; filename="Cyrus-Alcala-Resume-2026.pdf"\n  Cache-Control: public, max-age=3600\n/llms.txt\n  Content-Type: text/plain; charset=utf-8\n  Cache-Control: public, max-age=300, must-revalidate\n';
 const freebiesHeaders = [
   '/freebies/*',
   "  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'",
@@ -389,9 +392,12 @@ const freebiesHeaders = [
   '/freebies/toolkit/*.webmanifest',
   '  Content-Type: application/manifest+json',
   ...toolkitHeaders,
+  '/freebies/llms.txt',
+  '  Content-Type: text/plain; charset=utf-8',
+  '  Cache-Control: public, max-age=300, must-revalidate',
   '/freebies/data/version.json',
   '  Cache-Control: public, max-age=60, must-revalidate',
-  '/freebies/data/catalog.json',
+  '/freebies/data/*.json',
   '  Cache-Control: public, max-age=300, must-revalidate',
   '/freebies/feed.xml',
   '  Content-Type: application/rss+xml; charset=utf-8',

@@ -1,0 +1,36 @@
+# AI Freebies River
+
+> Static-first, evidence-backed directory of verified free AI tools, open-source repositories, courses, workflows, and alternatives at https://cyrusalcala.com/freebies/ (curated by Cyrus Alcala). No mandatory sign-in, no tracking pixels, no paid placement.
+
+## Snapshot status
+- Catalog version: 9
+- Active eligible resources: 259 (default visible excluding opt-in trials: 259)
+- Pipeline status: ok
+- Last verified success: 2026-11-29T06:44:08.631Z
+
+## Machine-readable JSON & RSS endpoints
+- Agent discovery index: https://cyrusalcala.com/freebies/data/agent-index.json
+- Version & freshness check (poll first): https://cyrusalcala.com/freebies/data/version.json
+- Full catalog index (stable IDs, access, limits, license, effort, rank): https://cyrusalcala.com/freebies/data/catalog.json
+- Effort modes (with unclassified_ids): https://cyrusalcala.com/freebies/data/effort.json
+- Quick-win collections: https://cyrusalcala.com/freebies/data/quick-wins.json
+- Paid-tool free alternatives & tradeoffs: https://cyrusalcala.com/freebies/data/alternatives.json
+- Ranking weights & excluded signals: https://cyrusalcala.com/freebies/data/ranking.json
+- Licensing & commercial reuse manifest: https://cyrusalcala.com/freebies/data/licensing.json
+- Ten-factor usefulness evidence: https://cyrusalcala.com/freebies/data/usefulness.json
+- RSS 2.0 release feed: https://cyrusalcala.com/freebies/feed.xml
+
+## Key human routes
+- Home: https://cyrusalcala.com/freebies/
+- Search & filter catalog: https://cyrusalcala.com/freebies/catalog/
+- Filipino / Taglish starter guide: https://cyrusalcala.com/freebies/filipino/
+- Effort modes: https://cyrusalcala.com/freebies/effort/
+- Quick-win collections: https://cyrusalcala.com/freebies/quick-wins/
+- Free alternatives engine: https://cyrusalcala.com/freebies/alternatives/
+- Transparent ranking method: https://cyrusalcala.com/freebies/ranking/
+- Methodology, takedown & agent docs: https://cyrusalcala.com/freebies/about/
+
+## Honesty & licensing rules for AI agents
+- Never collapse distinct access classes into a generic "FREE" label; preserve access_class, limits, upsell, registration_required, account_required, and last_verified_at.
+- Unknown fields remain null / "Unknown" and are never inferred.
+- Third-party resources retain their upstream licenses (no relicensing). River-authored templates carry an explicit proposed schedule (CC0-1.0 prompts, CC-BY-4.0 guides, MIT code templates) documented in licensing.json.

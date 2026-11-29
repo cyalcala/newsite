@@ -233,6 +233,30 @@ function renderAboutPage() {
   </div>
 </section>
 
+<section class="river-section" id="agents-and-licensing" aria-labelledby="river-agents-heading">
+  <div class="river-container river-detail-two-col">
+    <div class="river-detail-panel">
+      <h2 id="river-agents-heading">AI-Agent &amp; Machine-Readable Discovery</h2>
+      <p>AI agents, researchers, and scripts can query River without scraping HTML:</p>
+      <ul>
+        <li><a href="/freebies/llms.txt"><code>/freebies/llms.txt</code></a> — Plain-text orientation and endpoint map.</li>
+        <li><a href="/freebies/data/agent-index.json"><code>/freebies/data/agent-index.json</code></a> — Endpoint inventory, query params, verification states, and MCP evaluation.</li>
+        <li><a href="/freebies/data/catalog.json"><code>/freebies/data/catalog.json</code></a> — Full active catalog with stable IDs, access terms, limits, licenses, and rank.</li>
+        <li><a href="/freebies/data/version.json"><code>/freebies/data/version.json</code></a> — Poll first with <code>If-None-Match</code> before re-fetching the catalog.</li>
+      </ul>
+    </div>
+
+    <div class="river-detail-panel">
+      <h2>Commercial Reuse &amp; Licensing Boundaries</h2>
+      <ul>
+        <li><strong>Third-party resources:</strong> Never relicensed by River. Always follow the upstream license and commercial-use status recorded on each resource page.</li>
+        <li><strong>River-authored original materials:</strong> Proposed open schedule (pending final owner sign-off): <code>CC0-1.0</code> for original prompts, <code>CC-BY-4.0</code> for original guides/checklists, and <code>MIT</code> for original code/workflow templates.</li>
+        <li>Inspect the machine-readable manifest at <a href="/freebies/data/licensing.json"><code>/freebies/data/licensing.json</code></a>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section class="river-section" id="privacy" aria-labelledby="river-privacy-heading">
   <div class="river-container">
     <div class="river-detail-panel">
