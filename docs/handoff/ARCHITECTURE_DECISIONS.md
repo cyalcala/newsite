@@ -68,7 +68,10 @@ The original publication rubric and single gateway remain authoritative. The lib
 
 The weekly monitor in river/public-intake.ts reads one approved public index with two bounded HTTP requests including robots. A changed robots fingerprint, redirect, unexpected MIME, excessive body, expired authority, partial listing or exhausted budget stops collection. Atomic SQLite reservations enforce cadence after failed or concurrent attempts. Added and missing URLs prompt editorial review. Only the original gateway may publish a qualified record.
 
-## M2 decisions
-- Declarative, eval-free rule engine shared by effort modes and collections; unknown never qualifies.
-- Alternatives tradeoffs are derived from catalog fields, not authored.
-- Ranking weights externalised to `content/freebies/ranking.config.json` (single source for rank.ts and the public method page).
+## M2–M5 decisions
+- Declarative, eval-free rule engine shared by effort modes and collections; tri-state honesty enforced across `not` and `not_contains` so unknown/null never qualifies.
+- Alternatives tradeoffs are derived strictly from catalog fields (`deriveTradeoffs`), never authored.
+- Ranking weights externalised to `content/freebies/ranking.config.json` and validated with strict finite bounds in both `validate-freebies.cjs` and `river/refine/rank.ts`.
+- Low-bandwidth Data-saver mode (`Save-Data` / `2g` auto-detect + persistent user toggle) hides decorative imagery and suppresses background `version.json` polling.
+- Static JSON endpoints (`agent-index.json`, `licensing.json`, `catalog.json`, `effort.json`, `quick-wins.json`, `alternatives.json`, `ranking.json`) + `llms.txt` chosen over a live hosted MCP Worker server to protect Cloudflare free-tier compute/DB budgets.
+- Two-tier licensing manifest separates third-party upstream licenses (never relicensed) from River-authored original materials (`CC0-1.0` prompts, `CC-BY-4.0` guides, `MIT` templates, pending owner sign-off).

@@ -41,8 +41,11 @@ Observe the first scheduled editorial review and check retention of local intake
 - 85 records had summary = use_cases[0] = free_portion verbatim. Summaries are now neutral descriptions (title-derived for the 77 McStumble tools; one-line product descriptions for 8 classics) and free_portion states the listing fact. Remaining gap: the 77 McStumble records still share identical `limits`/`cost_notes` text, `use_cases` are editorial example tasks not publisher claims, and per-tool descriptions from the publisher pages were not collected.
 - Not addressed (from challenger F2/F4): templated hardware strings ("Standard laptop/desktop (8 GB RAM)" x70, "Any modern phone or desktop browser" x55), identical content-level `rank.reasons`, and `canonical_url` trailing-slash normalisation in the snapshot.
 
-## After M2
-- Run Playwright e2e/axe for new pages and the catalog Effort filter; add an e2e spec.
-- Effort is estimated from setup type (no timing data in catalog): consider adding recorded duration to resource schema.
-- `no-credit-card` collection has 1 member because the catalog has no card field; enrich records via verified evidence.
-- Alternatives list is editorial (21 paid tools); extend as new catalog resources land.
+## After M2–M5 (current state)
+- Owner sign-off remains pending on formally activating the proposed `CC0-1.0` / `CC-BY-4.0` / `MIT` license schedule for original River-authored templates (`content/freebies/templates/README.md`, `/freebies/data/licensing.json`).
+- Effort bands remain estimates derived from setup/type/GPU fields rather than per-resource timed measurements (`effort.json` records 31 `unclassified_ids` rather than guessing).
+- `no-credit-card` collection remains deliberately narrow (1 verified match) because the catalog schema has no structured credit-card-required boolean; enrich via verified upstream evidence in future intake runs.
+- `alternatives.json` currently covers 21 editorial paid-tool comparisons; expand as new verified free catalog resources land.
+- Pexels remains excluded until manually verified (automated requests returned HTTP 403). 77 McStumble records still share generic `limits`/`cost_notes` and 33 placeholder-license records still await upstream clause verification.
+- E2E coverage: Chromium desktop & mobile (`chromium-desktop`, `chromium-mobile` using system Google Chrome) verified; Firefox & WebKit browsers are not installed in this VM (`~/.cache/ms-playwright` absent) and remain unverified locally until CI runs full 6-profile Playwright.
+- Deployment: Changes remain on local `feat/freebies-river` branch (`no merge / no deploy` without explicit owner authorization).

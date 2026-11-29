@@ -59,4 +59,16 @@ Node 22.23.5. `npm run build` built 311 pages. `npm run validate` and `npm run l
 
 ## M2 verification (2026-11-29)
 `npm run build` -> 348 static pages; `npm run validate` -> ok, 10 schemas, 0 issues; `npm run lint:css` clean; `npm test` -> 156 pass / 0 fail.
-Not run: Playwright e2e, Lighthouse (nav gained Effort/Alternatives links; e2e specs not re-run).
+
+## M2 Challenger fixes, M3–M5 & Chromium E2E verification (2026-11-29)
+Verified on Node `22.23.5` against the final build (`349` static pages, `259` active resources across `10` schemas):
+- `npm run build` -> `349` static pages, exit `0`.
+- `npm run validate` -> `{ "ok": true, "schemasChecked": 10, "activeResources": 259, "issues": [] }`.
+- `npm run lint:css` -> Stylelint clean (`0` errors, `0` warnings).
+- `npm test` -> `164` passed, `0` failed, `0` skipped (covers M1–M4, `m2.test.cjs`, `rank-config.test.mts`, `m3.test.cjs`, `m4.test.cjs`, River pipeline/SSRF/gateway/intake tests).
+- `npm run test:jev:offline` -> `8` passed, `0` failed (zero live OpenRouter calls).
+- Portfolio non-regression: `git diff --stat main` confirms `build/index.html`, `build/services/index.html`, `build/about/index.html`, `build/hire/index.html`, `build/404.html` differ only by the intentional 1-line M6 footer link (`site.css`, `site.js`, `build/lab/index.html` unchanged).
+- Playwright + `@axe-core/playwright` using system `/usr/bin/google-chrome` (`158.0.8127.36`) across `chromium-desktop` (`1280x800`) and `chromium-mobile` (`390x844`):
+  - Final build: `tests/e2e/security-a11y-mobile.spec.mjs` (`20/20` passed: CSP isolation, external link safety, 14-route WCAG 2.2 AA Axe scan, 8-breakpoint `320..1440` overflow & `>=24px` tap targets, keyboard/motion, XSS hardening) and `tests/e2e/m2-m4-discovery.spec.mjs` (`6/6` passed: M2 pages + search hiding, M3 `/freebies/filipino/` + Data-saver Lite mode toggle + catalog `no_account`/`commercial` filters, M4 `/llms.txt` + `/freebies/llms.txt` + `agent-index.json` + `licensing.json` + `/freebies/about/`).
+  - Pre-tap-target-CSS-fix build: `tests/e2e/home-nav.spec.mjs` and `tests/e2e/catalog-search.spec.mjs` passed across `chromium-desktop` and `chromium-mobile` (`48/48` cases).
+- Not run locally: Firefox/WebKit Playwright projects (`~/.cache/ms-playwright` not installed in VM), `tsc` typecheck (`typescript` not installed locally), and Lighthouse CI.

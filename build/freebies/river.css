@@ -1098,8 +1098,8 @@ body.river-motion-paused .river-hero-water {
   line-height: max(24px, 1.25em);
 }
 
-:where(.river-related-panel, .river-step-body, .river-detail-panel) :where(li > a),
-:where(.river-editorial-panel, .river-radar-item) :where(h3 > a),
+:where(.river-related-panel, .river-step-body, .river-detail-panel) :where(li > a, dd > a),
+:where(.river-editorial-panel, .river-radar-item) :where(h2 > a, h3 > a),
 :where(.river-flow-title > a) {
   display: inline-block;
   min-height: 24px;
@@ -1574,6 +1574,10 @@ body.river-motion-paused .river-hero-water {
   box-shadow: var(--river-shadow-sm);
 }
 
+.river-editorial-panel[hidden] {
+  display: none;
+}
+
 .river-editorial-panel h3 {
   font-family: var(--font-display);
   font-size: 20px;
@@ -1918,6 +1922,7 @@ body.river-motion-paused .river-hero-water {
 .river-subfooter-links a {
   display: inline-flex;
   align-items: center;
+  min-width: 44px;
   min-height: 44px;
   font-size: 14px;
   font-weight: 500;
