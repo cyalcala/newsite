@@ -43,3 +43,6 @@ Twenty-nine public endpoints matched the release bytes, including the six manife
 The River-only production target was checked before release. Its preceding version was b9548cbe-566d-43cc-a979-85103299594b at 100 percent. See the [verification record](../freebies/library-verification.md) for the release checks.
 
 The public library is live at https://cyrusalcala.com/freebies/library/. Workers Static Assets version 0786d2a1-1a89-4709-942d-db6c01acbb43 serves snapshot v3 on the four existing River and case-study routes. Its immediately previous rollback target is b9548cbe-566d-43cc-a979-85103299594b. The release matched 29 packaged River/case resources and checked the separate FRAME / FORM studio as the thirtieth URL. The bare River URL also redirected successfully. See [the exact checks](../freebies/evidence/library-verification.json).
+## Catalog v13 release candidate
+
+The scoped static Worker bundle passed a local Wrangler dry run and route checks. Publication requires access to the existing Cloudflare account and a record of the currently serving Worker version for rollback. The root `/llms.txt` mirror belongs to the separate studio Pages release. The scoped Worker serves `/freebies/llms.txt` and the River discovery endpoints.

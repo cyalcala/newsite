@@ -39,3 +39,7 @@ Use the [dedicated environment guide](DEDICATED_ENVIRONMENT.md) for the GitHub c
   1. Run full 6-browser Playwright (`chromium`, `firefox`, `webkit`) + `tsc --noEmit` + Lighthouse CI in an environment with Playwright browsers and `typescript` installed.
   2. Manually verify Pexels (`pexels.com`, returned HTTP 403 to automated fetches), upgrade the 33 placeholder-license records with cited upstream license clauses, and enrich per-tool `limits`/`cost_notes` across the 77 McStumble entries.
   3. After owner review of PR #1, run the authenticated Cloudflare release (`docs/freebies/setup.md#publish-the-static-river`) for `ai-freebies-river-static` and run the isolated D1/Turso rehearsal before enabling scheduled automation.
+
+## Follow-up checkpoint · catalog v13
+
+Use the v13 snapshot for the next release review. GitHub Pages and MIT 6.S191 have source-backed licence notes. Snapshot regeneration preserves the weekly intake reservation database. See [verification status](VERIFICATION_STATUS.md) for the local release rehearsal and [remaining work](REMAINING_WORK.md) for source and provider checks.

@@ -1,7 +1,7 @@
 {
-  "catalog_version": 11,
-  "generated_at": "2026-11-29T08:01:44.309Z",
-  "last_success_at": "2026-11-29T08:01:42.772Z",
+  "catalog_version": 13,
+  "generated_at": "2026-11-29T08:58:16.360Z",
+  "last_success_at": "2026-11-29T08:58:15.228Z",
   "pipeline_status": "ok",
   "count": 262,
   "resources": [
@@ -5198,7 +5198,7 @@
       "free_portion": "All video lectures, lecture slides, and Colab labs.",
       "upsell": null,
       "license_spdx": null,
-      "commercial_use": "noncommercial_only",
+      "commercial_use": "unknown",
       "os": [
         "web",
         "android",
@@ -5211,7 +5211,7 @@
       "verification_level": "editorially_curated",
       "last_verified_at": "2026-11-28T03:16:24.881Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T08:58:16.360Z",
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 74.1,
@@ -15557,7 +15557,7 @@
         "educators"
       ],
       "access_class": "free_tier_limited",
-      "access_limits": "Free GitHub account required; public repos only on free plan, 1 GB site cap, 100 GB/month soft bandwidth limit, non-commercial terms apply.",
+      "access_limits": "Free GitHub account and public repository required on the free plan. Published sites are capped at 1 GB, with a 100 GB/month soft bandwidth limit.",
       "registration_required": true,
       "account_required": true,
       "cost_notes": "Free for public repositories on github.io.",
@@ -15578,7 +15578,7 @@
       "verification_level": "source_verified",
       "last_verified_at": "2026-11-28T03:16:28.176Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T08:58:16.360Z",
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 57.1,

@@ -74,4 +74,8 @@ The weekly monitor in river/public-intake.ts reads one approved public index wit
 - Ranking weights externalised to `content/freebies/ranking.config.json` and validated with strict finite bounds in both `validate-freebies.cjs` and `river/refine/rank.ts`.
 - Low-bandwidth Data-saver mode (`Save-Data` / `2g` auto-detect + persistent user toggle) hides decorative imagery and suppresses background `version.json` polling.
 - Static JSON endpoints (`agent-index.json`, `licensing.json`, `catalog.json`, `effort.json`, `quick-wins.json`, `alternatives.json`, `ranking.json`) + `llms.txt` chosen over a live hosted MCP Worker server to protect Cloudflare free-tier compute/DB budgets.
-- Two-tier licensing manifest separates third-party upstream licenses (never relicensed) from River-authored original materials (`CC0-1.0` prompts, `CC-BY-4.0` guides, `MIT` templates, pending owner sign-off).
+- Two-tier licensing manifest separates third-party upstream licences from the approved licences for River-authored materials (`CC0-1.0` prompts, `CC-BY-4.0` guides, and `MIT` templates).
+
+## Snapshot regeneration
+
+Catalog regeneration uses temporary lake and catalog paths passed to the local River CLI. The weekly intake reservation database stays in the persistent `.river-local/public-intake/` directory.

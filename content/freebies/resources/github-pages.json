@@ -38,22 +38,22 @@
   ],
   "access": {
     "class": "free_tier_limited",
-    "limits": "Free GitHub account required; public repos only on free plan, 1 GB site cap, 100 GB/month soft bandwidth limit, non-commercial terms apply.",
+    "limits": "Free GitHub account and public repository required on the free plan. Published sites are capped at 1 GB, with a 100 GB/month soft bandwidth limit.",
     "registration_required": true,
     "account_required": true,
     "cost_notes": "Free for public repositories on github.io.",
     "region": null,
     "free_portion": "Static HTTPS hosting directly from GitHub repositories.",
     "upsell": "GitHub Pro for private repository GitHub Pages.",
-    "evidence_url": "https://pages.github.com/"
+    "evidence_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
   },
   "license": {
     "spdx": null,
     "code": null,
     "weights": null,
-    "content": "Proprietary / Upstream Terms",
+    "content": "GitHub Pages may not be used as free hosting to run an online business or e-commerce site, facilitate commercial transactions, or provide commercial SaaS. Check the usage limits for your intended site.",
     "commercial_use": "restricted",
-    "evidence_url": "https://pages.github.com/"
+    "evidence_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
   },
   "requirements": {
     "os": [
@@ -71,7 +71,8 @@
     "level": "source_verified",
     "last_verified_at": "2026-11-28T03:16:28.176Z",
     "evidence_urls": [
-      "https://pages.github.com/"
+      "https://pages.github.com/",
+      "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
     ]
   },
   "first_discovered_at": "2026-11-28T03:16:28.176Z",

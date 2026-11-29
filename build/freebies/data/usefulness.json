@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29T08:01:44.309Z",
+  "as_of": "2026-11-29T08:58:16.360Z",
   "maximum": 20,
   "method": "Documented evidence in ten dimensions; ties ordered by slug.",
   "resources": [
@@ -3750,7 +3750,7 @@
         {
           "label": "Commercial applicability",
           "value": 0,
-          "evidence": "noncommercial_only"
+          "evidence": "unknown"
         },
         {
           "label": "Learning value",

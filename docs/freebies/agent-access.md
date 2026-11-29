@@ -4,11 +4,11 @@ AI Freebies River is designed to be consumed directly by AI agents, scripts, and
 
 ## Machine-Readable Endpoints
 
-All endpoints live under `https://cyrusalcala.com/freebies/` as static edge-cached artifacts:
+The scoped River Worker serves the endpoints under `https://cyrusalcala.com/freebies/` as static edge-cached artifacts. The full site build also generates a root `/llms.txt` mirror. Serving that mirror on the live site requires the studio Pages release because the River Worker routes cover only River and its case study.
 
 | Endpoint | Content-Type | Cache-Control | Purpose |
 | --- | --- | --- | --- |
-| `/llms.txt` & `/freebies/llms.txt` | `text/plain; charset=utf-8` | `max-age=300, must-revalidate` | Plain-text orientation and endpoint directory |
+| `/freebies/llms.txt` | `text/plain; charset=utf-8` | `max-age=300, must-revalidate` | Plain-text orientation and endpoint directory |
 | `/freebies/data/agent-index.json` | `application/json` | `max-age=300, must-revalidate` | Endpoint catalog, query parameters, verification states, MCP evaluation |
 | `/freebies/data/version.json` | `application/json` | `max-age=60, must-revalidate` | Lightweight catalog version & `pipeline_status` check (`ETag` supported) |
 | `/freebies/data/catalog.json` | `application/json` | `max-age=300, must-revalidate` | Full active resource index (`stable_id`, `access_class`, `limits`, `upsell`, `license_spdx`, `commercial_use`, `effort`, `rank_score`) |

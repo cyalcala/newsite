@@ -5,8 +5,22 @@
     <link>https://cyrusalcala.com/freebies/</link>
     <description>Verified free AI tools, open-source repositories, public courses, and practical workflows curated by Cyrus Alcala.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:01:44 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:58:16 GMT</lastBuildDate>
     <atom:link href="https://cyrusalcala.com/freebies/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>MIT 6.S191 Introduction to Deep Learning</title>
+      <link>https://cyrusalcala.com/freebies/r/mit-6-s191/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mit-6-s191/</guid>
+      <pubDate>Sun, 29 Nov 2026 08:58:15 GMT</pubDate>
+      <description>MIT official introductory deep learning bootcamp with public video lectures, slides, and Colab labs. (Access: free_hosted_no_expiry; Contributor: MIT 6.S191 Teaching Team; Source: https://introtodeeplearning.com/)</description>
+    </item>
+    <item>
+      <title>GitHub Pages</title>
+      <link>https://cyrusalcala.com/freebies/r/github-pages/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/github-pages/</guid>
+      <pubDate>Sun, 29 Nov 2026 08:58:15 GMT</pubDate>
+      <description>Free static HTTPS hosting directly from public GitHub repositories for portfolios and project documentation. (Access: free_tier_limited; Contributor: GitHub; Source: https://pages.github.com/)</description>
+    </item>
     <item>
       <title>n8n Self-Hosted AI Starter Kit</title>
       <link>https://cyrusalcala.com/freebies/r/n8n-self-hosted-ai-starter-kit/</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-diff-checker/</guid>
       <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: Text Diff Checker. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/diff-checker)</description>
-    </item>
-    <item>
-      <title>EXIF Data Reader · McStumble</title>
-      <link>https://cyrusalcala.com/freebies/r/mcstumble-exif-reader/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-exif-reader/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Free browser tool from the McStumble toolbox: EXIF Data Reader. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/exif-reader)</description>
-    </item>
-    <item>
-      <title>Fake Windows Update &amp; Blue Screen · McStumble</title>
-      <link>https://cyrusalcala.com/freebies/r/mcstumble-fake-os-loading/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-fake-os-loading/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Free browser tool from the McStumble toolbox: Fake Windows Update &amp; Blue Screen. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/fake-os-loading)</description>
     </item>
   </channel>
 </rss>

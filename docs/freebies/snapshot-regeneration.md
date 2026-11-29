@@ -6,7 +6,7 @@
 
 1. Edit curated records under `content/freebies/resources/` (and `sources.registry.json` for new hosts).
 2. Commit or stage nothing else; run `node scripts/regenerate-snapshot.cjs [baseRef]` (default `HEAD`). It:
-   - deletes `.river-local`, then runs `river:ingest`, `river:refine` with `--local`;
+   - runs `river:ingest` and `river:refine` against fresh temporary SQLite databases, preserving `.river-local` and the weekly intake reservation history;
    - seeds `catalog_meta.catalog_version` to the base snapshot's version, so the new version is strictly higher;
    - repeats `river:publish -- --local` until it reports `no_changes` (one run publishes at most 250 intents);
    - runs `river:export -- --local`;

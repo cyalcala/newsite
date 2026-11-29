@@ -74,3 +74,10 @@ Verified on Node `22.23.5` against the final build (`357` static pages, Snapshot
   - `tests/e2e/tier4-scenarios.spec.mjs` -> `24/24` passed (`0` failures).
   - Total final-build Chromium E2E: **`283/283` passed**.
 - Not run locally: Firefox/WebKit Playwright projects (`~/.cache/ms-playwright` not installed in VM), `tsc` typecheck (`typescript` not installed locally), and Lighthouse CI.
+## Dedicated environment continuation · catalog v13
+
+- Node 22.23.5 built 357 pages. Static validation, Stylelint, 164 repository tests, eight offline Jev tests, and TypeScript 5.9.3 `--noEmit` against the River source passed.
+- The v11 baseline passed all 272 cases collected for the two Chromium projects across 15 specs with packaged Chromium 158. All 32 affected discovery and catalog-freshness cases passed on v13. Playwright collects 816 cases across all six projects. The proxy denied access to Playwright's browser CDN, leaving Firefox and WebKit for an authorized runner.
+- The v13 snapshot preserves 262 active resources, all existing history rows, and all 260 unedited records byte for byte. A separate regeneration test preserved the SHA-256 of a seeded weekly intake database.
+- The local D1 emulator published all 262 resources across two batches and reported zero writes on the next publish. The scoped Worker dry run packaged 860 files. Local Wrangler served the new resource pages, the case study, the version and discovery endpoints, and the expected redirect and 404. Wrangler reported no Cloudflare authentication in this environment.
+- Lighthouse CI passed performance, accessibility and layout-shift assertions on all six configured routes (18 runs). Median performance ranged from 93 to 99, median accessibility was 100 on each route, and median layout shift stayed at or below 0.076.

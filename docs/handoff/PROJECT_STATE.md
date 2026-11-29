@@ -45,3 +45,7 @@ Added `/llms.txt`, `/freebies/llms.txt`, `/freebies/data/agent-index.json`, `/fr
 - Added `docs/freebies/competitive-intelligence.md` and updated `docs/freebies/budget.md` with M2–M4 static serving, Lite mode polling savings, and zero-paid-runtime-API guardrails.
 - Verified and added the 3 remaining reachable Requirement 6 primary sources (`fullstack-deep-learning`, `openai-developers`, `n8n-self-hosted-ai-starter-kit`) into `content/freebies/` and regenerated `data/freebies/catalog.snapshot.json` via `scripts/regenerate-snapshot.cjs` -> Snapshot `v11` (`262` active resources, `357` static pages).
 - Expanded `content/freebies/quick-wins.json` from 7 to `12` declarative outcome-oriented collections (`learn-ai-from-zero`, `run-ai-locally`, `subtitles-and-audio`, `ai-video-filmmaking`, `build-first-ai-agent`).
+
+## Catalog v13 editorial checkpoint
+
+Catalog v13 preserves all 262 resources and adds two source-backed licence updates. GitHub Pages now cites the hosting restrictions and storage and bandwidth limits. MIT 6.S191 cites the MIT licence for repository software and accompanying documentation and keeps the broader course reuse status unknown. Snapshot regeneration uses isolated temporary databases and preserves the weekly intake reservation history.

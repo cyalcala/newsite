@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": 11,
-  "generated_at": "2026-11-29T08:01:44.309Z",
-  "last_success_at": "2026-11-29T08:01:42.772Z",
-  "last_attempt_at": "2026-11-29T08:01:43.610Z",
+  "catalog_version": 13,
+  "generated_at": "2026-11-29T08:58:16.360Z",
+  "last_success_at": "2026-11-29T08:58:15.228Z",
+  "last_attempt_at": "2026-11-29T08:58:15.805Z",
   "pipeline_status": "ok",
   "counts": {
     "active": 262,
@@ -15,7 +15,7 @@
     "withdrawn": 0,
     "expired": 0,
     "first_published": 262,
-    "updated": 0,
+    "updated": 2,
     "replayed": 262
   },
   "resources": [
@@ -8361,11 +8361,11 @@
       },
       "license": {
         "spdx": null,
-        "code": null,
+        "code": "MIT for software and accompanying documentation in the course repository",
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "noncommercial_only",
-        "evidence_url": "https://introtodeeplearning.com/"
+        "content": "The repository licence covers its software and accompanying documentation. Reuse rights for lecture videos and other materials outside the repository were not verified.",
+        "commercial_use": "unknown",
+        "evidence_url": "https://github.com/MITDeepLearning/introtodeeplearning/blob/master/LICENSE.md"
       },
       "requirements": {
         "os": [
@@ -8383,13 +8383,14 @@
         "level": "editorially_curated",
         "last_verified_at": "2026-11-28T03:16:24.881Z",
         "evidence_urls": [
-          "https://introtodeeplearning.com/"
+          "https://introtodeeplearning.com/",
+          "https://github.com/MITDeepLearning/introtodeeplearning/blob/master/LICENSE.md"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:24.881Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T08:58:16.360Z",
       "metrics": null,
       "rank": {
         "score": 74.1,
@@ -8406,7 +8407,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -24051,22 +24052,22 @@
       ],
       "access": {
         "class": "free_tier_limited",
-        "limits": "Free GitHub account required; public repos only on free plan, 1 GB site cap, 100 GB/month soft bandwidth limit, non-commercial terms apply.",
+        "limits": "Free GitHub account and public repository required on the free plan. Published sites are capped at 1 GB, with a 100 GB/month soft bandwidth limit.",
         "registration_required": true,
         "account_required": true,
         "cost_notes": "Free for public repositories on github.io.",
         "region": null,
         "free_portion": "Static HTTPS hosting directly from GitHub repositories.",
         "upsell": "GitHub Pro for private repository GitHub Pages.",
-        "evidence_url": "https://pages.github.com/"
+        "evidence_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
       },
       "license": {
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
+        "content": "GitHub Pages may not be used as free hosting to run an online business or e-commerce site, facilitate commercial transactions, or provide commercial SaaS. Check the usage limits for your intended site.",
         "commercial_use": "restricted",
-        "evidence_url": "https://pages.github.com/"
+        "evidence_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
       },
       "requirements": {
         "os": [
@@ -24084,13 +24085,14 @@
         "level": "source_verified",
         "last_verified_at": "2026-11-28T03:16:28.176Z",
         "evidence_urls": [
-          "https://pages.github.com/"
+          "https://pages.github.com/",
+          "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:28.176Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T08:58:16.360Z",
       "metrics": null,
       "rank": {
         "score": 57.1,
@@ -24106,7 +24108,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -26023,6 +26025,18 @@
   ],
   "unavailable": [],
   "changes": [
+    {
+      "stable_id": "curated:mit-6-s191",
+      "action": "updated",
+      "at": "2026-11-29T08:58:15.228Z",
+      "catalog_version": 13
+    },
+    {
+      "stable_id": "curated:github-pages",
+      "action": "updated",
+      "at": "2026-11-29T08:58:15.228Z",
+      "catalog_version": 13
+    },
     {
       "stable_id": "github:n8n-io/self-hosted-ai-starter-kit",
       "action": "published",

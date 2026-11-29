@@ -1383,7 +1383,7 @@
           "slug": "github-pages",
           "tradeoffs": {
             "access": "Free Tier (Limited)",
-            "limits": "Free GitHub account required; public repos only on free plan, 1 GB site cap, 100 GB/month soft bandwidth limit, non-commercial terms apply.",
+            "limits": "Free GitHub account and public repository required on the free plan. Published sites are capped at 1 GB, with a 100 GB/month soft bandwidth limit.",
             "upsell": "GitHub Pro for private repository GitHub Pages.",
             "signup": "Sign-up or account required",
             "setup": "web browser",

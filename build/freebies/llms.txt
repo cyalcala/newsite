@@ -3,10 +3,10 @@
 > Static-first, evidence-backed directory of verified free AI tools, open-source repositories, courses, workflows, and alternatives at https://cyrusalcala.com/freebies/ (curated by Cyrus Alcala). No mandatory sign-in, no tracking pixels, no paid placement.
 
 ## Snapshot status
-- Catalog version: 11
+- Catalog version: 13
 - Active eligible resources: 262 (default visible excluding opt-in trials: 262)
 - Pipeline status: ok
-- Last verified success: 2026-11-29T08:01:42.772Z
+- Last verified success: 2026-11-29T08:58:15.228Z
 
 ## Machine-readable JSON & RSS endpoints
 - Agent discovery index: https://cyrusalcala.com/freebies/data/agent-index.json
