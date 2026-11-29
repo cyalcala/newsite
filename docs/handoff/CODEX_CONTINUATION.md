@@ -43,3 +43,7 @@ Use the [dedicated environment guide](DEDICATED_ENVIRONMENT.md) for the GitHub c
 ## Follow-up checkpoint · catalog v13
 
 Use the v13 snapshot for the next release review. GitHub Pages and MIT 6.S191 have source-backed licence notes. Snapshot regeneration preserves the weekly intake reservation database. See [verification status](VERIFICATION_STATUS.md) for the local release rehearsal and [remaining work](REMAINING_WORK.md) for source and provider checks.
+
+## Follow-up checkpoint · catalog v15
+
+Pexels is a link-only resource, Pika’s listing was withdrawn after a free-access correction, and all 77 McStumble utilities now have individual format, usage or output notes. For source decisions and the release evidence, see [the follow-up review](../freebies/antigravity-continuation.md). Root `/llms.txt` remains part of the separate studio deployment.

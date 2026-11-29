@@ -1,0 +1,92 @@
+{
+  "stable_id": "curated:pexels",
+  "slug": "pexels",
+  "title": "Pexels · free stock photos and video",
+  "summary": "Find free photos and clips for an edited project. Review the depicted people, brands and other third-party rights before publishing.",
+  "canonical_url": "https://www.pexels.com/",
+  "source_id": "pexels",
+  "contributor": {
+    "name": "Pexels",
+    "url": "https://www.pexels.com/"
+  },
+  "resource_type": "public_creator_resource",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "video-editing",
+    "image-generation"
+  ],
+  "tags": [
+    "stock-video",
+    "stock-photography",
+    "media"
+  ],
+  "use_cases": [
+    "Choose a wide B-roll clip for your own product demo and check the scene for recognisable brands."
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "video_editors"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Stock photos and clips can be used in edited projects. Standalone distribution or sale, stock-site redistribution and implied endorsement are prohibited.",
+    "registration_required": null,
+    "account_required": null,
+    "cost_notes": "Pexels states its photos and videos are free to use. API use has separate restrictions.",
+    "region": null,
+    "free_portion": "Free stock photos and videos.",
+    "upsell": null,
+    "evidence_url": "https://www.pexels.com/license/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Pexels License permits personal and commercial use of covered photos and videos with conditions. Check rights to people, trademarks and depicted material. Standalone resale, competing libraries and AI dataset collection are restricted.",
+    "commercial_use": "restricted",
+    "evidence_url": "https://www.pexels.com/terms-of-service/"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": "Web browser to browse and download",
+    "gpu_required": false,
+    "phone_friendly": null,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-29T09:33:31.404Z",
+    "evidence_urls": [
+      "https://www.pexels.com/",
+      "https://www.pexels.com/license/",
+      "https://www.pexels.com/terms-of-service/"
+    ]
+  },
+  "first_discovered_at": "2026-11-29T09:33:31.404Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-29T09:33:31.404Z",
+  "updated_at": "2026-11-29T09:33:31.404Z",
+  "metrics": null,
+  "rank": {
+    "score": 74,
+    "reasons": [
+      "Publisher licence and terms checked",
+      "Link-only metadata record"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

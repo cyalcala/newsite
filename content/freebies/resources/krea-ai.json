@@ -36,19 +36,19 @@
     "limits": "Account required; free compute units cap daily generations and video renders.",
     "registration_required": true,
     "account_required": true,
-    "cost_notes": "Free daily compute units; Pro plans expand limits and commercial terms.",
+    "cost_notes": "Krea lists 100 units per day on its Free image plan, with no credit card required. Paid plans expand model access and include a commercial licence.",
     "region": null,
     "free_portion": "Limited daily image generation and canvas prototyping.",
     "upsell": "Basic, Pro, and Max subscriptions.",
-    "evidence_url": "https://www.krea.ai/"
+    "evidence_url": "https://www.krea.ai/features/ai-image-generator"
   },
   "license": {
     "spdx": null,
     "code": null,
     "weights": null,
-    "content": "Proprietary / Upstream Terms",
+    "content": "Krea advertises a commercial licence for image generations made on paid plans. The free plan lists 100 daily units for basic features.",
     "commercial_use": "restricted",
-    "evidence_url": "https://www.krea.ai/"
+    "evidence_url": "https://www.krea.ai/features/ai-image-generator"
   },
   "requirements": {
     "os": [
@@ -64,9 +64,10 @@
   "event": null,
   "verification": {
     "level": "source_verified",
-    "last_verified_at": "2026-11-28T03:16:24.399Z",
+    "last_verified_at": "2026-11-29T09:33:31.404Z",
     "evidence_urls": [
-      "https://www.krea.ai/"
+      "https://www.krea.ai/",
+      "https://www.krea.ai/features/ai-image-generator"
     ]
   },
   "first_discovered_at": "2026-11-28T03:16:24.399Z",

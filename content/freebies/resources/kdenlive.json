@@ -92,7 +92,8 @@
   },
   "related": {
     "kits": [
-      "ai-filmmaking-on-a-budget"
+      "ai-filmmaking-on-a-budget",
+      "cinematic-video-prompt-toolkit"
     ],
     "tracks": [
       "ai-filmmaking"

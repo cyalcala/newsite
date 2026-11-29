@@ -52,9 +52,9 @@
     "spdx": null,
     "code": null,
     "weights": null,
-    "content": "Proprietary / Upstream Terms",
+    "content": "Spaces authors own their own content. Check the licence for the individual Space, models and assets before republishing them or using them commercially.",
     "commercial_use": "unknown",
-    "evidence_url": "https://huggingface.co/spaces"
+    "evidence_url": "https://huggingface.co/terms-of-service"
   },
   "requirements": {
     "os": [
@@ -70,9 +70,10 @@
   "event": null,
   "verification": {
     "level": "editorially_curated",
-    "last_verified_at": "2026-11-28T03:16:22.879Z",
+    "last_verified_at": "2026-11-29T09:31:15.183Z",
     "evidence_urls": [
-      "https://huggingface.co/spaces"
+      "https://huggingface.co/spaces",
+      "https://huggingface.co/terms-of-service"
     ]
   },
   "first_discovered_at": "2026-11-28T03:16:22.879Z",

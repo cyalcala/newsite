@@ -1438,6 +1438,34 @@
       "cadence": "weekly",
       "kill_switch": false,
       "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "pexels",
+      "name": "Pexels",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "www.pexels.com"
+      ],
+      "terms_evidence": {
+        "url": "https://www.pexels.com/terms-of-service/",
+        "sha256": "d79b67692a4163e89dd23a492cd14274197f39ef019068198e280005452c6230",
+        "captured_at": "2026-11-29T09:33:31.404Z",
+        "robots_checked": true,
+        "notes": "Curated local metadata entry only. Pexels restricts automated extraction and bulk collection. No crawler, stock media or API integration."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
     }
   ]
 }

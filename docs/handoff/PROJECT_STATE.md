@@ -49,3 +49,7 @@ Added `/llms.txt`, `/freebies/llms.txt`, `/freebies/data/agent-index.json`, `/fr
 ## Catalog v13 editorial checkpoint
 
 Catalog v13 preserves all 262 resources and adds two source-backed licence updates. GitHub Pages now cites the hosting restrictions and storage and bandwidth limits. MIT 6.S191 cites the MIT licence for repository software and accompanying documentation and keeps the broader course reuse status unknown. Snapshot regeneration uses isolated temporary databases and preserves the weekly intake reservation history.
+
+## 29 November follow-up · catalog v15
+
+Catalog v15 retains 262 active resources and one unavailable page. Pexels joined after publisher terms were verified. Pika moved out of free discovery because generation currently requires paid credits. The build has 358 static pages. [Follow-up evidence](../freebies/antigravity-continuation.md).

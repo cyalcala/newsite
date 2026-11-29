@@ -49,3 +49,7 @@ Observe the first scheduled editorial review and check retention of local intake
 - Pexels remains excluded until manually verified. The cloud proxy denied access to Pexels and McStumble. The 77 McStumble records still share generic `limits`/`cost_notes`. Catalog v13 replaced two placeholder licences with GitHub Pages and MIT 6.S191 source evidence. The other 31 still await upstream clause verification.
 - E2E coverage: All 15 Chromium Playwright specs (`283/283` cases across `chromium-desktop` and `chromium-mobile` using system Google Chrome) passed on the final build; Firefox & WebKit browsers are not installed in this VM (`~/.cache/ms-playwright` absent) and await CI.
 - Deployment: `feat/freebies-river` pushed for Draft PR #1; Cloudflare Wrangler has no interactive auth token in this VM, so live Worker deployment (`ai-freebies-river-static`) requires running `docs/freebies/setup.md#publish-the-static-river` with owner Cloudflare credentials.
+
+## After the v15 source review
+
+The earlier Pexels exclusion, generic McStumble notes and missing licences for eight named services were addressed. Twenty-two records still carry a generic upstream licence label. Exact usage caps and hands-on coverage of every McStumble utility remain open. Physical-device testing, the first scheduled editorial run and provider headroom are separate verification items. See [the follow-up review](../freebies/antigravity-continuation.md).

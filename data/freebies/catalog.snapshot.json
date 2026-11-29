@@ -1,22 +1,22 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": 13,
-  "generated_at": "2026-11-29T08:58:16.360Z",
-  "last_success_at": "2026-11-29T08:58:15.228Z",
-  "last_attempt_at": "2026-11-29T08:58:15.805Z",
+  "catalog_version": 15,
+  "generated_at": "2026-11-29T09:35:25.307Z",
+  "last_success_at": "2026-11-29T09:35:23.507Z",
+  "last_attempt_at": "2026-11-29T09:35:24.660Z",
   "pipeline_status": "ok",
   "counts": {
     "active": 262,
-    "fetched": 262,
-    "observed": 262,
+    "fetched": 263,
+    "observed": 263,
     "qualified": 262,
     "held": 0,
     "quarantined": 0,
-    "withdrawn": 0,
+    "withdrawn": 1,
     "expired": 0,
-    "first_published": 262,
-    "updated": 2,
-    "replayed": 262
+    "first_published": 263,
+    "updated": 86,
+    "replayed": 263
   },
   "resources": [
     {
@@ -861,7 +861,7 @@
       "first_discovered_at": "2026-11-28T03:16:31.072Z",
       "upstream_updated_at": "2026-11-28T02:14:22Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": {
         "github_stars": 6206,
         "forks": 594,
@@ -881,7 +881,8 @@
       },
       "related": {
         "kits": [
-          "ai-filmmaking-on-a-budget"
+          "ai-filmmaking-on-a-budget",
+          "cinematic-video-prompt-toolkit"
         ],
         "tracks": [
           "ai-filmmaking"
@@ -892,7 +893,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -11569,9 +11570,9 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
+        "content": "Free and Lite plan generations are for personal use and carry a watermark. Upgrading does not remove this watermark or grant rights retroactively.",
         "commercial_use": "noncommercial_only",
-        "evidence_url": "https://lumalabs.ai/app"
+        "evidence_url": "https://lumalabs.ai/learning-hub/licensing"
       },
       "requirements": {
         "os": [
@@ -11587,15 +11588,16 @@
       "event": null,
       "verification": {
         "level": "editorially_curated",
-        "last_verified_at": "2026-11-28T03:16:23.846Z",
+        "last_verified_at": "2026-11-29T09:33:31.404Z",
         "evidence_urls": [
-          "https://lumalabs.ai/app"
+          "https://lumalabs.ai/app",
+          "https://lumalabs.ai/learning-hub/licensing"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:23.846Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 66,
@@ -11617,7 +11619,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -11873,9 +11875,9 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
+        "content": "Spaces authors own their own content. Check the licence for the individual Space, models and assets before republishing them or using them commercially.",
         "commercial_use": "unknown",
-        "evidence_url": "https://huggingface.co/spaces"
+        "evidence_url": "https://huggingface.co/terms-of-service"
       },
       "requirements": {
         "os": [
@@ -11891,15 +11893,16 @@
       "event": null,
       "verification": {
         "level": "editorially_curated",
-        "last_verified_at": "2026-11-28T03:16:22.879Z",
+        "last_verified_at": "2026-11-29T09:31:15.183Z",
         "evidence_urls": [
-          "https://huggingface.co/spaces"
+          "https://huggingface.co/spaces",
+          "https://huggingface.co/terms-of-service"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:22.879Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 65.3,
@@ -11922,7 +11925,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -12575,9 +12578,9 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "noncommercial_only",
-        "evidence_url": "https://www.deeplearning.ai/courses"
+        "content": "The honor code bars commercial distribution of slides and lecture notes and sharing assessment solutions beyond designated staff. It allows attributed educational use of covered slides. Verify course-specific terms.",
+        "commercial_use": "restricted",
+        "evidence_url": "https://community.deeplearning.ai/guidelines"
       },
       "requirements": {
         "os": [
@@ -12593,15 +12596,16 @@
       "event": null,
       "verification": {
         "level": "editorially_curated",
-        "last_verified_at": "2026-11-28T03:16:25.634Z",
+        "last_verified_at": "2026-11-29T09:31:15.183Z",
         "evidence_urls": [
-          "https://www.deeplearning.ai/courses"
+          "https://www.deeplearning.ai/courses",
+          "https://community.deeplearning.ai/guidelines"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:25.634Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 64.6,
@@ -12619,7 +12623,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -14263,105 +14267,6 @@
       "safety_flags": []
     },
     {
-      "stable_id": "curated:pika-art",
-      "slug": "pika-art",
-      "title": "Pika",
-      "summary": "Cloud AI video generator providing starter free credits for mobile and browser short-clip experiments.",
-      "canonical_url": "https://pika.art/",
-      "source_id": "curated_creative_web",
-      "contributor": {
-        "name": "Pika Labs",
-        "url": "https://pika.art/"
-      },
-      "resource_type": "tool",
-      "journeys": [
-        "create"
-      ],
-      "categories": [
-        "ai-video"
-      ],
-      "tags": [
-        "pika",
-        "ai-video",
-        "cloud-video",
-        "phone-friendly"
-      ],
-      "use_cases": [
-        "Test short stylized video clips from a phone browser",
-        "Animate product stills quickly"
-      ],
-      "skill_level": "beginner",
-      "audience": [
-        "creators",
-        "beginners"
-      ],
-      "access": {
-        "class": "free_credits_expiring",
-        "limits": "Free plan includes limited starter/monthly credits with watermarked exports and slower queue.",
-        "registration_required": true,
-        "account_required": true,
-        "cost_notes": "No credit card required for basic free credits; paid subscriptions unlock more credits and watermark removal.",
-        "region": null,
-        "free_portion": "Starter free credits for short image-to-video and text-to-video tests.",
-        "upsell": "Standard, Pro, and Fancy monthly subscriptions.",
-        "evidence_url": "https://pika.art/"
-      },
-      "license": {
-        "spdx": null,
-        "code": null,
-        "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "restricted",
-        "evidence_url": "https://pika.art/"
-      },
-      "requirements": {
-        "os": [
-          "web",
-          "android",
-          "ios"
-        ],
-        "hardware": "Any modern phone or desktop browser",
-        "gpu_required": false,
-        "phone_friendly": true,
-        "setup": "web_browser"
-      },
-      "event": null,
-      "verification": {
-        "level": "editorially_curated",
-        "last_verified_at": "2026-11-28T03:16:23.770Z",
-        "evidence_urls": [
-          "https://pika.art/"
-        ]
-      },
-      "first_discovered_at": "2026-11-28T03:16:23.770Z",
-      "upstream_updated_at": null,
-      "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
-      "metrics": null,
-      "rank": {
-        "score": 63.2,
-        "reasons": [
-          "Quality rubric 76/100",
-          "Verification level: editorially_curated"
-        ]
-      },
-      "related": {
-        "kits": [
-          "cinematic-video-prompt-toolkit"
-        ],
-        "tracks": [
-          "ai-filmmaking"
-        ],
-        "lab": [
-          "budget-planner"
-        ]
-      },
-      "status": "active",
-      "suppressed": false,
-      "content_version": 1,
-      "safety_flags": []
-    },
-    {
       "stable_id": "curated:runway",
       "slug": "runway",
       "title": "Runway (Free Tier)",
@@ -15047,10 +14952,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Fine details may disappear when reduced to text characters.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -15085,7 +14990,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15102,7 +15007,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -15139,10 +15044,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Calculates proportional dimensions. Round to whole pixels and check for one-pixel drift.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -15177,7 +15082,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15194,7 +15099,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -15231,10 +15136,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Trims a waveform and can remove quiet gaps. Review joins before using the output.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -15269,7 +15174,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15286,7 +15191,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -15323,10 +15228,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Runs background removal on your device. Preview difficult edges before export.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -15361,7 +15266,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15378,7 +15283,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -15415,10 +15320,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Supports several barcode formats. Check that the target scanner accepts your selected format.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -15453,7 +15358,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15470,7 +15375,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -15507,10 +15412,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Encodes and decodes Base64. Encoding does not provide confidentiality.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -15545,7 +15450,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15562,7 +15467,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -15599,10 +15504,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Outputs a ZIP of resized, converted or renamed images. Start with a small batch.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -15637,7 +15542,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15654,7 +15559,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -15691,10 +15596,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Suggests coordinated colours. Check readability against the final background separately.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -15729,7 +15634,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15746,7 +15651,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -15783,10 +15688,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Provides hex, RGB or HSL values. Review contrast against the intended background.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -15821,7 +15726,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15838,7 +15743,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -15875,10 +15780,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Checks a foreground and background pair. Test actual fonts, text sizes and states in your design.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -15913,7 +15818,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15930,7 +15835,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -15967,10 +15872,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Runs in a browser. Test whether alerts are audible on the device you will use.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -16005,7 +15910,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16022,7 +15927,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -16059,10 +15964,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Explains a schedule and previews five runs. Confirm the scheduler timezone separately.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -16097,7 +16002,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16114,7 +16019,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -16151,10 +16056,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Minifies or formats CSS and HTML. Check the rendered output and retain readable source.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -16189,7 +16094,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16206,7 +16111,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -16243,10 +16148,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Converts CSV to JSON. Check delimiters, headers and blank rows on a small sample.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -16281,7 +16186,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16298,7 +16203,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -16335,10 +16240,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Handles timestamp conversion and date differences. Confirm the timezone in date-sensitive calculations.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -16373,7 +16278,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16390,7 +16295,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -16427,10 +16332,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Shows differences between two inputs. Review whitespace changes when they matter.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -16465,7 +16370,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16482,7 +16387,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -16519,10 +16424,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Shows available EXIF fields, potentially including location. Fields vary by image.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -16557,7 +16462,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16574,7 +16479,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -16611,10 +16516,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Creates simulated loading screens. Label them as fictional when publishing.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -16649,7 +16554,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16666,7 +16571,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -16703,10 +16608,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Creates fictional message screenshots. Label them as simulations.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -16741,7 +16646,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16758,7 +16663,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -16795,10 +16700,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Use a disposable copy because this tool deliberately changes the file.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -16833,7 +16738,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16850,7 +16755,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -16887,10 +16792,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Compares file signatures and extensions. The result does not assess the file for malware.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -16925,7 +16830,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16942,7 +16847,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -16979,10 +16884,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Check scope on a copy before replacing repeated text throughout a document.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -17017,7 +16922,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17034,7 +16939,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -17071,10 +16976,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Exports GIF frames as PNGs in a ZIP. File count grows with animation length.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -17109,7 +17014,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17126,7 +17031,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -17163,10 +17068,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "The publisher lists MP4-to-GIF conversion. Try a short clip to keep the resulting GIF manageable.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -17201,7 +17106,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17218,7 +17123,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -17255,10 +17160,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Offers several hashes. Choose the algorithm required by your workflow.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -17293,7 +17198,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17310,7 +17215,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -17347,10 +17252,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Accepts HEIC and exports JPG. Try one source file before using it for a whole photo set.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -17385,7 +17290,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17402,7 +17307,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -17439,10 +17344,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Check tables, links and embedded media after converting to Markdown.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -17477,7 +17382,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17494,7 +17399,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -17531,10 +17436,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Exports icon sizes in ICO and PNG. Start with an image you have permission to use.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -17569,7 +17474,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17586,7 +17491,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -17623,10 +17528,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Can blur, pixelate or black out regions. Inspect the exported pixels before sharing.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -17661,7 +17566,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17678,7 +17583,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -17715,10 +17620,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Reads colour values from an image as hex or RGB. Compression and lighting can affect the sample.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -17753,7 +17658,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17770,7 +17675,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -17807,10 +17712,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Exports JPG or WebP. Check text and fine details after compression.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -17845,7 +17750,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17862,7 +17767,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -17899,10 +17804,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Review the crop, pixel dimensions and DPI setting before downloading.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -17937,7 +17842,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17954,7 +17859,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -17991,10 +17896,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Outputs a Base64 data URL or a decoded image. Base64 can make embedded files larger.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -18029,7 +17934,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18046,7 +17951,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -18083,10 +17988,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Adds a text or logo mark. Keep an unmarked master for future edits.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -18121,7 +18026,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18138,7 +18043,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -18175,10 +18080,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Accepts JPG and exports PNG. A format change cannot recover detail lost in an earlier image export.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -18213,7 +18118,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18230,7 +18135,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -18267,10 +18172,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Formats or validates JSON. JSON syntax checks do not verify a schema.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -18305,7 +18210,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18322,7 +18227,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -18359,10 +18264,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Converts JSON to CSV with delimiter options. Inspect how nested fields appear.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -18397,7 +18302,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18414,7 +18319,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -18451,10 +18356,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Use a dummy token. Reading the decoded values does not verify the signature.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -18489,7 +18394,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18506,7 +18411,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -18543,10 +18448,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Includes a drag-and-drop board. Confirm your backup and sync needs before relying on it.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -18581,7 +18486,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18598,7 +18503,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -18635,10 +18540,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Keeps the display awake while the tool is visible. Device and browser settings affect it.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -18673,7 +18578,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18690,7 +18595,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -18727,10 +18632,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Letter shapes depend on the selected font.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -18765,7 +18670,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18782,7 +18687,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -18819,10 +18724,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Generates filler text. The result is intended for layout tests.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -18857,7 +18762,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18874,7 +18779,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -18911,10 +18816,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Works with Markdown notes. Keep an independent copy of important text.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -18949,7 +18854,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18966,7 +18871,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -19003,10 +18908,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Review the HTML preview before pasting it into your publishing system.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -19041,7 +18946,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19058,7 +18963,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -19095,10 +19000,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Adds text to an image. Image rights depend on the source photo.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -19133,7 +19038,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19150,7 +19055,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -19187,10 +19092,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Removes photo metadata such as GPS and camera details. Review the exported file before sharing.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -19225,7 +19130,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19242,7 +19147,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -19279,10 +19184,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Creates a 1200 × 630 share image. Some networks crop the displayed preview.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -19317,7 +19222,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19334,7 +19239,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -19371,10 +19276,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Offers length options and a strength meter. Save generated passwords in your password manager.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -19409,7 +19314,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19426,7 +19331,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -19463,10 +19368,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Makes a smaller browser-generated PDF. Compare legibility and filesize before sharing.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -19501,7 +19406,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19518,7 +19423,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -19555,10 +19460,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Select pages or ranges. Verify the exported document includes only the intended pages.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -19593,7 +19498,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19610,7 +19515,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -19647,10 +19552,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Accepts JPG or PNG images. Verify image order and legibility after export.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -19685,7 +19590,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19702,7 +19607,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -19739,10 +19644,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Combines several PDFs. Check the final page order.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -19777,7 +19682,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19794,7 +19699,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -19831,10 +19736,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Splits by page or range. Check the resulting page count.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -19869,7 +19774,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19886,7 +19791,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -19923,10 +19828,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Turns plain text into PDF. Review line breaks and characters in the final file.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -19961,7 +19866,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19978,7 +19883,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -20015,10 +19920,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Exports PNG or JPG pages. Raster images lose searchable text and interactive PDF features.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -20053,7 +19958,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20070,7 +19975,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -20107,10 +20012,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Use the known password on a PDF you are authorized to change.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -20145,7 +20050,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20162,7 +20067,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -20199,10 +20104,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Exports JPG at adjustable quality. JPEG cannot preserve transparency.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -20237,7 +20142,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20254,7 +20159,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -20291,10 +20196,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Alternates timed focus sessions and breaks. Check that your browser can play the alert when needed.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -20329,7 +20234,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20346,7 +20251,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -20383,10 +20288,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Turns text or a URL into a QR code. Scan the final print or image before sharing.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -20421,7 +20326,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20438,7 +20343,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -20475,10 +20380,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Camera scanning requires permission. Check the decoded destination before opening it.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -20513,7 +20418,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20530,7 +20435,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -20567,10 +20472,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Picks from the submitted list. Remove duplicate entries if each item should have one chance.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -20605,7 +20510,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20622,7 +20527,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -20659,10 +20564,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Tests regular expressions. Match the flags and syntax of the application where you will use the pattern.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -20697,7 +20602,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20714,7 +20619,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -20751,10 +20656,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Previews a single image for several social platforms. Confirm current dimensions in the destination app.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -20789,7 +20694,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20806,7 +20711,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -20843,10 +20748,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Supports lap timing. Browser stopwatch results are suitable for ordinary practice.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -20881,7 +20786,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20898,7 +20803,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -20935,10 +20840,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Optimizes SVG markup. Check the appearance and retain the original vector file.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -20973,7 +20878,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20990,7 +20895,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -21027,10 +20932,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Rasterizes SVG to PNG at the dimensions you choose. Keep the source SVG for later edits.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -21065,7 +20970,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21082,7 +20987,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -21119,10 +21024,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Changes capitalization. Review acronyms and proper names after conversion.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -21157,7 +21062,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21174,7 +21079,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -21211,10 +21116,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Uses a password to encrypt and recover text. Keep the password separately.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -21249,7 +21154,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21266,7 +21171,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -21303,10 +21208,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Use the intended meeting date so seasonal time changes are reflected.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -21341,7 +21246,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21358,7 +21263,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -21395,10 +21300,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Measures typing speed and errors in a practice session. Results depend on text and conditions.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -21433,7 +21338,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21450,7 +21355,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -21487,10 +21392,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Converts compatible measurement units. Round to the precision your task needs.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -21525,7 +21430,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21542,7 +21447,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -21579,10 +21484,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Works with URL encoding. Check the decoded value for malformed input.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -21617,7 +21522,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21634,7 +21539,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -21671,10 +21576,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Adds campaign parameters. Reporting depends on the analytics receiving that link.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -21709,7 +21614,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21726,7 +21631,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -21763,10 +21668,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Finds and cuts or speeds up pauses in a video. Listen for clipped speech.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -21801,7 +21706,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21818,7 +21723,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -21855,10 +21760,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Trims a video and exports WebM. Confirm your destination accepts WebM.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -21893,7 +21798,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21910,7 +21815,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -21947,10 +21852,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Converts images to or from WebP. Check your destination app accepts the chosen output.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -21985,7 +21890,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -22002,7 +21907,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -22039,10 +21944,10 @@
       ],
       "access": {
         "class": "free_hosted_no_expiry",
-        "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "limits": "Paste text. Reading time is an estimate and varies by reader.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+        "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
         "region": null,
         "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
@@ -22077,7 +21982,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -22094,7 +21999,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -22531,9 +22436,9 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
+        "content": "Free-plan outputs cannot be used commercially. Public sharing requires ElevenLabs attribution. Eleven Music has separate attribution wording.",
         "commercial_use": "noncommercial_only",
-        "evidence_url": "https://elevenlabs.io/"
+        "evidence_url": "https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform"
       },
       "requirements": {
         "os": [
@@ -22549,15 +22454,16 @@
       "event": null,
       "verification": {
         "level": "source_verified",
-        "last_verified_at": "2026-11-28T03:16:24.140Z",
+        "last_verified_at": "2026-11-29T09:31:15.183Z",
         "evidence_urls": [
-          "https://elevenlabs.io/"
+          "https://elevenlabs.io/",
+          "https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:24.140Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 59.2,
@@ -22575,7 +22481,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -23001,19 +22907,19 @@
         "limits": "Account required; free compute units cap daily generations and video renders.",
         "registration_required": true,
         "account_required": true,
-        "cost_notes": "Free daily compute units; Pro plans expand limits and commercial terms.",
+        "cost_notes": "Krea lists 100 units per day on its Free image plan, with no credit card required. Paid plans expand model access and include a commercial licence.",
         "region": null,
         "free_portion": "Limited daily image generation and canvas prototyping.",
         "upsell": "Basic, Pro, and Max subscriptions.",
-        "evidence_url": "https://www.krea.ai/"
+        "evidence_url": "https://www.krea.ai/features/ai-image-generator"
       },
       "license": {
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
+        "content": "Krea advertises a commercial licence for image generations made on paid plans. The free plan lists 100 daily units for basic features.",
         "commercial_use": "restricted",
-        "evidence_url": "https://www.krea.ai/"
+        "evidence_url": "https://www.krea.ai/features/ai-image-generator"
       },
       "requirements": {
         "os": [
@@ -23029,15 +22935,16 @@
       "event": null,
       "verification": {
         "level": "source_verified",
-        "last_verified_at": "2026-11-28T03:16:24.399Z",
+        "last_verified_at": "2026-11-29T09:33:31.404Z",
         "evidence_urls": [
-          "https://www.krea.ai/"
+          "https://www.krea.ai/",
+          "https://www.krea.ai/features/ai-image-generator"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:24.399Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 59.2,
@@ -23053,7 +22960,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -23283,22 +23190,22 @@
       ],
       "access": {
         "class": "free_tier_limited",
-        "limits": "Free plan gives ~50 daily credits (non-commercial rights only; Suno retains ownership of free-tier tracks).",
+        "limits": "50 credits renew daily according to Suno’s help centre. Free output is for lawful personal, noncommercial use.",
         "registration_required": true,
         "account_required": true,
         "cost_notes": "Free daily credits are strictly non-commercial; Pro/Premier required for commercial rights.",
         "region": null,
         "free_portion": "Daily renewing free song generation credits for personal testing.",
         "upsell": "Pro and Premier monthly subscriptions for commercial usage rights.",
-        "evidence_url": "https://suno.com/"
+        "evidence_url": "https://help.suno.com/en/articles/9601601"
       },
       "license": {
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
+        "content": "Free and Basic tier outputs are for lawful personal, noncommercial use. Remixes made through the service also carry a noncommercial restriction.",
         "commercial_use": "noncommercial_only",
-        "evidence_url": "https://suno.com/"
+        "evidence_url": "https://suno.com/terms"
       },
       "requirements": {
         "os": [
@@ -23314,15 +23221,17 @@
       "event": null,
       "verification": {
         "level": "source_verified",
-        "last_verified_at": "2026-11-28T03:16:24.100Z",
+        "last_verified_at": "2026-11-29T09:31:15.183Z",
         "evidence_urls": [
-          "https://suno.com/"
+          "https://suno.com/",
+          "https://suno.com/terms",
+          "https://help.suno.com/en/articles/9601601"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:24.100Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 59.2,
@@ -23338,7 +23247,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -23778,9 +23687,9 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "noncommercial_only",
-        "evidence_url": "https://learn.microsoft.com/en-us/training"
+        "content": "Microsoft Learn terms limit service materials to personal and noncommercial use unless specified otherwise. Individual material can state separate terms.",
+        "commercial_use": "restricted",
+        "evidence_url": "https://learn.microsoft.com/en-us/legal/termsofuse"
       },
       "requirements": {
         "os": [
@@ -23796,15 +23705,16 @@
       "event": null,
       "verification": {
         "level": "source_verified",
-        "last_verified_at": "2026-11-28T03:16:26.439Z",
+        "last_verified_at": "2026-11-29T09:33:31.404Z",
         "evidence_urls": [
-          "https://learn.microsoft.com/en-us/training"
+          "https://learn.microsoft.com/en-us/training",
+          "https://learn.microsoft.com/en-us/legal/termsofuse"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:26.439Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 57.8,
@@ -23820,7 +23730,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -23967,9 +23877,9 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
+        "content": "Descript’s Storyblocks stock licence applies to the individual licensee. It does not extend to other people or companies. Check the separate agreement for organisation or client use.",
         "commercial_use": "restricted",
-        "evidence_url": "https://www.descript.com/"
+        "evidence_url": "https://www.descript.com/terms-storyblocks"
       },
       "requirements": {
         "os": [
@@ -23985,15 +23895,16 @@
       "event": null,
       "verification": {
         "level": "source_verified",
-        "last_verified_at": "2026-11-28T03:16:22.830Z",
+        "last_verified_at": "2026-11-29T09:33:31.404Z",
         "evidence_urls": [
-          "https://www.descript.com/"
+          "https://www.descript.com/",
+          "https://www.descript.com/terms-storyblocks"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:22.830Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T09:35:25.307Z",
       "metrics": null,
       "rank": {
         "score": 57.1,
@@ -24009,7 +23920,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -26021,10 +25932,640 @@
       "suppressed": false,
       "content_version": 1,
       "safety_flags": []
+    },
+    {
+      "stable_id": "curated:pexels",
+      "slug": "pexels",
+      "title": "Pexels · free stock photos and video",
+      "summary": "Find free photos and clips for an edited project. Review the depicted people, brands and other third-party rights before publishing.",
+      "canonical_url": "https://www.pexels.com/",
+      "source_id": "pexels",
+      "contributor": {
+        "name": "Pexels",
+        "url": "https://www.pexels.com/"
+      },
+      "resource_type": "public_creator_resource",
+      "journeys": [
+        "create"
+      ],
+      "categories": [
+        "video-editing",
+        "image-generation"
+      ],
+      "tags": [
+        "stock-video",
+        "stock-photography",
+        "media"
+      ],
+      "use_cases": [
+        "Choose a wide B-roll clip for your own product demo and check the scene for recognisable brands."
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "creators",
+        "video_editors"
+      ],
+      "access": {
+        "class": "free_hosted_no_expiry",
+        "limits": "Stock photos and clips can be used in edited projects. Standalone distribution or sale, stock-site redistribution and implied endorsement are prohibited.",
+        "registration_required": null,
+        "account_required": null,
+        "cost_notes": "Pexels states its photos and videos are free to use. API use has separate restrictions.",
+        "region": null,
+        "free_portion": "Free stock photos and videos.",
+        "upsell": null,
+        "evidence_url": "https://www.pexels.com/license"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Pexels License permits personal and commercial use of covered photos and videos with conditions. Check rights to people, trademarks and depicted material. Standalone resale, competing libraries and AI dataset collection are restricted.",
+        "commercial_use": "restricted",
+        "evidence_url": "https://www.pexels.com/terms-of-service"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": "Web browser to browse and download",
+        "gpu_required": false,
+        "phone_friendly": null,
+        "setup": "web_browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-11-29T09:33:31.404Z",
+        "evidence_urls": [
+          "https://www.pexels.com/",
+          "https://www.pexels.com/license",
+          "https://www.pexels.com/terms-of-service"
+        ]
+      },
+      "first_discovered_at": "2026-11-29T09:33:31.404Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-11-29T09:35:21.897Z",
+      "updated_at": "2026-11-29T09:35:21.897Z",
+      "metrics": null,
+      "rank": {
+        "score": 65.2,
+        "reasons": [
+          "Quality rubric 76/100",
+          "Verification level: source_verified",
+          "Permanent/open access (free_hosted_no_expiry)"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
     }
   ],
-  "unavailable": [],
+  "unavailable": [
+    {
+      "stable_id": "curated:pika-art",
+      "slug": "pika-art",
+      "title": "Pika",
+      "reason": "withdrawn",
+      "alternative_stable_id": null,
+      "at": "2026-11-29T09:35:23.507Z"
+    }
+  ],
   "changes": [
+    {
+      "stable_id": "curated:pexels",
+      "action": "published",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "github:KDE/kdenlive",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:luma-dream-machine",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:huggingface-spaces",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:deeplearning-ai-courses",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-image-watermark",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-svg-to-png",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-ascii-art",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-aspect-ratio-calculator",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-audio-trimmer",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-background-remover",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-barcode-generator",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-base64-tool",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-bulk-image-resizer",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-color-palette-generator",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-color-picker",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-contrast-checker",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-countdown-timer",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-cron-explainer",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-css-html-minifier",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-csv-to-json",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-date-calculator",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-diff-checker",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-exif-reader",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-fake-os-loading",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-fake-text-message",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-file-corrupter",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-file-type-checker",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-find-replace",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-gif-frame-extractor",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-gif-mp4-converter",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-hash-generator",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-heic-to-jpg",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-html-to-markdown",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-ico-generator",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-image-blur",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-image-color-picker",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-image-compressor",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-image-resizer",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-image-to-base64",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-jpg-to-png",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-json-formatter",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-json-to-csv",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-jwt-decoder",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-kanban-board",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-keep-screen-awake",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-l-i-tester",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-lorem-ipsum",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-markdown-notes",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-markdown-to-html",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-meme-generator",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-metadata-remover",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-og-image-generator",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-password-generator",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-pdf-compress",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-pdf-extract",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-pdf-images-to-pdf",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-pdf-merge",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-pdf-split",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-pdf-text-to-pdf",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-pdf-to-images",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-pdf-unlock",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-png-to-jpg",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-pomodoro-timer",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-qr-generator",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-qr-scanner",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-random-picker",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-regex-tester",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-social-crop-preview",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-stopwatch",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-svg-optimizer",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-text-case-converter",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-text-encryptor",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-time-zone-converter",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-typing-test",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-unit-converter",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-url-encoder",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-utm-url-builder",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-video-silence-remover",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-video-trimmer",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-webp-converter",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:mcstumble-word-counter",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:elevenlabs",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:krea-ai",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:suno",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:microsoft-learn-ai",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:descript",
+      "action": "updated",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
+    {
+      "stable_id": "curated:pika-art",
+      "action": "withdrawn",
+      "at": "2026-11-29T09:35:23.507Z",
+      "catalog_version": 15
+    },
     {
       "stable_id": "curated:mit-6-s191",
       "action": "updated",

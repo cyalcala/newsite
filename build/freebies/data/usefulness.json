@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29T08:58:16.360Z",
+  "as_of": "2026-11-29T09:35:25.307Z",
   "maximum": 20,
   "method": "Documented evidence in ten dimensions; ties ordered by slug.",
   "resources": [
@@ -1420,65 +1420,6 @@
       ]
     },
     {
-      "title": "Pika",
-      "slug": "pika-art",
-      "source": "https://pika.art/",
-      "access": "free_credits_expiring",
-      "score": 14,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 2,
-          "evidence": "Included in an original worked kit."
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "No credit card required for basic free credits; paid subscriptions unlock more credits and watermark removal."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 1,
-          "evidence": "restricted"
-        },
-        {
-          "label": "Learning value",
-          "value": 2,
-          "evidence": "Worked exercise with sample input and output."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 2,
-          "evidence": "River supplies steps and an expected result."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:23.770Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 1,
-          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
       "title": "TESDA Philippines — Official Portal & Digital/AI Training",
       "slug": "tesda-ph",
       "source": "https://tesda.gov.ph/",
@@ -1995,7 +1936,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:22.879Z"
+          "evidence": "2026-11-29T09:31:15.183Z"
         },
         {
           "label": "Reproducibility",
@@ -2113,7 +2054,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:23.846Z"
+          "evidence": "2026-11-29T09:33:31.404Z"
         },
         {
           "label": "Reproducibility",
@@ -3544,6 +3485,65 @@
       ]
     },
     {
+      "title": "DeepLearning.AI Short Courses",
+      "slug": "deeplearning-ai-courses",
+      "source": "https://www.deeplearning.ai/courses",
+      "access": "free_public_with_optional_paid",
+      "score": 10,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Watch concise 1-hour technical courses on MCP, RAG, and agent evaluation"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Video lessons on short courses are free; Pro subscription unlocks labs and certificates."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 1,
+          "evidence": "restricted"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-29T09:31:15.183Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Practical Deep Learning for Coders (fast.ai)",
       "slug": "fast-ai-course",
       "source": "https://course.fast.ai/",
@@ -3707,6 +3707,65 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:25.401Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Learn AI & Copilot Training",
+      "slug": "microsoft-learn-ai",
+      "source": "https://learn.microsoft.com/en-us/training",
+      "access": "free_public_with_optional_paid",
+      "score": 10,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Follow modular self-paced AI and productivity learning paths"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Self-paced training modules are free; optional proctored certification exams incur exam fees."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 1,
+          "evidence": "restricted"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-29T09:33:31.404Z"
         },
         {
           "label": "Reproducibility",
@@ -4592,65 +4651,6 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:24.778Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "DeepLearning.AI Short Courses",
-      "slug": "deeplearning-ai-courses",
-      "source": "https://www.deeplearning.ai/courses",
-      "access": "free_public_with_optional_paid",
-      "score": 9,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Watch concise 1-hour technical courses on MCP, RAG, and agent evaluation"
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "Video lessons on short courses are free; Pro subscription unlocks labs and certificates."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 0,
-          "evidence": "noncommercial_only"
-        },
-        {
-          "label": "Learning value",
-          "value": 1,
-          "evidence": "Learning material listed."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 1,
-          "evidence": "Publisher learning material linked."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:25.634Z"
         },
         {
           "label": "Reproducibility",
@@ -6185,65 +6185,6 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:42.041Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "Microsoft Learn AI & Copilot Training",
-      "slug": "microsoft-learn-ai",
-      "source": "https://learn.microsoft.com/en-us/training",
-      "access": "free_public_with_optional_paid",
-      "score": 9,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Follow modular self-paced AI and productivity learning paths"
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "Self-paced training modules are free; optional proctored certification exams incur exam fees."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 0,
-          "evidence": "noncommercial_only"
-        },
-        {
-          "label": "Learning value",
-          "value": 1,
-          "evidence": "Learning material listed."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 1,
-          "evidence": "Publisher learning material linked."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:26.439Z"
         },
         {
           "label": "Reproducibility",
@@ -7806,7 +7747,7 @@
         {
           "label": "Actual cost",
           "value": 1,
-          "evidence": "Free daily compute units; Pro plans expand limits and commercial terms."
+          "evidence": "Krea lists 100 units per day on its Free image plan, with no credit card required. Paid plans expand model access and include a commercial licence."
         },
         {
           "label": "Accessibility",
@@ -7836,7 +7777,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:24.399Z"
+          "evidence": "2026-11-29T09:33:31.404Z"
         },
         {
           "label": "Reproducibility",
@@ -8073,6 +8014,65 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:47.645Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Pexels · free stock photos and video",
+      "slug": "pexels",
+      "source": "https://www.pexels.com/",
+      "access": "free_hosted_no_expiry",
+      "score": 8,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Choose a wide B-roll clip for your own product demo and check the scene for recognisable brands."
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Pexels states its photos and videos are free to use. API use has separate restrictions."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "web_browser"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 1,
+          "evidence": "restricted"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-29T09:33:31.404Z"
         },
         {
           "label": "Reproducibility",
@@ -9075,7 +9075,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:22.830Z"
+          "evidence": "2026-11-29T09:33:31.404Z"
         },
         {
           "label": "Reproducibility",
@@ -9252,7 +9252,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:24.140Z"
+          "evidence": "2026-11-29T09:31:15.183Z"
         },
         {
           "label": "Reproducibility",
@@ -9871,7 +9871,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -9930,7 +9930,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -9989,7 +9989,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -10048,7 +10048,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -10107,7 +10107,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -10166,7 +10166,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -10225,7 +10225,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -10284,7 +10284,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -10343,7 +10343,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -10402,7 +10402,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -10461,7 +10461,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -10520,7 +10520,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -10579,7 +10579,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -10638,7 +10638,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -10697,7 +10697,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -10756,7 +10756,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -10815,7 +10815,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -10874,7 +10874,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -10933,7 +10933,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -10992,7 +10992,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -11051,7 +11051,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -11110,7 +11110,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -11169,7 +11169,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -11228,7 +11228,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -11287,7 +11287,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -11346,7 +11346,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -11405,7 +11405,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -11464,7 +11464,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -11523,7 +11523,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -11582,7 +11582,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -11641,7 +11641,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -11700,7 +11700,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -11759,7 +11759,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -11818,7 +11818,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -11877,7 +11877,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -11936,7 +11936,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -11995,7 +11995,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -12054,7 +12054,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -12113,7 +12113,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -12172,7 +12172,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -12231,7 +12231,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -12290,7 +12290,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -12349,7 +12349,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -12408,7 +12408,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -12467,7 +12467,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -12526,7 +12526,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -12585,7 +12585,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -12644,7 +12644,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -12703,7 +12703,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -12762,7 +12762,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -12821,7 +12821,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -12880,7 +12880,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -12939,7 +12939,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -12998,7 +12998,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -13057,7 +13057,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -13116,7 +13116,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -13175,7 +13175,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -13234,7 +13234,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -13293,7 +13293,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -13352,7 +13352,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -13411,7 +13411,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -13470,7 +13470,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -13529,7 +13529,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -13588,7 +13588,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -13647,7 +13647,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -13706,7 +13706,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -13765,7 +13765,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -13824,7 +13824,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -13883,7 +13883,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -13942,7 +13942,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -14001,7 +14001,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -14060,7 +14060,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -14119,7 +14119,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -14178,7 +14178,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -14237,7 +14237,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -14296,7 +14296,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -14355,7 +14355,7 @@
         {
           "label": "Actual cost",
           "value": 2,
-          "evidence": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device."
+          "evidence": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed."
         },
         {
           "label": "Accessibility",
@@ -14916,7 +14916,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:24.100Z"
+          "evidence": "2026-11-29T09:31:15.183Z"
         },
         {
           "label": "Reproducibility",

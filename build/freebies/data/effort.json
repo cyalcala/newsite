@@ -1,13 +1,14 @@
 {
   "schema_version": "1.0.0",
   "method_note": "Effort is estimated from recorded setup type, account requirements and resource type. The catalog stores no per-resource timing, so these are honest bands, not timed tests.",
-  "unclassified_count": 31,
+  "unclassified_count": 32,
   "unclassified_ids": [
     "github:upscayl/upscayl",
     "github:invoke-ai/InvokeAI",
     "curated:comfyui-official-forum",
     "curated:n8n-community-forum",
     "curated:mixkit",
+    "curated:pexels",
     "curated:boboto-va-community",
     "curated:dan-koe-letters",
     "curated:nate-herk-ai-automation-society",
@@ -215,7 +216,7 @@
           }
         ]
       },
-      "count": 23,
+      "count": 22,
       "stable_ids": [
         "curated:clockify-free",
         "curated:adobe-podcast-enhance",
@@ -226,7 +227,6 @@
         "curated:zapier-free",
         "curated:capcut-web",
         "curated:notion-free",
-        "curated:pika-art",
         "curated:runway",
         "curated:airtable-free",
         "curated:brevo-free",

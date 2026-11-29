@@ -46,9 +46,9 @@
     "spdx": null,
     "code": null,
     "weights": null,
-    "content": "Proprietary / Upstream Terms",
+    "content": "Free and Lite plan generations are for personal use and carry a watermark. Upgrading does not remove this watermark or grant rights retroactively.",
     "commercial_use": "noncommercial_only",
-    "evidence_url": "https://lumalabs.ai/app"
+    "evidence_url": "https://lumalabs.ai/learning-hub/licensing"
   },
   "requirements": {
     "os": [
@@ -64,9 +64,10 @@
   "event": null,
   "verification": {
     "level": "editorially_curated",
-    "last_verified_at": "2026-11-28T03:16:23.846Z",
+    "last_verified_at": "2026-11-29T09:33:31.404Z",
     "evidence_urls": [
-      "https://lumalabs.ai/app"
+      "https://lumalabs.ai/app",
+      "https://lumalabs.ai/learning-hub/licensing"
     ]
   },
   "first_discovered_at": "2026-11-28T03:16:23.846Z",

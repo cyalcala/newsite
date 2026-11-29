@@ -19,3 +19,5 @@ The catalog version can advance by more than one per run (one per publish batch)
 ## Note on `license.commercial_use`
 
 The schema enum is `allowed | restricted | noncommercial_only | unknown` and has no `mixed` value. Sources whose licence differs per item (Freesound CC0/BY/BY-NC, Mixkit free/restricted video) are recorded as `unknown` with `license.content` explaining that the per-item licence decides.
+
+An existing resource whose curated record explicitly transitions to `withdrawn` stays reachable at its original detail URL after a fresh rebuild. The merge preserves existing unavailable entries, records the transition once and drops the unavailable marker if the stable ID later becomes active again. Missing editorial files or temporarily blocked sources do not create new withdrawal claims.

@@ -47,9 +47,9 @@
     "spdx": null,
     "code": null,
     "weights": null,
-    "content": "Proprietary / Upstream Terms",
+    "content": "Free-plan outputs cannot be used commercially. Public sharing requires ElevenLabs attribution. Eleven Music has separate attribution wording.",
     "commercial_use": "noncommercial_only",
-    "evidence_url": "https://elevenlabs.io/"
+    "evidence_url": "https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform"
   },
   "requirements": {
     "os": [
@@ -65,9 +65,10 @@
   "event": null,
   "verification": {
     "level": "source_verified",
-    "last_verified_at": "2026-11-28T03:16:24.140Z",
+    "last_verified_at": "2026-11-29T09:31:15.183Z",
     "evidence_urls": [
-      "https://elevenlabs.io/"
+      "https://elevenlabs.io/",
+      "https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform"
     ]
   },
   "first_discovered_at": "2026-11-28T03:16:24.140Z",

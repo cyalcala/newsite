@@ -5,357 +5,357 @@
     <link>https://cyrusalcala.com/freebies/</link>
     <description>Verified free AI tools, open-source repositories, public courses, and practical workflows curated by Cyrus Alcala.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:58:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:35:25 GMT</lastBuildDate>
     <atom:link href="https://cyrusalcala.com/freebies/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>MIT 6.S191 Introduction to Deep Learning</title>
-      <link>https://cyrusalcala.com/freebies/r/mit-6-s191/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mit-6-s191/</guid>
-      <pubDate>Sun, 29 Nov 2026 08:58:15 GMT</pubDate>
-      <description>MIT official introductory deep learning bootcamp with public video lectures, slides, and Colab labs. (Access: free_hosted_no_expiry; Contributor: MIT 6.S191 Teaching Team; Source: https://introtodeeplearning.com/)</description>
+      <title>Pexels · free stock photos and video</title>
+      <link>https://cyrusalcala.com/freebies/r/pexels/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/pexels/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Find free photos and clips for an edited project. Review the depicted people, brands and other third-party rights before publishing. (Access: free_hosted_no_expiry; Contributor: Pexels; Source: https://www.pexels.com/)</description>
     </item>
     <item>
-      <title>GitHub Pages</title>
-      <link>https://cyrusalcala.com/freebies/r/github-pages/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/github-pages/</guid>
-      <pubDate>Sun, 29 Nov 2026 08:58:15 GMT</pubDate>
-      <description>Free static HTTPS hosting directly from public GitHub repositories for portfolios and project documentation. (Access: free_tier_limited; Contributor: GitHub; Source: https://pages.github.com/)</description>
+      <title>Kdenlive</title>
+      <link>https://cyrusalcala.com/freebies/r/kdenlive/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/kdenlive/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free, open-source non-linear video editor for Linux, Windows, and macOS with multi-track timelines. (Access: osi_open_source; Contributor: KDE; Source: https://github.com/KDE/kdenlive)</description>
     </item>
     <item>
-      <title>n8n Self-Hosted AI Starter Kit</title>
-      <link>https://cyrusalcala.com/freebies/r/n8n-self-hosted-ai-starter-kit/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/n8n-self-hosted-ai-starter-kit/</guid>
-      <pubDate>Sun, 29 Nov 2026 08:01:42 GMT</pubDate>
-      <description>Apache-2.0 Docker Compose starter kit bundling self-hosted n8n with Ollama, Qdrant, and PostgreSQL for local AI workflows. (Access: osi_open_source; Contributor: n8n-io; Source: https://github.com/n8n-io/self-hosted-ai-starter-kit)</description>
+      <title>Luma Dream Machine</title>
+      <link>https://cyrusalcala.com/freebies/r/luma-dream-machine/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/luma-dream-machine/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Cloud AI video and keyframe generator with a limited non-commercial free tier usable from a phone browser. (Access: free_tier_limited; Contributor: Luma AI; Source: https://lumalabs.ai/app)</description>
     </item>
     <item>
-      <title>Full Stack Deep Learning (LLM Bootcamp &amp; Course)</title>
-      <link>https://cyrusalcala.com/freebies/r/fullstack-deep-learning/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/fullstack-deep-learning/</guid>
-      <pubDate>Sun, 29 Nov 2026 08:01:42 GMT</pubDate>
-      <description>Public LLM Bootcamp, Deep Learning Course, and AI agent engineering lectures and materials published online at fullstackdeeplearning.com. (Access: free_hosted_no_expiry; Contributor: Full Stack Deep Learning; Source: https://fullstackdeeplearning.com/)</description>
+      <title>Hugging Face Spaces</title>
+      <link>https://cyrusalcala.com/freebies/r/huggingface-spaces/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/huggingface-spaces/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Public cloud showcase of thousands of open-weight AI image, video, audio, and text apps runnable in a browser. (Access: free_tier_limited; Contributor: Hugging Face &amp; Community; Source: https://huggingface.co/spaces)</description>
     </item>
     <item>
-      <title>OpenAI Developers — Official Docs &amp; llms.txt</title>
-      <link>https://cyrusalcala.com/freebies/r/openai-developers/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/openai-developers/</guid>
-      <pubDate>Sun, 29 Nov 2026 08:01:42 GMT</pubDate>
-      <description>Official OpenAI developer documentation covering APIs, Agents, tool calling, audio/voice, and machine-readable Markdown/llms.txt docs. (Access: free_hosted_no_expiry; Contributor: OpenAI; Source: https://developers.openai.com/)</description>
-    </item>
-    <item>
-      <title>DataTalksClub Data Engineering Zoomcamp</title>
-      <link>https://cyrusalcala.com/freebies/r/datatalks-data-engineering-zoomcamp/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/datatalks-data-engineering-zoomcamp/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Free practical data engineering course covering Docker, SQL, warehouses, pipelines, and streaming. (Access: free_hosted_no_expiry; Contributor: DataTalksClub; Source: https://github.com/DataTalksClub/data-engineering-zoomcamp)</description>
-    </item>
-    <item>
-      <title>DataTalksClub LLM Zoomcamp</title>
-      <link>https://cyrusalcala.com/freebies/r/datatalks-llm-zoomcamp/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/datatalks-llm-zoomcamp/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Free community-driven practical course on RAG, evaluation, open-source LLMs, and agentic search. (Access: free_hosted_no_expiry; Contributor: DataTalksClub; Source: https://github.com/DataTalksClub/llm-zoomcamp)</description>
-    </item>
-    <item>
-      <title>DataTalksClub Machine Learning Zoomcamp</title>
-      <link>https://cyrusalcala.com/freebies/r/datatalks-ml-zoomcamp/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/datatalks-ml-zoomcamp/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Free 4-month hands-on machine learning engineering course from regression to model deployment. (Access: free_hosted_no_expiry; Contributor: DataTalksClub; Source: https://github.com/DataTalksClub/machine-learning-zoomcamp)</description>
-    </item>
-    <item>
-      <title>Clockify (Free Time Tracker)</title>
-      <link>https://cyrusalcala.com/freebies/r/clockify-free/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/clockify-free/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Free forever time-tracking and weekly timesheet reporting tool for solo freelancers and VA teams. (Access: free_hosted_no_expiry; Contributor: COING / Clockify; Source: https://clockify.me/)</description>
-    </item>
-    <item>
-      <title>HubSpot Academy</title>
-      <link>https://cyrusalcala.com/freebies/r/hubspot-academy/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/hubspot-academy/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Free online training library offering recognized CRM, inbound marketing, and digital operations certificates. (Access: free_hosted_no_expiry; Contributor: HubSpot; Source: https://academy.hubspot.com/)</description>
-    </item>
-    <item>
-      <title>Kaggle Learn</title>
-      <link>https://cyrusalcala.com/freebies/r/kaggle-learn/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/kaggle-learn/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Free interactive micro-courses with hosted Python/ML notebooks and free completion certificates. (Access: free_hosted_no_expiry; Contributor: Kaggle; Source: https://www.kaggle.com/learn)</description>
-    </item>
-    <item>
-      <title>Obsidian</title>
-      <link>https://cyrusalcala.com/freebies/r/obsidian/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/obsidian/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Free local-first Markdown knowledge base and note app for desktop and mobile with commercial use included. (Access: free_hosted_no_expiry; Contributor: Obsidian (Dynalist Inc.); Source: https://obsidian.md/)</description>
-    </item>
-    <item>
-      <title>TESDA Philippines — Official Portal &amp; Digital/AI Training</title>
-      <link>https://cyrusalcala.com/freebies/r/tesda-ph/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/tesda-ph/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Official Philippine government portal linking to free TESDA Online Program (TOP) digital, VA, and AI skills training. (Access: free_hosted_no_expiry; Contributor: TESDA (Technical Education and Skills Development Authority); Source: https://tesda.gov.ph/)</description>
-    </item>
-    <item>
-      <title>VA &amp; Freelance Hub (Remote Jobs &amp; VA Opportunities)</title>
-      <link>https://cyrusalcala.com/freebies/r/va-freelance-hub/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/va-freelance-hub/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Free Filipino-focused remote jobs and VA opportunity directory maintained by Cyrus Alcala (linked directly, never scraped). (Access: free_hosted_no_expiry; Contributor: Cyrus Alcala (VA &amp; Freelance Hub); Source: https://remotejobs-ph.pages.dev/)</description>
-    </item>
-    <item>
-      <title>Anthropic Prompt Engineering Interactive Tutorial</title>
-      <link>https://cyrusalcala.com/freebies/r/anthropic-prompt-tutorial/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/anthropic-prompt-tutorial/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>9-chapter interactive notebook tutorial teaching clear, structured prompting, XML tags, and hallucination reduction. (Access: free_public_with_optional_paid; Contributor: anthropics; Source: https://github.com/anthropics/prompt-eng-interactive-tutorial)</description>
-    </item>
-    <item>
-      <title>Claude Developer Documentation &amp; Prompt Library</title>
-      <link>https://cyrusalcala.com/freebies/r/claude-developer-docs/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/claude-developer-docs/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Open public reference guides for structured prompting, XML context framing, tool use, and evaluation. (Access: free_hosted_no_expiry; Contributor: Anthropic; Source: https://platform.claude.com/docs/en/home)</description>
-    </item>
-    <item>
-      <title>Adobe Podcast Enhance Speech</title>
-      <link>https://cyrusalcala.com/freebies/r/adobe-podcast-enhance/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/adobe-podcast-enhance/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Browser-based AI speech cleanup tool that removes background room echo and noise from voice recordings. (Access: free_tier_limited; Contributor: Adobe; Source: https://podcast.adobe.com/en/enhance)</description>
-    </item>
-    <item>
-      <title>ComfyUI Official Forum</title>
-      <link>https://cyrusalcala.com/freebies/r/comfyui-official-forum/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/comfyui-official-forum/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Official public forum for ComfyUI visual workflow builders, custom node authors, and video model users. (Access: genuinely_free_membership; Contributor: Comfy Org &amp; Community; Source: https://forum.comfy.org/)</description>
-    </item>
-    <item>
-      <title>Google AI Studio</title>
-      <link>https://cyrusalcala.com/freebies/r/google-ai-studio/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/google-ai-studio/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Browser-based multimodal prompt and Gemini prototyping workbench with a generous free tier and zero GPU requirement. (Access: free_tier_limited; Contributor: Google; Source: https://aistudio.google.com/welcome)</description>
-    </item>
-    <item>
-      <title>Google Colab</title>
-      <link>https://cyrusalcala.com/freebies/r/google-colab/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/google-colab/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Browser-based hosted Jupyter notebook service offering free CPU and limited T4 GPU runtimes. (Access: free_tier_limited; Contributor: Google Research; Source: https://colab.research.google.com/)</description>
-    </item>
-    <item>
-      <title>Loom (Starter Free)</title>
-      <link>https://cyrusalcala.com/freebies/r/loom-free/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/loom-free/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Async screen and camera recording tool with a free Starter plan covering up to 25 five-minute videos. (Access: free_tier_limited; Contributor: Atlassian / Loom; Source: https://www.loom.com/)</description>
-    </item>
-    <item>
-      <title>n8n Community Forum</title>
-      <link>https://cyrusalcala.com/freebies/r/n8n-community-forum/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/n8n-community-forum/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Official free public forum for troubleshooting n8n workflows, webhooks, self-hosting, and AI nodes. (Access: genuinely_free_membership; Contributor: n8n Community; Source: https://community.n8n.io/)</description>
-    </item>
-    <item>
-      <title>Zapier (Free Plan)</title>
-      <link>https://cyrusalcala.com/freebies/r/zapier-free/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/zapier-free/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Hosted no-code automation connector offering 100 tasks/month and two-step Zaps on its free tier. (Access: free_tier_limited; Contributor: Zapier; Source: https://zapier.com/)</description>
-    </item>
-    <item>
-      <title>LM Studio</title>
-      <link>https://cyrusalcala.com/freebies/r/lm-studio/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/lm-studio/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Free desktop GUI runner for discovering and running quantized GGUF and MLX language models offline. (Access: free_hosted_no_expiry; Contributor: Element Labs (LM Studio); Source: https://lmstudio.ai/)</description>
-    </item>
-    <item>
-      <title>Mixkit — free stock video, music and sound effects</title>
-      <link>https://cyrusalcala.com/freebies/r/mixkit/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mixkit/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Envato-run library of free stock video, music, sound effects and templates. The licence page says items can be used in commercial and non-commercial projects, with a separate licence per item type, including a &apos;Stock Video Restricted License&apos;. (Access: free_hosted_no_expiry; Contributor: Mixkit (Envato); Source: https://mixkit.co/)</description>
-    </item>
-    <item>
-      <title>draw.io</title>
-      <link>https://cyrusalcala.com/freebies/r/drawio/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/drawio/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Free diagramming editor that runs in the browser. (Access: free_hosted_no_expiry; Contributor: draw.io; Source: https://www.drawio.com/)</description>
-    </item>
-    <item>
-      <title>Krita</title>
-      <link>https://cyrusalcala.com/freebies/r/krita/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/krita/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Free desktop digital painting application. (Access: osi_open_source; Contributor: Krita Foundation; Source: https://krita.org/en)</description>
-    </item>
-    <item>
-      <title>LibreOffice</title>
-      <link>https://cyrusalcala.com/freebies/r/libreoffice/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/libreoffice/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Free desktop office suite that includes the Calc spreadsheet. (Access: osi_open_source; Contributor: The Document Foundation; Source: https://www.libreoffice.org/)</description>
-    </item>
-    <item>
-      <title>MIT OpenCourseWare</title>
-      <link>https://cyrusalcala.com/freebies/r/mit-ocw/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mit-ocw/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Open course materials published by MIT OpenCourseWare. (Access: free_hosted_no_expiry; Contributor: Massachusetts Institute of Technology; Source: https://ocw.mit.edu/)</description>
-    </item>
-    <item>
-      <title>Notion (Free Plan)</title>
-      <link>https://cyrusalcala.com/freebies/r/notion-free/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/notion-free/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Collaborative workspace and wiki builder with a free individual tier for SOPs, trackers, and public sample portfolios. (Access: freemium; Contributor: Notion Labs; Source: https://www.notion.com/)</description>
-    </item>
-    <item>
-      <title>Photopea</title>
-      <link>https://cyrusalcala.com/freebies/r/photopea/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/photopea/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Free browser-based raster and vector image editor supporting PSD, XD, Sketch, and PDF files with zero install. (Access: freemium; Contributor: Ivan Kutskir / Photopea; Source: https://www.photopea.com/)</description>
-    </item>
-    <item>
-      <title>Runway (Free Tier)</title>
-      <link>https://cyrusalcala.com/freebies/r/runway/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/runway/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Cloud AI video studio offering a one-time 125-credit free allocation to test camera-controlled video shots. (Access: free_credits_expiring; Contributor: Runway; Source: https://runway.com/)</description>
-    </item>
-    <item>
-      <title>Langflow — open-source visual builder for AI agents and RAG</title>
-      <link>https://cyrusalcala.com/freebies/r/langflow/</link>
-      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/langflow/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
-      <description>Open-source, Python-based framework with a visual editor for building AI applications, agents and MCP flows. Docs state it does not force a specific LLM or vector store. (Access: osi_open_source; Contributor: Langflow; Source: https://docs.langflow.org/)</description>
+      <title>DeepLearning.AI Short Courses</title>
+      <link>https://cyrusalcala.com/freebies/r/deeplearning-ai-courses/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/deeplearning-ai-courses/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Focused practitioner short courses on MCP, RAG, and agent evaluation with free video lesson access. (Access: free_public_with_optional_paid; Contributor: DeepLearning.AI; Source: https://www.deeplearning.ai/courses)</description>
     </item>
     <item>
       <title>Image Watermark Adder · McStumble</title>
       <link>https://cyrusalcala.com/freebies/r/mcstumble-image-watermark/</link>
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-image-watermark/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: Image Watermark Adder. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/image-watermark)</description>
+    </item>
+    <item>
+      <title>SVG to PNG Converter · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-svg-to-png/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-svg-to-png/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: SVG to PNG Converter. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/svg-to-png)</description>
     </item>
     <item>
       <title>ASCII Art Generator · McStumble</title>
       <link>https://cyrusalcala.com/freebies/r/mcstumble-ascii-art/</link>
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-ascii-art/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: ASCII Art Generator. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/ascii-art)</description>
     </item>
     <item>
       <title>Aspect Ratio Calculator · McStumble</title>
       <link>https://cyrusalcala.com/freebies/r/mcstumble-aspect-ratio-calculator/</link>
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-aspect-ratio-calculator/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: Aspect Ratio Calculator. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/aspect-ratio-calculator)</description>
     </item>
     <item>
       <title>Audio Trimmer &amp; Silence Remover · McStumble</title>
       <link>https://cyrusalcala.com/freebies/r/mcstumble-audio-trimmer/</link>
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-audio-trimmer/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: Audio Trimmer &amp; Silence Remover. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/audio-trimmer)</description>
     </item>
     <item>
       <title>AI Background Remover · McStumble</title>
       <link>https://cyrusalcala.com/freebies/r/mcstumble-background-remover/</link>
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-background-remover/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: AI Background Remover. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/background-remover)</description>
     </item>
     <item>
       <title>Barcode Generator · McStumble</title>
       <link>https://cyrusalcala.com/freebies/r/mcstumble-barcode-generator/</link>
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-barcode-generator/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: Barcode Generator. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/barcode-generator)</description>
     </item>
     <item>
       <title>Base64 Encoder/Decoder · McStumble</title>
       <link>https://cyrusalcala.com/freebies/r/mcstumble-base64-tool/</link>
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-base64-tool/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: Base64 Encoder/Decoder. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/base64-tool)</description>
     </item>
     <item>
       <title>Bulk Image Resizer &amp; Renamer · McStumble</title>
       <link>https://cyrusalcala.com/freebies/r/mcstumble-bulk-image-resizer/</link>
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-bulk-image-resizer/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: Bulk Image Resizer &amp; Renamer. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/bulk-image-resizer)</description>
     </item>
     <item>
       <title>Color Palette Generator · McStumble</title>
       <link>https://cyrusalcala.com/freebies/r/mcstumble-color-palette-generator/</link>
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-color-palette-generator/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: Color Palette Generator. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/color-palette-generator)</description>
     </item>
     <item>
       <title>Color Picker · McStumble</title>
       <link>https://cyrusalcala.com/freebies/r/mcstumble-color-picker/</link>
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-color-picker/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: Color Picker. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/color-picker)</description>
     </item>
     <item>
       <title>Contrast Checker · McStumble</title>
       <link>https://cyrusalcala.com/freebies/r/mcstumble-contrast-checker/</link>
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-contrast-checker/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: Contrast Checker. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/contrast-checker)</description>
     </item>
     <item>
       <title>Countdown Timer · McStumble</title>
       <link>https://cyrusalcala.com/freebies/r/mcstumble-countdown-timer/</link>
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-countdown-timer/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: Countdown Timer. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/countdown-timer)</description>
     </item>
     <item>
       <title>Cron Expression Explainer · McStumble</title>
       <link>https://cyrusalcala.com/freebies/r/mcstumble-cron-explainer/</link>
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-cron-explainer/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: Cron Expression Explainer. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/cron-explainer)</description>
     </item>
     <item>
       <title>CSS &amp; HTML Minifier / Beautifier · McStumble</title>
       <link>https://cyrusalcala.com/freebies/r/mcstumble-css-html-minifier/</link>
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-css-html-minifier/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: CSS &amp; HTML Minifier / Beautifier. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/css-html-minifier)</description>
     </item>
     <item>
       <title>CSV to JSON Converter · McStumble</title>
       <link>https://cyrusalcala.com/freebies/r/mcstumble-csv-to-json/</link>
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-csv-to-json/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: CSV to JSON Converter. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/csv-to-json)</description>
     </item>
     <item>
       <title>Date Calculator &amp; Unix Timestamp Converter · McStumble</title>
       <link>https://cyrusalcala.com/freebies/r/mcstumble-date-calculator/</link>
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-date-calculator/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: Date Calculator &amp; Unix Timestamp Converter. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/date-calculator)</description>
     </item>
     <item>
       <title>Text Diff Checker · McStumble</title>
       <link>https://cyrusalcala.com/freebies/r/mcstumble-diff-checker/</link>
       <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-diff-checker/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:44:08 GMT</pubDate>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
       <description>Free browser tool from the McStumble toolbox: Text Diff Checker. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/diff-checker)</description>
+    </item>
+    <item>
+      <title>EXIF Data Reader · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-exif-reader/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-exif-reader/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: EXIF Data Reader. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/exif-reader)</description>
+    </item>
+    <item>
+      <title>Fake Windows Update &amp; Blue Screen · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-fake-os-loading/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-fake-os-loading/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: Fake Windows Update &amp; Blue Screen. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/fake-os-loading)</description>
+    </item>
+    <item>
+      <title>Fake Text Message Generator · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-fake-text-message/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-fake-text-message/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: Fake Text Message Generator. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/fake-text-message)</description>
+    </item>
+    <item>
+      <title>File Corrupter · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-file-corrupter/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-file-corrupter/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: File Corrupter. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/file-corrupter)</description>
+    </item>
+    <item>
+      <title>File Type Checker · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-file-type-checker/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-file-type-checker/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: File Type Checker. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/file-type-checker)</description>
+    </item>
+    <item>
+      <title>Find &amp; Replace Tool · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-find-replace/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-find-replace/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: Find &amp; Replace Tool. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/find-replace)</description>
+    </item>
+    <item>
+      <title>GIF Frame Extractor · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-gif-frame-extractor/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-gif-frame-extractor/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: GIF Frame Extractor. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/gif-frame-extractor)</description>
+    </item>
+    <item>
+      <title>MP4 to GIF Converter · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-gif-mp4-converter/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-gif-mp4-converter/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: MP4 to GIF Converter. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/gif-mp4-converter)</description>
+    </item>
+    <item>
+      <title>Hash &amp; UUID Generator · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-hash-generator/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-hash-generator/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: Hash &amp; UUID Generator. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/hash-generator)</description>
+    </item>
+    <item>
+      <title>HEIC to JPG Converter · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-heic-to-jpg/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-heic-to-jpg/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: HEIC to JPG Converter. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/heic-to-jpg)</description>
+    </item>
+    <item>
+      <title>HTML to Markdown Converter · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-html-to-markdown/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-html-to-markdown/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: HTML to Markdown Converter. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/html-to-markdown)</description>
+    </item>
+    <item>
+      <title>Favicon Generator · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-ico-generator/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-ico-generator/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: Favicon Generator. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/ico-generator)</description>
+    </item>
+    <item>
+      <title>Blur / Pixelate Image Regions · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-image-blur/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-image-blur/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: Blur / Pixelate Image Regions. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/image-blur)</description>
+    </item>
+    <item>
+      <title>Image Color Picker · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-image-color-picker/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-image-color-picker/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: Image Color Picker. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/image-color-picker)</description>
+    </item>
+    <item>
+      <title>Image Compressor · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-image-compressor/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-image-compressor/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: Image Compressor. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/image-compressor)</description>
+    </item>
+    <item>
+      <title>Image Resizer &amp; Cropper · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-image-resizer/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-image-resizer/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: Image Resizer &amp; Cropper. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/image-resizer)</description>
+    </item>
+    <item>
+      <title>Image ↔ Base64 Converter · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-image-to-base64/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-image-to-base64/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: Image ↔ Base64 Converter. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/image-to-base64)</description>
+    </item>
+    <item>
+      <title>JPG to PNG Converter (Batch) · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-jpg-to-png/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-jpg-to-png/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: JPG to PNG Converter (Batch). (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/jpg-to-png)</description>
+    </item>
+    <item>
+      <title>JSON Formatter &amp; Validator · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-json-formatter/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-json-formatter/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: JSON Formatter &amp; Validator. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/json-formatter)</description>
+    </item>
+    <item>
+      <title>JSON to CSV Converter · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-json-to-csv/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-json-to-csv/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: JSON to CSV Converter. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/json-to-csv)</description>
+    </item>
+    <item>
+      <title>JWT Decoder · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-jwt-decoder/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-jwt-decoder/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: JWT Decoder. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/jwt-decoder)</description>
+    </item>
+    <item>
+      <title>Kanban Board · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-kanban-board/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-kanban-board/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: Kanban Board. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/kanban-board)</description>
+    </item>
+    <item>
+      <title>Keep Screen Awake · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-keep-screen-awake/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-keep-screen-awake/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: Keep Screen Awake. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/keep-screen-awake)</description>
+    </item>
+    <item>
+      <title>I or L Checker · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-l-i-tester/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-l-i-tester/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: I or L Checker. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/l-i-tester)</description>
+    </item>
+    <item>
+      <title>Layout Sample Text Generator · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-lorem-ipsum/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-lorem-ipsum/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: Layout Sample Text Generator. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/lorem-ipsum)</description>
+    </item>
+    <item>
+      <title>Markdown Notes · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-markdown-notes/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-markdown-notes/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: Markdown Notes. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/markdown-notes)</description>
+    </item>
+    <item>
+      <title>Markdown to HTML Converter · McStumble</title>
+      <link>https://cyrusalcala.com/freebies/r/mcstumble-markdown-to-html/</link>
+      <guid isPermaLink="true">https://cyrusalcala.com/freebies/r/mcstumble-markdown-to-html/</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 GMT</pubDate>
+      <description>Free browser tool from the McStumble toolbox: Markdown to HTML Converter. (Access: free_hosted_no_expiry; Contributor: Matty McTech / McStumble; Source: https://mcstumble.com/tools/markdown-to-html)</description>
     </item>
   </channel>
 </rss>

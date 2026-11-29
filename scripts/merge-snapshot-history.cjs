@@ -46,9 +46,28 @@ resources.sort((a, b) => a.order - b.order || a.r.slug.localeCompare(b.r.slug));
 const at = next.last_success_at;
 const v = next.catalog_version;
 next.resources = resources.map((x) => x.r);
+const activeIds = new Set(next.resources.map((r) => r.stable_id));
+const unavailable = new Map([...old.unavailable, ...next.unavailable].map((r) => [r.stable_id, r]));
+const withdrawals = [];
+for (const prior of old.resources) {
+  if (activeIds.has(prior.stable_id) || unavailable.has(prior.stable_id)) continue;
+  const editorialPath = path.join(ROOT, 'content/freebies/resources', prior.slug + '.json');
+  if (!fs.existsSync(editorialPath)) continue;
+  const editorial = JSON.parse(fs.readFileSync(editorialPath, 'utf8'));
+  if (editorial.stable_id !== prior.stable_id || editorial.status !== 'withdrawn') continue;
+  unavailable.set(prior.stable_id, {
+    stable_id: prior.stable_id, slug: prior.slug, title: prior.title,
+    reason: 'withdrawn', alternative_stable_id: null, at
+  });
+  withdrawals.push(prior.stable_id);
+}
+next.unavailable = [...unavailable.values()].filter((r) => !activeIds.has(r.stable_id));
+next.counts.withdrawn = next.unavailable.filter((r) => r.reason === 'withdrawn').length;
+next.counts.expired = next.unavailable.filter((r) => r.reason === 'expired').length;
 next.changes = [
   ...added.map((stable_id) => ({ stable_id, action: 'published', at, catalog_version: v })),
   ...updated.map((stable_id) => ({ stable_id, action: 'updated', at, catalog_version: v })),
+  ...withdrawals.map((stable_id) => ({ stable_id, action: 'withdrawn', at, catalog_version: v })),
   ...old.changes
 ];
 next.counts.first_published = old.counts.first_published + added.length;

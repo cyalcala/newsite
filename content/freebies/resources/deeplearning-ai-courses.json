@@ -50,9 +50,9 @@
     "spdx": null,
     "code": null,
     "weights": null,
-    "content": "Proprietary / Upstream Terms",
-    "commercial_use": "noncommercial_only",
-    "evidence_url": "https://www.deeplearning.ai/courses"
+    "content": "The honor code bars commercial distribution of slides and lecture notes and sharing assessment solutions beyond designated staff. It allows attributed educational use of covered slides. Verify course-specific terms.",
+    "commercial_use": "restricted",
+    "evidence_url": "https://community.deeplearning.ai/guidelines"
   },
   "requirements": {
     "os": [
@@ -68,9 +68,10 @@
   "event": null,
   "verification": {
     "level": "editorially_curated",
-    "last_verified_at": "2026-11-28T03:16:25.634Z",
+    "last_verified_at": "2026-11-29T09:31:15.183Z",
     "evidence_urls": [
-      "https://www.deeplearning.ai/courses"
+      "https://www.deeplearning.ai/courses",
+      "https://community.deeplearning.ai/guidelines"
     ]
   },
   "first_discovered_at": "2026-11-28T03:16:25.634Z",

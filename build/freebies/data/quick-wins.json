@@ -16,7 +16,7 @@
           "five-minute"
         ]
       },
-      "count": 112,
+      "count": 111,
       "stable_ids": [
         "github:modelcontextprotocol/modelcontextprotocol",
         "github:rohitg00/ai-engineering-from-scratch",
@@ -36,7 +36,6 @@
         "curated:capcut-web",
         "curated:notion-free",
         "curated:photopea",
-        "curated:pika-art",
         "curated:runway",
         "curated:mit-ocw",
         "curated:mcstumble-ascii-art",
@@ -301,7 +300,7 @@
       },
       "count": 1,
       "stable_ids": [
-        "curated:pika-art"
+        "curated:krea-ai"
       ]
     },
     {
@@ -329,7 +328,7 @@
           }
         ]
       },
-      "count": 56,
+      "count": 55,
       "stable_ids": [
         "curated:anthropic-courses",
         "curated:clockify-free",
@@ -366,7 +365,6 @@
         "curated:capcut-web",
         "curated:notion-free",
         "curated:photopea",
-        "curated:pika-art",
         "curated:runway",
         "curated:ai-stack-exchange",
         "curated:airtable-free",
@@ -476,7 +474,7 @@
           "genuinely_free_membership"
         ]
       },
-      "count": 204,
+      "count": 205,
       "stable_ids": [
         "github:calcom/cal.diy",
         "github:languagetool-org/languagetool",
@@ -579,6 +577,7 @@
         "curated:gimp",
         "curated:lm-studio",
         "curated:mixkit",
+        "curated:pexels",
         "curated:bens-bites",
         "github:zai-org/CogVideo",
         "github:coqui-ai/TTS",
@@ -1048,10 +1047,10 @@
         "curated:comfyui-docs",
         "github:Tencent-Hunyuan/HunyuanVideo",
         "curated:mixkit",
+        "curated:pexels",
         "github:zai-org/CogVideo",
         "github:OpenTalker/SadTalker",
         "curated:capcut-web",
-        "curated:pika-art",
         "curated:runway",
         "curated:kling-ai",
         "curated:krea-ai",

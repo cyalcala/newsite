@@ -50,10 +50,13 @@ test('M1 primary sources are present in curated content and in the published sna
 });
 
 test('snapshot active set equals curated content set and counts are internally consistent', () => {
-  const contentSlugs = [...bySlug.keys()].sort();
+  const contentSlugs = resources.filter(r => r.status === 'active').map(r => r.slug).sort();
   const snapSlugs = snapshot.resources.map((r) => r.slug).sort();
   assert.deepEqual(snapSlugs, contentSlugs);
   assert.equal(snapshot.counts.active, snapshot.resources.length);
+  assert.deepEqual(snapshot.unavailable.map(r => r.slug).sort(),
+    resources.filter(r => r.status === 'withdrawn').map(r => r.slug).sort());
+  assert.ok(snapshot.changes.some(r => r.stable_id === 'curated:pika-art' && r.action === 'withdrawn'));
   for (const field of ['catalog_version', 'generated_at', 'last_success_at', 'pipeline_status']) {
     assert.equal(snapshot[field], version[field], `version.json ${field} differs from snapshot`);
   }
@@ -112,11 +115,13 @@ test('mixed-licence media sources never claim unrestricted commercial reuse', ()
   assert.match(bySlug.get('mixkit').access.limits, /Restricted/);
 });
 
-test('unverifiable sources are not published: Pexels was blocked to automated verification', () => {
-  assert.equal(
-    resources.some((r) => /pexels\.com/.test(r.canonical_url)),
-    false
-  );
+test('Pexels is link-only and carries source-backed commercial limits', () => {
+  const record = snapshot.resources.find(r => r.slug === 'pexels');
+  const source = registry.sources.find(r => r.source_id === 'pexels');
+  assert.equal(record.license.commercial_use, 'restricted');
+  assert.match(record.license.content, /Standalone resale/);
+  assert.ok(record.verification.evidence_urls.includes('https://www.pexels.com/license'));
+  assert.equal(source.content_scope, 'metadata_only');
 });
 
 test('identical free-text boilerplate is not copy-pasted across unrelated records', () => {

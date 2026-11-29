@@ -68,7 +68,7 @@
           "slug": "mcstumble-background-remover",
           "tradeoffs": {
             "access": "Free Hosted (No Expiry)",
-            "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+            "limits": "Runs background removal on your device. Preview difficult edges before export.",
             "upsell": "None recorded",
             "signup": "No sign-up recorded",
             "setup": "web browser",
@@ -935,7 +935,7 @@
           "slug": "mcstumble-markdown-notes",
           "tradeoffs": {
             "access": "Free Hosted (No Expiry)",
-            "limits": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
+            "limits": "Works with Markdown notes. Keep an independent copy of important text.",
             "upsell": "None recorded",
             "signup": "No sign-up recorded",
             "setup": "web browser",

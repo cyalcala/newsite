@@ -123,8 +123,8 @@ test('resources/*.json: >=100 schema-valid, eligible, default-visible, unique, h
     assert.equal(seenUrls.has(res.canonical_url), false, `Duplicate canonical_url: ${res.canonical_url}`);
     seenUrls.add(res.canonical_url);
 
-    assert.equal(isPublicEligible(res, evalNow), true, `${res.slug} must pass isPublicEligible()`);
-    assert.equal(isDefaultCatalogVisible(res, evalNow), true, `${res.slug} must pass isDefaultCatalogVisible()`);
+    assert.equal(isPublicEligible(res, evalNow), res.status === "active", res.slug);
+    assert.equal(isDefaultCatalogVisible(res, evalNow), res.status === "active", res.slug);
     assert.equal(isSafePublicHttpsUrl(res.canonical_url), true);
     assert.equal(isSafePublicHttpsUrl(res.contributor.url), true);
     assert.equal(isSafePublicHttpsUrl(res.access.evidence_url), true);

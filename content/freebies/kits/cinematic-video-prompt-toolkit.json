@@ -23,7 +23,7 @@
   "update_policy": {
     "cadence": "monthly",
     "last_reviewed_at": "2026-11-28T03:25:00Z",
-    "notes": "Verify free credit allocations and watermark/commercial rules for Runway, Luma, and Pika monthly."
+    "notes": "Review Runway and Luma credit, watermark and commercial conditions monthly."
   },
   "resource_choices": [
     {
@@ -42,7 +42,7 @@
       "stable_id": "curated:luma-dream-machine",
       "role_in_kit": "Keyframe-to-keyframe motion prototyping",
       "why_chosen": "Free monthly tier usable on mobile browsers for non-commercial camera motion tests.",
-      "fallback_alternative": "curated:pika-art"
+      "fallback_alternative": "github:KDE/kdenlive"
     },
     {
       "stable_id": "github:dair-ai/Prompt-Engineering-Guide",
@@ -78,20 +78,20 @@
     {
       "step_number": 3,
       "title": "Spend free cloud credits deliberately with budget tracking",
-      "instruction": "Log each test clip against your remaining free-tier budget so one-time credits (Runway 125) or monthly free caps (Luma, Pika) cover the full sequence.",
+      "instruction": "Check remaining credits before generating a test clip. If the free allowance runs out, film a short motion test on your phone and edit it in Kdenlive on desktop.",
       "resource_stable_ids": [
         "curated:runway",
         "curated:luma-dream-machine",
-        "curated:pika-art"
+        "github:KDE/kdenlive"
       ],
       "actionable_output": "3–4 rendered preview clips ready for sequence assembly",
       "next_action": "Estimate free vs. paid clip costs in /freebies/lab/budget-planner/",
-      "phone_no_gpu_alternative": "All three cloud sandboxes work in mobile browsers with free accounts."
+      "phone_no_gpu_alternative": "Capture a practice camera move with your phone or use a verified free balance in Runway or Luma."
     }
   ],
   "free_limitations": [
     "Runway grants a one-time 125-credit allocation (does not renew monthly).",
-    "Luma Dream Machine and Pika free tiers apply watermarks and restrict commercial rights unless upgraded.",
+    "Luma Free and Lite outputs are watermarked and for personal use.",
     "Google AI Studio free-tier prompts may be used for model improvement under Google terms—avoid confidential client assets."
   ],
   "alternatives": [
@@ -106,7 +106,7 @@
     {
       "title": "100% Phone-First Prompting + Cloud Preview",
       "stable_id": "curated:google-ai-studio",
-      "notes": "Compose shots in /freebies/lab/shot-list/, refine descriptions in Google AI Studio, and preview motion in Hugging Face Spaces or Luma/Pika mobile web."
+      "notes": "Compose shots in /freebies/lab/shot-list/, refine descriptions in Google AI Studio, and preview motion in Hugging Face Spaces or Luma mobile web."
     }
   ],
   "prompts": [

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T08:58:16.360Z",
+  "generated_at": "2026-11-29T09:35:25.307Z",
   "owned_original_materials": {
     "author": "Cyrus Alcala (AI Freebies River Editorial)",
     "authorization_status": "approved",
@@ -47,8 +47,8 @@
     "policy": "Third-party resources remain governed strictly by their original upstream licenses and terms. Unknown or unverified terms remain labeled as \"unknown\".",
     "active_commercial_use_counts": {
       "allowed": 95,
-      "noncommercial_only": 23,
-      "restricted": 17,
+      "noncommercial_only": 21,
+      "restricted": 19,
       "unknown": 127
     }
   }
