@@ -217,7 +217,7 @@ function renderCatalogPage(data) {
 <script type="application/json" id="river-catalog-data">${safeInlineJson(firstPage.map((resource) => data.catalogIndex.find((entry) => entry.stable_id === resource.stable_id)))}</script>
 <script type="application/json" id="river-synonyms-data">${safeInlineJson(data.synonyms)}</script>`;
 
-  return renderRiverPageShell({
+  const page = renderRiverPageShell({
     currentPath: '/freebies/catalog/',
     activeNav: 'discover',
     scene: true,
@@ -225,6 +225,9 @@ function renderCatalogPage(data) {
     description:
       'Search and filter verified free AI tools, repositories, courses, prompts, and communities by journey, access class, skill level, and hardware.',
     ogImage: '/freebies/og/catalog.png',
+    headExtra: `<link rel="preload" as="fetch" href="/freebies/data/catalog.json" crossorigin="anonymous">
+  <link rel="preload" as="image" type="image/avif" href="/freebies/assets/reference-river-mobile.avif" media="(width <= 640px) and (not (prefers-reduced-data: reduce))" fetchpriority="high">
+  <link rel="preload" as="image" type="image/avif" href="/freebies/assets/reference-river.avif" media="(width > 640px) and (not (prefers-reduced-data: reduce))" fetchpriority="high">`,
     jsonLd: {
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
@@ -233,6 +236,7 @@ function renderCatalogPage(data) {
     },
     body
   });
+  return { ...page, includeSiteCss: false, bodyClass: 'river-layout river-catalog-layout' };
 }
 
 module.exports = {

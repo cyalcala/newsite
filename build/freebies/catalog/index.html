@@ -14,13 +14,15 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#ece7de">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/site.css?v=20260923">
   <link rel="stylesheet" href="/freebies/river.css?v=20260923">
   <script src="/freebies/river.js?v=20260923" defer></script>
   <link rel="alternate" type="application/rss+xml" title="AI Freebies River RSS" href="/freebies/feed.xml">
+  <link rel="preload" as="fetch" href="/freebies/data/catalog.json" crossorigin="anonymous">
+  <link rel="preload" as="image" type="image/avif" href="/freebies/assets/reference-river-mobile.avif" media="(width <= 640px) and (not (prefers-reduced-data: reduce))" fetchpriority="high">
+  <link rel="preload" as="image" type="image/avif" href="/freebies/assets/reference-river.avif" media="(width > 640px) and (not (prefers-reduced-data: reduce))" fetchpriority="high">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"AI Freebies River Catalog","url":"https://cyrusalcala.com/freebies/catalog/"}</script>
 </head>
-<body class="river-layout">
+<body class="river-layout river-catalog-layout">
 
       <a class="skip" href="#main">Skip to content</a>
       <header class="river-header river-header-scene">

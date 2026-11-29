@@ -2147,6 +2147,47 @@ body.river-lite-mode .river-hero-water {
   animation: none;
 }
 
+/* Catalog typography and reset without loading the portfolio bundle. */
+.river-catalog-layout {
+  --font-display: system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+.river-catalog-layout *,
+.river-catalog-layout *::before,
+.river-catalog-layout *::after {
+  box-sizing: border-box;
+}
+
+.river-catalog-layout :where(button, input, select) {
+  font-family: inherit;
+}
+
+:where(.river-catalog-layout) :where(a) {
+  color: inherit;
+}
+
+:where(.river-catalog-layout) :where(h1, h2, h3, h4, p) {
+  margin: 0;
+}
+
+.river-catalog-layout .skip {
+  position: absolute;
+  inset: 12px auto auto 16px;
+  z-index: 100;
+  padding: 10px 16px;
+  color: #fff;
+  background: #082945;
+  transform: translateY(-150%);
+}
+
+.river-catalog-layout .skip:focus {
+  transform: none;
+}
+
 /* The catalog and resource pages use the same illustrated river as the home. */
 .river-header-scene {
   background: #082945;
@@ -2326,11 +2367,25 @@ body.river-lite-mode .river-hero-water {
 }
 
 @media (width <= 360px) {
+  .river-catalog-section .river-card-title {
+    font-size: 17px;
+  }
+
+  .river-discovery-mast #river-catalog-heading {
+    font-size: 24px;
+  }
+
   .river-catalog-section .river-card-thumb {
     display: none;
   }
 
   .river-page-header.river-discovery-mast {
     padding-block: 18px;
+  }
+}
+
+@media (prefers-reduced-data: reduce) {
+  .river-discovery-mast {
+    --river-mast-art: none;
   }
 }
