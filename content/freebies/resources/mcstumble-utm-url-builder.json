@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-utm-url-builder",
   "slug": "mcstumble-utm-url-builder",
   "title": "UTM URL Builder · McStumble",
-  "summary": "Label a campaign link so the source is clear in an existing reporting system.",
+  "summary": "Free browser tool from the McStumble toolbox: UTM URL Builder.",
   "canonical_url": "https://mcstumble.com/tools/utm-url-builder",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Label a campaign link so the source is clear in an existing reporting system.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

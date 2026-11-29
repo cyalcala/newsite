@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-gif-frame-extractor",
   "slug": "mcstumble-gif-frame-extractor",
   "title": "GIF Frame Extractor · McStumble",
-  "summary": "Extract one still from a looping demo to use in its printed instructions.",
+  "summary": "Free browser tool from the McStumble toolbox: GIF Frame Extractor.",
   "canonical_url": "https://mcstumble.com/tools/gif-frame-extractor",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Extract one still from a looping demo to use in its printed instructions.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

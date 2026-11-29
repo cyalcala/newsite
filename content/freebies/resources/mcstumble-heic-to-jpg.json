@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-heic-to-jpg",
   "slug": "mcstumble-heic-to-jpg",
   "title": "HEIC to JPG Converter · McStumble",
-  "summary": "Make an iPhone photo usable in a form that accepts JPEG.",
+  "summary": "Free browser tool from the McStumble toolbox: HEIC to JPG Converter.",
   "canonical_url": "https://mcstumble.com/tools/heic-to-jpg",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Make an iPhone photo usable in a form that accepts JPEG.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

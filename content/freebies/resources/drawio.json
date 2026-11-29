@@ -2,7 +2,7 @@
   "stable_id": "curated:drawio",
   "slug": "drawio",
   "title": "draw.io",
-  "summary": "Map an intake workflow with a branch for incomplete requests and export it as a diagram.",
+  "summary": "Free diagramming editor that runs in the browser.",
   "canonical_url": "https://www.drawio.com/",
   "source_id": "classic_drawio",
   "contributor": {
@@ -31,13 +31,13 @@
     "freelancers"
   ],
   "access": {
-    "class": "free_public_with_optional_paid",
+    "class": "free_hosted_no_expiry",
     "limits": "The browser editor is free. Team integrations may have separate terms.",
     "registration_required": false,
     "account_required": false,
     "cost_notes": "The browser editor is free. Team integrations may have separate terms.",
     "region": null,
-    "free_portion": "Map an intake workflow with a branch for incomplete requests and export it as a diagram.",
+    "free_portion": "The browser editor is free.",
     "upsell": null,
     "evidence_url": "https://www.drawio.com/"
   },

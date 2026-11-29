@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-pdf-to-images",
   "slug": "mcstumble-pdf-to-images",
   "title": "PDF to Images Converter · McStumble",
-  "summary": "Export a slide from a PDF as an image for a lesson.",
+  "summary": "Free browser tool from the McStumble toolbox: PDF to Images Converter.",
   "canonical_url": "https://mcstumble.com/tools/pdf-to-images",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Export a slide from a PDF as an image for a lesson.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

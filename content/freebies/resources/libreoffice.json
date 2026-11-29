@@ -2,7 +2,7 @@
   "stable_id": "curated:libreoffice",
   "slug": "libreoffice",
   "title": "LibreOffice",
-  "summary": "Import a quote sheet into Calc and verify totals before sending a purchasing recommendation.",
+  "summary": "Free desktop office suite that includes the Calc spreadsheet.",
   "canonical_url": "https://www.libreoffice.org/",
   "source_id": "classic_libreoffice",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware.",
     "region": null,
-    "free_portion": "Import a quote sheet into Calc and verify totals before sending a purchasing recommendation.",
+    "free_portion": "Free desktop software.",
     "upsell": null,
     "evidence_url": "https://www.libreoffice.org/"
   },

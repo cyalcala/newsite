@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-image-to-base64",
   "slug": "mcstumble-image-to-base64",
   "title": "Image ↔ Base64 Converter · McStumble",
-  "summary": "Embed a small icon in a self-contained HTML handout.",
+  "summary": "Free browser tool from the McStumble toolbox: Image ↔ Base64 Converter.",
   "canonical_url": "https://mcstumble.com/tools/image-to-base64",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Embed a small icon in a self-contained HTML handout.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

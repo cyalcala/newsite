@@ -2,7 +2,7 @@
   "stable_id": "curated:krita",
   "slug": "krita",
   "title": "Krita",
-  "summary": "Paint a reusable storyboard frame in layers and export the flattened image.",
+  "summary": "Free desktop digital painting application.",
   "canonical_url": "https://krita.org/en/",
   "source_id": "classic_krita",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware.",
     "region": null,
-    "free_portion": "Paint a reusable storyboard frame in layers and export the flattened image.",
+    "free_portion": "Free desktop software.",
     "upsell": null,
     "evidence_url": "https://krita.org/en/"
   },

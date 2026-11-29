@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-kanban-board",
   "slug": "mcstumble-kanban-board",
   "title": "Kanban Board · McStumble",
-  "summary": "Track a small project from draft through review to delivery.",
+  "summary": "Free browser tool from the McStumble toolbox: Kanban Board.",
   "canonical_url": "https://mcstumble.com/tools/kanban-board",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Track a small project from draft through review to delivery.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

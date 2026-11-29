@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-time-zone-converter",
   "slug": "mcstumble-time-zone-converter",
   "title": "Time Zone Converter · McStumble",
-  "summary": "Find a meeting time that works in Manila and your client’s city.",
+  "summary": "Free browser tool from the McStumble toolbox: Time Zone Converter.",
   "canonical_url": "https://mcstumble.com/tools/time-zone-converter",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Find a meeting time that works in Manila and your client’s city.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

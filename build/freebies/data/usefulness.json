@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29T06:37:19.921Z",
+  "as_of": "2026-11-29T06:44:10.135Z",
   "maximum": 20,
   "method": "Documented evidence in ten dimensions; ties ordered by slug.",
   "resources": [
@@ -49,124 +49,6 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:48.408Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 1,
-          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "Clockify (Free Time Tracker)",
-      "slug": "clockify-free",
-      "source": "https://clockify.me/",
-      "access": "free_hosted_no_expiry",
-      "score": 16,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 2,
-          "evidence": "Included in an original worked kit."
-        },
-        {
-          "label": "Actual cost",
-          "value": 2,
-          "evidence": "Core time tracker and reports are free with unlimited users."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 2,
-          "evidence": "Worked exercise with sample input and output."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 2,
-          "evidence": "River supplies steps and an expected result."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:28.940Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 1,
-          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "HubSpot Academy",
-      "slug": "hubspot-academy",
-      "source": "https://academy.hubspot.com/",
-      "access": "free_hosted_no_expiry",
-      "score": 16,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 2,
-          "evidence": "Included in an original worked kit."
-        },
-        {
-          "label": "Actual cost",
-          "value": 2,
-          "evidence": "100% free courses and certifications; HubSpot CRM paid tiers are optional for businesses."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 2,
-          "evidence": "Worked exercise with sample input and output."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 2,
-          "evidence": "River supplies steps and an expected result."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:26.669Z"
         },
         {
           "label": "Reproducibility",
@@ -299,65 +181,6 @@
       ]
     },
     {
-      "title": "Obsidian",
-      "slug": "obsidian",
-      "source": "https://obsidian.md/",
-      "access": "free_hosted_no_expiry",
-      "score": 16,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 2,
-          "evidence": "Included in an original worked kit."
-        },
-        {
-          "label": "Actual cost",
-          "value": 2,
-          "evidence": "Free for personal and commercial use; optional paid Sync ($4–5/mo) or Catalyst."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 2,
-          "evidence": "Worked exercise with sample input and output."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 2,
-          "evidence": "River supplies steps and an expected result."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:27.467Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 1,
-          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
       "title": "DAIR.AI Prompt Engineering Guide",
       "slug": "prompt-engineering-guide",
       "source": "https://github.com/dair-ai/Prompt-Engineering-Guide",
@@ -417,124 +240,6 @@
       ]
     },
     {
-      "title": "TESDA Philippines — Official Portal & Digital/AI Training",
-      "slug": "tesda-ph",
-      "source": "https://tesda.gov.ph/",
-      "access": "free_hosted_no_expiry",
-      "score": 16,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 2,
-          "evidence": "Included in an original worked kit."
-        },
-        {
-          "label": "Actual cost",
-          "value": 2,
-          "evidence": "Free government-funded training and online modules for Filipino learners."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 2,
-          "evidence": "Worked exercise with sample input and output."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 2,
-          "evidence": "River supplies steps and an expected result."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:26.588Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 1,
-          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "VA & Freelance Hub (Remote Jobs & VA Opportunities)",
-      "slug": "va-freelance-hub",
-      "source": "https://remotejobs-ph.pages.dev/",
-      "access": "free_hosted_no_expiry",
-      "score": 16,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 2,
-          "evidence": "Included in an original worked kit."
-        },
-        {
-          "label": "Actual cost",
-          "value": 2,
-          "evidence": "100% free to browse; never guarantees employment or income."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 2,
-          "evidence": "Worked exercise with sample input and output."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 2,
-          "evidence": "River supplies steps and an expected result."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:29.017Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 1,
-          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
       "title": "Activepieces",
       "slug": "activepieces",
       "source": "https://github.com/activepieces/activepieces",
@@ -580,65 +285,6 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:39.458Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 1,
-          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "Adobe Podcast Enhance Speech",
-      "slug": "adobe-podcast-enhance",
-      "source": "https://podcast.adobe.com/en/enhance",
-      "access": "free_tier_limited",
-      "score": 15,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 2,
-          "evidence": "Included in an original worked kit."
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "Free tier has no fee within daily audio duration limits."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 2,
-          "evidence": "Worked exercise with sample input and output."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 2,
-          "evidence": "River supplies steps and an expected result."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:22.825Z"
         },
         {
           "label": "Reproducibility",
@@ -889,65 +535,6 @@
       ]
     },
     {
-      "title": "Google AI Studio",
-      "slug": "google-ai-studio",
-      "source": "https://aistudio.google.com/welcome",
-      "access": "free_tier_limited",
-      "score": 15,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 2,
-          "evidence": "Included in an original worked kit."
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "No fee on the free tier; pay-as-you-go billing required for higher rate limits and data privacy."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 2,
-          "evidence": "Worked exercise with sample input and output."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 2,
-          "evidence": "River supplies steps and an expected result."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:22.859Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 1,
-          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
       "title": "Jan",
       "slug": "jan-ai",
       "source": "https://github.com/janhq/jan",
@@ -1052,65 +639,6 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:31.072Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 1,
-          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "Loom (Starter Free)",
-      "slug": "loom-free",
-      "source": "https://www.loom.com/",
-      "access": "free_tier_limited",
-      "score": 15,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 2,
-          "evidence": "Included in an original worked kit."
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "Free up to 25 videos (5 min max); Business plan removes caps."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 2,
-          "evidence": "Worked exercise with sample input and output."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 2,
-          "evidence": "River supplies steps and an expected result."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:28.868Z"
         },
         {
           "label": "Reproducibility",
@@ -1361,124 +889,6 @@
       ]
     },
     {
-      "title": "n8n Community Forum",
-      "slug": "n8n-community-forum",
-      "source": "https://community.n8n.io/",
-      "access": "genuinely_free_membership",
-      "score": 15,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 2,
-          "evidence": "Included in an original worked kit."
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "100% free official community forum."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 2,
-          "evidence": "Worked exercise with sample input and output."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 2,
-          "evidence": "River supplies steps and an expected result."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:29.784Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 1,
-          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "Notion (Free Plan)",
-      "slug": "notion-free",
-      "source": "https://www.notion.com/",
-      "access": "freemium",
-      "score": 15,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 2,
-          "evidence": "Included in an original worked kit."
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "Free individual workspace; Notion AI and multi-member Teamspaces are paid add-ons."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 2,
-          "evidence": "Worked exercise with sample input and output."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 2,
-          "evidence": "River supplies steps and an expected result."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:27.475Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 1,
-          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
       "title": "Ollama",
       "slug": "ollama",
       "source": "https://github.com/ollama/ollama",
@@ -1597,65 +1007,6 @@
       ]
     },
     {
-      "title": "Photopea",
-      "slug": "photopea",
-      "source": "https://www.photopea.com/",
-      "access": "freemium",
-      "score": 15,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 2,
-          "evidence": "Included in an original worked kit."
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "Free browser usage with ads; optional paid Premium removes ads."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 2,
-          "evidence": "Worked exercise with sample input and output."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 2,
-          "evidence": "River supplies steps and an expected result."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:22.803Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 1,
-          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
       "title": "PydanticAI",
       "slug": "pydantic-ai",
       "source": "https://github.com/pydantic/pydantic-ai",
@@ -1715,11 +1066,11 @@
       ]
     },
     {
-      "title": "Runway (Free Tier)",
-      "slug": "runway",
-      "source": "https://runway.com/",
-      "access": "free_credits_expiring",
-      "score": 15,
+      "title": "Clockify (Free Time Tracker)",
+      "slug": "clockify-free",
+      "source": "https://clockify.me/",
+      "access": "free_hosted_no_expiry",
+      "score": 14,
       "factors": [
         {
           "label": "Practical usefulness",
@@ -1728,8 +1079,8 @@
         },
         {
           "label": "Actual cost",
-          "value": 1,
-          "evidence": "One-time 125 free credits; ongoing generation requires a paid plan."
+          "value": 2,
+          "evidence": "Core time tracker and reports are free with unlimited users."
         },
         {
           "label": "Accessibility",
@@ -1743,67 +1094,8 @@
         },
         {
           "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 2,
-          "evidence": "Worked exercise with sample input and output."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 2,
-          "evidence": "River supplies steps and an expected result."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:23.996Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 1,
-          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
           "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "Zapier (Free Plan)",
-      "slug": "zapier-free",
-      "source": "https://zapier.com/",
-      "access": "free_tier_limited",
-      "score": 15,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 2,
-          "evidence": "Included in an original worked kit."
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "Free plan available; paid plans start when multi-step logic or higher volume is needed."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
+          "evidence": "unknown"
         },
         {
           "label": "Learning value",
@@ -1818,7 +1110,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:27.160Z"
+          "evidence": "2026-11-28T03:16:28.940Z"
         },
         {
           "label": "Reproducibility",
@@ -1892,10 +1184,10 @@
       ]
     },
     {
-      "title": "DaVinci Resolve (Free Edition)",
-      "slug": "davinci-resolve-free",
-      "source": "https://www.blackmagicdesign.com/products/davinciresolve",
-      "access": "freemium",
+      "title": "HubSpot Academy",
+      "slug": "hubspot-academy",
+      "source": "https://academy.hubspot.com/",
+      "access": "free_hosted_no_expiry",
       "score": 14,
       "factors": [
         {
@@ -1905,13 +1197,13 @@
         },
         {
           "label": "Actual cost",
-          "value": 1,
-          "evidence": "Free edition has no watermark or time expiry; DaVinci Resolve Studio is a one-time paid upgrade."
+          "value": 2,
+          "evidence": "100% free courses and certifications; HubSpot CRM paid tiers are optional for businesses."
         },
         {
           "label": "Accessibility",
-          "value": 1,
-          "evidence": "desktop_installer"
+          "value": 2,
+          "evidence": "Phone access documented."
         },
         {
           "label": "Reliability",
@@ -1920,8 +1212,8 @@
         },
         {
           "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
+          "value": 0,
+          "evidence": "unknown"
         },
         {
           "label": "Learning value",
@@ -1936,7 +1228,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:22.790Z"
+          "evidence": "2026-11-28T03:16:26.669Z"
         },
         {
           "label": "Reproducibility",
@@ -2069,6 +1361,65 @@
       ]
     },
     {
+      "title": "Obsidian",
+      "slug": "obsidian",
+      "source": "https://obsidian.md/",
+      "access": "free_hosted_no_expiry",
+      "score": 14,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 2,
+          "evidence": "Included in an original worked kit."
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Free for personal and commercial use; optional paid Sync ($4–5/mo) or Catalyst."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 2,
+          "evidence": "Worked exercise with sample input and output."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 2,
+          "evidence": "River supplies steps and an expected result."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:27.467Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 1,
+          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Pika",
       "slug": "pika-art",
       "source": "https://pika.art/",
@@ -2128,6 +1479,124 @@
       ]
     },
     {
+      "title": "TESDA Philippines — Official Portal & Digital/AI Training",
+      "slug": "tesda-ph",
+      "source": "https://tesda.gov.ph/",
+      "access": "free_hosted_no_expiry",
+      "score": 14,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 2,
+          "evidence": "Included in an original worked kit."
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Free government-funded training and online modules for Filipino learners."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 2,
+          "evidence": "Worked exercise with sample input and output."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 2,
+          "evidence": "River supplies steps and an expected result."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:26.588Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 1,
+          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "VA & Freelance Hub (Remote Jobs & VA Opportunities)",
+      "slug": "va-freelance-hub",
+      "source": "https://remotejobs-ph.pages.dev/",
+      "access": "free_hosted_no_expiry",
+      "score": 14,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 2,
+          "evidence": "Included in an original worked kit."
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "100% free to browse; never guarantees employment or income."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 2,
+          "evidence": "Worked exercise with sample input and output."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 2,
+          "evidence": "River supplies steps and an expected result."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:29.017Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 1,
+          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Wan2.2 Mixture-of-Experts Video Models",
       "slug": "wan-2-2",
       "source": "https://github.com/Wan-Video/Wan2.2",
@@ -2173,6 +1642,65 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:25.799Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 1,
+          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Adobe Podcast Enhance Speech",
+      "slug": "adobe-podcast-enhance",
+      "source": "https://podcast.adobe.com/en/enhance",
+      "access": "free_tier_limited",
+      "score": 13,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 2,
+          "evidence": "Included in an original worked kit."
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Free tier has no fee within daily audio duration limits."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 2,
+          "evidence": "Worked exercise with sample input and output."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 2,
+          "evidence": "River supplies steps and an expected result."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:22.825Z"
         },
         {
           "label": "Reproducibility",
@@ -2364,6 +1892,65 @@
       ]
     },
     {
+      "title": "Google AI Studio",
+      "slug": "google-ai-studio",
+      "source": "https://aistudio.google.com/welcome",
+      "access": "free_tier_limited",
+      "score": 13,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 2,
+          "evidence": "Included in an original worked kit."
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "No fee on the free tier; pay-as-you-go billing required for higher rate limits and data privacy."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 2,
+          "evidence": "Worked exercise with sample input and output."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 2,
+          "evidence": "River supplies steps and an expected result."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:22.859Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 1,
+          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Hugging Face Spaces",
       "slug": "huggingface-spaces",
       "source": "https://huggingface.co/spaces",
@@ -2409,6 +1996,65 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:22.879Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 1,
+          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Loom (Starter Free)",
+      "slug": "loom-free",
+      "source": "https://www.loom.com/",
+      "access": "free_tier_limited",
+      "score": 13,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 2,
+          "evidence": "Included in an original worked kit."
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Free up to 25 videos (5 min max); Business plan removes caps."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 2,
+          "evidence": "Worked exercise with sample input and output."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 2,
+          "evidence": "River supplies steps and an expected result."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:28.868Z"
         },
         {
           "label": "Reproducibility",
@@ -2482,6 +2128,65 @@
       ]
     },
     {
+      "title": "n8n Community Forum",
+      "slug": "n8n-community-forum",
+      "source": "https://community.n8n.io/",
+      "access": "genuinely_free_membership",
+      "score": 13,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 2,
+          "evidence": "Included in an original worked kit."
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "100% free official community forum."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 2,
+          "evidence": "Worked exercise with sample input and output."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 2,
+          "evidence": "River supplies steps and an expected result."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:29.784Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 1,
+          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "AI Automation Society (Nate Herk on Skool)",
       "slug": "nate-herk-ai-automation-society",
       "source": "https://www.skool.com/ai-automation-society/about",
@@ -2527,6 +2232,242 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:30.536Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 1,
+          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Notion (Free Plan)",
+      "slug": "notion-free",
+      "source": "https://www.notion.com/",
+      "access": "freemium",
+      "score": 13,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 2,
+          "evidence": "Included in an original worked kit."
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Free individual workspace; Notion AI and multi-member Teamspaces are paid add-ons."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 2,
+          "evidence": "Worked exercise with sample input and output."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 2,
+          "evidence": "River supplies steps and an expected result."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:27.475Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 1,
+          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Photopea",
+      "slug": "photopea",
+      "source": "https://www.photopea.com/",
+      "access": "freemium",
+      "score": 13,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 2,
+          "evidence": "Included in an original worked kit."
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Free browser usage with ads; optional paid Premium removes ads."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 2,
+          "evidence": "Worked exercise with sample input and output."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 2,
+          "evidence": "River supplies steps and an expected result."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:22.803Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 1,
+          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Runway (Free Tier)",
+      "slug": "runway",
+      "source": "https://runway.com/",
+      "access": "free_credits_expiring",
+      "score": 13,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 2,
+          "evidence": "Included in an original worked kit."
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "One-time 125 free credits; ongoing generation requires a paid plan."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 2,
+          "evidence": "Worked exercise with sample input and output."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 2,
+          "evidence": "River supplies steps and an expected result."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:23.996Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 1,
+          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Zapier (Free Plan)",
+      "slug": "zapier-free",
+      "source": "https://zapier.com/",
+      "access": "free_tier_limited",
+      "score": 13,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 2,
+          "evidence": "Included in an original worked kit."
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Free plan available; paid plans start when multi-step logic or higher volume is needed."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 2,
+          "evidence": "Worked exercise with sample input and output."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 2,
+          "evidence": "River supplies steps and an expected result."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:27.160Z"
         },
         {
           "label": "Reproducibility",
@@ -2600,26 +2541,26 @@
       ]
     },
     {
-      "title": "Claude Developer Documentation & Prompt Library",
-      "slug": "claude-developer-docs",
-      "source": "https://platform.claude.com/docs/en/home",
-      "access": "free_hosted_no_expiry",
+      "title": "DaVinci Resolve (Free Edition)",
+      "slug": "davinci-resolve-free",
+      "source": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "access": "freemium",
       "score": 12,
       "factors": [
         {
           "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Reference clear system prompt, tool-use, and evaluation best practices"
+          "value": 2,
+          "evidence": "Included in an original worked kit."
         },
         {
           "label": "Actual cost",
-          "value": 2,
-          "evidence": "Documentation and guides are free; API execution is billed separately."
+          "value": 1,
+          "evidence": "Free edition has no watermark or time expiry; DaVinci Resolve Studio is a one-time paid upgrade."
         },
         {
           "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
+          "value": 1,
+          "evidence": "desktop_installer"
         },
         {
           "label": "Reliability",
@@ -2628,28 +2569,28 @@
         },
         {
           "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
+          "value": 0,
+          "evidence": "unknown"
         },
         {
           "label": "Learning value",
-          "value": 1,
-          "evidence": "Learning material listed."
+          "value": 2,
+          "evidence": "Worked exercise with sample input and output."
         },
         {
           "label": "Documentation quality",
-          "value": 1,
-          "evidence": "Publisher learning material linked."
+          "value": 2,
+          "evidence": "River supplies steps and an expected result."
         },
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:26.348Z"
+          "evidence": "2026-11-28T03:16:22.790Z"
         },
         {
           "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
+          "value": 1,
+          "evidence": "Worked example available. Independent reproduction of this external tool is unconfirmed."
         },
         {
           "label": "Advantage over a paid alternative",
@@ -2822,65 +2763,6 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:48.264Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "Kaggle Learn",
-      "slug": "kaggle-learn",
-      "source": "https://www.kaggle.com/learn",
-      "access": "free_hosted_no_expiry",
-      "score": 12,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Learn Python, Pandas, Intro to ML, and GenAI in bite-sized browser lessons"
-        },
-        {
-          "label": "Actual cost",
-          "value": 2,
-          "evidence": "No cost; free hosted notebooks and certificates."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 1,
-          "evidence": "Learning material listed."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 1,
-          "evidence": "Publisher learning material linked."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:25.401Z"
         },
         {
           "label": "Reproducibility",
@@ -3426,6 +3308,242 @@
       ]
     },
     {
+      "title": "Claude Developer Documentation & Prompt Library",
+      "slug": "claude-developer-docs",
+      "source": "https://platform.claude.com/docs/en/home",
+      "access": "free_hosted_no_expiry",
+      "score": 10,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Reference clear system prompt, tool-use, and evaluation best practices"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Documentation and guides are free; API execution is billed separately."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:26.348Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "DataTalksClub Data Engineering Zoomcamp",
+      "slug": "datatalks-data-engineering-zoomcamp",
+      "source": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+      "access": "free_hosted_no_expiry",
+      "score": 10,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Build reliable data pipelines before adding AI layers"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "No software fee; user provides local hardware or cloud runtime."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:46.079Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "DataTalksClub LLM Zoomcamp",
+      "slug": "datatalks-llm-zoomcamp",
+      "source": "https://github.com/DataTalksClub/llm-zoomcamp",
+      "access": "free_hosted_no_expiry",
+      "score": 10,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Build an end-to-end evaluated RAG project for a portfolio"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "No software fee; user provides local hardware or cloud runtime."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:45.655Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "DataTalksClub Machine Learning Zoomcamp",
+      "slug": "datatalks-ml-zoomcamp",
+      "source": "https://github.com/DataTalksClub/machine-learning-zoomcamp",
+      "access": "free_hosted_no_expiry",
+      "score": 10,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Learn production ML deployment beyond notebooks"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "No software fee; user provides local hardware or cloud runtime."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:45.941Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Practical Deep Learning for Coders (fast.ai)",
       "slug": "fast-ai-course",
       "source": "https://course.fast.ai/",
@@ -3471,6 +3589,65 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:25.691Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Kaggle Learn",
+      "slug": "kaggle-learn",
+      "source": "https://www.kaggle.com/learn",
+      "access": "free_hosted_no_expiry",
+      "score": 10,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Learn Python, Pandas, Intro to ML, and GenAI in bite-sized browser lessons"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "No cost; free hosted notebooks and certificates."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:25.401Z"
         },
         {
           "label": "Reproducibility",
@@ -3839,65 +4016,6 @@
       ]
     },
     {
-      "title": "Airtable (Free Plan)",
-      "slug": "airtable-free",
-      "source": "https://www.airtable.com/",
-      "access": "free_tier_limited",
-      "score": 9,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Organize client content calendars and intake forms"
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "Free plan for solo/small bases; Team/Business plans billed per seat."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 0,
-          "evidence": "No worked lesson evidenced here."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 0,
-          "evidence": "Instructions unassessed."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:27.352Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
       "title": "Anthropic Prompt Engineering Interactive Tutorial",
       "slug": "anthropic-prompt-tutorial",
       "source": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
@@ -4002,65 +4120,6 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:31.660Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "Brevo (Free Email Plan)",
-      "slug": "brevo-free",
-      "source": "https://www.brevo.com/",
-      "access": "free_tier_limited",
-      "score": 9,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Practice newsletter setup and transactional email workflows for clients"
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "Free tier up to 300 emails/day; paid plans remove limits and branding."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 0,
-          "evidence": "No worked lesson evidenced here."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 0,
-          "evidence": "Instructions unassessed."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:27.921Z"
         },
         {
           "label": "Reproducibility",
@@ -4252,65 +4311,6 @@
       ]
     },
     {
-      "title": "ComfyUI Official Forum",
-      "slug": "comfyui-official-forum",
-      "source": "https://forum.comfy.org/",
-      "access": "genuinely_free_membership",
-      "score": 9,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Debug ComfyUI node graphs and VRAM issues"
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "100% free official forum."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 0,
-          "evidence": "No worked lesson evidenced here."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 0,
-          "evidence": "Instructions unassessed."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:29.866Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
       "title": "Continue",
       "slug": "continue-dev",
       "source": "https://github.com/continuedev/continue",
@@ -4488,183 +4488,6 @@
       ]
     },
     {
-      "title": "DataTalksClub Data Engineering Zoomcamp",
-      "slug": "datatalks-data-engineering-zoomcamp",
-      "source": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
-      "access": "free_public_with_optional_paid",
-      "score": 9,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Build reliable data pipelines before adding AI layers"
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "No software fee; user provides local hardware or cloud runtime."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 0,
-          "evidence": "unknown"
-        },
-        {
-          "label": "Learning value",
-          "value": 1,
-          "evidence": "Learning material listed."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 1,
-          "evidence": "Publisher learning material linked."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:46.079Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "DataTalksClub LLM Zoomcamp",
-      "slug": "datatalks-llm-zoomcamp",
-      "source": "https://github.com/DataTalksClub/llm-zoomcamp",
-      "access": "free_public_with_optional_paid",
-      "score": 9,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Build an end-to-end evaluated RAG project for a portfolio"
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "No software fee; user provides local hardware or cloud runtime."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 0,
-          "evidence": "unknown"
-        },
-        {
-          "label": "Learning value",
-          "value": 1,
-          "evidence": "Learning material listed."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 1,
-          "evidence": "Publisher learning material linked."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:45.655Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "DataTalksClub Machine Learning Zoomcamp",
-      "slug": "datatalks-ml-zoomcamp",
-      "source": "https://github.com/DataTalksClub/machine-learning-zoomcamp",
-      "access": "free_public_with_optional_paid",
-      "score": 9,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Learn production ML deployment beyond notebooks"
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "No software fee; user provides local hardware or cloud runtime."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 0,
-          "evidence": "unknown"
-        },
-        {
-          "label": "Learning value",
-          "value": 1,
-          "evidence": "Learning material listed."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 1,
-          "evidence": "Publisher learning material linked."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:45.941Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
       "title": "DeepLearning.AI Short Courses",
       "slug": "deeplearning-ai-courses",
       "source": "https://www.deeplearning.ai/courses",
@@ -4783,6 +4606,65 @@
       ]
     },
     {
+      "title": "draw.io",
+      "slug": "drawio",
+      "source": "https://www.drawio.com/",
+      "access": "free_hosted_no_expiry",
+      "score": 9,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Map an intake workflow with a branch for incomplete requests and export it as a diagram."
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "The browser editor is free. Team integrations may have separate terms."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "web browser"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 2,
+          "evidence": "allowed"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T14:28:20.596Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Elements of AI",
       "slug": "elements-of-ai",
       "source": "https://www.elementsofai.com/",
@@ -4828,65 +4710,6 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:25.133Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "EleutherAI Open Research Community",
-      "slug": "eleutherai-community",
-      "source": "https://eleuther.ai/",
-      "access": "genuinely_free_membership",
-      "score": 9,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Follow open-science AI interpretability and evaluation projects"
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "100% non-profit open research collective."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 0,
-          "evidence": "No worked lesson evidenced here."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 0,
-          "evidence": "Instructions unassessed."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:30.049Z"
         },
         {
           "label": "Reproducibility",
@@ -5196,65 +5019,6 @@
       ]
     },
     {
-      "title": "Google Colab",
-      "slug": "google-colab",
-      "source": "https://colab.research.google.com/",
-      "access": "free_tier_limited",
-      "score": 9,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Run Python ML tutorials and open models in browser without a local GPU"
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "Free tier includes CPU and limited T4 GPU; Colab Pro is optional."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 0,
-          "evidence": "No worked lesson evidenced here."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 0,
-          "evidence": "Instructions unassessed."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:25.461Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
       "title": "Google Skills (Cloud & AI Learning Paths)",
       "slug": "google-skills",
       "source": "https://www.skills.google/",
@@ -5373,65 +5137,6 @@
       ]
     },
     {
-      "title": "Grammarly (Free Writing Assistant)",
-      "slug": "grammarly-free",
-      "source": "https://www.grammarly.com/",
-      "access": "freemium",
-      "score": 9,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Catch spelling and punctuation errors in client emails quickly"
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "Free plan available; Grammarly Pro is a paid subscription."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 0,
-          "evidence": "No worked lesson evidenced here."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 0,
-          "evidence": "Instructions unassessed."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:28.339Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
       "title": "Grow with Google — Free AI Training",
       "slug": "grow-with-google-ai",
       "source": "https://grow.google/ai",
@@ -5536,65 +5241,6 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T14:28:20.596Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "Hugging Face Forums & Discussions",
-      "slug": "huggingface-discussions",
-      "source": "https://discuss.huggingface.co/",
-      "access": "genuinely_free_membership",
-      "score": 9,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Ask technical questions on Transformers, Diffusers, and Spaces"
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "100% free public Discourse community."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 0,
-          "evidence": "No worked lesson evidenced here."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 0,
-          "evidence": "Instructions unassessed."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:29.603Z"
         },
         {
           "label": "Reproducibility",
@@ -5772,65 +5418,6 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T14:28:20.596Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "Kaggle Discussions",
-      "slug": "kaggle-discussions",
-      "source": "https://www.kaggle.com/discussions",
-      "access": "genuinely_free_membership",
-      "score": 9,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Read winning competition writeups and feature engineering discussions"
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "100% free community."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 0,
-          "evidence": "No worked lesson evidenced here."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 0,
-          "evidence": "Instructions unassessed."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:30.281Z"
         },
         {
           "label": "Reproducibility",
@@ -6376,65 +5963,6 @@
       ]
     },
     {
-      "title": "LM Studio",
-      "slug": "lm-studio",
-      "source": "https://lmstudio.ai/",
-      "access": "free_hosted_no_expiry",
-      "score": 9,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Browse and run quantized GGUF/MLX models with a clean desktop UI"
-        },
-        {
-          "label": "Actual cost",
-          "value": 2,
-          "evidence": "No software fee; local hardware RAM/GPU required."
-        },
-        {
-          "label": "Accessibility",
-          "value": 1,
-          "evidence": "desktop_installer"
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 0,
-          "evidence": "No worked lesson evidenced here."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 0,
-          "evidence": "Instructions unassessed."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:24.554Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
       "title": "LM Studio CLI (lms)",
       "slug": "lm-studio-cli",
       "source": "https://github.com/lmstudio-ai/lms",
@@ -6539,65 +6067,6 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:42.041Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "Microsoft Clipchamp",
-      "slug": "microsoft-clipchamp",
-      "source": "https://clipchamp.com/en",
-      "access": "freemium",
-      "score": 9,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Assemble 1080p presentation and social clips in a browser"
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "Free plan exports up to 1080p without watermark."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 0,
-          "evidence": "No worked lesson evidenced here."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 0,
-          "evidence": "Instructions unassessed."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:23.741Z"
         },
         {
           "label": "Reproducibility",
@@ -6966,65 +6435,6 @@
       ]
     },
     {
-      "title": "OpenAI Developer Community Forum",
-      "slug": "openai-developer-community",
-      "source": "https://community.openai.com/",
-      "access": "genuinely_free_membership",
-      "score": 9,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Read public API pattern discussions and structured-output troubleshooting"
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "100% free public developer forum."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 0,
-          "evidence": "No worked lesson evidenced here."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 0,
-          "evidence": "Instructions unassessed."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:30.113Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
       "title": "OpenCode",
       "slug": "opencode",
       "source": "https://github.com/anomalyco/opencode",
@@ -7320,65 +6730,6 @@
       ]
     },
     {
-      "title": "PyTorch Discuss Forum",
-      "slug": "pytorch-discuss",
-      "source": "https://discuss.pytorch.org/",
-      "access": "genuinely_free_membership",
-      "score": 9,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Debug tensor shapes, CUDA errors, and training bottlenecks"
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "100% free official Discourse forum."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 0,
-          "evidence": "No worked lesson evidenced here."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 0,
-          "evidence": "Instructions unassessed."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:30.308Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
       "title": "Qdrant",
       "slug": "qdrant",
       "source": "https://github.com/qdrant/qdrant",
@@ -7601,65 +6952,6 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:41.345Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "Trello (Free Plan)",
-      "slug": "trello-free",
-      "source": "https://trello.com/",
-      "access": "free_tier_limited",
-      "score": 9,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Manage client Kanban boards on mobile or desktop"
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "Free for up to 10 boards per workspace."
-        },
-        {
-          "label": "Accessibility",
-          "value": 2,
-          "evidence": "Phone access documented."
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 0,
-          "evidence": "No worked lesson evidenced here."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 0,
-          "evidence": "Instructions unassessed."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:28.910Z"
         },
         {
           "label": "Reproducibility",
@@ -8028,65 +7320,6 @@
       ]
     },
     {
-      "title": "Cloudflare Pages",
-      "slug": "cloudflare-pages",
-      "source": "https://www.cloudflare.com/products/pages",
-      "access": "free_tier_limited",
-      "score": 8,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Host a fast, zero-cost portfolio or client landing site on a global CDN"
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "Generous free tier for static sites; custom domain registration billed separately if used."
-        },
-        {
-          "label": "Accessibility",
-          "value": 1,
-          "evidence": "web_browser"
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 0,
-          "evidence": "No worked lesson evidenced here."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 0,
-          "evidence": "Instructions unassessed."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T03:16:28.160Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
       "title": "CogVideo & CogVideoX",
       "slug": "cogvideo",
       "source": "https://github.com/zai-org/CogVideo",
@@ -8132,65 +7365,6 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:25.771Z"
-        },
-        {
-          "label": "Reproducibility",
-          "value": 0,
-          "evidence": "Independent result unconfirmed."
-        },
-        {
-          "label": "Advantage over a paid alternative",
-          "value": 0,
-          "evidence": "No controlled comparison for this individual resource."
-        }
-      ]
-    },
-    {
-      "title": "draw.io",
-      "slug": "drawio",
-      "source": "https://www.drawio.com/",
-      "access": "free_public_with_optional_paid",
-      "score": 8,
-      "factors": [
-        {
-          "label": "Practical usefulness",
-          "value": 1,
-          "evidence": "Map an intake workflow with a branch for incomplete requests and export it as a diagram."
-        },
-        {
-          "label": "Actual cost",
-          "value": 1,
-          "evidence": "The browser editor is free. Team integrations may have separate terms."
-        },
-        {
-          "label": "Accessibility",
-          "value": 1,
-          "evidence": "web browser"
-        },
-        {
-          "label": "Reliability",
-          "value": 1,
-          "evidence": "Source evidence on record. See verification history."
-        },
-        {
-          "label": "Commercial applicability",
-          "value": 2,
-          "evidence": "allowed"
-        },
-        {
-          "label": "Learning value",
-          "value": 0,
-          "evidence": "No worked lesson evidenced here."
-        },
-        {
-          "label": "Documentation quality",
-          "value": 0,
-          "evidence": "Instructions unassessed."
-        },
-        {
-          "label": "Recency",
-          "value": 2,
-          "evidence": "2026-11-28T14:28:20.596Z"
         },
         {
           "label": "Reproducibility",
@@ -9326,6 +8500,65 @@
       ]
     },
     {
+      "title": "Airtable (Free Plan)",
+      "slug": "airtable-free",
+      "source": "https://www.airtable.com/",
+      "access": "free_tier_limited",
+      "score": 7,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Organize client content calendars and intake forms"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Free plan for solo/small bases; Team/Business plans billed per seat."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:27.352Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "AutoGPT",
       "slug": "autogpt",
       "source": "https://github.com/Significant-Gravitas/AutoGPT",
@@ -9430,6 +8663,124 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-29T06:30:00.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Brevo (Free Email Plan)",
+      "slug": "brevo-free",
+      "source": "https://www.brevo.com/",
+      "access": "free_tier_limited",
+      "score": 7,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Practice newsletter setup and transactional email workflows for clients"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Free tier up to 300 emails/day; paid plans remove limits and branding."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:27.921Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "ComfyUI Official Forum",
+      "slug": "comfyui-official-forum",
+      "source": "https://forum.comfy.org/",
+      "access": "genuinely_free_membership",
+      "score": 7,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Debug ComfyUI node graphs and VRAM issues"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "100% free official forum."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:29.866Z"
         },
         {
           "label": "Reproducibility",
@@ -9607,6 +8958,65 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:38.957Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "EleutherAI Open Research Community",
+      "slug": "eleutherai-community",
+      "source": "https://eleuther.ai/",
+      "access": "genuinely_free_membership",
+      "score": 7,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Follow open-science AI interpretability and evaluation projects"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "100% non-profit open research collective."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:30.049Z"
         },
         {
           "label": "Reproducibility",
@@ -9857,6 +9267,183 @@
       ]
     },
     {
+      "title": "Google Colab",
+      "slug": "google-colab",
+      "source": "https://colab.research.google.com/",
+      "access": "free_tier_limited",
+      "score": 7,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Run Python ML tutorials and open models in browser without a local GPU"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Free tier includes CPU and limited T4 GPU; Colab Pro is optional."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:25.461Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Grammarly (Free Writing Assistant)",
+      "slug": "grammarly-free",
+      "source": "https://www.grammarly.com/",
+      "access": "freemium",
+      "score": 7,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Catch spelling and punctuation errors in client emails quickly"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Free plan available; Grammarly Pro is a paid subscription."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:28.339Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Hugging Face Forums & Discussions",
+      "slug": "huggingface-discussions",
+      "source": "https://discuss.huggingface.co/",
+      "access": "genuinely_free_membership",
+      "score": 7,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Ask technical questions on Transformers, Diffusers, and Spaces"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "100% free public Discourse community."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:29.603Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "HunyuanVideo",
       "slug": "hunyuan-video",
       "source": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
@@ -9916,6 +9503,65 @@
       ]
     },
     {
+      "title": "Kaggle Discussions",
+      "slug": "kaggle-discussions",
+      "source": "https://www.kaggle.com/discussions",
+      "access": "genuinely_free_membership",
+      "score": 7,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Read winning competition writeups and feature engineering discussions"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "100% free community."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:30.281Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Langflow — open-source visual builder for AI agents and RAG",
       "slug": "langflow",
       "source": "https://docs.langflow.org/",
@@ -9961,6 +9607,65 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-29T06:30:00.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "LM Studio",
+      "slug": "lm-studio",
+      "source": "https://lmstudio.ai/",
+      "access": "free_hosted_no_expiry",
+      "score": 7,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Browse and run quantized GGUF/MLX models with a clean desktop UI"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "No software fee; local hardware RAM/GPU required."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "desktop_installer"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:24.554Z"
         },
         {
           "label": "Reproducibility",
@@ -14518,6 +14223,65 @@
       ]
     },
     {
+      "title": "Microsoft Clipchamp",
+      "slug": "microsoft-clipchamp",
+      "source": "https://clipchamp.com/en",
+      "access": "freemium",
+      "score": 7,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Assemble 1080p presentation and social clips in a browser"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Free plan exports up to 1080p without watermark."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:23.741Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Mixkit — free stock video, music and sound effects",
       "slug": "mixkit",
       "source": "https://mixkit.co/",
@@ -14695,6 +14459,124 @@
       ]
     },
     {
+      "title": "OpenAI Developer Community Forum",
+      "slug": "openai-developer-community",
+      "source": "https://community.openai.com/",
+      "access": "genuinely_free_membership",
+      "score": 7,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Read public API pattern discussions and structured-output troubleshooting"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "100% free public developer forum."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:30.113Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "PyTorch Discuss Forum",
+      "slug": "pytorch-discuss",
+      "source": "https://discuss.pytorch.org/",
+      "access": "genuinely_free_membership",
+      "score": 7,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Debug tensor shapes, CUDA errors, and training bottlenecks"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "100% free official Discourse forum."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:30.308Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Remotion",
       "slug": "remotion",
       "source": "https://github.com/remotion-dev/remotion",
@@ -14858,6 +14740,124 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:24.100Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Trello (Free Plan)",
+      "slug": "trello-free",
+      "source": "https://trello.com/",
+      "access": "free_tier_limited",
+      "score": 7,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Manage client Kanban boards on mobile or desktop"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Free for up to 10 boards per workspace."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:28.910Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Cloudflare Pages",
+      "slug": "cloudflare-pages",
+      "source": "https://www.cloudflare.com/products/pages",
+      "access": "free_tier_limited",
+      "score": 6,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Host a fast, zero-cost portfolio or client landing site on a global CDN"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Generous free tier for static sites; custom domain registration billed separately if used."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "web_browser"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-11-28T03:16:28.160Z"
         },
         {
           "label": "Reproducibility",

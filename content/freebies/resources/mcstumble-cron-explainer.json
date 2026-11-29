@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-cron-explainer",
   "slug": "mcstumble-cron-explainer",
   "title": "Cron Expression Explainer · McStumble",
-  "summary": "Check the next scheduled times before enabling a recurring job.",
+  "summary": "Free browser tool from the McStumble toolbox: Cron Expression Explainer.",
   "canonical_url": "https://mcstumble.com/tools/cron-explainer",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Check the next scheduled times before enabling a recurring job.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

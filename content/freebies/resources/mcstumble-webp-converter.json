@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-webp-converter",
   "slug": "mcstumble-webp-converter",
   "title": "WebP Converter (Batch) · McStumble",
-  "summary": "Create a WebP version of a hero image and compare it with the original.",
+  "summary": "Free browser tool from the McStumble toolbox: WebP Converter (Batch).",
   "canonical_url": "https://mcstumble.com/tools/webp-converter",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Create a WebP version of a hero image and compare it with the original.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-bulk-image-resizer",
   "slug": "mcstumble-bulk-image-resizer",
   "title": "Bulk Image Resizer & Renamer · McStumble",
-  "summary": "Prepare a consistently named folder of thumbnails from a photo set.",
+  "summary": "Free browser tool from the McStumble toolbox: Bulk Image Resizer & Renamer.",
   "canonical_url": "https://mcstumble.com/tools/bulk-image-resizer",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Prepare a consistently named folder of thumbnails from a photo set.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

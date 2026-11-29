@@ -32,7 +32,7 @@
     "engineers"
   ],
   "access": {
-    "class": "free_public_with_optional_paid",
+    "class": "free_hosted_no_expiry",
     "limits": "Free source code; local or cloud compute costs apply.",
     "registration_required": false,
     "account_required": false,

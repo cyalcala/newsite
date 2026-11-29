@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-text-encryptor",
   "slug": "mcstumble-text-encryptor",
   "title": "Text Encryptor · McStumble",
-  "summary": "Practice a text encryption round trip on a fictional note and confirm the recovered wording.",
+  "summary": "Free browser tool from the McStumble toolbox: Text Encryptor.",
   "canonical_url": "https://mcstumble.com/tools/text-encryptor",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Practice a text encryption round trip on a fictional note and confirm the recovered wording.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

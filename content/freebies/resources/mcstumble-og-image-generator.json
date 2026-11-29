@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-og-image-generator",
   "slug": "mcstumble-og-image-generator",
   "title": "OG Image Generator · McStumble",
-  "summary": "Design a link preview image that keeps the title readable at small sizes.",
+  "summary": "Free browser tool from the McStumble toolbox: OG Image Generator.",
   "canonical_url": "https://mcstumble.com/tools/og-image-generator",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Design a link preview image that keeps the title readable at small sizes.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

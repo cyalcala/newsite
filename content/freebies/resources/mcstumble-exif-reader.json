@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-exif-reader",
   "slug": "mcstumble-exif-reader",
   "title": "EXIF Data Reader · McStumble",
-  "summary": "Inspect your own photo before sharing it to see which metadata is present.",
+  "summary": "Free browser tool from the McStumble toolbox: EXIF Data Reader.",
   "canonical_url": "https://mcstumble.com/tools/exif-reader",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Inspect your own photo before sharing it to see which metadata is present.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

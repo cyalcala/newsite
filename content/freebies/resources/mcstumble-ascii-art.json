@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-ascii-art",
   "slug": "mcstumble-ascii-art",
   "title": "ASCII Art Generator · McStumble",
-  "summary": "Turn a simple icon into a text illustration for a plain-text README.",
+  "summary": "Free browser tool from the McStumble toolbox: ASCII Art Generator.",
   "canonical_url": "https://mcstumble.com/tools/ascii-art",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Turn a simple icon into a text illustration for a plain-text README.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

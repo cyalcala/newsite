@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-file-type-checker",
   "slug": "mcstumble-file-type-checker",
   "title": "File Type Checker · McStumble",
-  "summary": "Identify a sample file’s format when its extension is ambiguous.",
+  "summary": "Free browser tool from the McStumble toolbox: File Type Checker.",
   "canonical_url": "https://mcstumble.com/tools/file-type-checker",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Identify a sample file’s format when its extension is ambiguous.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-pomodoro-timer",
   "slug": "mcstumble-pomodoro-timer",
   "title": "Pomodoro Timer · McStumble",
-  "summary": "Run a timed editing session followed by a short break.",
+  "summary": "Free browser tool from the McStumble toolbox: Pomodoro Timer.",
   "canonical_url": "https://mcstumble.com/tools/pomodoro-timer",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Run a timed editing session followed by a short break.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

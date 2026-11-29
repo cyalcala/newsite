@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-find-replace",
   "slug": "mcstumble-find-replace",
   "title": "Find & Replace Tool · McStumble",
-  "summary": "Update a venue name throughout a draft, then compare it with the original.",
+  "summary": "Free browser tool from the McStumble toolbox: Find & Replace Tool.",
   "canonical_url": "https://mcstumble.com/tools/find-replace",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Update a venue name throughout a draft, then compare it with the original.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

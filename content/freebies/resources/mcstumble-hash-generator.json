@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-hash-generator",
   "slug": "mcstumble-hash-generator",
   "title": "Hash & UUID Generator · McStumble",
-  "summary": "Compare checksums of a file before and after transferring it.",
+  "summary": "Free browser tool from the McStumble toolbox: Hash & UUID Generator.",
   "canonical_url": "https://mcstumble.com/tools/hash-generator",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Compare checksums of a file before and after transferring it.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

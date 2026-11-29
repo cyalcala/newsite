@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-background-remover",
   "slug": "mcstumble-background-remover",
   "title": "AI Background Remover · McStumble",
-  "summary": "Cut an object from your own product photo for a poster layout.",
+  "summary": "Free browser tool from the McStumble toolbox: AI Background Remover.",
   "canonical_url": "https://mcstumble.com/tools/background-remover",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Cut an object from your own product photo for a poster layout.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

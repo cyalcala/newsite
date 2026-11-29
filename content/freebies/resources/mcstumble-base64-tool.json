@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-base64-tool",
   "slug": "mcstumble-base64-tool",
   "title": "Base64 Encoder/Decoder · McStumble",
-  "summary": "Round-trip a sample text string for an encoding lesson.",
+  "summary": "Free browser tool from the McStumble toolbox: Base64 Encoder/Decoder.",
   "canonical_url": "https://mcstumble.com/tools/base64-tool",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Round-trip a sample text string for an encoding lesson.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

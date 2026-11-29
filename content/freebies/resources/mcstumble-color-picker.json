@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-color-picker",
   "slug": "mcstumble-color-picker",
   "title": "Color Picker · McStumble",
-  "summary": "Write down consistent color values for a brand handoff.",
+  "summary": "Free browser tool from the McStumble toolbox: Color Picker.",
   "canonical_url": "https://mcstumble.com/tools/color-picker",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Write down consistent color values for a brand handoff.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-image-blur",
   "slug": "mcstumble-image-blur",
   "title": "Blur / Pixelate Image Regions · McStumble",
-  "summary": "Cover identifying details on a screenshot and inspect the exported pixels.",
+  "summary": "Free browser tool from the McStumble toolbox: Blur / Pixelate Image Regions.",
   "canonical_url": "https://mcstumble.com/tools/image-blur",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Cover identifying details on a screenshot and inspect the exported pixels.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

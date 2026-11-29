@@ -52,3 +52,7 @@ Node 22.23.5. `npm run build` built 311 pages. `npm run validate` and `npm run l
 ## M1 review fixes · 29 November 2026
 
 `npm run build` (311 pages), `npm run validate` (ok), `npm run lint:css` and `npm test` (125 of 125, including a new boilerplate-duplication test that fails when the ComfyUI hardware text is restored to two or more unrelated records) passed. Snapshot regenerated with `scripts/regenerate-snapshot.cjs HEAD`: 0 records added, 9 updated, catalog_version 7. commercial_use counts: allowed 124, restricted 17, noncommercial_only 24, unknown 94.
+
+## M1 review round 3 · 29 November 2026
+
+`npm run build && npm run validate && npm run lint:css && npm test` passed (130 tests, 0 fail) after the licence-cap fix, snapshot regeneration (`node scripts/regenerate-snapshot.cjs`), 30 commercial_use downgrades, 85 summary rewrites and 4 reclassifications. New tests in `tests/unit/content/m1-primary-sources.test.cjs`.

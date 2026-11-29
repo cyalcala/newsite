@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-gif-mp4-converter",
   "slug": "mcstumble-gif-mp4-converter",
   "title": "MP4 to GIF Converter · McStumble",
-  "summary": "Turn a short recording of your own interface into a looping demo.",
+  "summary": "Free browser tool from the McStumble toolbox: MP4 to GIF Converter.",
   "canonical_url": "https://mcstumble.com/tools/gif-mp4-converter",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Turn a short recording of your own interface into a looping demo.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

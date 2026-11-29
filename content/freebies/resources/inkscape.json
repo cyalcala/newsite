@@ -2,7 +2,7 @@
   "stable_id": "curated:inkscape",
   "slug": "inkscape",
   "title": "Inkscape",
-  "summary": "Build a scalable event logo and export an SVG master and a PNG preview.",
+  "summary": "Free desktop vector graphics editor.",
   "canonical_url": "https://inkscape.org/",
   "source_id": "classic_inkscape",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware.",
     "region": null,
-    "free_portion": "Build a scalable event logo and export an SVG master and a PNG preview.",
+    "free_portion": "Free desktop software.",
     "upsell": null,
     "evidence_url": "https://inkscape.org/"
   },

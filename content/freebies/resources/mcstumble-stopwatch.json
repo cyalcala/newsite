@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-stopwatch",
   "slug": "mcstumble-stopwatch",
   "title": "Stopwatch · McStumble",
-  "summary": "Measure how long it takes to complete a workflow by hand.",
+  "summary": "Free browser tool from the McStumble toolbox: Stopwatch.",
   "canonical_url": "https://mcstumble.com/tools/stopwatch",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Measure how long it takes to complete a workflow by hand.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

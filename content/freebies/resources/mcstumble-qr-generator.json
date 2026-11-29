@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-qr-generator",
   "slug": "mcstumble-qr-generator",
   "title": "QR Code Generator · McStumble",
-  "summary": "Create a QR code for your own public project and test its destination.",
+  "summary": "Free browser tool from the McStumble toolbox: QR Code Generator.",
   "canonical_url": "https://mcstumble.com/tools/qr-generator",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Create a QR code for your own public project and test its destination.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

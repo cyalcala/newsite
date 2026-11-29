@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-fake-text-message",
   "slug": "mcstumble-fake-text-message",
   "title": "Fake Text Message Generator · McStumble",
-  "summary": "Mock up a fictional dialogue for a screenplay and label the result as a simulation.",
+  "summary": "Free browser tool from the McStumble toolbox: Fake Text Message Generator.",
   "canonical_url": "https://mcstumble.com/tools/fake-text-message",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Mock up a fictional dialogue for a screenplay and label the result as a simulation.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

@@ -233,10 +233,10 @@
         "evidence_url"
       ],
       "properties": {
-        "spdx": { "type": ["string", "null"] },
-        "code": { "type": ["string", "null"] },
-        "weights": { "type": ["string", "null"] },
-        "content": { "type": ["string", "null"] },
+        "spdx": { "type": ["string", "null"], "maxLength": 80 },
+        "code": { "type": ["string", "null"], "maxLength": 400 },
+        "weights": { "type": ["string", "null"], "maxLength": 400 },
+        "content": { "type": ["string", "null"], "maxLength": 400 },
         "commercial_use": {
           "type": "string",
           "enum": ["allowed", "restricted", "noncommercial_only", "unknown"]

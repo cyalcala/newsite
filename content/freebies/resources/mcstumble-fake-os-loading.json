@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-fake-os-loading",
   "slug": "mcstumble-fake-os-loading",
   "title": "Fake Windows Update & Blue Screen · McStumble",
-  "summary": "Create a clearly labeled simulated screen for a storyboard or sketch.",
+  "summary": "Free browser tool from the McStumble toolbox: Fake Windows Update & Blue Screen.",
   "canonical_url": "https://mcstumble.com/tools/fake-os-loading",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Create a clearly labeled simulated screen for a storyboard or sketch.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

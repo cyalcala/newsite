@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-color-palette-generator",
   "slug": "mcstumble-color-palette-generator",
   "title": "Color Palette Generator · McStumble",
-  "summary": "Choose a small set of matching colors for your next presentation.",
+  "summary": "Free browser tool from the McStumble toolbox: Color Palette Generator.",
   "canonical_url": "https://mcstumble.com/tools/color-palette-generator",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Choose a small set of matching colors for your next presentation.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-svg-to-png",
   "slug": "mcstumble-svg-to-png",
   "title": "SVG to PNG Converter · McStumble",
-  "summary": "Export your own vector logo at the exact size required by a slide.",
+  "summary": "Free browser tool from the McStumble toolbox: SVG to PNG Converter.",
   "canonical_url": "https://mcstumble.com/tools/svg-to-png",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Export your own vector logo at the exact size required by a slide.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

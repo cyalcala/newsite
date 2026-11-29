@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": 7,
-  "generated_at": "2026-11-29T06:37:19.921Z",
-  "last_success_at": "2026-11-29T06:37:13.741Z",
-  "last_attempt_at": "2026-11-29T06:37:19.236Z",
+  "catalog_version": 9,
+  "generated_at": "2026-11-29T06:44:10.135Z",
+  "last_success_at": "2026-11-29T06:44:08.631Z",
+  "last_attempt_at": "2026-11-29T06:44:09.437Z",
   "pipeline_status": "ok",
   "counts": {
     "active": 259,
@@ -15,7 +15,7 @@
     "withdrawn": 0,
     "expired": 0,
     "first_published": 259,
-    "updated": 9,
+    "updated": 123,
     "replayed": 259
   },
   "resources": [
@@ -7867,8 +7867,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://clockify.me/"
       },
       "requirements": {
@@ -7893,7 +7893,7 @@
       "first_discovered_at": "2026-11-28T03:16:28.940Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 74.1,
@@ -7912,7 +7912,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -8065,8 +8065,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://academy.hubspot.com/"
       },
       "requirements": {
@@ -8091,7 +8091,7 @@
       "first_discovered_at": "2026-11-28T03:16:26.669Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 74.1,
@@ -8113,7 +8113,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -8267,8 +8267,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://www.kaggle.com/learn"
       },
       "requirements": {
@@ -8293,7 +8293,7 @@
       "first_discovered_at": "2026-11-28T03:16:25.401Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 74.1,
@@ -8310,7 +8310,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -8463,8 +8463,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://obsidian.md/"
       },
       "requirements": {
@@ -8491,7 +8491,7 @@
       "first_discovered_at": "2026-11-28T03:16:27.467Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 74.1,
@@ -8513,7 +8513,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -8570,8 +8570,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://tesda.gov.ph/"
       },
       "requirements": {
@@ -8596,7 +8596,7 @@
       "first_discovered_at": "2026-11-28T03:16:26.588Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 74.1,
@@ -8617,7 +8617,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -8671,8 +8671,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://remotejobs-ph.pages.dev/"
       },
       "requirements": {
@@ -8697,7 +8697,7 @@
       "first_discovered_at": "2026-11-28T03:16:29.017Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 74.1,
@@ -8718,7 +8718,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -8757,7 +8757,7 @@
         "students"
       ],
       "access": {
-        "class": "free_public_with_optional_paid",
+        "class": "free_hosted_no_expiry",
         "limits": "Free source code; local or cloud compute costs apply.",
         "registration_required": false,
         "account_required": false,
@@ -8771,7 +8771,7 @@
         "spdx": null,
         "code": "Public GitHub curriculum (no top-level LICENSE file)",
         "weights": null,
-        "content": "No licence declared: GitHub API reports license null for DataTalksClub/data-engi",
+        "content": "No licence declared: GitHub API reports license null for DataTalksClub/data-engineering-zoomcamp and no root LICENSE file was found (checked 2026-11-29). Reuse rights not granted; link only.",
         "commercial_use": "unknown",
         "evidence_url": "https://github.com/DataTalksClub/data-engineering-zoomcamp/blob/main/README.md"
       },
@@ -8798,7 +8798,7 @@
       "first_discovered_at": "2026-11-28T03:16:46.079Z",
       "upstream_updated_at": "2026-11-26T16:24:21Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-29T06:29:37.324Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": {
         "github_stars": 47123,
         "forks": 9097,
@@ -8822,7 +8822,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -8861,7 +8861,7 @@
         "students"
       ],
       "access": {
-        "class": "free_public_with_optional_paid",
+        "class": "free_hosted_no_expiry",
         "limits": "Free source code; local or cloud compute costs apply.",
         "registration_required": false,
         "account_required": false,
@@ -8875,7 +8875,7 @@
         "spdx": null,
         "code": "Public GitHub curriculum (no top-level LICENSE file)",
         "weights": null,
-        "content": "No licence declared: GitHub API reports license null for DataTalksClub/llm-zoomc",
+        "content": "No licence declared: GitHub API reports license null for DataTalksClub/llm-zoomcamp and no root LICENSE file was found (checked 2026-11-29). Reuse rights not granted; link only.",
         "commercial_use": "unknown",
         "evidence_url": "https://github.com/DataTalksClub/llm-zoomcamp/blob/main/README.md"
       },
@@ -8902,7 +8902,7 @@
       "first_discovered_at": "2026-11-28T03:16:45.655Z",
       "upstream_updated_at": "2026-11-26T16:55:59Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-29T06:29:37.324Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": {
         "github_stars": 7775,
         "forks": 1440,
@@ -8926,7 +8926,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -8963,7 +8963,7 @@
         "engineers"
       ],
       "access": {
-        "class": "free_public_with_optional_paid",
+        "class": "free_hosted_no_expiry",
         "limits": "Free source code; local or cloud compute costs apply.",
         "registration_required": false,
         "account_required": false,
@@ -8977,7 +8977,7 @@
         "spdx": null,
         "code": "Public GitHub curriculum (no top-level LICENSE file)",
         "weights": null,
-        "content": "No licence declared: GitHub API reports license null for DataTalksClub/machine-l",
+        "content": "No licence declared: GitHub API reports license null for DataTalksClub/machine-learning-zoomcamp and no root LICENSE file was found (checked 2026-11-29). Reuse rights not granted; link only.",
         "commercial_use": "unknown",
         "evidence_url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/main/README.md"
       },
@@ -9004,7 +9004,7 @@
       "first_discovered_at": "2026-11-28T03:16:45.941Z",
       "upstream_updated_at": "2026-11-26T16:24:29Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-29T06:29:37.324Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": {
         "github_stars": 15033,
         "forks": 3322,
@@ -9028,7 +9028,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -10663,9 +10663,9 @@
       },
       "license": {
         "spdx": null,
-        "code": "Public tutorial notebooks (no top-level LICENSE file; API usage billed if run li",
+        "code": "Public tutorial notebooks (no top-level LICENSE file; API usage billed if run live)",
         "weights": null,
-        "content": "No licence declared: GitHub API reports license null for anthropics/prompt-eng-i",
+        "content": "No licence declared: GitHub API reports license null for anthropics/prompt-eng-interactive-tutorial and no root LICENSE file was found (checked 2026-11-29). Reuse rights not granted; link only.",
         "commercial_use": "unknown",
         "evidence_url": "https://github.com/anthropics/prompt-eng-interactive-tutorial/blob/master/README.md"
       },
@@ -10692,7 +10692,7 @@
       "first_discovered_at": "2026-11-28T03:16:46.476Z",
       "upstream_updated_at": "2026-08-28T05:31:39Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-29T06:29:37.324Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": {
         "github_stars": 39930,
         "forks": 4463,
@@ -10718,7 +10718,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -10772,8 +10772,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://platform.claude.com/docs/en/home"
       },
       "requirements": {
@@ -10798,7 +10798,7 @@
       "first_discovered_at": "2026-11-28T03:16:26.348Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 67.3,
@@ -10815,7 +10815,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -11067,8 +11067,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://podcast.adobe.com/en/enhance"
       },
       "requirements": {
@@ -11093,7 +11093,7 @@
       "first_discovered_at": "2026-11-28T03:16:22.825Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 66,
@@ -11111,7 +11111,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -11166,8 +11166,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://forum.comfy.org/"
       },
       "requirements": {
@@ -11192,7 +11192,7 @@
       "first_discovered_at": "2026-11-28T03:16:29.866Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 66,
@@ -11212,7 +11212,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -11270,8 +11270,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://aistudio.google.com/welcome"
       },
       "requirements": {
@@ -11296,7 +11296,7 @@
       "first_discovered_at": "2026-11-28T03:16:22.859Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 66,
@@ -11320,7 +11320,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -11375,8 +11375,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://colab.research.google.com/"
       },
       "requirements": {
@@ -11401,7 +11401,7 @@
       "first_discovered_at": "2026-11-28T03:16:25.461Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 66,
@@ -11417,7 +11417,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -11472,8 +11472,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://www.loom.com/"
       },
       "requirements": {
@@ -11498,7 +11498,7 @@
       "first_discovered_at": "2026-11-28T03:16:28.868Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 66,
@@ -11517,7 +11517,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -11671,8 +11671,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://community.n8n.io/"
       },
       "requirements": {
@@ -11697,7 +11697,7 @@
       "first_discovered_at": "2026-11-28T03:16:29.784Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 66,
@@ -11715,7 +11715,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -11769,8 +11769,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://zapier.com/"
       },
       "requirements": {
@@ -11795,7 +11795,7 @@
       "first_discovered_at": "2026-11-28T03:16:27.160Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 66,
@@ -11815,7 +11815,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -12072,8 +12072,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://lmstudio.ai/"
       },
       "requirements": {
@@ -12098,7 +12098,7 @@
       "first_discovered_at": "2026-11-28T03:16:24.554Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 65.2,
@@ -12115,7 +12115,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -14112,8 +14112,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://www.notion.com/"
       },
       "requirements": {
@@ -14138,7 +14138,7 @@
       "first_discovered_at": "2026-11-28T03:16:27.475Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 63.2,
@@ -14159,7 +14159,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -14213,8 +14213,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://www.photopea.com/"
       },
       "requirements": {
@@ -14239,7 +14239,7 @@
       "first_discovered_at": "2026-11-28T03:16:22.803Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 63.2,
@@ -14258,7 +14258,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -14409,8 +14409,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://runway.com/"
       },
       "requirements": {
@@ -14435,7 +14435,7 @@
       "first_discovered_at": "2026-11-28T03:16:23.996Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 63.2,
@@ -14457,14 +14457,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mit-ocw",
       "slug": "mit-ocw",
       "title": "MIT OpenCourseWare",
-      "summary": "Select an open lesson and build an answer key from an included example.",
+      "summary": "Open course materials published by MIT OpenCourseWare.",
       "canonical_url": "https://ocw.mit.edu/",
       "source_id": "classic_mit_ocw",
       "contributor": {
@@ -14499,7 +14499,7 @@
         "account_required": false,
         "cost_notes": "Course materials are free to read; this does not confer MIT credit or a credential.",
         "region": null,
-        "free_portion": "Select an open lesson and build an answer key from an included example.",
+        "free_portion": "Course materials are free to read.",
         "upsell": null,
         "evidence_url": "https://ocw.mit.edu/"
       },
@@ -14507,7 +14507,7 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "CC BY-NC-SA 4.0 for OCW materials unless separately identified. Credit the creat",
+        "content": "CC BY-NC-SA 4.0 for OCW materials unless separately identified. Credit the creator, identify changes and share adaptations under the same licence.",
         "commercial_use": "noncommercial_only",
         "evidence_url": "https://ocw.mit.edu/pages/privacy-and-terms-of-use"
       },
@@ -14532,7 +14532,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T15:00:55.116Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 63.1,
@@ -14549,14 +14549,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
       "stable_id": "curated:handbrake",
       "slug": "handbrake",
       "title": "HandBrake",
-      "summary": "Encode a smaller viewing copy of your own finished video and compare playback with the master.",
+      "summary": "Free desktop video transcoder.",
       "canonical_url": "https://handbrake.fr/",
       "source_id": "classic_handbrake",
       "contributor": {
@@ -14591,13 +14591,13 @@
         "account_required": false,
         "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware.",
         "region": null,
-        "free_portion": "Encode a smaller viewing copy of your own finished video and compare playback with the master.",
+        "free_portion": "Free desktop software.",
         "upsell": null,
         "evidence_url": "https://handbrake.fr/"
       },
       "license": {
         "spdx": "GPL-2.0",
-        "code": "Most source is GPL version 2, with BSD portions and separately licensed librarie",
+        "code": "Most source is GPL version 2, with BSD portions and separately licensed libraries. Source media must be yours to process.",
         "weights": null,
         "content": null,
         "commercial_use": "allowed",
@@ -14624,7 +14624,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 63.1,
@@ -14641,14 +14641,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:inkscape",
       "slug": "inkscape",
       "title": "Inkscape",
-      "summary": "Build a scalable event logo and export an SVG master and a PNG preview.",
+      "summary": "Free desktop vector graphics editor.",
       "canonical_url": "https://inkscape.org/",
       "source_id": "classic_inkscape",
       "contributor": {
@@ -14683,7 +14683,7 @@
         "account_required": false,
         "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware.",
         "region": null,
-        "free_portion": "Build a scalable event logo and export an SVG master and a PNG preview.",
+        "free_portion": "Free desktop software.",
         "upsell": null,
         "evidence_url": "https://inkscape.org/"
       },
@@ -14716,7 +14716,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 63.1,
@@ -14733,14 +14733,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:krita",
       "slug": "krita",
       "title": "Krita",
-      "summary": "Paint a reusable storyboard frame in layers and export the flattened image.",
+      "summary": "Free desktop digital painting application.",
       "canonical_url": "https://krita.org/en",
       "source_id": "classic_krita",
       "contributor": {
@@ -14775,13 +14775,13 @@
         "account_required": false,
         "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware.",
         "region": null,
-        "free_portion": "Paint a reusable storyboard frame in layers and export the flattened image.",
+        "free_portion": "Free desktop software.",
         "upsell": null,
         "evidence_url": "https://krita.org/en"
       },
       "license": {
         "spdx": "GPL-3.0",
-        "code": "GNU GPL version 3. Commercial artwork allowed. Redistribution and trademark term",
+        "code": "GNU GPL version 3. Commercial artwork allowed. Redistribution and trademark terms apply.",
         "weights": null,
         "content": null,
         "commercial_use": "allowed",
@@ -14808,7 +14808,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 63.1,
@@ -14825,14 +14825,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:libreoffice",
       "slug": "libreoffice",
       "title": "LibreOffice",
-      "summary": "Import a quote sheet into Calc and verify totals before sending a purchasing recommendation.",
+      "summary": "Free desktop office suite that includes the Calc spreadsheet.",
       "canonical_url": "https://www.libreoffice.org/",
       "source_id": "classic_libreoffice",
       "contributor": {
@@ -14867,13 +14867,13 @@
         "account_required": false,
         "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware.",
         "region": null,
-        "free_portion": "Import a quote sheet into Calc and verify totals before sending a purchasing recommendation.",
+        "free_portion": "Free desktop software.",
         "upsell": null,
         "evidence_url": "https://www.libreoffice.org/"
       },
       "license": {
         "spdx": "MPL-2.0",
-        "code": "Mozilla Public License 2.0. Free for business use. Some components carry additio",
+        "code": "Mozilla Public License 2.0. Free for business use. Some components carry additional licences.",
         "weights": null,
         "content": null,
         "commercial_use": "allowed",
@@ -14900,7 +14900,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 63.1,
@@ -14917,14 +14917,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:vlc",
       "slug": "vlc",
       "title": "VLC media player",
-      "summary": "Play a local video beside a matching SRT file and check subtitle timing.",
+      "summary": "Free desktop media player.",
       "canonical_url": "https://www.videolan.org/vlc",
       "source_id": "classic_vlc",
       "contributor": {
@@ -14959,13 +14959,13 @@
         "account_required": false,
         "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware.",
         "region": null,
-        "free_portion": "Play a local video beside a matching SRT file and check subtitle timing.",
+        "free_portion": "Free desktop software.",
         "upsell": null,
         "evidence_url": "https://www.videolan.org/vlc"
       },
       "license": {
         "spdx": "GPL-2.0-or-later",
-        "code": "VLC player GPL version 2 or later. Component and patent terms can differ for red",
+        "code": "VLC player GPL version 2 or later. Component and patent terms can differ for redistribution.",
         "weights": null,
         "content": null,
         "commercial_use": "allowed",
@@ -14992,7 +14992,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 63.1,
@@ -15009,14 +15009,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-ascii-art",
       "slug": "mcstumble-ascii-art",
       "title": "ASCII Art Generator · McStumble",
-      "summary": "Turn a simple icon into a text illustration for a plain-text README.",
+      "summary": "Free browser tool from the McStumble toolbox: ASCII Art Generator.",
       "canonical_url": "https://mcstumble.com/tools/ascii-art",
       "source_id": "mcstumble",
       "contributor": {
@@ -15051,7 +15051,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Turn a simple icon into a text illustration for a plain-text README.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -15084,7 +15084,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15101,14 +15101,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-aspect-ratio-calculator",
       "slug": "mcstumble-aspect-ratio-calculator",
       "title": "Aspect Ratio Calculator · McStumble",
-      "summary": "Calculate a proportional thumbnail size without stretching the picture.",
+      "summary": "Free browser tool from the McStumble toolbox: Aspect Ratio Calculator.",
       "canonical_url": "https://mcstumble.com/tools/aspect-ratio-calculator",
       "source_id": "mcstumble",
       "contributor": {
@@ -15143,7 +15143,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Calculate a proportional thumbnail size without stretching the picture.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -15176,7 +15176,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15193,14 +15193,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-audio-trimmer",
       "slug": "mcstumble-audio-trimmer",
       "title": "Audio Trimmer & Silence Remover · McStumble",
-      "summary": "Prepare a short voice sample and check the first and last syllables.",
+      "summary": "Free browser tool from the McStumble toolbox: Audio Trimmer & Silence Remover.",
       "canonical_url": "https://mcstumble.com/tools/audio-trimmer",
       "source_id": "mcstumble",
       "contributor": {
@@ -15235,7 +15235,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Prepare a short voice sample and check the first and last syllables.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -15268,7 +15268,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15285,14 +15285,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-background-remover",
       "slug": "mcstumble-background-remover",
       "title": "AI Background Remover · McStumble",
-      "summary": "Cut an object from your own product photo for a poster layout.",
+      "summary": "Free browser tool from the McStumble toolbox: AI Background Remover.",
       "canonical_url": "https://mcstumble.com/tools/background-remover",
       "source_id": "mcstumble",
       "contributor": {
@@ -15327,7 +15327,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Cut an object from your own product photo for a poster layout.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -15360,7 +15360,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15377,14 +15377,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-barcode-generator",
       "slug": "mcstumble-barcode-generator",
       "title": "Barcode Generator · McStumble",
-      "summary": "Prepare sample product labels for an inventory mockup.",
+      "summary": "Free browser tool from the McStumble toolbox: Barcode Generator.",
       "canonical_url": "https://mcstumble.com/tools/barcode-generator",
       "source_id": "mcstumble",
       "contributor": {
@@ -15419,7 +15419,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Prepare sample product labels for an inventory mockup.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -15452,7 +15452,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15469,14 +15469,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-base64-tool",
       "slug": "mcstumble-base64-tool",
       "title": "Base64 Encoder/Decoder · McStumble",
-      "summary": "Round-trip a sample text string for an encoding lesson.",
+      "summary": "Free browser tool from the McStumble toolbox: Base64 Encoder/Decoder.",
       "canonical_url": "https://mcstumble.com/tools/base64-tool",
       "source_id": "mcstumble",
       "contributor": {
@@ -15511,7 +15511,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Round-trip a sample text string for an encoding lesson.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -15544,7 +15544,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15561,14 +15561,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-bulk-image-resizer",
       "slug": "mcstumble-bulk-image-resizer",
       "title": "Bulk Image Resizer & Renamer · McStumble",
-      "summary": "Prepare a consistently named folder of thumbnails from a photo set.",
+      "summary": "Free browser tool from the McStumble toolbox: Bulk Image Resizer & Renamer.",
       "canonical_url": "https://mcstumble.com/tools/bulk-image-resizer",
       "source_id": "mcstumble",
       "contributor": {
@@ -15603,7 +15603,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Prepare a consistently named folder of thumbnails from a photo set.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -15636,7 +15636,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15653,14 +15653,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-color-palette-generator",
       "slug": "mcstumble-color-palette-generator",
       "title": "Color Palette Generator · McStumble",
-      "summary": "Choose a small set of matching colors for your next presentation.",
+      "summary": "Free browser tool from the McStumble toolbox: Color Palette Generator.",
       "canonical_url": "https://mcstumble.com/tools/color-palette-generator",
       "source_id": "mcstumble",
       "contributor": {
@@ -15695,7 +15695,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Choose a small set of matching colors for your next presentation.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -15728,7 +15728,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15745,14 +15745,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-color-picker",
       "slug": "mcstumble-color-picker",
       "title": "Color Picker · McStumble",
-      "summary": "Write down consistent color values for a brand handoff.",
+      "summary": "Free browser tool from the McStumble toolbox: Color Picker.",
       "canonical_url": "https://mcstumble.com/tools/color-picker",
       "source_id": "mcstumble",
       "contributor": {
@@ -15787,7 +15787,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Write down consistent color values for a brand handoff.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -15820,7 +15820,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15837,14 +15837,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-contrast-checker",
       "slug": "mcstumble-contrast-checker",
       "title": "Contrast Checker · McStumble",
-      "summary": "Check a flyer’s foreground and background color pair before export.",
+      "summary": "Free browser tool from the McStumble toolbox: Contrast Checker.",
       "canonical_url": "https://mcstumble.com/tools/contrast-checker",
       "source_id": "mcstumble",
       "contributor": {
@@ -15879,7 +15879,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Check a flyer’s foreground and background color pair before export.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -15912,7 +15912,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -15929,14 +15929,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-countdown-timer",
       "slug": "mcstumble-countdown-timer",
       "title": "Countdown Timer · McStumble",
-      "summary": "Time a three-minute presentation rehearsal.",
+      "summary": "Free browser tool from the McStumble toolbox: Countdown Timer.",
       "canonical_url": "https://mcstumble.com/tools/countdown-timer",
       "source_id": "mcstumble",
       "contributor": {
@@ -15971,7 +15971,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Time a three-minute presentation rehearsal.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -16004,7 +16004,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16021,14 +16021,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-cron-explainer",
       "slug": "mcstumble-cron-explainer",
       "title": "Cron Expression Explainer · McStumble",
-      "summary": "Check the next scheduled times before enabling a recurring job.",
+      "summary": "Free browser tool from the McStumble toolbox: Cron Expression Explainer.",
       "canonical_url": "https://mcstumble.com/tools/cron-explainer",
       "source_id": "mcstumble",
       "contributor": {
@@ -16063,7 +16063,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Check the next scheduled times before enabling a recurring job.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -16096,7 +16096,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16113,14 +16113,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-css-html-minifier",
       "slug": "mcstumble-css-html-minifier",
       "title": "CSS & HTML Minifier / Beautifier · McStumble",
-      "summary": "Make a compact copy of a static page and retain the readable original.",
+      "summary": "Free browser tool from the McStumble toolbox: CSS & HTML Minifier / Beautifier.",
       "canonical_url": "https://mcstumble.com/tools/css-html-minifier",
       "source_id": "mcstumble",
       "contributor": {
@@ -16155,7 +16155,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Make a compact copy of a static page and retain the readable original.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -16188,7 +16188,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16205,14 +16205,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-csv-to-json",
       "slug": "mcstumble-csv-to-json",
       "title": "CSV to JSON Converter · McStumble",
-      "summary": "Turn a small inventory sheet into structured records for a prototype.",
+      "summary": "Free browser tool from the McStumble toolbox: CSV to JSON Converter.",
       "canonical_url": "https://mcstumble.com/tools/csv-to-json",
       "source_id": "mcstumble",
       "contributor": {
@@ -16247,7 +16247,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Turn a small inventory sheet into structured records for a prototype.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -16280,7 +16280,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16297,14 +16297,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-date-calculator",
       "slug": "mcstumble-date-calculator",
       "title": "Date Calculator & Unix Timestamp Converter · McStumble",
-      "summary": "Check the interval between a draft deadline and its delivery date.",
+      "summary": "Free browser tool from the McStumble toolbox: Date Calculator & Unix Timestamp Converter.",
       "canonical_url": "https://mcstumble.com/tools/date-calculator",
       "source_id": "mcstumble",
       "contributor": {
@@ -16339,7 +16339,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Check the interval between a draft deadline and its delivery date.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -16372,7 +16372,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16389,14 +16389,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-diff-checker",
       "slug": "mcstumble-diff-checker",
       "title": "Text Diff Checker · McStumble",
-      "summary": "Compare two revisions of client instructions before sending the final copy.",
+      "summary": "Free browser tool from the McStumble toolbox: Text Diff Checker.",
       "canonical_url": "https://mcstumble.com/tools/diff-checker",
       "source_id": "mcstumble",
       "contributor": {
@@ -16431,7 +16431,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Compare two revisions of client instructions before sending the final copy.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -16464,7 +16464,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16481,14 +16481,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-exif-reader",
       "slug": "mcstumble-exif-reader",
       "title": "EXIF Data Reader · McStumble",
-      "summary": "Inspect your own photo before sharing it to see which metadata is present.",
+      "summary": "Free browser tool from the McStumble toolbox: EXIF Data Reader.",
       "canonical_url": "https://mcstumble.com/tools/exif-reader",
       "source_id": "mcstumble",
       "contributor": {
@@ -16523,7 +16523,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Inspect your own photo before sharing it to see which metadata is present.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -16556,7 +16556,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16573,14 +16573,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-fake-os-loading",
       "slug": "mcstumble-fake-os-loading",
       "title": "Fake Windows Update & Blue Screen · McStumble",
-      "summary": "Create a clearly labeled simulated screen for a storyboard or sketch.",
+      "summary": "Free browser tool from the McStumble toolbox: Fake Windows Update & Blue Screen.",
       "canonical_url": "https://mcstumble.com/tools/fake-os-loading",
       "source_id": "mcstumble",
       "contributor": {
@@ -16615,7 +16615,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Create a clearly labeled simulated screen for a storyboard or sketch.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -16648,7 +16648,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16665,14 +16665,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-fake-text-message",
       "slug": "mcstumble-fake-text-message",
       "title": "Fake Text Message Generator · McStumble",
-      "summary": "Mock up a fictional dialogue for a screenplay and label the result as a simulation.",
+      "summary": "Free browser tool from the McStumble toolbox: Fake Text Message Generator.",
       "canonical_url": "https://mcstumble.com/tools/fake-text-message",
       "source_id": "mcstumble",
       "contributor": {
@@ -16707,7 +16707,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Mock up a fictional dialogue for a screenplay and label the result as a simulation.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -16740,7 +16740,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16757,14 +16757,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-file-corrupter",
       "slug": "mcstumble-file-corrupter",
       "title": "File Corrupter · McStumble",
-      "summary": "Create a disposable fixture for checking whether a file import shows a helpful error.",
+      "summary": "Free browser tool from the McStumble toolbox: File Corrupter.",
       "canonical_url": "https://mcstumble.com/tools/file-corrupter",
       "source_id": "mcstumble",
       "contributor": {
@@ -16799,7 +16799,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Create a disposable fixture for checking whether a file import shows a helpful error.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -16832,7 +16832,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16849,14 +16849,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-file-type-checker",
       "slug": "mcstumble-file-type-checker",
       "title": "File Type Checker · McStumble",
-      "summary": "Identify a sample file’s format when its extension is ambiguous.",
+      "summary": "Free browser tool from the McStumble toolbox: File Type Checker.",
       "canonical_url": "https://mcstumble.com/tools/file-type-checker",
       "source_id": "mcstumble",
       "contributor": {
@@ -16891,7 +16891,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Identify a sample file’s format when its extension is ambiguous.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -16924,7 +16924,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -16941,14 +16941,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-find-replace",
       "slug": "mcstumble-find-replace",
       "title": "Find & Replace Tool · McStumble",
-      "summary": "Update a venue name throughout a draft, then compare it with the original.",
+      "summary": "Free browser tool from the McStumble toolbox: Find & Replace Tool.",
       "canonical_url": "https://mcstumble.com/tools/find-replace",
       "source_id": "mcstumble",
       "contributor": {
@@ -16983,7 +16983,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Update a venue name throughout a draft, then compare it with the original.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -17016,7 +17016,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17033,14 +17033,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-gif-frame-extractor",
       "slug": "mcstumble-gif-frame-extractor",
       "title": "GIF Frame Extractor · McStumble",
-      "summary": "Extract one still from a looping demo to use in its printed instructions.",
+      "summary": "Free browser tool from the McStumble toolbox: GIF Frame Extractor.",
       "canonical_url": "https://mcstumble.com/tools/gif-frame-extractor",
       "source_id": "mcstumble",
       "contributor": {
@@ -17075,7 +17075,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Extract one still from a looping demo to use in its printed instructions.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -17108,7 +17108,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17125,14 +17125,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-gif-mp4-converter",
       "slug": "mcstumble-gif-mp4-converter",
       "title": "MP4 to GIF Converter · McStumble",
-      "summary": "Turn a short recording of your own interface into a looping demo.",
+      "summary": "Free browser tool from the McStumble toolbox: MP4 to GIF Converter.",
       "canonical_url": "https://mcstumble.com/tools/gif-mp4-converter",
       "source_id": "mcstumble",
       "contributor": {
@@ -17167,7 +17167,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Turn a short recording of your own interface into a looping demo.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -17200,7 +17200,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17217,14 +17217,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-hash-generator",
       "slug": "mcstumble-hash-generator",
       "title": "Hash & UUID Generator · McStumble",
-      "summary": "Compare checksums of a file before and after transferring it.",
+      "summary": "Free browser tool from the McStumble toolbox: Hash & UUID Generator.",
       "canonical_url": "https://mcstumble.com/tools/hash-generator",
       "source_id": "mcstumble",
       "contributor": {
@@ -17259,7 +17259,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Compare checksums of a file before and after transferring it.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -17292,7 +17292,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17309,14 +17309,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-heic-to-jpg",
       "slug": "mcstumble-heic-to-jpg",
       "title": "HEIC to JPG Converter · McStumble",
-      "summary": "Make an iPhone photo usable in a form that accepts JPEG.",
+      "summary": "Free browser tool from the McStumble toolbox: HEIC to JPG Converter.",
       "canonical_url": "https://mcstumble.com/tools/heic-to-jpg",
       "source_id": "mcstumble",
       "contributor": {
@@ -17351,7 +17351,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Make an iPhone photo usable in a form that accepts JPEG.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -17384,7 +17384,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17401,14 +17401,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-html-to-markdown",
       "slug": "mcstumble-html-to-markdown",
       "title": "HTML to Markdown Converter · McStumble",
-      "summary": "Turn your own formatted instructions into editable Markdown.",
+      "summary": "Free browser tool from the McStumble toolbox: HTML to Markdown Converter.",
       "canonical_url": "https://mcstumble.com/tools/html-to-markdown",
       "source_id": "mcstumble",
       "contributor": {
@@ -17443,7 +17443,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Turn your own formatted instructions into editable Markdown.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -17476,7 +17476,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17493,14 +17493,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-ico-generator",
       "slug": "mcstumble-ico-generator",
       "title": "Favicon Generator · McStumble",
-      "summary": "Generate a favicon package from a square mark you own.",
+      "summary": "Free browser tool from the McStumble toolbox: Favicon Generator.",
       "canonical_url": "https://mcstumble.com/tools/ico-generator",
       "source_id": "mcstumble",
       "contributor": {
@@ -17535,7 +17535,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Generate a favicon package from a square mark you own.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -17568,7 +17568,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17585,14 +17585,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-image-blur",
       "slug": "mcstumble-image-blur",
       "title": "Blur / Pixelate Image Regions · McStumble",
-      "summary": "Cover identifying details on a screenshot and inspect the exported pixels.",
+      "summary": "Free browser tool from the McStumble toolbox: Blur / Pixelate Image Regions.",
       "canonical_url": "https://mcstumble.com/tools/image-blur",
       "source_id": "mcstumble",
       "contributor": {
@@ -17627,7 +17627,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Cover identifying details on a screenshot and inspect the exported pixels.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -17660,7 +17660,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17677,14 +17677,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-image-color-picker",
       "slug": "mcstumble-image-color-picker",
       "title": "Image Color Picker · McStumble",
-      "summary": "Sample a brand color from a reference image you are allowed to use.",
+      "summary": "Free browser tool from the McStumble toolbox: Image Color Picker.",
       "canonical_url": "https://mcstumble.com/tools/image-color-picker",
       "source_id": "mcstumble",
       "contributor": {
@@ -17719,7 +17719,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Sample a brand color from a reference image you are allowed to use.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -17752,7 +17752,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17769,14 +17769,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-image-compressor",
       "slug": "mcstumble-image-compressor",
       "title": "Image Compressor · McStumble",
-      "summary": "Shrink a portfolio preview and check that small lettering remains readable.",
+      "summary": "Free browser tool from the McStumble toolbox: Image Compressor.",
       "canonical_url": "https://mcstumble.com/tools/image-compressor",
       "source_id": "mcstumble",
       "contributor": {
@@ -17811,7 +17811,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Shrink a portfolio preview and check that small lettering remains readable.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -17844,7 +17844,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17861,14 +17861,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-image-resizer",
       "slug": "mcstumble-image-resizer",
       "title": "Image Resizer & Cropper · McStumble",
-      "summary": "Make a correctly sized thumbnail from your original photo.",
+      "summary": "Free browser tool from the McStumble toolbox: Image Resizer & Cropper.",
       "canonical_url": "https://mcstumble.com/tools/image-resizer",
       "source_id": "mcstumble",
       "contributor": {
@@ -17903,7 +17903,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Make a correctly sized thumbnail from your original photo.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -17936,7 +17936,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -17953,14 +17953,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-image-to-base64",
       "slug": "mcstumble-image-to-base64",
       "title": "Image ↔ Base64 Converter · McStumble",
-      "summary": "Embed a small icon in a self-contained HTML handout.",
+      "summary": "Free browser tool from the McStumble toolbox: Image ↔ Base64 Converter.",
       "canonical_url": "https://mcstumble.com/tools/image-to-base64",
       "source_id": "mcstumble",
       "contributor": {
@@ -17995,7 +17995,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Embed a small icon in a self-contained HTML handout.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -18028,7 +18028,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18045,14 +18045,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-image-watermark",
       "slug": "mcstumble-image-watermark",
       "title": "Image Watermark Adder · McStumble",
-      "summary": "Place a credit on a proof image while keeping the original separate.",
+      "summary": "Free browser tool from the McStumble toolbox: Image Watermark Adder.",
       "canonical_url": "https://mcstumble.com/tools/image-watermark",
       "source_id": "mcstumble",
       "contributor": {
@@ -18087,7 +18087,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Place a credit on a proof image while keeping the original separate.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -18120,7 +18120,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18137,14 +18137,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-jpg-to-png",
       "slug": "mcstumble-jpg-to-png",
       "title": "JPG to PNG Converter (Batch) · McStumble",
-      "summary": "Convert a JPG into a PNG copy for an editing workflow.",
+      "summary": "Free browser tool from the McStumble toolbox: JPG to PNG Converter (Batch).",
       "canonical_url": "https://mcstumble.com/tools/jpg-to-png",
       "source_id": "mcstumble",
       "contributor": {
@@ -18179,7 +18179,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Convert a JPG into a PNG copy for an editing workflow.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -18212,7 +18212,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18229,14 +18229,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-json-formatter",
       "slug": "mcstumble-json-formatter",
       "title": "JSON Formatter & Validator · McStumble",
-      "summary": "Format an example JSON document and check that its brackets balance.",
+      "summary": "Free browser tool from the McStumble toolbox: JSON Formatter & Validator.",
       "canonical_url": "https://mcstumble.com/tools/json-formatter",
       "source_id": "mcstumble",
       "contributor": {
@@ -18271,7 +18271,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Format an example JSON document and check that its brackets balance.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -18304,7 +18304,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18321,14 +18321,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-json-to-csv",
       "slug": "mcstumble-json-to-csv",
       "title": "JSON to CSV Converter · McStumble",
-      "summary": "Create a spreadsheet view of uniform sample records.",
+      "summary": "Free browser tool from the McStumble toolbox: JSON to CSV Converter.",
       "canonical_url": "https://mcstumble.com/tools/json-to-csv",
       "source_id": "mcstumble",
       "contributor": {
@@ -18363,7 +18363,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Create a spreadsheet view of uniform sample records.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -18396,7 +18396,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18413,14 +18413,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-jwt-decoder",
       "slug": "mcstumble-jwt-decoder",
       "title": "JWT Decoder · McStumble",
-      "summary": "Read the expiry field in a dummy token for a documentation example.",
+      "summary": "Free browser tool from the McStumble toolbox: JWT Decoder.",
       "canonical_url": "https://mcstumble.com/tools/jwt-decoder",
       "source_id": "mcstumble",
       "contributor": {
@@ -18455,7 +18455,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Read the expiry field in a dummy token for a documentation example.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -18488,7 +18488,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18505,14 +18505,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-kanban-board",
       "slug": "mcstumble-kanban-board",
       "title": "Kanban Board · McStumble",
-      "summary": "Track a small project from draft through review to delivery.",
+      "summary": "Free browser tool from the McStumble toolbox: Kanban Board.",
       "canonical_url": "https://mcstumble.com/tools/kanban-board",
       "source_id": "mcstumble",
       "contributor": {
@@ -18547,7 +18547,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Track a small project from draft through review to delivery.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -18580,7 +18580,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18597,14 +18597,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-keep-screen-awake",
       "slug": "mcstumble-keep-screen-awake",
       "title": "Keep Screen Awake · McStumble",
-      "summary": "Keep a reference screen visible while recording a demonstration.",
+      "summary": "Free browser tool from the McStumble toolbox: Keep Screen Awake.",
       "canonical_url": "https://mcstumble.com/tools/keep-screen-awake",
       "source_id": "mcstumble",
       "contributor": {
@@ -18639,7 +18639,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Keep a reference screen visible while recording a demonstration.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -18672,7 +18672,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18689,14 +18689,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-l-i-tester",
       "slug": "mcstumble-l-i-tester",
       "title": "I or L Checker · McStumble",
-      "summary": "Check which characters in a label are capital I or lowercase L before choosing a typeface.",
+      "summary": "Free browser tool from the McStumble toolbox: I or L Checker.",
       "canonical_url": "https://mcstumble.com/tools/l-i-tester",
       "source_id": "mcstumble",
       "contributor": {
@@ -18731,7 +18731,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Check which characters in a label are capital I or lowercase L before choosing a typeface.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -18764,7 +18764,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18781,14 +18781,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-lorem-ipsum",
       "slug": "mcstumble-lorem-ipsum",
       "title": "Layout Sample Text Generator · McStumble",
-      "summary": "Fill an empty page mockup to check how paragraphs wrap.",
+      "summary": "Free browser tool from the McStumble toolbox: Layout Sample Text Generator.",
       "canonical_url": "https://mcstumble.com/tools/lorem-ipsum",
       "source_id": "mcstumble",
       "contributor": {
@@ -18823,7 +18823,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Fill an empty page mockup to check how paragraphs wrap.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -18856,7 +18856,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18873,14 +18873,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-markdown-notes",
       "slug": "mcstumble-markdown-notes",
       "title": "Markdown Notes · McStumble",
-      "summary": "Keep a plain-text operating procedure and export a backup.",
+      "summary": "Free browser tool from the McStumble toolbox: Markdown Notes.",
       "canonical_url": "https://mcstumble.com/tools/markdown-notes",
       "source_id": "mcstumble",
       "contributor": {
@@ -18915,7 +18915,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Keep a plain-text operating procedure and export a backup.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -18948,7 +18948,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -18965,14 +18965,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-markdown-to-html",
       "slug": "mcstumble-markdown-to-html",
       "title": "Markdown to HTML Converter · McStumble",
-      "summary": "Preview a formatted event announcement and export its HTML.",
+      "summary": "Free browser tool from the McStumble toolbox: Markdown to HTML Converter.",
       "canonical_url": "https://mcstumble.com/tools/markdown-to-html",
       "source_id": "mcstumble",
       "contributor": {
@@ -19007,7 +19007,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Preview a formatted event announcement and export its HTML.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -19040,7 +19040,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19057,14 +19057,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-meme-generator",
       "slug": "mcstumble-meme-generator",
       "title": "Meme Generator · McStumble",
-      "summary": "Caption your own photograph for a community event.",
+      "summary": "Free browser tool from the McStumble toolbox: Meme Generator.",
       "canonical_url": "https://mcstumble.com/tools/meme-generator",
       "source_id": "mcstumble",
       "contributor": {
@@ -19099,7 +19099,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Caption your own photograph for a community event.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -19132,7 +19132,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19149,14 +19149,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-metadata-remover",
       "slug": "mcstumble-metadata-remover",
       "title": "Photo Metadata Remover · McStumble",
-      "summary": "Make a clean sharing copy of a photo before sending it to a group.",
+      "summary": "Free browser tool from the McStumble toolbox: Photo Metadata Remover.",
       "canonical_url": "https://mcstumble.com/tools/metadata-remover",
       "source_id": "mcstumble",
       "contributor": {
@@ -19191,7 +19191,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Make a clean sharing copy of a photo before sending it to a group.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -19224,7 +19224,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19241,14 +19241,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-og-image-generator",
       "slug": "mcstumble-og-image-generator",
       "title": "OG Image Generator · McStumble",
-      "summary": "Design a link preview image that keeps the title readable at small sizes.",
+      "summary": "Free browser tool from the McStumble toolbox: OG Image Generator.",
       "canonical_url": "https://mcstumble.com/tools/og-image-generator",
       "source_id": "mcstumble",
       "contributor": {
@@ -19283,7 +19283,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Design a link preview image that keeps the title readable at small sizes.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -19316,7 +19316,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19333,14 +19333,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-password-generator",
       "slug": "mcstumble-password-generator",
       "title": "Password Generator · McStumble",
-      "summary": "Generate a random password with the length required by an account.",
+      "summary": "Free browser tool from the McStumble toolbox: Password Generator.",
       "canonical_url": "https://mcstumble.com/tools/password-generator",
       "source_id": "mcstumble",
       "contributor": {
@@ -19375,7 +19375,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Generate a random password with the length required by an account.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -19408,7 +19408,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19425,14 +19425,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-pdf-compress",
       "slug": "mcstumble-pdf-compress",
       "title": "Compress PDF · McStumble",
-      "summary": "Make a delivery copy of a PDF for an email attachment.",
+      "summary": "Free browser tool from the McStumble toolbox: Compress PDF.",
       "canonical_url": "https://mcstumble.com/tools/pdf-compress",
       "source_id": "mcstumble",
       "contributor": {
@@ -19467,7 +19467,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Make a delivery copy of a PDF for an email attachment.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -19500,7 +19500,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19517,14 +19517,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-pdf-extract",
       "slug": "mcstumble-pdf-extract",
       "title": "Extract Pages from PDF · McStumble",
-      "summary": "Export only the agreed pages from a project packet.",
+      "summary": "Free browser tool from the McStumble toolbox: Extract Pages from PDF.",
       "canonical_url": "https://mcstumble.com/tools/pdf-extract",
       "source_id": "mcstumble",
       "contributor": {
@@ -19559,7 +19559,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Export only the agreed pages from a project packet.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -19592,7 +19592,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19609,14 +19609,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-pdf-images-to-pdf",
       "slug": "mcstumble-pdf-images-to-pdf",
       "title": "Images to PDF Converter · McStumble",
-      "summary": "Combine your own scanned pages into one document in reading order.",
+      "summary": "Free browser tool from the McStumble toolbox: Images to PDF Converter.",
       "canonical_url": "https://mcstumble.com/tools/pdf-images-to-pdf",
       "source_id": "mcstumble",
       "contributor": {
@@ -19651,7 +19651,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Combine your own scanned pages into one document in reading order.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -19684,7 +19684,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19701,14 +19701,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-pdf-merge",
       "slug": "mcstumble-pdf-merge",
       "title": "Merge PDFs · McStumble",
-      "summary": "Combine your cover sheet and deliverables into one handoff PDF.",
+      "summary": "Free browser tool from the McStumble toolbox: Merge PDFs.",
       "canonical_url": "https://mcstumble.com/tools/pdf-merge",
       "source_id": "mcstumble",
       "contributor": {
@@ -19743,7 +19743,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Combine your cover sheet and deliverables into one handoff PDF.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -19776,7 +19776,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19793,14 +19793,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-pdf-split",
       "slug": "mcstumble-pdf-split",
       "title": "Split PDF · McStumble",
-      "summary": "Divide a long packet into smaller workshop handouts.",
+      "summary": "Free browser tool from the McStumble toolbox: Split PDF.",
       "canonical_url": "https://mcstumble.com/tools/pdf-split",
       "source_id": "mcstumble",
       "contributor": {
@@ -19835,7 +19835,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Divide a long packet into smaller workshop handouts.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -19868,7 +19868,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19885,14 +19885,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-pdf-text-to-pdf",
       "slug": "mcstumble-pdf-text-to-pdf",
       "title": "Text to PDF Converter · McStumble",
-      "summary": "Turn plain-text meeting instructions into a portable PDF handout.",
+      "summary": "Free browser tool from the McStumble toolbox: Text to PDF Converter.",
       "canonical_url": "https://mcstumble.com/tools/pdf-text-to-pdf",
       "source_id": "mcstumble",
       "contributor": {
@@ -19927,7 +19927,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Turn plain-text meeting instructions into a portable PDF handout.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -19960,7 +19960,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -19977,14 +19977,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-pdf-to-images",
       "slug": "mcstumble-pdf-to-images",
       "title": "PDF to Images Converter · McStumble",
-      "summary": "Export a slide from a PDF as an image for a lesson.",
+      "summary": "Free browser tool from the McStumble toolbox: PDF to Images Converter.",
       "canonical_url": "https://mcstumble.com/tools/pdf-to-images",
       "source_id": "mcstumble",
       "contributor": {
@@ -20019,7 +20019,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Export a slide from a PDF as an image for a lesson.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -20052,7 +20052,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20069,14 +20069,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-pdf-unlock",
       "slug": "mcstumble-pdf-unlock",
       "title": "Unlock PDF · McStumble",
-      "summary": "Use the known password to make an accessible working copy of a PDF you own.",
+      "summary": "Free browser tool from the McStumble toolbox: Unlock PDF.",
       "canonical_url": "https://mcstumble.com/tools/pdf-unlock",
       "source_id": "mcstumble",
       "contributor": {
@@ -20111,7 +20111,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Use the known password to make an accessible working copy of a PDF you own.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -20144,7 +20144,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20161,14 +20161,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-png-to-jpg",
       "slug": "mcstumble-png-to-jpg",
       "title": "PNG to JPG Converter (Batch) · McStumble",
-      "summary": "Create a lighter JPEG delivery copy of an opaque PNG.",
+      "summary": "Free browser tool from the McStumble toolbox: PNG to JPG Converter (Batch).",
       "canonical_url": "https://mcstumble.com/tools/png-to-jpg",
       "source_id": "mcstumble",
       "contributor": {
@@ -20203,7 +20203,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Create a lighter JPEG delivery copy of an opaque PNG.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -20236,7 +20236,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20253,14 +20253,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-pomodoro-timer",
       "slug": "mcstumble-pomodoro-timer",
       "title": "Pomodoro Timer · McStumble",
-      "summary": "Run a timed editing session followed by a short break.",
+      "summary": "Free browser tool from the McStumble toolbox: Pomodoro Timer.",
       "canonical_url": "https://mcstumble.com/tools/pomodoro-timer",
       "source_id": "mcstumble",
       "contributor": {
@@ -20295,7 +20295,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Run a timed editing session followed by a short break.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -20328,7 +20328,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20345,14 +20345,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-qr-generator",
       "slug": "mcstumble-qr-generator",
       "title": "QR Code Generator · McStumble",
-      "summary": "Create a QR code for your own public project and test its destination.",
+      "summary": "Free browser tool from the McStumble toolbox: QR Code Generator.",
       "canonical_url": "https://mcstumble.com/tools/qr-generator",
       "source_id": "mcstumble",
       "contributor": {
@@ -20387,7 +20387,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Create a QR code for your own public project and test its destination.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -20420,7 +20420,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20437,14 +20437,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-qr-scanner",
       "slug": "mcstumble-qr-scanner",
       "title": "QR Code Scanner · McStumble",
-      "summary": "Check the destination encoded in a flyer’s QR image before sharing.",
+      "summary": "Free browser tool from the McStumble toolbox: QR Code Scanner.",
       "canonical_url": "https://mcstumble.com/tools/qr-scanner",
       "source_id": "mcstumble",
       "contributor": {
@@ -20479,7 +20479,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Check the destination encoded in a flyer’s QR image before sharing.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -20512,7 +20512,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20529,14 +20529,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-random-picker",
       "slug": "mcstumble-random-picker",
       "title": "Random Picker / Spinner · McStumble",
-      "summary": "Choose a warm-up question from your own list.",
+      "summary": "Free browser tool from the McStumble toolbox: Random Picker / Spinner.",
       "canonical_url": "https://mcstumble.com/tools/random-picker",
       "source_id": "mcstumble",
       "contributor": {
@@ -20571,7 +20571,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Choose a warm-up question from your own list.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -20604,7 +20604,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20621,14 +20621,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-regex-tester",
       "slug": "mcstumble-regex-tester",
       "title": "Regex Tester · McStumble",
-      "summary": "Check a text-matching rule against sample product codes.",
+      "summary": "Free browser tool from the McStumble toolbox: Regex Tester.",
       "canonical_url": "https://mcstumble.com/tools/regex-tester",
       "source_id": "mcstumble",
       "contributor": {
@@ -20663,7 +20663,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Check a text-matching rule against sample product codes.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -20696,7 +20696,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20713,14 +20713,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-social-crop-preview",
       "slug": "mcstumble-social-crop-preview",
       "title": "Social Media Crop Preview · McStumble",
-      "summary": "Check that a poster title survives a square and a vertical crop.",
+      "summary": "Free browser tool from the McStumble toolbox: Social Media Crop Preview.",
       "canonical_url": "https://mcstumble.com/tools/social-crop-preview",
       "source_id": "mcstumble",
       "contributor": {
@@ -20755,7 +20755,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Check that a poster title survives a square and a vertical crop.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -20788,7 +20788,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20805,14 +20805,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-stopwatch",
       "slug": "mcstumble-stopwatch",
       "title": "Stopwatch · McStumble",
-      "summary": "Measure how long it takes to complete a workflow by hand.",
+      "summary": "Free browser tool from the McStumble toolbox: Stopwatch.",
       "canonical_url": "https://mcstumble.com/tools/stopwatch",
       "source_id": "mcstumble",
       "contributor": {
@@ -20847,7 +20847,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Measure how long it takes to complete a workflow by hand.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -20880,7 +20880,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20897,14 +20897,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-svg-optimizer",
       "slug": "mcstumble-svg-optimizer",
       "title": "SVG Optimizer · McStumble",
-      "summary": "Reduce the size of a vector illustration before publishing.",
+      "summary": "Free browser tool from the McStumble toolbox: SVG Optimizer.",
       "canonical_url": "https://mcstumble.com/tools/svg-optimizer",
       "source_id": "mcstumble",
       "contributor": {
@@ -20939,7 +20939,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Reduce the size of a vector illustration before publishing.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -20972,7 +20972,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -20989,14 +20989,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-svg-to-png",
       "slug": "mcstumble-svg-to-png",
       "title": "SVG to PNG Converter · McStumble",
-      "summary": "Export your own vector logo at the exact size required by a slide.",
+      "summary": "Free browser tool from the McStumble toolbox: SVG to PNG Converter.",
       "canonical_url": "https://mcstumble.com/tools/svg-to-png",
       "source_id": "mcstumble",
       "contributor": {
@@ -21031,7 +21031,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Export your own vector logo at the exact size required by a slide.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -21064,7 +21064,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21081,14 +21081,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-text-case-converter",
       "slug": "mcstumble-text-case-converter",
       "title": "Text Case Converter · McStumble",
-      "summary": "Normalize a list of headings before pasting them into a handout.",
+      "summary": "Free browser tool from the McStumble toolbox: Text Case Converter.",
       "canonical_url": "https://mcstumble.com/tools/text-case-converter",
       "source_id": "mcstumble",
       "contributor": {
@@ -21123,7 +21123,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Normalize a list of headings before pasting them into a handout.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -21156,7 +21156,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21173,14 +21173,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-text-encryptor",
       "slug": "mcstumble-text-encryptor",
       "title": "Text Encryptor · McStumble",
-      "summary": "Practice a text encryption round trip on a fictional note and confirm the recovered wording.",
+      "summary": "Free browser tool from the McStumble toolbox: Text Encryptor.",
       "canonical_url": "https://mcstumble.com/tools/text-encryptor",
       "source_id": "mcstumble",
       "contributor": {
@@ -21215,7 +21215,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Practice a text encryption round trip on a fictional note and confirm the recovered wording.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -21248,7 +21248,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21265,14 +21265,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-time-zone-converter",
       "slug": "mcstumble-time-zone-converter",
       "title": "Time Zone Converter · McStumble",
-      "summary": "Find a meeting time that works in Manila and your client’s city.",
+      "summary": "Free browser tool from the McStumble toolbox: Time Zone Converter.",
       "canonical_url": "https://mcstumble.com/tools/time-zone-converter",
       "source_id": "mcstumble",
       "contributor": {
@@ -21307,7 +21307,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Find a meeting time that works in Manila and your client’s city.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -21340,7 +21340,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21357,14 +21357,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-typing-test",
       "slug": "mcstumble-typing-test",
       "title": "Typing Test · McStumble",
-      "summary": "Measure a practice session and identify which words caused mistakes.",
+      "summary": "Free browser tool from the McStumble toolbox: Typing Test.",
       "canonical_url": "https://mcstumble.com/tools/typing-test",
       "source_id": "mcstumble",
       "contributor": {
@@ -21399,7 +21399,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Measure a practice session and identify which words caused mistakes.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -21432,7 +21432,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21449,14 +21449,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-unit-converter",
       "slug": "mcstumble-unit-converter",
       "title": "Unit Converter · McStumble",
-      "summary": "Translate a supplier measurement into the units used on your order sheet.",
+      "summary": "Free browser tool from the McStumble toolbox: Unit Converter.",
       "canonical_url": "https://mcstumble.com/tools/unit-converter",
       "source_id": "mcstumble",
       "contributor": {
@@ -21491,7 +21491,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Translate a supplier measurement into the units used on your order sheet.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -21524,7 +21524,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21541,14 +21541,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-url-encoder",
       "slug": "mcstumble-url-encoder",
       "title": "URL Encoder & Decoder · McStumble",
-      "summary": "Encode a sample search phrase so spaces and punctuation survive in a URL.",
+      "summary": "Free browser tool from the McStumble toolbox: URL Encoder & Decoder.",
       "canonical_url": "https://mcstumble.com/tools/url-encoder",
       "source_id": "mcstumble",
       "contributor": {
@@ -21583,7 +21583,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Encode a sample search phrase so spaces and punctuation survive in a URL.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -21616,7 +21616,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21633,14 +21633,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-utm-url-builder",
       "slug": "mcstumble-utm-url-builder",
       "title": "UTM URL Builder · McStumble",
-      "summary": "Label a campaign link so the source is clear in an existing reporting system.",
+      "summary": "Free browser tool from the McStumble toolbox: UTM URL Builder.",
       "canonical_url": "https://mcstumble.com/tools/utm-url-builder",
       "source_id": "mcstumble",
       "contributor": {
@@ -21675,7 +21675,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Label a campaign link so the source is clear in an existing reporting system.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -21708,7 +21708,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21725,14 +21725,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-video-silence-remover",
       "slug": "mcstumble-video-silence-remover",
       "title": "Video Silence Remover · McStumble",
-      "summary": "Tighten pauses in a rehearsal recording and listen for clipped words.",
+      "summary": "Free browser tool from the McStumble toolbox: Video Silence Remover.",
       "canonical_url": "https://mcstumble.com/tools/video-silence-remover",
       "source_id": "mcstumble",
       "contributor": {
@@ -21767,7 +21767,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Tighten pauses in a rehearsal recording and listen for clipped words.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -21800,7 +21800,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21817,14 +21817,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-video-trimmer",
       "slug": "mcstumble-video-trimmer",
       "title": "Video Trimmer · McStumble",
-      "summary": "Trim a screen recording to the moment that demonstrates a task.",
+      "summary": "Free browser tool from the McStumble toolbox: Video Trimmer.",
       "canonical_url": "https://mcstumble.com/tools/video-trimmer",
       "source_id": "mcstumble",
       "contributor": {
@@ -21859,7 +21859,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Trim a screen recording to the moment that demonstrates a task.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -21892,7 +21892,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -21909,14 +21909,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-webp-converter",
       "slug": "mcstumble-webp-converter",
       "title": "WebP Converter (Batch) · McStumble",
-      "summary": "Create a WebP version of a hero image and compare it with the original.",
+      "summary": "Free browser tool from the McStumble toolbox: WebP Converter (Batch).",
       "canonical_url": "https://mcstumble.com/tools/webp-converter",
       "source_id": "mcstumble",
       "contributor": {
@@ -21951,7 +21951,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Create a WebP version of a hero image and compare it with the original.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -21984,7 +21984,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -22001,14 +22001,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:mcstumble-word-counter",
       "slug": "mcstumble-word-counter",
       "title": "Word Counter · McStumble",
-      "summary": "Check whether a workshop description fits its word limit before publishing.",
+      "summary": "Free browser tool from the McStumble toolbox: Word Counter.",
       "canonical_url": "https://mcstumble.com/tools/word-counter",
       "source_id": "mcstumble",
       "contributor": {
@@ -22043,7 +22043,7 @@
         "account_required": false,
         "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
         "region": null,
-        "free_portion": "Check whether a workshop description fits its word limit before publishing.",
+        "free_portion": "Listed in the publisher’s free browser toolbox.",
         "upsell": null,
         "evidence_url": "https://mcstumble.com/tools"
       },
@@ -22076,7 +22076,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 61,
@@ -22093,7 +22093,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -22244,8 +22244,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://www.airtable.com/"
       },
       "requirements": {
@@ -22270,7 +22270,7 @@
       "first_discovered_at": "2026-11-28T03:16:27.352Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 59.2,
@@ -22286,7 +22286,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -22339,8 +22339,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://www.brevo.com/"
       },
       "requirements": {
@@ -22365,7 +22365,7 @@
       "first_discovered_at": "2026-11-28T03:16:27.921Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 59.2,
@@ -22381,7 +22381,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -22436,8 +22436,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://eleuther.ai/"
       },
       "requirements": {
@@ -22462,7 +22462,7 @@
       "first_discovered_at": "2026-11-28T03:16:30.049Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 59.2,
@@ -22478,7 +22478,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -22629,8 +22629,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://discuss.huggingface.co/"
       },
       "requirements": {
@@ -22655,7 +22655,7 @@
       "first_discovered_at": "2026-11-28T03:16:29.603Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 59.2,
@@ -22671,7 +22671,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -22822,8 +22822,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://www.kaggle.com/discussions"
       },
       "requirements": {
@@ -22848,7 +22848,7 @@
       "first_discovered_at": "2026-11-28T03:16:30.281Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 59.2,
@@ -22864,7 +22864,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -23105,8 +23105,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://community.openai.com/"
       },
       "requirements": {
@@ -23131,7 +23131,7 @@
       "first_discovered_at": "2026-11-28T03:16:30.113Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 59.2,
@@ -23147,7 +23147,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -23201,8 +23201,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://discuss.pytorch.org/"
       },
       "requirements": {
@@ -23227,7 +23227,7 @@
       "first_discovered_at": "2026-11-28T03:16:30.308Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 59.2,
@@ -23243,7 +23243,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -23390,8 +23390,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://trello.com/"
       },
       "requirements": {
@@ -23416,7 +23416,7 @@
       "first_discovered_at": "2026-11-28T03:16:28.910Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 59.2,
@@ -23432,7 +23432,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -23484,8 +23484,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://www.blackmagicdesign.com/products/davinciresolve"
       },
       "requirements": {
@@ -23510,7 +23510,7 @@
       "first_discovered_at": "2026-11-28T03:16:22.790Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 59,
@@ -23530,7 +23530,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -23873,8 +23873,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://www.cloudflare.com/products/pages"
       },
       "requirements": {
@@ -23899,7 +23899,7 @@
       "first_discovered_at": "2026-11-28T03:16:28.160Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 57.1,
@@ -23915,7 +23915,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -24160,8 +24160,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://www.grammarly.com/"
       },
       "requirements": {
@@ -24186,7 +24186,7 @@
       "first_discovered_at": "2026-11-28T03:16:28.339Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 56.4,
@@ -24202,7 +24202,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -24255,8 +24255,8 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Proprietary / Upstream Terms",
-        "commercial_use": "allowed",
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
         "evidence_url": "https://clipchamp.com/en"
       },
       "requirements": {
@@ -24281,7 +24281,7 @@
       "first_discovered_at": "2026-11-28T03:16:23.741Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 56.4,
@@ -24297,7 +24297,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -24349,7 +24349,7 @@
         "spdx": null,
         "code": "No explicit LICENSE file in repository (link only, do not redistribute)",
         "weights": null,
-        "content": "No licence declared: GitHub API reports license null for fastai/course22 and no",
+        "content": "No licence declared: GitHub API reports license null for fastai/course22 and no root LICENSE file was found (checked 2026-11-29). Reuse rights not granted; link only.",
         "commercial_use": "unknown",
         "evidence_url": "https://github.com/fastai/course22/blob/master/README.md"
       },
@@ -24376,7 +24376,7 @@
       "first_discovered_at": "2026-11-28T03:16:45.067Z",
       "upstream_updated_at": "2024-10-08T01:46:50Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-29T06:29:37.324Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": {
         "github_stars": 3768,
         "forks": 1350,
@@ -24399,14 +24399,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
       "stable_id": "curated:drawio",
       "slug": "drawio",
       "title": "draw.io",
-      "summary": "Map an intake workflow with a branch for incomplete requests and export it as a diagram.",
+      "summary": "Free diagramming editor that runs in the browser.",
       "canonical_url": "https://www.drawio.com/",
       "source_id": "classic_drawio",
       "contributor": {
@@ -24435,19 +24435,19 @@
         "freelancers"
       ],
       "access": {
-        "class": "free_public_with_optional_paid",
+        "class": "free_hosted_no_expiry",
         "limits": "The browser editor is free. Team integrations may have separate terms.",
         "registration_required": false,
         "account_required": false,
         "cost_notes": "The browser editor is free. Team integrations may have separate terms.",
         "region": null,
-        "free_portion": "Map an intake workflow with a branch for incomplete requests and export it as a diagram.",
+        "free_portion": "The browser editor is free.",
         "upsell": null,
         "evidence_url": "https://www.drawio.com/"
       },
       "license": {
         "spdx": "Apache-2.0",
-        "code": "Apache 2.0 editor source. The hosted service has separate end-user terms permitt",
+        "code": "Apache 2.0 editor source. The hosted service has separate end-user terms permitting personal and business diagrams.",
         "weights": null,
         "content": null,
         "commercial_use": "allowed",
@@ -24474,7 +24474,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-28T14:39:33.925Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 53.6,
@@ -24490,14 +24490,14 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
       "stable_id": "curated:zotero",
       "slug": "zotero",
       "title": "Zotero",
-      "summary": "Collect three sources into one library and export an attributed bibliography.",
+      "summary": "Free desktop reference manager for collecting sources and building bibliographies.",
       "canonical_url": "https://www.zotero.org/",
       "source_id": "classic_zotero",
       "contributor": {
@@ -24532,13 +24532,13 @@
         "account_required": false,
         "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware. Optional online file storage has separate limits.",
         "region": null,
-        "free_portion": "Collect three sources into one library and export an attributed bibliography.",
+        "free_portion": "Free desktop software.",
         "upsell": "Optional paid Zotero Storage: 2 GB $20/yr, 6 GB $60/yr, unlimited $120/yr (300 MB free), per zotero.org/storage on 2026-11-29",
         "evidence_url": "https://www.zotero.org/storage"
       },
       "license": {
         "spdx": "AGPL-3.0",
-        "code": "AGPL version 3 for software except where indicated. Optional file storage is a s",
+        "code": "AGPL version 3 for software except where indicated. Optional file storage is a separate service.",
         "weights": null,
         "content": null,
         "commercial_use": "allowed",
@@ -24565,7 +24565,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:37:19.921Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 53.6,
@@ -24581,7 +24581,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -25006,7 +25006,7 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Per-sound CC0 / CC BY 4.0 / CC BY-NC 4.0 — commercial use depends on each sound'",
+        "content": "Per-sound CC0 / CC BY 4.0 / CC BY-NC 4.0 — commercial use depends on each sound's licence (the schema has no 'mixed' value)",
         "commercial_use": "unknown",
         "evidence_url": "https://freesound.org/help/faq"
       },
@@ -25030,7 +25030,7 @@
       "first_discovered_at": "2026-11-29T06:30:00.000Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-29T06:28:44.367Z",
-      "updated_at": "2026-11-29T06:37:19.921Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 57.1,
@@ -25046,7 +25046,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -25194,7 +25194,7 @@
         "spdx": "MIT",
         "code": "MIT",
         "weights": null,
-        "content": "Docs: no separate licence stated in what was read; MIT applies to the code repos",
+        "content": "Docs: no separate licence stated in what was read; MIT applies to the code repository only",
         "commercial_use": "unknown",
         "evidence_url": "https://github.com/langflow-ai/langflow/blob/main/LICENSE"
       },
@@ -25219,7 +25219,7 @@
       "first_discovered_at": "2026-11-29T06:30:00.000Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-29T06:28:44.367Z",
-      "updated_at": "2026-11-29T06:37:19.921Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 63.1,
@@ -25236,7 +25236,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -25287,7 +25287,7 @@
         "spdx": null,
         "code": null,
         "weights": null,
-        "content": "Mixkit licences per item type (Free / Restricted); commercial use depends on the",
+        "content": "Mixkit licences per item type (Free / Restricted); commercial use depends on the licence shown on each item",
         "commercial_use": "unknown",
         "evidence_url": "https://mixkit.co/license"
       },
@@ -25312,7 +25312,7 @@
       "first_discovered_at": "2026-11-29T06:30:00.000Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-29T06:28:44.367Z",
-      "updated_at": "2026-11-29T06:37:19.921Z",
+      "updated_at": "2026-11-29T06:44:10.135Z",
       "metrics": null,
       "rank": {
         "score": 65.2,
@@ -25329,7 +25329,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -25718,6 +25718,744 @@
   ],
   "unavailable": [],
   "changes": [
+    {
+      "stable_id": "github:DataTalksClub/data-engineering-zoomcamp",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "github:DataTalksClub/llm-zoomcamp",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "github:DataTalksClub/machine-learning-zoomcamp",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:clockify-free",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:hubspot-academy",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:kaggle-learn",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:obsidian",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:tesda-ph",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:va-freelance-hub",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "github:anthropics/prompt-eng-interactive-tutorial",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:claude-developer-docs",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:adobe-podcast-enhance",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:comfyui-official-forum",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:google-ai-studio",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:google-colab",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:loom-free",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:n8n-community-forum",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:zapier-free",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:lm-studio",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mixkit",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:drawio",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:krita",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:libreoffice",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mit-ocw",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:notion-free",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:photopea",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:runway",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:langflow",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-image-watermark",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-ascii-art",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-aspect-ratio-calculator",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-audio-trimmer",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-background-remover",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-barcode-generator",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-base64-tool",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-bulk-image-resizer",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-color-palette-generator",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-color-picker",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-contrast-checker",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-countdown-timer",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-cron-explainer",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-css-html-minifier",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-csv-to-json",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-date-calculator",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-diff-checker",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-exif-reader",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-fake-os-loading",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-fake-text-message",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-file-corrupter",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-file-type-checker",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-find-replace",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-gif-frame-extractor",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-gif-mp4-converter",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-hash-generator",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-heic-to-jpg",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-html-to-markdown",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-ico-generator",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-image-blur",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-image-color-picker",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-image-compressor",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-image-resizer",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-image-to-base64",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-jpg-to-png",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-json-formatter",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-json-to-csv",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-jwt-decoder",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-kanban-board",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-keep-screen-awake",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-l-i-tester",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-lorem-ipsum",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-markdown-notes",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-markdown-to-html",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-meme-generator",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-metadata-remover",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-og-image-generator",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-password-generator",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-pdf-compress",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-pdf-extract",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-pdf-images-to-pdf",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-pdf-merge",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-pdf-split",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-pdf-text-to-pdf",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-pdf-to-images",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-pdf-unlock",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-png-to-jpg",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-pomodoro-timer",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-qr-generator",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-qr-scanner",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-random-picker",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-regex-tester",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-social-crop-preview",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-stopwatch",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-svg-optimizer",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-svg-to-png",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-text-case-converter",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-text-encryptor",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-time-zone-converter",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-typing-test",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-unit-converter",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-url-encoder",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-utm-url-builder",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-video-silence-remover",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-video-trimmer",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-webp-converter",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:mcstumble-word-counter",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:inkscape",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:handbrake",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:vlc",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:airtable-free",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:brevo-free",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:eleutherai-community",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:huggingface-discussions",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:kaggle-discussions",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:openai-developer-community",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:pytorch-discuss",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:trello-free",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:davinci-resolve-free",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:cloudflare-pages",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:freesound",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "github:fastai/course22",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:grammarly-free",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:microsoft-clipchamp",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
+    {
+      "stable_id": "curated:zotero",
+      "action": "updated",
+      "at": "2026-11-29T06:44:08.631Z",
+      "catalog_version": 9
+    },
     {
       "stable_id": "curated:bens-bites",
       "action": "updated",

@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-image-watermark",
   "slug": "mcstumble-image-watermark",
   "title": "Image Watermark Adder · McStumble",
-  "summary": "Place a credit on a proof image while keeping the original separate.",
+  "summary": "Free browser tool from the McStumble toolbox: Image Watermark Adder.",
   "canonical_url": "https://mcstumble.com/tools/image-watermark",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Place a credit on a proof image while keeping the original separate.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

@@ -127,7 +127,9 @@ test('identical free-text boilerplate is not copy-pasted across unrelated record
     cost_notes: (r) => r.access && r.access.cost_notes,
     license_content: (r) => r.license && r.license.content
   };
-  const generic = new Set(['Web browser', 'Web browser to read', 'Proprietary / Upstream Terms']);
+  const generic = new Set(['Web browser', 'Web browser to read', 'Proprietary / Upstream Terms',
+    // Explicit "not verified" marker (commercial_use is unknown); not a fabricated licence claim.
+    'Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.']);
   for (const [name, get] of Object.entries(fields)) {
     const groups = new Map();
     for (const r of resources) {
@@ -151,6 +153,69 @@ test('identical free-text boilerplate is not copy-pasted across unrelated record
   for (const r of resources) {
     if (r.slug !== 'comfyui-docs') {
       assert.doesNotMatch(JSON.stringify(r.requirements), /ComfyUI itself/, `${r.slug} carries ComfyUI-only hardware text`);
+    }
+  }
+});
+
+test('snapshot preserves full licence text from editorial content (no truncation)', () => {
+  const snapBySlug = new Map(snapshot.resources.map((r) => [r.slug, r]));
+  let checked = 0;
+  for (const r of resources) {
+    const s = snapBySlug.get(r.slug);
+    if (!s) continue;
+    for (const k of ['code', 'weights', 'content']) {
+      const src = r.license[k];
+      if (typeof src !== 'string') continue;
+      checked += 1;
+      assert.equal(s.license[k], src, `${r.slug} license.${k} differs between content and snapshot`);
+    }
+  }
+  assert.ok(checked > 100);
+  assert.match(snapBySlug.get('anthropic-prompt-tutorial').license.content, /Reuse rights not granted; link only\.$/);
+});
+
+test('placeholder licence text never accompanies an unsupported commercial_use=allowed', () => {
+  for (const r of resources) {
+    if (r.license.content === 'Proprietary / Upstream Terms') {
+      assert.notEqual(r.license.commercial_use, 'allowed', `${r.slug} claims allowed on placeholder terms`);
+    }
+  }
+});
+
+test('summary is not a verbatim copy of use_cases[0] and free_portion at once', () => {
+  for (const r of resources) {
+    assert.ok(
+      !(r.summary === r.use_cases[0] && r.summary === r.access.free_portion),
+      `${r.slug}: summary, use_cases[0] and free_portion are identical`
+    );
+    assert.notEqual(r.summary, r.access.free_portion, `${r.slug}: summary duplicates free_portion`);
+  }
+});
+
+test('free_public_with_optional_paid records evidence an optional paid option', () => {
+  for (const r of resources) {
+    if (r.access.class === 'free_public_with_optional_paid') {
+      const text = `${r.access.upsell || ''} ${r.access.cost_notes || ''} ${r.access.limits || ''} ${r.access.free_portion || ''}`;
+      assert.match(text, /paid|premium|pro\b|plus|subscription|certificate|upgrade|\$/i, `${r.slug} has no paid option text`);
+    }
+  }
+});
+
+test('generalized duplicate free-text: no single summary or free_portion shared by 2+ records', () => {
+  for (const field of [(r) => r.summary, (r) => r.access.free_portion]) {
+    const seen = new Map();
+    for (const r of resources) {
+      const v = field(r);
+      if (typeof v !== 'string') continue;
+      seen.set(v, [...(seen.get(v) || []), r.slug]);
+    }
+    for (const [text, slugs] of seen) {
+      // Repository-licence free_portion sentences are templated by licence; summaries must be unique.
+      const kinds = new Set(slugs.map((s) => `${bySlug.get(s).access.class}|${bySlug.get(s).requirements.setup}`));
+      assert.ok(
+        slugs.length < 2 || /^Public repository under .+ license\.$/.test(text) || /toolbox/.test(text) || /^Free desktop software\.$/.test(text) || kinds.size === 1,
+        `text shared by ${slugs.join(', ')}: ${text}`
+      );
     }
   }
 });

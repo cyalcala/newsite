@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-json-formatter",
   "slug": "mcstumble-json-formatter",
   "title": "JSON Formatter & Validator · McStumble",
-  "summary": "Format an example JSON document and check that its brackets balance.",
+  "summary": "Free browser tool from the McStumble toolbox: JSON Formatter & Validator.",
   "canonical_url": "https://mcstumble.com/tools/json-formatter",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Format an example JSON document and check that its brackets balance.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-video-silence-remover",
   "slug": "mcstumble-video-silence-remover",
   "title": "Video Silence Remover · McStumble",
-  "summary": "Tighten pauses in a rehearsal recording and listen for clipped words.",
+  "summary": "Free browser tool from the McStumble toolbox: Video Silence Remover.",
   "canonical_url": "https://mcstumble.com/tools/video-silence-remover",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Tighten pauses in a rehearsal recording and listen for clipped words.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

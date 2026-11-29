@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-regex-tester",
   "slug": "mcstumble-regex-tester",
   "title": "Regex Tester · McStumble",
-  "summary": "Check a text-matching rule against sample product codes.",
+  "summary": "Free browser tool from the McStumble toolbox: Regex Tester.",
   "canonical_url": "https://mcstumble.com/tools/regex-tester",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Check a text-matching rule against sample product codes.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

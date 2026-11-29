@@ -2,7 +2,7 @@
   "stable_id": "curated:vlc",
   "slug": "vlc",
   "title": "VLC media player",
-  "summary": "Play a local video beside a matching SRT file and check subtitle timing.",
+  "summary": "Free desktop media player.",
   "canonical_url": "https://www.videolan.org/vlc/",
   "source_id": "classic_vlc",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware.",
     "region": null,
-    "free_portion": "Play a local video beside a matching SRT file and check subtitle timing.",
+    "free_portion": "Free desktop software.",
     "upsell": null,
     "evidence_url": "https://www.videolan.org/vlc/"
   },

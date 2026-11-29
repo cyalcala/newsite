@@ -2,7 +2,7 @@
   "stable_id": "curated:handbrake",
   "slug": "handbrake",
   "title": "HandBrake",
-  "summary": "Encode a smaller viewing copy of your own finished video and compare playback with the master.",
+  "summary": "Free desktop video transcoder.",
   "canonical_url": "https://handbrake.fr/",
   "source_id": "classic_handbrake",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware.",
     "region": null,
-    "free_portion": "Encode a smaller viewing copy of your own finished video and compare playback with the master.",
+    "free_portion": "Free desktop software.",
     "upsell": null,
     "evidence_url": "https://handbrake.fr/"
   },

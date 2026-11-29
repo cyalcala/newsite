@@ -2,7 +2,7 @@
   "stable_id": "curated:zotero",
   "slug": "zotero",
   "title": "Zotero",
-  "summary": "Collect three sources into one library and export an attributed bibliography.",
+  "summary": "Free desktop reference manager for collecting sources and building bibliographies.",
   "canonical_url": "https://www.zotero.org/",
   "source_id": "classic_zotero",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware. Optional online file storage has separate limits.",
     "region": null,
-    "free_portion": "Collect three sources into one library and export an attributed bibliography.",
+    "free_portion": "Free desktop software.",
     "upsell": "Optional paid Zotero Storage: 2 GB $20/yr, 6 GB $60/yr, unlimited $120/yr (300 MB free), per zotero.org/storage on 2026-11-29",
     "evidence_url": "https://www.zotero.org/storage"
   },

@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-social-crop-preview",
   "slug": "mcstumble-social-crop-preview",
   "title": "Social Media Crop Preview · McStumble",
-  "summary": "Check that a poster title survives a square and a vertical crop.",
+  "summary": "Free browser tool from the McStumble toolbox: Social Media Crop Preview.",
   "canonical_url": "https://mcstumble.com/tools/social-crop-preview",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Check that a poster title survives a square and a vertical crop.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

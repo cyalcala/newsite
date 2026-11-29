@@ -2,7 +2,7 @@
   "stable_id": "curated:mit-ocw",
   "slug": "mit-ocw",
   "title": "MIT OpenCourseWare",
-  "summary": "Select an open lesson and build an answer key from an included example.",
+  "summary": "Open course materials published by MIT OpenCourseWare.",
   "canonical_url": "https://ocw.mit.edu/",
   "source_id": "classic_mit_ocw",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Course materials are free to read; this does not confer MIT credit or a credential.",
     "region": null,
-    "free_portion": "Select an open lesson and build an answer key from an included example.",
+    "free_portion": "Course materials are free to read.",
     "upsell": null,
     "evidence_url": "https://ocw.mit.edu/"
   },

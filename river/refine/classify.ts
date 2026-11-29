@@ -336,15 +336,15 @@ export function classifyCandidate(
     spdx,
     code:
       rawCandidate.license?.code != null
-        ? sanitizePlainText(rawCandidate.license.code, 80)
+        ? sanitizePlainText(rawCandidate.license.code, 400)
         : spdx,
     weights:
       rawCandidate.license?.weights != null
-        ? sanitizePlainText(rawCandidate.license.weights, 80)
+        ? sanitizePlainText(rawCandidate.license.weights, 400)
         : null,
     content:
       rawCandidate.license?.content != null
-        ? sanitizePlainText(rawCandidate.license.content, 80)
+        ? sanitizePlainText(rawCandidate.license.content, 400)
         : null,
     commercial_use: inferCommercialUse(rawCandidate.license?.commercial_use, spdx, accessClass),
     evidence_url: licenseEvidenceCanon.ok

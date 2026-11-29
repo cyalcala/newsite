@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-png-to-jpg",
   "slug": "mcstumble-png-to-jpg",
   "title": "PNG to JPG Converter (Batch) · McStumble",
-  "summary": "Create a lighter JPEG delivery copy of an opaque PNG.",
+  "summary": "Free browser tool from the McStumble toolbox: PNG to JPG Converter (Batch).",
   "canonical_url": "https://mcstumble.com/tools/png-to-jpg",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Create a lighter JPEG delivery copy of an opaque PNG.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-l-i-tester",
   "slug": "mcstumble-l-i-tester",
   "title": "I or L Checker · McStumble",
-  "summary": "Check which characters in a label are capital I or lowercase L before choosing a typeface.",
+  "summary": "Free browser tool from the McStumble toolbox: I or L Checker.",
   "canonical_url": "https://mcstumble.com/tools/l-i-tester",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Check which characters in a label are capital I or lowercase L before choosing a typeface.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },

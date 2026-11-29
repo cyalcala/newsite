@@ -2,7 +2,7 @@
   "stable_id": "curated:mcstumble-csv-to-json",
   "slug": "mcstumble-csv-to-json",
   "title": "CSV to JSON Converter · McStumble",
-  "summary": "Turn a small inventory sheet into structured records for a prototype.",
+  "summary": "Free browser tool from the McStumble toolbox: CSV to JSON Converter.",
   "canonical_url": "https://mcstumble.com/tools/csv-to-json",
   "source_id": "mcstumble",
   "contributor": {
@@ -37,7 +37,7 @@
     "account_required": false,
     "cost_notes": "Listed in the publisher’s free browser toolbox. Large files and media processing depend on the browser and device.",
     "region": null,
-    "free_portion": "Turn a small inventory sheet into structured records for a prototype.",
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
     "upsell": null,
     "evidence_url": "https://mcstumble.com/tools"
   },
