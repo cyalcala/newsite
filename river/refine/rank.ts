@@ -17,8 +17,65 @@ export interface RankingConfig {
   momentum: { max_points: number };
 }
 
+function isFiniteInRange(v: unknown, min: number, max: number): v is number {
+  return typeof v === 'number' && Number.isFinite(v) && v >= min && v <= max;
+}
+
+export function validateRankingConfig(raw: unknown): RankingConfig {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) {
+    throw new Error('Invalid ranking config: expected object');
+  }
+  const c = raw as Record<string, unknown>;
+  if (!isFiniteInRange(c.rubric_weight, 0, 1)) {
+    throw new Error('Invalid ranking config: rubric_weight must be a finite number in 0..1');
+  }
+  const vb = c.verification_bonus as Record<string, unknown> | undefined;
+  if (!vb || typeof vb !== 'object' || Array.isArray(vb)) {
+    throw new Error('Invalid ranking config: verification_bonus must be an object');
+  }
+  for (const req of ['discovered', 'source_verified', 'editorially_curated', 'hands_on_tested']) {
+    if (!Object.hasOwn(vb, req)) throw new Error(`Invalid ranking config: verification_bonus.${req} is required`);
+  }
+  for (const [k, v] of Object.entries(vb)) {
+    if (!isFiniteInRange(v, 0, 30)) throw new Error(`Invalid ranking config: verification_bonus.${k} must be 0..30`);
+  }
+  if (!Array.isArray(c.recency_bonus)) {
+    throw new Error('Invalid ranking config: recency_bonus must be an array');
+  }
+  for (const band of c.recency_bonus) {
+    if (!band || typeof band !== 'object') throw new Error('Invalid ranking config: recency_bonus band must be object');
+    const b = band as Record<string, unknown>;
+    if (!Number.isInteger(b.max_age_days) || (b.max_age_days as number) < 1) {
+      throw new Error('Invalid ranking config: recency_bonus.max_age_days must be >= 1');
+    }
+    if (!isFiniteInRange(b.points, 0, 30)) {
+      throw new Error('Invalid ranking config: recency_bonus.points must be 0..30');
+    }
+    if (typeof b.label !== 'string' || !b.label.trim()) {
+      throw new Error('Invalid ranking config: recency_bonus.label must be non-empty');
+    }
+  }
+  const checkMod = (name: 'permanent_access' | 'trial_penalty', min: number, max: number) => {
+    const m = c[name] as Record<string, unknown> | undefined;
+    if (!m || typeof m !== 'object' || Array.isArray(m)) throw new Error(`Invalid ranking config: ${name} required`);
+    if (!Array.isArray(m.classes) || m.classes.some((x) => typeof x !== 'string' || !x.trim())) {
+      throw new Error(`Invalid ranking config: ${name}.classes must be string array`);
+    }
+    if (!isFiniteInRange(m.points, min, max)) {
+      throw new Error(`Invalid ranking config: ${name}.points must be ${min}..${max}`);
+    }
+  };
+  checkMod('permanent_access', 0, 30);
+  checkMod('trial_penalty', -50, 0);
+  const mom = c.momentum as Record<string, unknown> | undefined;
+  if (!mom || typeof mom !== 'object' || Array.isArray(mom) || !isFiniteInRange(mom.max_points, 0, 30)) {
+    throw new Error('Invalid ranking config: momentum.max_points must be 0..30');
+  }
+  return raw as RankingConfig;
+}
+
 /** Single source of truth for ranking weights: content/freebies/ranking.config.json. */
-export const RANKING_CONFIG: RankingConfig = rankingConfigJson as unknown as RankingConfig;
+export const RANKING_CONFIG: RankingConfig = validateRankingConfig(rankingConfigJson);
 
 export interface MomentumHistoryPoint {
   observed_at: string;
@@ -157,6 +214,7 @@ export interface RankBreakdown {
 
 /** Itemised, human-readable explanation. rankResource() is a thin wrapper over this. */
 export function explainRank(input: RankResourceInput, config: RankingConfig = RANKING_CONFIG): RankBreakdown {
+  const safeConfig = config === RANKING_CONFIG ? config : validateRankingConfig(config);
   const nowMs =
     input.now === undefined
       ? Date.now()
@@ -169,12 +227,12 @@ export function explainRank(input: RankResourceInput, config: RankingConfig = RA
     : 0;
   const reasons: string[] = [];
   const components: RankComponent[] = [];
-  const rubricPoints = rubricTotal * config.rubric_weight;
+  const rubricPoints = rubricTotal * safeConfig.rubric_weight;
   let score = rubricPoints;
   reasons.push(`Quality rubric ${rubricTotal}/100`);
-  components.push({ key: 'rubric', label: `Quality rubric ${rubricTotal}/100 x ${config.rubric_weight}`, points: rubricPoints });
+  components.push({ key: 'rubric', label: `Quality rubric ${rubricTotal}/100 x ${safeConfig.rubric_weight}`, points: rubricPoints });
 
-  const verBonus = config.verification_bonus[input.verificationLevel] ?? config.verification_bonus.discovered ?? 2;
+  const verBonus = safeConfig.verification_bonus[input.verificationLevel] ?? safeConfig.verification_bonus.discovered ?? 2;
   score += verBonus;
   reasons.push(`Verification level: ${input.verificationLevel}`);
   components.push({ key: 'verification', label: `Verification level: ${input.verificationLevel}`, points: verBonus });
@@ -183,7 +241,7 @@ export function explainRank(input: RankResourceInput, config: RankingConfig = RA
     const updMs = Date.parse(input.upstreamUpdatedAt);
     if (Number.isFinite(updMs) && Number.isFinite(nowMs)) {
       const ageDays = Math.max(0, (nowMs - updMs) / 86_400_000);
-      const band = [...config.recency_bonus]
+      const band = [...safeConfig.recency_bonus]
         .sort((a, b) => a.max_age_days - b.max_age_days)
         .find((b) => ageDays <= b.max_age_days);
       if (band) {
@@ -194,14 +252,14 @@ export function explainRank(input: RankResourceInput, config: RankingConfig = RA
     }
   }
 
-  if (config.permanent_access.classes.includes(input.accessClass)) {
-    score += config.permanent_access.points;
+  if (safeConfig.permanent_access.classes.includes(input.accessClass)) {
+    score += safeConfig.permanent_access.points;
     reasons.push(`Permanent/open access (${input.accessClass})`);
-    components.push({ key: 'access', label: `Permanent/open access (${input.accessClass})`, points: config.permanent_access.points });
-  } else if (config.trial_penalty.classes.includes(input.accessClass)) {
-    score += config.trial_penalty.points;
+    components.push({ key: 'access', label: `Permanent/open access (${input.accessClass})`, points: safeConfig.permanent_access.points });
+  } else if (safeConfig.trial_penalty.classes.includes(input.accessClass)) {
+    score += safeConfig.trial_penalty.points;
     reasons.push('Free trial opt-in modifier applied');
-    components.push({ key: 'access', label: 'Free trial opt-in modifier applied', points: config.trial_penalty.points });
+    components.push({ key: 'access', label: 'Free trial opt-in modifier applied', points: safeConfig.trial_penalty.points });
   }
 
   if (
@@ -211,8 +269,8 @@ export function explainRank(input: RankResourceInput, config: RankingConfig = RA
   ) {
     const safeMomentum = Math.min(100, Math.max(0, input.momentum.momentum_score));
     const momentumBonus = Math.min(
-      config.momentum.max_points,
-      Math.round((safeMomentum / 100) * config.momentum.max_points * 100) / 100
+      safeConfig.momentum.max_points,
+      Math.round((safeMomentum / 100) * safeConfig.momentum.max_points * 100) / 100
     );
     score += momentumBonus;
     reasons.push(`Documented ${input.momentum.momentum_window_days}d momentum (${safeMomentum}/100)`);
@@ -223,7 +281,8 @@ export function explainRank(input: RankResourceInput, config: RankingConfig = RA
     });
   }
 
-  const clamped = Math.min(100, Math.max(0, Math.round(score * 100) / 100));
+  const safeScore = Number.isFinite(score) ? score : 0;
+  const clamped = Math.min(100, Math.max(0, Math.round(safeScore * 100) / 100));
   return { score: clamped, reasons, components };
 }
 

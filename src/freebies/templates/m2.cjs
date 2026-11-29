@@ -22,11 +22,11 @@ function rankWhy(resource) {
   return `Rank ${rank.score}/100 from ${reasons}`;
 }
 
-function cardList(resources, why) {
+function cardList(resources, why, moreHref = '/freebies/catalog/', moreLabel = 'Browse full catalog') {
   const shown = resources.slice(0, DISPLAY_LIMIT);
   const cards = shown.map((r) => renderResourceGlanceCard(r, { reason: `${why} ${rankWhy(r)}` })).join('\n');
   const more = resources.length > shown.length
-    ? `<p class="river-panel-meta">Showing the top ${shown.length} of ${resources.length}, ordered by rank then name. The full list is in the machine-readable data files.</p>`
+    ? `<p class="river-panel-meta">Showing the top ${shown.length} of ${resources.length}, ordered by rank then name. <a href="${escapeAttr(moreHref)}">${escapeHtml(moreLabel)} →</a> or inspect the <a href="/freebies/data/quick-wins.json">machine-readable JSON</a>.</p>`
     : '';
   return `<div class="river-card-grid">${cards}</div>${more}`;
 }
@@ -41,11 +41,12 @@ function criteriaBlock(rule, caveat) {
 
 function renderEffortIndexPage(data) {
   const m2 = data.m2;
+  const unclassifiedCount = m2.effort.unclassified ? m2.effort.unclassified.length : 0;
   const cards = m2.modes.map((m) => {
     const n = m2.effort.members.get(m.slug).length;
     return `<article class="river-editorial-panel">
     <div class="river-card-badges"><span class="river-badge river-badge-info">${escapeHtml(m.time_label)}</span><span class="river-badge river-badge-neutral">${n} resources</span></div>
-    <h3><a href="/freebies/effort/${escapeAttr(m.slug)}/">${escapeHtml(m.title)}</a></h3>
+    <h2 class="river-m2-h"><a href="/freebies/effort/${escapeAttr(m.slug)}/">${escapeHtml(m.title)}</a></h2>
     <p>${escapeHtml(m.summary)}</p>
     <p class="river-panel-meta">${escapeHtml(m.caveat)}</p>
     <div class="river-card-actions">
@@ -54,9 +55,16 @@ function renderEffortIndexPage(data) {
     </div>
   </article>`;
   }).join('');
+  const unclassifiedNote = unclassifiedCount > 0
+    ? `<div class="river-m2-criteria">
+    <h2>Unclassified / depends on setup (${unclassifiedCount} resources)</h2>
+    <p class="river-panel-meta">${unclassifiedCount} catalog entries (such as GPU-required desktop tools, mixed-setup apps with unknown GPU need, or community forums) are intentionally left out of the five estimated bands above rather than guessing an effort level. <a href="/freebies/catalog/">Browse the full catalog</a> or see <code>unclassified_ids</code> in <a href="/freebies/data/effort.json">effort.json</a>.</p>
+  </div>`
+    : '';
   const body = `${header('Effort modes', 'river-effort-heading', 'Pick by the time you have', m2.effortDoc.method_note || 'Choose how much effort you can spend.')}
 <section class="river-section"><div class="river-container"><div class="river-editorial-grid">${cards}</div>
-<p class="river-panel-meta">Modes can overlap: a resource appears in every band whose rule it satisfies. See also <a href="/freebies/quick-wins/">quick-win collections</a>.</p></div></section>`;
+<p class="river-panel-meta">Modes can overlap: a resource appears in every band whose rule it satisfies. See also <a href="/freebies/quick-wins/">quick-win collections</a>.</p>
+${unclassifiedNote}</div></section>`;
   return renderRiverPageShell({
     currentPath: '/freebies/effort/', activeNav: 'effort',
     title: 'Effort modes — instant to weekend to project',
@@ -71,7 +79,7 @@ function renderEffortModePage(mode, data) {
 <section class="river-section"><div class="river-container">
   ${criteriaBlock(mode.rule, mode.caveat)}
   <h2>${list.length} matching resources</h2>
-  ${list.length ? cardList(list, `Matches the ${mode.title} rule.`) : '<p>No catalog resources currently satisfy this rule.</p>'}
+  ${list.length ? cardList(list, `Matches the ${mode.title} rule.`, `/freebies/catalog/?effort=${encodeURIComponent(mode.slug)}`, `Browse all ${list.length} in catalog`) : '<p>No catalog resources currently satisfy this rule.</p>'}
   <p><a class="river-text-link" href="/freebies/catalog/?effort=${escapeAttr(mode.slug)}">Filter the full catalog by this mode →</a> · <a class="river-text-link" href="/freebies/effort/">All effort modes</a></p>
 </div></section>`;
   return renderRiverPageShell({
@@ -87,7 +95,7 @@ function renderQuickWinsIndexPage(data) {
     const n = m2.collectionMembers.get(c.slug).length;
     return `<article class="river-editorial-panel">
     <div class="river-card-badges"><span class="river-badge river-badge-neutral">${n} resources</span></div>
-    <h3><a href="/freebies/quick-wins/${escapeAttr(c.slug)}/">${escapeHtml(c.title)}</a></h3>
+    <h2 class="river-m2-h"><a href="/freebies/quick-wins/${escapeAttr(c.slug)}/">${escapeHtml(c.title)}</a></h2>
     <p>${escapeHtml(c.summary)}</p>
     <p class="river-panel-meta">${escapeHtml(c.caveat)}</p>
     <div class="river-card-actions"><a class="river-btn river-btn-primary" href="/freebies/quick-wins/${escapeAttr(c.slug)}/">Open collection</a></div>
@@ -108,7 +116,7 @@ function renderQuickWinPage(c, data) {
 <section class="river-section"><div class="river-container">
   ${criteriaBlock(c.rule, c.caveat)}
   <h2>${list.length} matching resources</h2>
-  ${list.length ? cardList(list, `Qualifies: ${describeRule(c.rule)}.`) : '<p>No catalog resources currently satisfy this rule.</p>'}
+  ${list.length ? cardList(list, `Qualifies: ${describeRule(c.rule)}.`, '/freebies/catalog/?sort=useful', 'Browse top-ranked catalog items') : '<p>No catalog resources currently satisfy this rule.</p>'}
   <p><a class="river-text-link" href="/freebies/quick-wins/">All quick-win collections</a></p>
 </div></section>`;
   return renderRiverPageShell({
@@ -135,6 +143,7 @@ function tradeoffRow(o) {
 function tradeoffTable(alt) {
   return `<div class="river-m2-table-wrap" tabindex="0" role="region" aria-label="Free options for ${escapeAttr(alt.paid_tool)}">
   <table class="river-m2-table">
+    <caption class="river-sr-only">Free catalog options compared for ${escapeHtml(alt.paid_tool)}</caption>
     <thead><tr><th scope="col">Free option</th><th scope="col">Access</th><th scope="col">Limits</th><th scope="col">Paid upsell</th><th scope="col">Sign-up</th><th scope="col">Setup / hardware</th><th scope="col">Commercial use; licence</th></tr></thead>
     <tbody>${alt.resolvedOptions.map(tradeoffRow).join('')}</tbody>
   </table></div>`;
@@ -184,10 +193,14 @@ function renderAlternativePage(alt) {
   });
 }
 
+function rankingTable(caption, colA, colB, items) {
+  const bodyRows = items.map((r) => `<tr><th scope="row">${escapeHtml(r[0])}</th><td>${escapeHtml(r[1])}</td></tr>`).join('');
+  return `<table class="river-m2-table"><caption class="river-sr-only">${escapeHtml(caption)}</caption><thead><tr><th scope="col">${escapeHtml(colA)}</th><th scope="col">${escapeHtml(colB)}</th></tr></thead><tbody>${bodyRows}</tbody></table>`;
+}
+
 function renderRankingPage(data) {
   const cfg = data.m2.ranking;
   if (!cfg) return null;
-  const rows = (items) => items.map((r) => `<tr><th scope="row">${escapeHtml(r[0])}</th><td>${escapeHtml(r[1])}</td></tr>`).join('');
   const ver = Object.entries(cfg.verification_bonus).map(([k, v]) => [k.replace(/_/g, ' '), `+${v}`]);
   const rec = cfg.recency_bonus.map((b) => [b.label, `+${b.points}`]);
   const access = [
@@ -198,11 +211,11 @@ function renderRankingPage(data) {
   const rubric = cfg.rubric_components.map((c) => [c.key.replace(/_/g, ' '), `max ${c.max}`]);
   const body = `${header('Transparent ranking', 'river-rank-heading', 'How resources are ranked', cfg.description)}
 <section class="river-section"><div class="river-container">
-  <p>Score = quality rubric (0-100) × <strong>${escapeHtml(String(cfg.rubric_weight))}</strong> + the bonuses below, clamped to 0-100. Config version <code>${escapeHtml(cfg.version)}</code>, published as <a href="/freebies/data/ranking.json">ranking.json</a>. Every resource detail page lists its own "Why ranked" reasons.</p>
-  <h2>Rubric components (sum to 100)</h2><table class="river-m2-table"><tbody>${rows(rubric)}</tbody></table>
-  <h2>Verification level bonus</h2><table class="river-m2-table"><tbody>${rows(ver)}</tbody></table>
-  <h2>Recency of upstream update</h2><table class="river-m2-table"><tbody>${rows(rec)}</tbody></table>
-  <h2>Access and momentum</h2><table class="river-m2-table"><tbody>${rows(access)}</tbody></table>
+  <p>Score = quality rubric (0-100) × <strong>${escapeHtml(String(cfg.rubric_weight))}</strong> + the bonuses below, clamped to 0-100. Config version <code>${escapeHtml(cfg.version)}</code>, published as <a href="/freebies/data/ranking.json">ranking.json</a>. Every resource detail page lists its own "Why ranked" reasons. During catalog refinement, each resource's <code>rubric.total</code> is scored across the 100-point rubric below and scaled by <code>${escapeHtml(String(cfg.rubric_weight))}</code>.</p>
+  <h2>Rubric components (sum to 100)</h2>${rankingTable('Rubric components summing to 100', 'Component', 'Max points', rubric)}
+  <h2>Verification level bonus</h2>${rankingTable('Verification level bonus points', 'Verification level', 'Points', ver)}
+  <h2>Recency of upstream update</h2>${rankingTable('Recency bonus bands', 'Recency band', 'Points', rec)}
+  <h2>Access and momentum</h2>${rankingTable('Access and momentum modifiers', 'Signal', 'Points', access)}
   <h2>Never used</h2><ul>${cfg.never_used.map((x) => `<li>${escapeHtml(x)}</li>`).join('')}</ul>
 </div></section>`;
   return renderRiverPageShell({

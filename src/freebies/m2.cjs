@@ -39,10 +39,11 @@ function byRankThenSlug(a, b) {
   return rankOf(b) - rankOf(a) || a.slug.localeCompare(b.slug);
 }
 
-/** Returns Map(stable_id -> string[] effort slugs) and modeMembers Map(slug -> resource[]). */
+/** Returns Map(stable_id -> string[] effort slugs), modeMembers Map(slug -> resource[]), and unclassified resource[]. */
 function computeEffort(resources, modes) {
   const perResource = new Map();
   const members = new Map();
+  const unclassified = [];
   for (const mode of modes) members.set(mode.slug, []);
   for (const r of resources) {
     const hit = [];
@@ -53,9 +54,11 @@ function computeEffort(resources, modes) {
       }
     }
     perResource.set(r.stable_id, hit);
+    if (hit.length === 0) unclassified.push(r);
   }
   for (const list of members.values()) list.sort(byRankThenSlug);
-  return { perResource, members };
+  unclassified.sort(byRankThenSlug);
+  return { perResource, members, unclassified };
 }
 
 function computeCollections(resources, collections, perResourceEffort) {
@@ -116,6 +119,87 @@ function effortRefs(rule, depth = 0) {
   return rule.field === 'effort' && Array.isArray(rule.value) ? rule.value : [];
 }
 
+function isFiniteRange(v, min, max) {
+  return typeof v === 'number' && Number.isFinite(v) && v >= min && v <= max;
+}
+
+function validateRankingConfig(r) {
+  const issues = [];
+  if (!r || typeof r !== 'object' || Array.isArray(r)) {
+    return ['ranking.config.json: must be an object'];
+  }
+  if (!isFiniteRange(r.rubric_weight, 0, 1)) {
+    issues.push('ranking.config.json: rubric_weight must be a finite number in 0..1');
+  }
+  const vb = r.verification_bonus;
+  if (!vb || typeof vb !== 'object' || Array.isArray(vb)) {
+    issues.push('ranking.config.json: verification_bonus object is required');
+  } else {
+    for (const k of ['discovered', 'source_verified', 'editorially_curated', 'hands_on_tested']) {
+      if (!Object.hasOwn(vb, k)) issues.push(`ranking.config.json: verification_bonus.${k} is required`);
+    }
+    for (const [k, v] of Object.entries(vb)) {
+      if (!isFiniteRange(v, 0, 30)) issues.push(`ranking.config.json: verification_bonus.${k} must be 0..30`);
+    }
+  }
+  if (!Array.isArray(r.recency_bonus) || r.recency_bonus.length === 0) {
+    issues.push('ranking.config.json: recency_bonus must be a non-empty array');
+  } else {
+    r.recency_bonus.forEach((b, idx) => {
+      if (!b || typeof b !== 'object') { issues.push(`ranking.config.json: recency_bonus[${idx}] invalid`); return; }
+      if (!Number.isInteger(b.max_age_days) || b.max_age_days < 1) {
+        issues.push(`ranking.config.json: recency_bonus[${idx}].max_age_days must be >= 1`);
+      }
+      if (!isFiniteRange(b.points, 0, 30)) {
+        issues.push(`ranking.config.json: recency_bonus[${idx}].points must be 0..30`);
+      }
+      if (typeof b.label !== 'string' || !b.label.trim()) {
+        issues.push(`ranking.config.json: recency_bonus[${idx}].label required`);
+      }
+    });
+  }
+  const checkClassMod = (name, minPts, maxPts) => {
+    const obj = r[name];
+    if (!obj || typeof obj !== 'object' || Array.isArray(obj)) {
+      issues.push(`ranking.config.json: ${name} object is required`);
+      return;
+    }
+    if (!Array.isArray(obj.classes) || obj.classes.length === 0 || obj.classes.some((c) => typeof c !== 'string' || !c.trim())) {
+      issues.push(`ranking.config.json: ${name}.classes must be a non-empty string array`);
+    }
+    if (!isFiniteRange(obj.points, minPts, maxPts)) {
+      issues.push(`ranking.config.json: ${name}.points must be ${minPts}..${maxPts}`);
+    }
+  };
+  checkClassMod('permanent_access', 0, 30);
+  checkClassMod('trial_penalty', -50, 0);
+  if (!r.momentum || typeof r.momentum !== 'object' || Array.isArray(r.momentum)) {
+    issues.push('ranking.config.json: momentum object is required');
+  } else if (!isFiniteRange(r.momentum.max_points, 0, 30)) {
+    issues.push('ranking.config.json: momentum.max_points must be 0..30');
+  }
+  if (!Array.isArray(r.rubric_components) || r.rubric_components.length === 0) {
+    issues.push('ranking.config.json: rubric_components must be a non-empty array');
+  } else {
+    let sum = 0;
+    r.rubric_components.forEach((c, idx) => {
+      if (!c || typeof c !== 'object' || typeof c.key !== 'string' || !c.key.trim()) {
+        issues.push(`ranking.config.json: rubric_components[${idx}].key required`);
+      }
+      if (!c || !Number.isInteger(c.max) || c.max < 1) {
+        issues.push(`ranking.config.json: rubric_components[${idx}].max must be a positive integer`);
+      } else {
+        sum += c.max;
+      }
+    });
+    if (sum !== 100) issues.push(`ranking.config.json: rubric component maxima sum to ${sum}, expected 100`);
+  }
+  if (!Array.isArray(r.never_used) || r.never_used.length === 0 || r.never_used.some((x) => typeof x !== 'string' || !x.trim())) {
+    issues.push('ranking.config.json: never_used must list non-empty excluded signals');
+  }
+  return issues;
+}
+
 function validateM2Content(content, resourcesBySlug) {
   const issues = [];
   const seen = new Set();
@@ -163,14 +247,7 @@ function validateM2Content(content, resourcesBySlug) {
       });
     }
   });
-  const r = content.ranking;
-  if (!r) issues.push('ranking.config.json: missing');
-  else {
-    if (typeof r.rubric_weight !== 'number' || r.rubric_weight < 0 || r.rubric_weight > 1) issues.push('ranking.config.json: rubric_weight must be 0..1');
-    const rubricMax = (r.rubric_components || []).reduce((s, c) => s + c.max, 0);
-    if (rubricMax !== 100) issues.push(`ranking.config.json: rubric component maxima sum to ${rubricMax}, expected 100`);
-    if (!Array.isArray(r.never_used) || r.never_used.length === 0) issues.push('ranking.config.json: never_used must list excluded signals');
-  }
+  issues.push(...validateRankingConfig(content.ranking));
   return issues;
 }
 
@@ -185,10 +262,13 @@ function buildM2(contentDir, resources, bySlug) {
 
 function buildM2Artifacts(m2) {
   const ids = (list) => list.map((r) => r.stable_id);
+  const unclassified = m2.effort.unclassified || [];
   return {
     effort: {
       schema_version: '1.0.0',
       method_note: m2.effortDoc.method_note || null,
+      unclassified_count: unclassified.length,
+      unclassified_ids: ids(unclassified),
       modes: m2.modes.map((m) => ({
         slug: m.slug, title: m.title, time_label: m.time_label, summary: m.summary, caveat: m.caveat,
         criteria: describeRule(m.rule), rule: m.rule, count: m.slug ? m2.effort.members.get(m.slug).length : 0,
@@ -223,6 +303,7 @@ module.exports = {
   computeCollections,
   deriveTradeoffs,
   resolveAlternatives,
+  validateRankingConfig,
   validateM2Content,
   buildM2,
   buildM2Artifacts

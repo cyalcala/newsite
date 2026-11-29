@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-import { explainRank, rankResource, RANKING_CONFIG } from '../../../river/refine/rank.ts';
+import { explainRank, rankResource, validateRankingConfig, RANKING_CONFIG } from '../../../river/refine/rank.ts';
 import type { RubricBreakdown } from '../../../river/refine/rank.ts';
 
 const rubric = (total: number): RubricBreakdown => ({
@@ -35,6 +35,14 @@ test('changing a weight in the config changes the score (ranking is configurable
   assert.equal(explainRank(base, tweaked).score, rankResource(base).score - 10);
   const noRecency = { ...RANKING_CONFIG, recency_bonus: [] };
   assert.equal(explainRank(base, noRecency).score, rankResource(base).score - 10);
+});
+
+test('validateRankingConfig rejects NaN, out-of-bounds weights, and missing sections', () => {
+  assert.throws(() => validateRankingConfig({ ...RANKING_CONFIG, rubric_weight: Number.NaN }));
+  assert.throws(() => explainRank(base, { ...RANKING_CONFIG, rubric_weight: Number.NaN }));
+  assert.throws(() => validateRankingConfig({ ...RANKING_CONFIG, verification_bonus: { ...RANKING_CONFIG.verification_bonus, discovered: -1 } }));
+  assert.throws(() => validateRankingConfig({ ...RANKING_CONFIG, trial_penalty: { classes: ['free_trial'], points: 10 } }));
+  assert.throws(() => validateRankingConfig({ ...RANKING_CONFIG, momentum: { max_points: 999 } }));
 });
 
 test('trial penalty applies, momentum is only counted with a documented window, score clamps to 0..100', () => {

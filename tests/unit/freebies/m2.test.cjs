@@ -18,18 +18,30 @@ const m2 = data.m2;
 
 // ---- rules engine ---------------------------------------------------------
 
-test('rules: unknown/null values never satisfy positive predicates', () => {
-  const r = { requirements: { phone_friendly: null }, access: { account_required: null } };
+test('rules: unknown/null values never satisfy positive predicates or not-wrapped unknowns', () => {
+  const r = { requirements: { phone_friendly: null }, access: { account_required: null, registration_required: null, cost_notes: null } };
   assert.equal(evaluateRule(r, { field: 'requirements.phone_friendly', op: 'is_true' }), false);
   assert.equal(evaluateRule(r, { field: 'requirements.phone_friendly', op: 'is_false' }), false);
   assert.equal(evaluateRule(r, { field: 'access.account_required', op: 'eq', value: false }), false);
   assert.equal(evaluateRule(r, { field: 'access.account_required', op: 'not_in', value: ['x'] }), false);
   assert.equal(evaluateRule({}, { field: 'requirements.phone_friendly', op: 'is_true' }), false);
+  assert.equal(evaluateRule(r, { not: { field: 'access.registration_required', op: 'is_true' } }), false);
+  assert.equal(evaluateRule(r, { field: 'access.cost_notes', op: 'not_contains', value: 'not offer' }), false);
+  let deep = { field: 'access.class', op: 'eq', value: 'freemium' };
+  for (let i = 0; i < 10; i += 1) deep = { not: deep };
+  assert.equal(evaluateRule({ access: { class: 'osi_open_source' } }, deep), false);
 });
 
-test('rules: combinators, contains, includes_any and fail-closed on malformed rules', () => {
+test('rules: combinators, contains, not_contains, includes_any and fail-closed on malformed rules', () => {
   const r = { access: { cost_notes: 'No Credit Card required', class: 'osi_open_source' }, resource_type: 'tool' };
   assert.equal(evaluateRule(r, { field: 'access.cost_notes', op: 'contains', value: 'no credit card' }), true);
+  assert.equal(evaluateRule(r, { field: 'access.cost_notes', op: 'not_contains', value: 'not offer no credit card' }), true);
+  assert.equal(evaluateRule({ access: { cost_notes: 'Does not offer no credit card tier' } }, {
+    all: [
+      { field: 'access.cost_notes', op: 'contains', value: 'no credit card' },
+      { field: 'access.cost_notes', op: 'not_contains', value: 'not offer no credit card' }
+    ]
+  }), false);
   assert.equal(evaluateRule(r, { all: [{ field: 'resource_type', op: 'eq', value: 'tool' }, { not: { field: 'access.class', op: 'eq', value: 'freemium' } }] }), true);
   assert.equal(evaluateRule(r, { any: [] }), false);
   assert.equal(evaluateRule(r, { all: [] }), false);
@@ -124,15 +136,21 @@ test('effort: client filter and query parsing honour the effort param', () => {
 
 test('quick wins: collections only contain resources that positively satisfy the recorded facts', () => {
   const get = (slug) => m2.collectionMembers.get(slug);
-  for (const r of get('works-on-a-phone')) assert.strictEqual(r.requirements.phone_friendly, true);
+  for (const r of get('works-on-a-phone')) {
+    assert.strictEqual(r.requirements.phone_friendly, true);
+    assert.ok(r.requirements.os.some((o) => ['android', 'ios', 'web', 'browser', 'cross_platform'].includes(o)), r.slug);
+  }
   for (const r of get('no-signup')) {
     assert.strictEqual(r.access.registration_required, false);
     assert.strictEqual(r.access.account_required, false);
+    assert.ok(['web_browser', 'web browser', 'web_docs', 'desktop_or_mobile_app'].includes(r.requirements.setup), r.slug);
+    assert.doesNotMatch([r.access.cost_notes, r.access.limits, r.access.upsell].join(' '), /api key/i, r.slug);
   }
   for (const r of get('commercial-use-allowed')) assert.equal(r.license.commercial_use, 'allowed');
   for (const r of get('phone-no-signup')) {
     assert.strictEqual(r.requirements.phone_friendly, true);
     assert.strictEqual(r.access.account_required, false);
+    assert.ok(r.requirements.os.some((o) => ['android', 'ios', 'web', 'browser', 'cross_platform'].includes(o)), r.slug);
   }
   assert.ok(get('no-credit-card').length >= 1);
   for (const r of get('no-credit-card')) assert.match(r.access.cost_notes, /no credit card/i);
@@ -205,12 +223,18 @@ test('validateM2Content passes on shipped content and fails on broken content', 
   broken.alternatives[0].options.push({ resource: 'not-a-real-resource' });
   broken.alternatives[1].slug = broken.alternatives[0].slug;
   broken.ranking.rubric_components[0].max = 99;
+  broken.ranking.verification_bonus.discovered = -5;
+  broken.ranking.trial_penalty.points = 20;
+  broken.ranking.momentum.max_points = 999;
   const issues = m2lib.validateM2Content(broken, data.eligibleBySlug);
   assert.ok(issues.some((i) => /unknown field/.test(i)));
   assert.ok(issues.some((i) => /unknown effort mode "ghost-mode"/.test(i)));
   assert.ok(issues.some((i) => /not-a-real-resource/.test(i)));
   assert.ok(issues.some((i) => /duplicate slug/.test(i)));
   assert.ok(issues.some((i) => /sum to/.test(i)));
+  assert.ok(issues.some((i) => /verification_bonus\.discovered/.test(i)));
+  assert.ok(issues.some((i) => /trial_penalty\.points/.test(i)));
+  assert.ok(issues.some((i) => /momentum\.max_points/.test(i)));
 });
 
 test('validate-freebies reports M2 content problems from a copied content tree', () => {

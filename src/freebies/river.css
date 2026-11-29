@@ -2105,7 +2105,7 @@ body.river-motion-paused .river-hero-water {
   min-height: 44px;
   padding: 8px 12px;
   border-radius: 8px;
-  border: 1px solid rgb(20 25 31 / 24%);
+  border: 1px solid rgb(20 25 31 / 52%);
   background: var(--river-surface);
   color: var(--river-ink);
   font-family: inherit;

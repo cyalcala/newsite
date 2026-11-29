@@ -1,6 +1,40 @@
 {
   "schema_version": "1.0.0",
   "method_note": "Effort is estimated from recorded setup type, account requirements and resource type. The catalog stores no per-resource timing, so these are honest bands, not timed tests.",
+  "unclassified_count": 31,
+  "unclassified_ids": [
+    "github:upscayl/upscayl",
+    "github:invoke-ai/InvokeAI",
+    "curated:comfyui-official-forum",
+    "curated:n8n-community-forum",
+    "curated:mixkit",
+    "curated:boboto-va-community",
+    "curated:dan-koe-letters",
+    "curated:nate-herk-ai-automation-society",
+    "curated:sifu-yik-substack",
+    "curated:bens-bites",
+    "github:lllyasviel/Fooocus",
+    "github:xinntao/Real-ESRGAN",
+    "curated:ai-automation-agency-hub",
+    "curated:handbrake",
+    "curated:inkscape",
+    "curated:krita",
+    "curated:langflow",
+    "curated:libreoffice",
+    "curated:vlc",
+    "curated:ai-stack-exchange",
+    "curated:eleutherai-community",
+    "curated:huggingface-discussions",
+    "curated:kaggle-discussions",
+    "curated:openai-developer-community",
+    "curated:pytorch-discuss",
+    "curated:davinci-resolve-free",
+    "curated:freesound",
+    "curated:the-rundown-ai-guides",
+    "curated:vibe-coders-ph",
+    "curated:curious-refuge",
+    "curated:zotero"
+  ],
   "modes": [
     {
       "slug": "instant",
@@ -137,7 +171,7 @@
     {
       "slug": "five-minute",
       "title": "5-minute",
-      "time_label": "About 5 minutes",
+      "time_label": "Typically ~5 minutes",
       "summary": "Browser or notebook resources where a free sign-up or account is recorded. No install, usually one short setup step.",
       "caveat": "Sign-up time and any free-tier limits vary; read the limits on each resource before relying on it.",
       "criteria": "setup type is web browser or web browser or web or notebooks or colab or local AND (account required is recorded as yes OR registration required is recorded as yes) AND resource type is tool or prompt or template or free guide or tutorial or workflow or model",
@@ -210,7 +244,7 @@
     {
       "slug": "hour",
       "title": "One hour",
-      "time_label": "About an hour",
+      "time_label": "Typically ~1 hour setup",
       "summary": "Install-and-try desktop apps and command-line tools that are not recorded as needing a GPU.",
       "caveat": "Install time and hardware needs vary. GPU need must be recorded as not required; unknown does not qualify.",
       "criteria": "setup type is desktop installer or desktop installer or local cli or pip or desktop install or desktop or mobile app AND GPU required is recorded as no AND resource type is tool or workflow or model or free guide or tutorial or template",
@@ -273,9 +307,9 @@
     {
       "slug": "weekend",
       "title": "Weekend",
-      "time_label": "A weekend of focused learning",
+      "time_label": "Multi-hour / weekend study",
       "summary": "Courses, tutorials, pathways and certification routes that reward sustained study.",
-      "caveat": "Course length is not recorded in the catalog. Check each provider's own syllabus for hours.",
+      "caveat": "Course length is not recorded in the catalog (single tutorials may take less time). Check each provider's own syllabus for hours.",
       "criteria": "resource type is public course or free certification opportunity or professional pathway or tutorial",
       "rule": {
         "any": [
@@ -332,7 +366,7 @@
     {
       "slug": "project-agent",
       "title": "Project / agent",
-      "time_label": "A project or an agent build",
+      "time_label": "Project or agent build",
       "summary": "Repositories, models and self-hosted or API-driven stacks for building something real, including agents and automations.",
       "caveat": "Expect setup work, your own compute or API keys, and licence checks before client use.",
       "criteria": "resource type is repo or model or workflow OR setup type is docker self hosted or web or docker or web or self hosted or local python pkg or local python ui or local python weights or local node or ide extension or local db extension or account and api token or account and api key",

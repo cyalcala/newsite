@@ -12,40 +12,54 @@
     },
     {
       "slug": "no-signup",
-      "title": "No sign-up",
-      "summary": "Both registration and account are recorded as not required.",
-      "caveat": "Recorded at last verification. Open-source repos still need a download or install.",
+      "title": "No sign-up (open in browser or app)",
+      "summary": "Browser-based tools, docs, and apps where both registration and account are recorded as not required and no install or API key is needed.",
+      "caveat": "Recorded at last verification. Downloadable open-source repos and CLI tools without accounts are listed separately in Project / agent mode and the full catalog.",
       "rule": {
         "all": [
           { "field": "access.registration_required", "op": "is_false" },
-          { "field": "access.account_required", "op": "is_false" }
+          { "field": "access.account_required", "op": "is_false" },
+          { "field": "requirements.setup", "op": "in", "value": ["web_browser", "web browser", "web_docs", "desktop_or_mobile_app"] }
         ]
       }
     },
     {
       "slug": "no-credit-card",
       "title": "No credit card stated",
-      "summary": "Only resources whose recorded cost notes explicitly say no credit card is required.",
+      "summary": "Only resources whose recorded cost notes explicitly state that no credit card is required.",
       "caveat": "Deliberately narrow: the catalog does not record card requirements as a field, so absence of a statement is not treated as proof.",
-      "rule": { "field": "access.cost_notes", "op": "contains", "value": "no credit card" }
+      "rule": {
+        "all": [
+          { "field": "access.cost_notes", "op": "contains", "value": "no credit card" },
+          { "field": "access.cost_notes", "op": "not_contains", "value": "not offer no credit card" },
+          { "field": "access.cost_notes", "op": "not_contains", "value": "not no credit card" }
+        ]
+      }
     },
     {
       "slug": "works-on-a-phone",
       "title": "Works on a phone",
-      "summary": "Phone friendliness is recorded as yes.",
-      "caveat": "Resources with unknown phone support are excluded, not guessed.",
-      "rule": { "field": "requirements.phone_friendly", "op": "is_true" }
+      "summary": "Phone friendliness is recorded as yes AND supported OS includes web, Android, iOS, browser, or cross-platform.",
+      "caveat": "Desktop/laptop-only records and resources with unknown phone support are excluded, not guessed.",
+      "rule": {
+        "all": [
+          { "field": "requirements.phone_friendly", "op": "is_true" },
+          { "field": "requirements.os", "op": "includes_any", "value": ["android", "ios", "web", "browser", "cross_platform"] }
+        ]
+      }
     },
     {
       "slug": "phone-no-signup",
       "title": "Phone, no sign-up",
-      "summary": "Recorded phone-friendly and recorded as needing no registration or account.",
-      "caveat": "Both facts must be recorded; unknowns are excluded.",
+      "summary": "Phone-compatible browser/app resources recorded as needing no registration or account.",
+      "caveat": "OS support, phone friendliness, and no-account facts must all be recorded; unknowns and desktop-only installs are excluded.",
       "rule": {
         "all": [
           { "field": "requirements.phone_friendly", "op": "is_true" },
+          { "field": "requirements.os", "op": "includes_any", "value": ["android", "ios", "web", "browser", "cross_platform"] },
           { "field": "access.registration_required", "op": "is_false" },
-          { "field": "access.account_required", "op": "is_false" }
+          { "field": "access.account_required", "op": "is_false" },
+          { "field": "requirements.setup", "op": "in", "value": ["web_browser", "web browser", "web_docs", "desktop_or_mobile_app"] }
         ]
       }
     },

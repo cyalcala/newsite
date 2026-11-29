@@ -22,7 +22,7 @@
     {
       "slug": "five-minute",
       "title": "5-minute",
-      "time_label": "About 5 minutes",
+      "time_label": "Typically ~5 minutes",
       "order": 2,
       "summary": "Browser or notebook resources where a free sign-up or account is recorded. No install, usually one short setup step.",
       "caveat": "Sign-up time and any free-tier limits vary; read the limits on each resource before relying on it.",
@@ -40,7 +40,7 @@
     {
       "slug": "hour",
       "title": "One hour",
-      "time_label": "About an hour",
+      "time_label": "Typically ~1 hour setup",
       "order": 3,
       "summary": "Install-and-try desktop apps and command-line tools that are not recorded as needing a GPU.",
       "caveat": "Install time and hardware needs vary. GPU need must be recorded as not required; unknown does not qualify.",
@@ -55,10 +55,10 @@
     {
       "slug": "weekend",
       "title": "Weekend",
-      "time_label": "A weekend of focused learning",
+      "time_label": "Multi-hour / weekend study",
       "order": 4,
       "summary": "Courses, tutorials, pathways and certification routes that reward sustained study.",
-      "caveat": "Course length is not recorded in the catalog. Check each provider's own syllabus for hours.",
+      "caveat": "Course length is not recorded in the catalog (single tutorials may take less time). Check each provider's own syllabus for hours.",
       "rule": {
         "any": [
           { "field": "resource_type", "op": "in", "value": ["public_course", "free_certification_opportunity", "professional_pathway", "tutorial"] }
@@ -68,7 +68,7 @@
     {
       "slug": "project-agent",
       "title": "Project / agent",
-      "time_label": "A project or an agent build",
+      "time_label": "Project or agent build",
       "order": 5,
       "summary": "Repositories, models and self-hosted or API-driven stacks for building something real, including agents and automations.",
       "caveat": "Expect setup work, your own compute or API keys, and licence checks before client use.",
