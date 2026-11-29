@@ -50,3 +50,7 @@ The scoped static Worker bundle passed a local Wrangler dry run and route checks
 ## Live catalog v15 · 29 November
 
 The approved scoped Worker release from `30abc98` is live as `d884c0d3-69d0-4e71-9158-713ce9bd8d77`. Rollback target is `0786d2a1-1a89-4709-942d-db6c01acbb43`. The deployed scope is the same four River and case-study routes. [Release and rollback evidence](../freebies/antigravity-continuation.md#live-scoped-release).
+
+## Direct resource access redesign · 29 November
+
+Worker version `f9ae1cce-7c07-43a6-9590-bd1b4a52d7df` serves the approved redesign from code checkpoint `d0efad4`. Rollback is `d884c0d3-69d0-4e71-9158-713ce9bd8d77`. The existing River scope serves catalog version 15. [Browser, performance and production evidence](../freebies/direct-access-review.md).

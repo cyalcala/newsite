@@ -85,3 +85,7 @@ Verified on Node `22.23.5` against the final build (`357` static pages, Snapshot
 ## Catalog v15 local and live verification · 29 November
 
 164 repository checks, eight offline Jev checks, River TypeScript, static validation, CSS lint and 24 focused six-profile browser checks passed. All eight routes met the Lighthouse gates. Local D1 published 262 entries and repeated with zero writes. The scoped release matched 30 packaged public endpoints and independently checked the studio HTML, canonical redirect and River 404. [Evidence and verification boundaries](../freebies/antigravity-continuation.md).
+
+## Direct resource access redesign
+
+The final one-tap, keyboard filter and query-return journeys passed on six browser profiles. The search test used a known catalog entry and asserted that the primary publisher link appeared in the viewport. Manual capture inspection also covered 320 × 568, 390 × 844 and 1280 × 800. The production-like mobile performance and accessibility gates passed. See [direct access review](../freebies/direct-access-review.md).
