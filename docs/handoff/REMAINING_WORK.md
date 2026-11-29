@@ -45,4 +45,4 @@ Observe the first scheduled editorial review and check retention of local intake
 - Run Playwright e2e/axe for new pages and the catalog Effort filter; add an e2e spec.
 - Effort is estimated from setup type (no timing data in catalog): consider adding recorded duration to resource schema.
 - `no-credit-card` collection has 1 member because the catalog has no card field; enrich records via verified evidence.
-- Alternatives list is editorial (22 paid tools); extend as new catalog resources land.
+- Alternatives list is editorial (21 paid tools); extend as new catalog resources land.
