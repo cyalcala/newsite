@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "version": "2026-11-29.1",
+  "description": "Weights behind rank.score (0-100, clamped). Pure function of recorded evidence: no user ratings, no view counts, no popularity polls.",
+  "rubric_weight": 0.7,
+  "verification_bonus": {
+    "hands_on_tested": 12,
+    "editorially_curated": 10,
+    "source_verified": 6,
+    "discovered": 2
+  },
+  "recency_bonus": [
+    { "max_age_days": 30, "points": 10, "label": "Updated within 30 days" },
+    { "max_age_days": 90, "points": 6, "label": "Updated within 90 days" },
+    { "max_age_days": 180, "points": 3, "label": "Updated within 180 days" }
+  ],
+  "permanent_access": { "classes": ["osi_open_source", "free_hosted_no_expiry"], "points": 6 },
+  "trial_penalty": { "classes": ["free_trial"], "points": -10 },
+  "momentum": { "max_points": 8, "requires": "at least two dated observations plus corroborating activity; stars alone never count" },
+  "rubric_components": [
+    { "key": "usefulness", "max": 25 },
+    { "key": "credibility", "max": 15 },
+    { "key": "documentation", "max": 15 },
+    { "key": "genuine_free_access", "max": 15 },
+    { "key": "maintenance", "max": 10 },
+    { "key": "ease_of_adoption", "max": 10 },
+    { "key": "license_clarity", "max": 5 },
+    { "key": "distinctiveness", "max": 5 }
+  ],
+  "never_used": [
+    "User star ratings or reviews",
+    "Page views or click counts",
+    "A 'Hot' or 'Trending' label without a documented momentum window",
+    "Paid placement or sponsorship"
+  ]
+}

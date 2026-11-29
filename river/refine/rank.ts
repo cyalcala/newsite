@@ -4,6 +4,21 @@ import type {
   ResourceRank,
   VerificationLevel
 } from '../shared/types.ts';
+import rankingConfigJson from '../../content/freebies/ranking.config.json' with { type: 'json' };
+
+export interface RecencyBand { max_age_days: number; points: number; label: string }
+export interface RankingConfig {
+  version: string;
+  rubric_weight: number;
+  verification_bonus: Record<string, number>;
+  recency_bonus: RecencyBand[];
+  permanent_access: { classes: string[]; points: number };
+  trial_penalty: { classes: string[]; points: number };
+  momentum: { max_points: number };
+}
+
+/** Single source of truth for ranking weights: content/freebies/ranking.config.json. */
+export const RANKING_CONFIG: RankingConfig = rankingConfigJson as unknown as RankingConfig;
 
 export interface MomentumHistoryPoint {
   observed_at: string;
@@ -132,14 +147,16 @@ export interface RankResourceInput {
   now?: Date | string;
 }
 
-const VERIFICATION_BONUS: Record<VerificationLevel, number> = {
-  hands_on_tested: 12,
-  editorially_curated: 10,
-  source_verified: 6,
-  discovered: 2
-};
+export interface RankComponent { key: string; label: string; points: number }
 
-export function rankResource(input: RankResourceInput): ResourceRank {
+export interface RankBreakdown {
+  score: number;
+  reasons: string[];
+  components: RankComponent[];
+}
+
+/** Itemised, human-readable explanation. rankResource() is a thin wrapper over this. */
+export function explainRank(input: RankResourceInput, config: RankingConfig = RANKING_CONFIG): RankBreakdown {
   const nowMs =
     input.now === undefined
       ? Date.now()
@@ -151,36 +168,40 @@ export function rankResource(input: RankResourceInput): ResourceRank {
     ? Math.min(100, Math.max(0, input.rubric.total))
     : 0;
   const reasons: string[] = [];
-  let score = rubricTotal * 0.7;
+  const components: RankComponent[] = [];
+  const rubricPoints = rubricTotal * config.rubric_weight;
+  let score = rubricPoints;
   reasons.push(`Quality rubric ${rubricTotal}/100`);
+  components.push({ key: 'rubric', label: `Quality rubric ${rubricTotal}/100 x ${config.rubric_weight}`, points: rubricPoints });
 
-  const verBonus = VERIFICATION_BONUS[input.verificationLevel] ?? 2;
+  const verBonus = config.verification_bonus[input.verificationLevel] ?? config.verification_bonus.discovered ?? 2;
   score += verBonus;
   reasons.push(`Verification level: ${input.verificationLevel}`);
+  components.push({ key: 'verification', label: `Verification level: ${input.verificationLevel}`, points: verBonus });
 
   if (input.upstreamUpdatedAt) {
     const updMs = Date.parse(input.upstreamUpdatedAt);
     if (Number.isFinite(updMs) && Number.isFinite(nowMs)) {
       const ageDays = Math.max(0, (nowMs - updMs) / 86_400_000);
-      if (ageDays <= 30) {
-        score += 10;
-        reasons.push('Updated within 30 days');
-      } else if (ageDays <= 90) {
-        score += 6;
-        reasons.push('Updated within 90 days');
-      } else if (ageDays <= 180) {
-        score += 3;
-        reasons.push('Updated within 180 days');
+      const band = [...config.recency_bonus]
+        .sort((a, b) => a.max_age_days - b.max_age_days)
+        .find((b) => ageDays <= b.max_age_days);
+      if (band) {
+        score += band.points;
+        reasons.push(band.label);
+        components.push({ key: 'recency', label: band.label, points: band.points });
       }
     }
   }
 
-  if (input.accessClass === 'osi_open_source' || input.accessClass === 'free_hosted_no_expiry') {
-    score += 6;
+  if (config.permanent_access.classes.includes(input.accessClass)) {
+    score += config.permanent_access.points;
     reasons.push(`Permanent/open access (${input.accessClass})`);
-  } else if (input.accessClass === 'free_trial') {
-    score -= 10;
+    components.push({ key: 'access', label: `Permanent/open access (${input.accessClass})`, points: config.permanent_access.points });
+  } else if (config.trial_penalty.classes.includes(input.accessClass)) {
+    score += config.trial_penalty.points;
     reasons.push('Free trial opt-in modifier applied');
+    components.push({ key: 'access', label: 'Free trial opt-in modifier applied', points: config.trial_penalty.points });
   }
 
   if (
@@ -189,16 +210,24 @@ export function rankResource(input: RankResourceInput): ResourceRank {
     input.momentum.momentum_window_days !== null
   ) {
     const safeMomentum = Math.min(100, Math.max(0, input.momentum.momentum_score));
-    const momentumBonus = Math.min(8, Math.round((safeMomentum / 100) * 8 * 100) / 100);
-    score += momentumBonus;
-    reasons.push(
-      `Documented ${input.momentum.momentum_window_days}d momentum (${safeMomentum}/100)`
+    const momentumBonus = Math.min(
+      config.momentum.max_points,
+      Math.round((safeMomentum / 100) * config.momentum.max_points * 100) / 100
     );
+    score += momentumBonus;
+    reasons.push(`Documented ${input.momentum.momentum_window_days}d momentum (${safeMomentum}/100)`);
+    components.push({
+      key: 'momentum',
+      label: `Documented ${input.momentum.momentum_window_days}d momentum (${safeMomentum}/100)`,
+      points: momentumBonus
+    });
   }
 
   const clamped = Math.min(100, Math.max(0, Math.round(score * 100) / 100));
-  return {
-    score: clamped,
-    reasons
-  };
+  return { score: clamped, reasons, components };
+}
+
+export function rankResource(input: RankResourceInput): ResourceRank {
+  const { score, reasons } = explainRank(input);
+  return { score, reasons };
 }

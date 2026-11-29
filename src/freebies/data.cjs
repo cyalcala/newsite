@@ -6,6 +6,7 @@ const {
   isPublicEligible,
   isDefaultCatalogVisible
 } = require('../../river/shared/eligibility.cjs');
+const { buildM2 } = require('./m2.cjs');
 
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const UNSAFE_KEYS = new Set(['__proto__', 'constructor', 'prototype']);
@@ -250,7 +251,7 @@ function mergeJourneys(rawJourneys) {
   });
 }
 
-function buildCatalogIndexEntry(resource, defaultVisible) {
+function buildCatalogIndexEntry(resource, defaultVisible, effort = []) {
   const req = resource.requirements || {};
   const acc = resource.access || {};
   const lic = resource.license || {};
@@ -312,6 +313,7 @@ function buildCatalogIndexEntry(resource, defaultVisible) {
     github_stars: metrics && metrics.github_stars != null ? metrics.github_stars : null,
     momentum_score: metrics && metrics.momentum_score != null ? metrics.momentum_score : null,
     rank_score: resource.rank && typeof resource.rank.score === 'number' ? resource.rank.score : 0,
+    effort: Array.isArray(effort) ? effort : [],
     default_visible: Boolean(defaultVisible),
     search_text: searchTokens
   };
@@ -444,8 +446,9 @@ function loadFreebiesData(options = {}) {
   const journeys = mergeJourneys(readJsonIfExists(path.join(contentDir, 'journeys.json'), null));
   const synonyms = mergeSynonyms(readJsonIfExists(path.join(contentDir, 'synonyms.json'), null));
 
+  const m2 = buildM2(contentDir, defaultVisibleResources, eligibleBySlug);
   const catalogIndex = activeResources.map((r) =>
-    buildCatalogIndexEntry(r, isDefaultCatalogVisible(r, evalNow))
+    buildCatalogIndexEntry(r, isDefaultCatalogVisible(r, evalNow), m2.effort.perResource.get(r.stable_id) || [])
   );
 
   const facets = {
@@ -479,7 +482,8 @@ function loadFreebiesData(options = {}) {
     journeys,
     synonyms,
     catalogIndex,
-    facets
+    facets,
+    m2
   };
 }
 

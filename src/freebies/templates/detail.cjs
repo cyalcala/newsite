@@ -177,6 +177,7 @@ function renderActiveDetailPage(resource, data) {
             <div><dt>Audience</dt><dd>${escapeHtml(Array.isArray(resource.audience) && resource.audience.length ? resource.audience.join(', ') : 'Unknown')}</dd></div>
             <div><dt>Journeys</dt><dd>${escapeHtml(Array.isArray(resource.journeys) && resource.journeys.length ? resource.journeys.join(', ') : 'Unknown')}</dd></div>
             <div><dt>Why ranked</dt><dd>${escapeHtml(resource.rank && Array.isArray(resource.rank.reasons) && resource.rank.reasons.length > 0 ? resource.rank.reasons.join(' · ') : 'Unknown')}</dd></div>
+            <div><dt>Ranking method</dt><dd>${resource.rank && typeof resource.rank.score === 'number' ? `Score ${escapeHtml(String(resource.rank.score))}/100. ` : ''}<a href="/freebies/ranking/">How ranking works</a></dd></div>
           </dl>
           <h4>Practical use cases</h4>
           ${useCasesHtml}

@@ -1,0 +1,517 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-11-29T07:00:00Z",
+  "method_note": "Maps a paid tool to free catalog resources that do a related job. Listing is not a claim of feature parity. Access limits, upsell, device needs and licence shown for each option are copied from the catalog record at build time, never written by hand.",
+  "alternatives": [
+    {
+      "slug": "adobe-photoshop",
+      "paid_tool": "Adobe Photoshop",
+      "job": "Image editing and retouching",
+      "aliases": [
+        "photoshop",
+        "psd",
+        "photo editor",
+        "image editor",
+        "retouching",
+        "adobe"
+      ],
+      "options": [
+        {
+          "resource": "photopea"
+        },
+        {
+          "resource": "gimp"
+        },
+        {
+          "resource": "krita"
+        },
+        {
+          "resource": "mcstumble-background-remover"
+        }
+      ]
+    },
+    {
+      "slug": "adobe-illustrator",
+      "paid_tool": "Adobe Illustrator",
+      "job": "Vector graphics",
+      "aliases": [
+        "illustrator",
+        "vector",
+        "svg editor",
+        "logo design",
+        "adobe"
+      ],
+      "options": [
+        {
+          "resource": "inkscape"
+        },
+        {
+          "resource": "drawio"
+        }
+      ]
+    },
+    {
+      "slug": "adobe-premiere-pro",
+      "paid_tool": "Adobe Premiere Pro / Final Cut Pro",
+      "job": "Video editing",
+      "aliases": [
+        "premiere",
+        "final cut",
+        "video editor",
+        "video editing",
+        "editing software"
+      ],
+      "options": [
+        {
+          "resource": "davinci-resolve-free"
+        },
+        {
+          "resource": "kdenlive"
+        },
+        {
+          "resource": "shotcut"
+        },
+        {
+          "resource": "microsoft-clipchamp"
+        },
+        {
+          "resource": "capcut-web"
+        }
+      ]
+    },
+    {
+      "slug": "adobe-audition",
+      "paid_tool": "Adobe Audition",
+      "job": "Audio editing and cleanup",
+      "aliases": [
+        "audition",
+        "audio editor",
+        "noise removal",
+        "podcast editing",
+        "clean audio"
+      ],
+      "options": [
+        {
+          "resource": "audacity"
+        },
+        {
+          "resource": "adobe-podcast-enhance"
+        },
+        {
+          "resource": "ffmpeg"
+        }
+      ]
+    },
+    {
+      "slug": "chatgpt-plus",
+      "paid_tool": "ChatGPT Plus / paid AI chat assistants",
+      "job": "Chat assistant you can run yourself",
+      "aliases": [
+        "chatgpt",
+        "claude pro",
+        "gemini advanced",
+        "ai chat",
+        "llm",
+        "local llm",
+        "private ai",
+        "offline ai"
+      ],
+      "options": [
+        {
+          "resource": "ollama"
+        },
+        {
+          "resource": "lm-studio"
+        },
+        {
+          "resource": "jan-ai"
+        },
+        {
+          "resource": "anythingllm"
+        },
+        {
+          "resource": "open-webui"
+        },
+        {
+          "resource": "openrouter-free-models"
+        }
+      ]
+    },
+    {
+      "slug": "github-copilot",
+      "paid_tool": "GitHub Copilot / Cursor",
+      "job": "AI coding assistant",
+      "aliases": [
+        "copilot",
+        "cursor",
+        "code assistant",
+        "coding assistant",
+        "ai coding",
+        "autocomplete"
+      ],
+      "options": [
+        {
+          "resource": "continue-dev"
+        },
+        {
+          "resource": "cline"
+        },
+        {
+          "resource": "aider"
+        },
+        {
+          "resource": "opencode"
+        },
+        {
+          "resource": "openhands"
+        }
+      ]
+    },
+    {
+      "slug": "elevenlabs-paid",
+      "paid_tool": "ElevenLabs paid plans",
+      "job": "Text-to-speech and voice synthesis",
+      "aliases": [
+        "elevenlabs",
+        "tts",
+        "text to speech",
+        "voiceover",
+        "voice generator",
+        "ai voice"
+      ],
+      "options": [
+        {
+          "resource": "kokoro-tts"
+        },
+        {
+          "resource": "piper-tts"
+        },
+        {
+          "resource": "coqui-tts"
+        },
+        {
+          "resource": "fish-speech"
+        }
+      ]
+    },
+    {
+      "slug": "midjourney",
+      "paid_tool": "Midjourney / DALL-E",
+      "job": "AI image generation",
+      "aliases": [
+        "midjourney",
+        "dall-e",
+        "dalle",
+        "image generator",
+        "ai art",
+        "text to image",
+        "stable diffusion"
+      ],
+      "options": [
+        {
+          "resource": "fooocus"
+        },
+        {
+          "resource": "invokeai"
+        },
+        {
+          "resource": "stable-diffusion-webui-forge"
+        },
+        {
+          "resource": "comfyui"
+        },
+        {
+          "resource": "flux-black-forest-labs"
+        },
+        {
+          "resource": "krea-ai"
+        }
+      ]
+    },
+    {
+      "slug": "sora-veo-runway",
+      "paid_tool": "Sora / Veo / Runway paid tiers",
+      "job": "AI video generation",
+      "aliases": [
+        "sora",
+        "veo",
+        "runway",
+        "ai video",
+        "text to video",
+        "image to video",
+        "video generator"
+      ],
+      "options": [
+        {
+          "resource": "wan-2-2"
+        },
+        {
+          "resource": "ltx-video"
+        },
+        {
+          "resource": "hunyuan-video"
+        },
+        {
+          "resource": "cogvideo"
+        },
+        {
+          "resource": "luma-dream-machine"
+        },
+        {
+          "resource": "kling-ai"
+        }
+      ]
+    },
+    {
+      "slug": "zapier-make",
+      "paid_tool": "Zapier / Make paid plans",
+      "job": "Workflow automation",
+      "aliases": [
+        "zapier",
+        "make.com",
+        "integromat",
+        "automation",
+        "no-code automation",
+        "workflow"
+      ],
+      "options": [
+        {
+          "resource": "n8n"
+        },
+        {
+          "resource": "activepieces"
+        },
+        {
+          "resource": "windmill"
+        }
+      ]
+    },
+    {
+      "slug": "airtable",
+      "paid_tool": "Airtable",
+      "job": "Spreadsheet-database",
+      "aliases": [
+        "airtable",
+        "database",
+        "spreadsheet database",
+        "no-code database"
+      ],
+      "options": [
+        {
+          "resource": "nocodb"
+        }
+      ]
+    },
+    {
+      "slug": "notion-paid",
+      "paid_tool": "Notion paid plans",
+      "job": "Notes and knowledge base",
+      "aliases": [
+        "notion",
+        "notes",
+        "wiki",
+        "knowledge base",
+        "second brain"
+      ],
+      "options": [
+        {
+          "resource": "obsidian"
+        },
+        {
+          "resource": "mcstumble-markdown-notes"
+        },
+        {
+          "resource": "notion-free"
+        }
+      ]
+    },
+    {
+      "slug": "microsoft-office",
+      "paid_tool": "Microsoft Office",
+      "job": "Office suite",
+      "aliases": [
+        "microsoft office",
+        "word",
+        "excel",
+        "powerpoint",
+        "office suite",
+        "docs"
+      ],
+      "options": [
+        {
+          "resource": "libreoffice"
+        }
+      ]
+    },
+    {
+      "slug": "salesforce-hubspot-crm",
+      "paid_tool": "Salesforce / HubSpot paid CRM",
+      "job": "Customer relationship management",
+      "aliases": [
+        "salesforce",
+        "hubspot",
+        "crm",
+        "sales pipeline"
+      ],
+      "options": [
+        {
+          "resource": "twenty-crm"
+        }
+      ]
+    },
+    {
+      "slug": "otter-transcription",
+      "paid_tool": "Otter / paid transcription",
+      "job": "Speech-to-text transcription",
+      "aliases": [
+        "otter",
+        "transcription",
+        "speech to text",
+        "subtitles",
+        "captions",
+        "whisper"
+      ],
+      "options": [
+        {
+          "resource": "openai-whisper"
+        },
+        {
+          "resource": "whisper-cpp"
+        },
+        {
+          "resource": "faster-whisper"
+        },
+        {
+          "resource": "descript"
+        }
+      ]
+    },
+    {
+      "slug": "topaz-upscaler",
+      "paid_tool": "Topaz Gigapixel / Video AI",
+      "job": "AI upscaling",
+      "aliases": [
+        "topaz",
+        "upscale",
+        "upscaler",
+        "enhance image",
+        "super resolution"
+      ],
+      "options": [
+        {
+          "resource": "upscayl"
+        },
+        {
+          "resource": "real-esrgan"
+        },
+        {
+          "resource": "chainner"
+        }
+      ]
+    },
+    {
+      "slug": "grammarly-premium",
+      "paid_tool": "Grammarly Premium",
+      "job": "Grammar and writing checks",
+      "aliases": [
+        "grammarly",
+        "grammar",
+        "spellcheck",
+        "proofreading",
+        "writing assistant"
+      ],
+      "options": [
+        {
+          "resource": "languagetool"
+        },
+        {
+          "resource": "grammarly-free"
+        }
+      ]
+    },
+    {
+      "slug": "pinecone-vector-db",
+      "paid_tool": "Pinecone / hosted vector databases",
+      "job": "Vector search for RAG",
+      "aliases": [
+        "pinecone",
+        "vector database",
+        "vector db",
+        "rag",
+        "embeddings",
+        "semantic search"
+      ],
+      "options": [
+        {
+          "resource": "qdrant"
+        },
+        {
+          "resource": "chroma"
+        },
+        {
+          "resource": "pgvector"
+        }
+      ]
+    },
+    {
+      "slug": "loom-paid",
+      "paid_tool": "Loom paid plans",
+      "job": "Screen recording",
+      "aliases": [
+        "loom",
+        "screen recorder",
+        "screen recording",
+        "screencast"
+      ],
+      "options": [
+        {
+          "resource": "obs-studio"
+        },
+        {
+          "resource": "loom-free"
+        }
+      ]
+    },
+    {
+      "slug": "stock-media",
+      "paid_tool": "Envato / Shutterstock stock media",
+      "job": "Stock video, music and sound effects",
+      "aliases": [
+        "envato",
+        "shutterstock",
+        "stock video",
+        "stock music",
+        "sound effects",
+        "royalty free"
+      ],
+      "options": [
+        {
+          "resource": "mixkit"
+        },
+        {
+          "resource": "freesound"
+        }
+      ]
+    },
+    {
+      "slug": "paid-static-hosting",
+      "paid_tool": "Paid static hosting plans",
+      "job": "Website hosting",
+      "aliases": [
+        "netlify",
+        "vercel",
+        "hosting",
+        "static hosting",
+        "deploy website"
+      ],
+      "options": [
+        {
+          "resource": "cloudflare-pages"
+        },
+        {
+          "resource": "github-pages"
+        }
+      ]
+    }
+  ]
+}

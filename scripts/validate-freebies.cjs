@@ -10,7 +10,11 @@ const SCHEMA_FILES = [
   'sources.registry.schema.json',
   'kit.schema.json',
   'track.schema.json',
-  'version.schema.json'
+  'version.schema.json',
+  'effort-modes.schema.json',
+  'quick-wins.schema.json',
+  'alternatives.schema.json',
+  'ranking-config.schema.json'
 ];
 
 const ISO_DATE_TIME_RE =
@@ -363,6 +367,39 @@ function validateFreebies(rootDir = path.resolve(__dirname, '..')) {
           `version.json mismatch on "${field}": version.json=${JSON.stringify(versionDoc[field])}, snapshot=${JSON.stringify(snapshot[field])}`
         );
       }
+    }
+  }
+
+  const m2Files = [
+    ['effort-modes.json', 'effort-modes.schema.json'],
+    ['quick-wins.json', 'quick-wins.schema.json'],
+    ['alternatives.json', 'alternatives.schema.json'],
+    ['ranking.config.json', 'ranking-config.schema.json']
+  ];
+  let m2FilesPresent = 0;
+  for (const [file, schemaFile] of m2Files) {
+    const full = path.join(rootDir, 'content', 'freebies', file);
+    if (!fs.existsSync(full)) continue;
+    m2FilesPresent += 1;
+    let doc;
+    try {
+      doc = JSON.parse(fs.readFileSync(full, 'utf8'));
+    } catch (err) {
+      issues.push(`Invalid JSON in content/freebies/${file}: ${err.message}`);
+      continue;
+    }
+    const entry = schemaIndex.byFile.get(schemaFile);
+    if (entry) issues.push(...validateAgainstSchema(doc, entry.schema, schemaIndex, file, entry.dir));
+    findPlaceholderStrings(doc, file, issues);
+  }
+  if (m2FilesPresent > 0 && snapshot) {
+    try {
+      const { loadFreebiesData } = require('../src/freebies/data.cjs');
+      const { validateM2Content } = require('../src/freebies/m2.cjs');
+      const data = loadFreebiesData({ rootDir });
+      issues.push(...validateM2Content(data.m2, data.eligibleBySlug));
+    } catch (err) {
+      issues.push(`M2 content validation failed to run: ${err.message}`);
     }
   }
 

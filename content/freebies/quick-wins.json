@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-11-29T07:00:00Z",
+  "method_note": "Every collection is generated at build time from recorded catalog fields. A resource qualifies only when the field positively says so; null or unknown never qualifies.",
+  "collections": [
+    {
+      "slug": "under-5-minutes",
+      "title": "Under 5 minutes",
+      "summary": "Resources in the Instant or 5-minute effort bands: browser-based, nothing to install.",
+      "caveat": "Time is an estimate from setup type, not a timed test.",
+      "rule": { "field": "effort", "op": "includes_any", "value": ["instant", "five-minute"] }
+    },
+    {
+      "slug": "no-signup",
+      "title": "No sign-up",
+      "summary": "Both registration and account are recorded as not required.",
+      "caveat": "Recorded at last verification. Open-source repos still need a download or install.",
+      "rule": {
+        "all": [
+          { "field": "access.registration_required", "op": "is_false" },
+          { "field": "access.account_required", "op": "is_false" }
+        ]
+      }
+    },
+    {
+      "slug": "no-credit-card",
+      "title": "No credit card stated",
+      "summary": "Only resources whose recorded cost notes explicitly say no credit card is required.",
+      "caveat": "Deliberately narrow: the catalog does not record card requirements as a field, so absence of a statement is not treated as proof.",
+      "rule": { "field": "access.cost_notes", "op": "contains", "value": "no credit card" }
+    },
+    {
+      "slug": "works-on-a-phone",
+      "title": "Works on a phone",
+      "summary": "Phone friendliness is recorded as yes.",
+      "caveat": "Resources with unknown phone support are excluded, not guessed.",
+      "rule": { "field": "requirements.phone_friendly", "op": "is_true" }
+    },
+    {
+      "slug": "phone-no-signup",
+      "title": "Phone, no sign-up",
+      "summary": "Recorded phone-friendly and recorded as needing no registration or account.",
+      "caveat": "Both facts must be recorded; unknowns are excluded.",
+      "rule": {
+        "all": [
+          { "field": "requirements.phone_friendly", "op": "is_true" },
+          { "field": "access.registration_required", "op": "is_false" },
+          { "field": "access.account_required", "op": "is_false" }
+        ]
+      }
+    },
+    {
+      "slug": "free-no-expiry",
+      "title": "Free, no expiry",
+      "summary": "Classified as open source, free hosted with no expiry, or a genuinely free public community.",
+      "caveat": "This is the catalog's access classification at last verification. It is not a promise that terms never change.",
+      "rule": { "field": "access.class", "op": "in", "value": ["osi_open_source", "free_hosted_no_expiry", "genuinely_free_membership"] }
+    },
+    {
+      "slug": "commercial-use-allowed",
+      "title": "Commercial use allowed",
+      "summary": "Licence evidence records commercial use as allowed.",
+      "caveat": "Unknown, restricted and non-commercial resources are excluded. This is not legal advice; read the linked licence.",
+      "rule": { "field": "license.commercial_use", "op": "eq", "value": "allowed" }
+    }
+  ]
+}

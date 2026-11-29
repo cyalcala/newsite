@@ -56,3 +56,7 @@ Node 22.23.5. `npm run build` built 311 pages. `npm run validate` and `npm run l
 ## M1 review round 3 · 29 November 2026
 
 `npm run build && npm run validate && npm run lint:css && npm test` passed (130 tests, 0 fail) after the licence-cap fix, snapshot regeneration (`node scripts/regenerate-snapshot.cjs`), 30 commercial_use downgrades, 85 summary rewrites and 4 reclassifications. New tests in `tests/unit/content/m1-primary-sources.test.cjs`.
+
+## M2 verification (2026-11-29)
+`npm run build` -> 348 static pages; `npm run validate` -> ok, 10 schemas, 0 issues; `npm run lint:css` clean; `npm test` -> 156 pass / 0 fail.
+Not run: Playwright e2e, Lighthouse (nav gained Effort/Alternatives links; e2e specs not re-run).

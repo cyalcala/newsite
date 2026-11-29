@@ -67,3 +67,8 @@ The Field Kit uses separate web app manifests for the collection and its five to
 The original publication rubric and single gateway remain authoritative. The library uses default-visible catalog records and builds an additional ten-factor evidence breakdown from the same snapshot. Its ranked JSON is a separate download, outside the landing page’s network path. Six original fixtures extend six existing kits. Provider comparisons live in the [dated research](../freebies/public-offer-research.md).
 
 The weekly monitor in river/public-intake.ts reads one approved public index with two bounded HTTP requests including robots. A changed robots fingerprint, redirect, unexpected MIME, excessive body, expired authority, partial listing or exhausted budget stops collection. Atomic SQLite reservations enforce cadence after failed or concurrent attempts. Added and missing URLs prompt editorial review. Only the original gateway may publish a qualified record.
+
+## M2 decisions
+- Declarative, eval-free rule engine shared by effort modes and collections; unknown never qualifies.
+- Alternatives tradeoffs are derived from catalog fields, not authored.
+- Ranking weights externalised to `content/freebies/ranking.config.json` (single source for rank.ts and the public method page).

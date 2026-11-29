@@ -29,6 +29,8 @@ const PRIMARY_NAV_ITEMS = Object.freeze([
 
 const UTILITY_NAV_ITEMS = Object.freeze([
   { id: 'collections', label: 'Collections', href: '/freebies/collections/' },
+  { id: 'effort', label: 'Effort', href: '/freebies/effort/' },
+  { id: 'alternatives', label: 'Alternatives', href: '/freebies/alternatives/' },
   { id: 'lab', label: 'Lab', href: '/freebies/lab/' },
   { id: 'saved', label: 'Saved', href: '/freebies/saved/' },
   { id: 'about', label: 'About', href: '/freebies/about/' }
@@ -160,6 +162,8 @@ function renderRiverSubfooter() {
       <a href="/freebies/start/">Start Here</a>
       <a href="/freebies/catalog/">Full Catalog</a>
       <a href="/freebies/collections/">Collections &amp; Tracks</a>
+      <a href="/freebies/quick-wins/">Quick Wins</a>
+      <a href="/freebies/ranking/">How Ranking Works</a>
       <a href="/freebies/lab/">AI Lab</a>
       <a href="/freebies/saved/">Saved Bookmarks</a>
       <a href="/freebies/about/">Methodology &amp; Takedown</a>

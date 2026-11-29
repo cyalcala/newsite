@@ -127,6 +127,8 @@
     const access = (params.get('access') || '').trim();
     const level = (params.get('level') || '').trim();
     const device = normalizeDeviceFilter(params.get('device') || '');
+    const rawEffort = (params.get('effort') || '').trim().toLowerCase();
+    const effort = /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(rawEffort) && rawEffort.length <= 40 ? rawEffort : '';
     const rawSort = (params.get('sort') || 'latest').trim();
     const sort = VALID_SORTS.has(rawSort) ? rawSort : 'latest';
     const rawTrials = (params.get('include_trials') || '').trim().toLowerCase();
@@ -142,6 +144,7 @@
       access,
       level,
       device,
+      effort,
       sort,
       include_trials,
       view,
@@ -159,6 +162,7 @@
     if (s.level) params.set('level', String(s.level));
     const dev = normalizeDeviceFilter(s.device || '');
     if (dev) params.set('device', dev);
+    if (s.effort && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(s.effort))) params.set('effort', String(s.effort));
     if (s.sort && VALID_SORTS.has(s.sort) && s.sort !== 'latest') params.set('sort', s.sort);
     if (s.include_trials === true) params.set('include_trials', '1');
     if (s.view === 'compact') params.set('view', 'compact');
@@ -362,6 +366,7 @@
       if (s.type && item.resource_type !== s.type) continue;
       if (s.access && item.access_class !== s.access) continue;
       if (s.level && item.skill_level !== s.level) continue;
+      if (s.effort && (!Array.isArray(item.effort) || !item.effort.includes(s.effort))) continue;
       if (device === 'phone' && item.phone_friendly !== true) continue;
       if (device === 'no-gpu' && item.gpu_required !== false) continue;
 
@@ -903,6 +908,7 @@
     const accessSelect = document.getElementById('river-filter-access');
     const levelSelect = document.getElementById('river-filter-level');
     const deviceSelect = document.getElementById('river-filter-device');
+    const effortSelect = document.getElementById('river-filter-effort');
     const sortSelect = document.getElementById('river-filter-sort');
     const trialsCheckbox = document.getElementById('river-filter-trials');
     const viewToggleBtn = form.querySelector('[data-river-view-toggle]');
@@ -922,6 +928,7 @@
       if (accessSelect) accessSelect.value = state.access;
       if (levelSelect) levelSelect.value = state.level;
       if (deviceSelect) deviceSelect.value = state.device;
+      if (effortSelect) effortSelect.value = state.effort;
       if (sortSelect) sortSelect.value = state.sort;
       if (trialsCheckbox) trialsCheckbox.checked = state.include_trials;
       if (viewToggleBtn) {
@@ -943,6 +950,7 @@
         access: accessSelect ? accessSelect.value : '',
         level: levelSelect ? levelSelect.value : '',
         device: deviceSelect ? normalizeDeviceFilter(deviceSelect.value) : '',
+        effort: effortSelect ? effortSelect.value : '',
         sort: sortSelect && VALID_SORTS.has(sortSelect.value) ? sortSelect.value : 'latest',
         include_trials: Boolean(trialsCheckbox && trialsCheckbox.checked),
         view: state.view === 'compact' ? 'compact' : 'cards',
@@ -1038,7 +1046,7 @@
       applyAndRender(true);
     });
 
-    const changeControls = [journeySelect, typeSelect, accessSelect, levelSelect, deviceSelect, sortSelect, trialsCheckbox];
+    const changeControls = [journeySelect, typeSelect, accessSelect, levelSelect, deviceSelect, effortSelect, sortSelect, trialsCheckbox];
     for (let i = 0; i < changeControls.length; i += 1) {
       const ctrl = changeControls[i];
       if (ctrl) {
@@ -1355,6 +1363,28 @@
     }
   }
 
+  function initAlternativesSearch() {
+    const input = document.querySelector('[data-alt-search]');
+    if (!input) return;
+    const entries = Array.prototype.slice.call(document.querySelectorAll('[data-alt-entry]'));
+    const status = document.querySelector('[data-alt-status]');
+    const empty = document.querySelector('[data-alt-empty]');
+    function apply() {
+      const q = input.value.trim().toLowerCase().slice(0, 100);
+      const words = q.split(/\s+/).filter(Boolean);
+      let shown = 0;
+      entries.forEach(function (el) {
+        const terms = el.getAttribute('data-alt-terms') || '';
+        const hit = words.every(function (w) { return terms.indexOf(w) !== -1; });
+        el.hidden = !hit;
+        if (hit) shown += 1;
+      });
+      if (status) status.textContent = shown + ' of ' + entries.length + ' paid tools shown.';
+      if (empty) empty.hidden = shown !== 0;
+    }
+    input.addEventListener('input', apply);
+  }
+
   let initialized = false;
   function initRiver() {
     if (initialized || typeof document === 'undefined' || typeof window === 'undefined') return;
@@ -1368,6 +1398,7 @@
     });
     initMotionToggle();
     initCatalog();
+    initAlternativesSearch();
     initDelegatedInteractions();
     syncSaveButtons();
     renderSavedListPage();

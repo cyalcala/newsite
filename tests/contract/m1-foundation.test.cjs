@@ -254,7 +254,7 @@ test('JSON schemas: all 6 schemas load cleanly and validate positive and negativ
 test('validateFreebies: passes on the live seed snapshot and fails on tampered snapshot/version/placeholders/ineligible records', () => {
   const repoResult = validateFreebies(ROOT);
   assert.equal(repoResult.ok, true, `Repo validation failed: ${repoResult.issues.join('; ')}`);
-  assert.equal(repoResult.schemasChecked, 6);
+  assert.equal(repoResult.schemasChecked, 10);
   assert.ok(repoResult.activeResources >= 100, `Expected at least 100 eligible entries, got ${repoResult.activeResources}`);
 
   // Negative test in isolated temp directory

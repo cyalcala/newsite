@@ -66,6 +66,9 @@
       "github_stars": 50437,
       "momentum_score": null,
       "rank_score": 88.3,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "cal.com open scheduling mit-licensed open-source scheduling infrastructure (paired with a generous free hosted tier for solo freelancers). calcom tool earn build freelancing scheduling calcom scheduling client-booking mit book discovery calls cleanly without manual email tag self-host client booking calendars virtual_assistants freelancers founders mit osi_open_source"
     },
@@ -131,6 +134,9 @@
       "github_stars": 15312,
       "momentum_score": null,
       "rank_score": 88.3,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "languagetool lgpl-2.1 open-source multilingual grammar, spelling, and style checker usable free in browsers or self-hosted. languagetool-org tool earn create writing-qa va-tools languagetool grammar proofreading lgpl-2.1 proofread client emails, sops, and proposals without ai fluff self-host private grammar checking virtual_assistants freelancers creators students lgpl-2.1 osi_open_source"
     },
@@ -194,6 +200,9 @@
       "github_stars": 71315,
       "momentum_score": null,
       "rank_score": 88.3,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "microsoft ai for beginners 12-week, 24-lesson mit-licensed curriculum covering symbolic ai, neural networks, vision, nlp, and ethics. microsoft public_course learn ai-fundamentals curricula microsoft curriculum neural-networks mit follow a structured 12-week ai foundation path reuse open mit lesson notebooks in classrooms students beginners educators mit osi_open_source"
     },
@@ -258,6 +267,9 @@
       "github_stars": 81118,
       "momentum_score": null,
       "rank_score": 88.3,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "microsoft ai agents for beginners mit-licensed multi-lesson course covering agentic design patterns, tool use, rag, mcp, and evaluation. microsoft public_course learn build ai-agents curricula microsoft ai-agents mcp mit learn agent design patterns before writing frameworks practice tool-use and multi-agent concepts students engineers beginners mit osi_open_source"
     },
@@ -323,6 +335,9 @@
       "github_stars": 124446,
       "momentum_score": null,
       "rank_score": 88.3,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "microsoft generative ai for beginners 21-lesson mit-licensed hands-on course covering llms, prompt engineering, rag, image apps, and agents. microsoft public_course learn build generative-ai curricula microsoft generative-ai rag mit learn practical genai application patterns step by step build starter python/typescript ai demos students beginners engineers educators mit osi_open_source"
     },
@@ -385,6 +400,9 @@
       "github_stars": 9782,
       "momentum_score": null,
       "rank_score": 88.3,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "model context protocol (mcp) specification official open protocol specification and architecture docs for standardizing llm context and tool connections. modelcontextprotocol free_guide build learn mcp ai-agents mcp protocol-spec standards design compliant mcp tools and resources understand security boundaries for agent tool calls engineers researchers mit osi_open_source"
     },
@@ -449,6 +467,9 @@
       "github_stars": 68292,
       "momentum_score": null,
       "rank_score": 86.2,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "ffmpeg essential open-source command-line toolkit for converting, trimming, muxing, and normalizing audio and video. ffmpeg tool create build video-editing ai-audio ffmpeg media-cli transcoding lgpl extract clean audio for whisper transcription burn srt captions or resize clips for vertical reels engineers creators filmmakers lgpl-2.1-or-later osi_open_source"
     },
@@ -512,6 +533,9 @@
       "github_stars": 6206,
       "momentum_score": null,
       "rank_score": 86.2,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "kdenlive free, open-source non-linear video editor for linux, windows, and macos with multi-track timelines. kde tool create video-editing ai-video kdenlive video-editor open-source gpl-3.0 assemble ai-generated b-roll with voiceovers and subtitles color-grade and export finished films creators filmmakers educators gpl-3.0 osi_open_source"
     },
@@ -578,6 +602,9 @@
       "github_stars": 68709,
       "momentum_score": null,
       "rank_score": 86.2,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "anythingllm mit-licensed all-in-one desktop and docker ai app for chatting with local documents, ollama, and mcp tools. mintplex-labs tool build earn local-llm rag offline-ai anythingllm local-rag desktop-app mit query pdfs and sops locally without cloud uploads connect ollama + local embeddings in one installer virtual_assistants founders beginners engineers mit osi_open_source"
     },
@@ -643,6 +670,9 @@
       "github_stars": 27074,
       "momentum_score": null,
       "rank_score": 86.2,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "faster-whisper ctranslate2-accelerated whisper reimplementation offering up to 4x faster transcription with lower memory. systran tool create build earn ai-audio transcription faster-whisper ctranslate2 transcription mit batch transcribe podcast and video audio on cpu/gpu export timestamped captions for editing engineers creators virtual_assistants mit osi_open_source"
     },
@@ -707,6 +737,9 @@
       "github_stars": 25759,
       "momentum_score": null,
       "rank_score": 86.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "activepieces mit-core open-source no-code and ai workflow automation alternative with clean typescript pieces. activepieces workflow build earn automation no-code activepieces automation no-code mit automate form-to-sheet and email follow-ups self-host client workflow automations founders virtual_assistants engineers mit osi_open_source"
     },
@@ -771,6 +804,9 @@
       "github_stars": 19201,
       "momentum_score": null,
       "rank_score": 86.2,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "audacity gpl-3.0 open-source multi-track audio editor for cleaning voiceovers, podcasts, and dialogue. audacity tool create earn ai-audio audio-editing audacity noise-reduction podcast gpl-3.0 remove background noise from voice recordings normalize dialogue levels for video creators virtual_assistants educators gpl-3.0 osi_open_source"
     },
@@ -833,6 +869,9 @@
       "github_stars": 71955,
       "momentum_score": null,
       "rank_score": 86.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "cline apache-2.0 autonomous coding agent for vs code with explicit step-by-step human approval and mcp support. cline tool build coding-assistants mcp ai-agents cline vscode mcp apache-2.0 review every file edit and terminal command before execution attach local mcp servers in vs code engineers apache-2.0 osi_open_source"
     },
@@ -898,6 +937,9 @@
       "github_stars": 44789,
       "momentum_score": null,
       "rank_score": 86.2,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "fabric mit-licensed open-source framework of reusable, crowd-vetted prompt patterns for everyday cli workflows. danielmiessler tool build create earn prompts cli-workflows fabric prompt-patterns cli mit pipe transcripts into structured summaries study clean markdown prompt pattern design engineers creators virtual_assistants mit osi_open_source"
     },
@@ -961,6 +1003,9 @@
       "github_stars": 136459,
       "momentum_score": null,
       "rank_score": 86.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "llama.cpp mit-licensed c/c++ llm inference engine enabling fast quantized gguf models on cpu, apple silicon, and gpus. ggml-org repo build local-llm offline-ai llama-cpp gguf inference c++ mit run quantized llms on cpu-only machines embed lightweight local inference servers engineers researchers mit osi_open_source"
     },
@@ -1025,6 +1070,9 @@
       "github_stars": 46251,
       "momentum_score": null,
       "rank_score": 86.2,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "jan apache-2.0 open-source desktop ai assistant running 100% offline local models and connecting to remote apis. janhq tool build earn local-llm offline-ai jan desktop-llm privacy apache-2.0 draft client summaries offline with zero data upload switch between local gguf models cleanly beginners virtual_assistants engineers apache-2.0 osi_open_source"
     },
@@ -1086,6 +1134,9 @@
       "github_stars": 24995,
       "momentum_score": null,
       "rank_score": 86.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "mcp python sdk official mit-licensed python sdk for building model context protocol servers and clients. modelcontextprotocol repo build mcp ai-agents mcp python sdk mit expose python scripts as structured mcp tools build fastmcp servers with schema validation engineers mit osi_open_source"
     },
@@ -1149,6 +1200,9 @@
       "github_stars": 92301,
       "momentum_score": null,
       "rank_score": 86.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "model context protocol (mcp) reference servers official collection of reference mcp servers connecting ai clients to filesystems, git, fetch, and memory. modelcontextprotocol repo build learn mcp ai-agents mcp model-context-protocol reference-servers agents connect local llms safely to read-only files build standardized tool integrations engineers builders mit osi_open_source"
     },
@@ -1210,6 +1264,9 @@
       "github_stars": 13833,
       "momentum_score": null,
       "rank_score": 86.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "mcp typescript sdk official typescript sdk for building model context protocol clients and servers in node.js. modelcontextprotocol repo build mcp ai-agents mcp typescript nodejs sdk create custom node/ts mcp tool servers integrate mcp into web/desktop clients engineers mit osi_open_source"
     },
@@ -1275,6 +1332,9 @@
       "github_stars": 188332,
       "momentum_score": null,
       "rank_score": 86.2,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "ollama mit-licensed local model runner to pull, quantize, and serve open-weight llms with an openai-compatible api. ollama tool build create local-llm offline-ai ollama local-llm offline mit run private open-weight models on laptop/desktop power local agents and coding tools offline engineers creators beginners founders mit osi_open_source"
     },
@@ -1337,6 +1397,9 @@
       "github_stars": 27766,
       "momentum_score": null,
       "rank_score": 86.2,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "promptfoo mit-licensed cli and library for testing, evaluating, and red-teaming prompts and llm applications locally. promptfoo tool build evals prompts promptfoo evals testing mit run regression tests on prompt templates compare outputs across local and api models deterministically engineers researchers mit osi_open_source"
     },
@@ -1398,6 +1461,9 @@
       "github_stars": 21433,
       "momentum_score": null,
       "rank_score": 86.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "pydanticai mit-licensed type-safe python agent framework built around pydantic schema validation and dependency injection. pydantic repo build ai-agents structured-output pydantic-ai typed-agents python mit enforce strict json schema outputs from models test agents deterministically with mocks engineers mit osi_open_source"
     },
@@ -1463,6 +1529,9 @@
       "github_stars": 178710,
       "momentum_score": null,
       "rank_score": 84.3,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "prompts.chat (awesome chatgpt prompts) dual-licensed (mit code / cc0-1.0 prompts) open community repository of role and task prompts. f prompt create earn learn prompts templates prompts cc0 mit role-prompts browse cc0 role-based prompt structures adapt clean prompt templates for writing and ops beginners creators virtual_assistants mit osi_open_source"
     },
@@ -1528,6 +1597,9 @@
       "github_stars": 18015,
       "momentum_score": null,
       "rank_score": 84.3,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "google gemini cookbook apache-2.0 official notebooks and code examples for multimodal prompting, structured outputs, and tool calling. google-gemini tutorial learn build create multimodal prompts gemini cookbook multimodal apache-2.0 learn multimodal video/audio prompting with google ai studio copy structured json output examples engineers creators students apache-2.0 osi_open_source"
     },
@@ -1591,6 +1663,9 @@
       "github_stars": 6809,
       "momentum_score": null,
       "rank_score": 84.3,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "hugging face smol course apache-2.0 practical course on aligning, fine-tuning, and deploying compact open models on modest hardware. huggingface public_course learn build fine-tuning local-llm smollm fine-tuning huggingface apache-2.0 fine-tune small language models on limited compute learn sft, dpo, and evaluation cleanly engineers students apache-2.0 osi_open_source"
     },
@@ -1654,6 +1729,9 @@
       "github_stars": 92519,
       "momentum_score": null,
       "rank_score": 84.3,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "microsoft machine learning for beginners 12-week, 26-lesson mit-licensed classical machine learning curriculum with quizzes, sketchnotes, and labs. microsoft public_course learn machine-learning curricula microsoft machine-learning scikit-learn mit master regression, classification, and clustering fundamentals teach introductory ml with open materials students beginners educators mit osi_open_source"
     },
@@ -1717,6 +1795,9 @@
       "github_stars": 80895,
       "momentum_score": null,
       "rank_score": 84.3,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "ai engineering from scratch mit-licensed open ai engineering repository covering math, llms, rag, agents, mcp, and deployment phases. rohitg00 free_guide learn build ai-engineering curricula ai-engineering roadmap mcp mit bridge from python basics to llm and agent engineering reference end-to-end phase checklists engineers students mit osi_open_source"
     },
@@ -1783,6 +1864,9 @@
       "github_stars": 148937,
       "momentum_score": null,
       "rank_score": 84.1,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "comfyui node-based local visual ai workflow engine for image, video, and audio generation pipelines. comfy-org tool create build ai-video ai-image workflows comfyui node-graph diffusion video-generation local-ai build reproducible image-to-video workflows chain upscalers and frame interpolation locally creators filmmakers engineers gpl-3.0 osi_open_source"
     },
@@ -1847,6 +1931,9 @@
       "github_stars": 11515,
       "momentum_score": null,
       "rank_score": 84.1,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "ltx-video fast dit-based video generation model with open weights under apache-2.0. lightricks model create build ai-video open-weights ltx-video video-generation comfyui apache-2.0 rapid local video storyboarding image-to-video prototyping in comfyui creators filmmakers engineers apache-2.0 osi_open_source"
     },
@@ -1911,6 +1998,7 @@
       "github_stars": 53347,
       "momentum_score": null,
       "rank_score": 84.1,
+      "effort": [],
       "default_visible": true,
       "search_text": "upscayl free, open-source desktop ai image upscaler using vulkan ncnn models across linux, macos, and windows. upscayl tool create ai-image upscaling offline-ai upscayl desktop-app upscaling agpl-3.0 upscale product photos and thumbnails offline batch sharpen client graphics creators virtual_assistants beginners agpl-3.0 osi_open_source"
     },
@@ -1973,6 +2061,9 @@
       "github_stars": 64046,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "litellm open-source python sdk and proxy translating 100+ llm providers behind a unified openai-format interface. berriai tool build llm-routing serving litellm proxy sdk mit swap between ollama and hosted providers with one config enforce spend and rate-limit budgets engineers founders mit osi_open_source"
     },
@@ -2038,6 +2129,9 @@
       "github_stars": 6433,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "piper tts (ohf-voice) fast, local neural text-to-speech engine designed to run offline even on raspberry pi and cpu hardware. ohf-voice tool create build ai-audio tts offline-ai piper offline-tts cpu-friendly gpl-3.0 offline voice synthesis on low-spec hardware accessibility narration and local assistant speech engineers creators educators gpl-3.0 osi_open_source"
     },
@@ -2100,6 +2194,9 @@
       "github_stars": 94471,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "openhands mit-licensed open-source platform for ai software development agents working in sandboxed environments. openhands repo build coding-assistants ai-agents openhands software-agents sandbox mit study sandboxed coding agent architectures run reproducible issue-resolution benchmarks engineers researchers mit osi_open_source"
     },
@@ -2161,6 +2258,9 @@
       "github_stars": 43325,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "agno apache-2.0 lightweight python framework for building multi-modal agents with memory, knowledge, and tools. agno-agi repo build ai-agents mcp agno python-agents mcp apache-2.0 create fast low-overhead python agents connect mcp servers and local ollama models engineers apache-2.0 osi_open_source"
     },
@@ -2222,6 +2322,9 @@
       "github_stars": 229640,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "opencode mit-licensed open-source terminal coding agent supporting multiple providers and local models. anomalyco tool build coding-assistants ai-agents opencode terminal-agent coding mit navigate and edit codebases from a tui terminal connect bring-your-own or local model endpoints engineers mit osi_open_source"
     },
@@ -2284,6 +2387,9 @@
       "github_stars": 22635,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "blender industry-standard open-source 3d creation, vfx compositing, and video sequence editing suite. blender tool create 3d-vfx video-editing blender 3d compositing gpl render 3d product scenes and camera passes composite ai textures onto 3d geometry creators filmmakers gpl-3.0-or-later osi_open_source"
     },
@@ -2345,6 +2451,9 @@
       "github_stars": 122244,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "browser-use mit-licensed library enabling ai agents to inspect dom elements and drive playwright browser tasks. browser-use repo build ai-agents browser-automation browser-use playwright agents mit automate structured web form testing prototype repeatable browser qa flows engineers mit osi_open_source"
     },
@@ -2407,6 +2516,9 @@
       "github_stars": 6202,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "chainner gpl-3.0 node-based visual image processing and upscaling gui supporting local onnx/pytorch models. chainner-org tool create ai-image upscaling chainner node-graph image-processing gpl-3.0 batch upscale and color-correct image frames build reusable local image pipelines creators engineers gpl-3.0 osi_open_source"
     },
@@ -2468,6 +2580,9 @@
       "github_stars": 29798,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "chroma apache-2.0 ai-native open-source embedding and vector database for local or server-backed retrieval. chroma-core repo build rag databases chroma embeddings rag apache-2.0 prototype local document search in python store embeddings cleanly for rag apps engineers apache-2.0 osi_open_source"
     },
@@ -2529,6 +2644,9 @@
       "github_stars": 36584,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "continue apache-2.0 open-source ai code assistant for vs code and jetbrains connecting to local ollama or any api. continuedev tool build coding-assistants local-llm continue ide-extension ollama apache-2.0 run private tab autocomplete with local models connect mcp tools inside vs code engineers apache-2.0 osi_open_source"
     },
@@ -2591,6 +2709,9 @@
       "github_stars": 61332,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "crewai mit-licensed python framework for orchestrating role-based collaborative ai agent workflows. crewaiinc repo build ai-agents automation crewai multi-agent python mit prototype research-and-drafting agent teams test structured agent task handoffs engineers founders mit osi_open_source"
     },
@@ -2655,6 +2776,9 @@
       "github_stars": 19183,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "docuseal agpl-3.0 open-source document signing and pdf form filling platform for service agreements and onboarding. docusealco tool earn build freelancing documents docuseal esignature contracts agpl-3.0 collect signed client service agreements without costly per-envelope fees automate intake pdfs freelancers founders virtual_assistants agpl-3.0 osi_open_source"
     },
@@ -2716,6 +2840,9 @@
       "github_stars": 211745,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "firecrawl agpl-3.0 self-hostable web-to-markdown and structured extraction engine for clean llm ingestion. firecrawl tool build rag data-extraction firecrawl markdown rag-ingestion agpl-3.0 convert allowlisted documentation sites to clean markdown extract structured json from public pages engineers agpl-3.0 osi_open_source"
     },
@@ -2780,6 +2907,9 @@
       "github_stars": 13310,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "formbricks agpl-3.0 open-source survey and client onboarding feedback platform with self-hosting and free cloud tier. formbricks tool earn build forms client-ops formbricks surveys intake-forms agpl-3.0 run client onboarding questionnaires cleanly collect structured post-project feedback founders virtual_assistants freelancers agpl-3.0 osi_open_source"
     },
@@ -2844,6 +2974,9 @@
       "github_stars": 55591,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "whisper.cpp mit-licensed c/c++ port of openai whisper for ultra-fast offline speech recognition on cpu and apple silicon. ggml-org repo build create ai-audio transcription offline-ai whisper-cpp cpu-inference transcription mit transcribe audio offline on low-power machines generate srt captions without python dependencies engineers creators mit osi_open_source"
     },
@@ -2908,6 +3041,9 @@
       "github_stars": 44175,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "gradio apache-2.0 python library for turning ml models and functions into shareable web uis in minutes. gradio-app tool build create ui-prototyping ml-frameworks gradio demo-ui huggingface-spaces apache-2.0 publish free interactive demos on hugging face spaces build local interfaces for python scripts engineers educators students apache-2.0 osi_open_source"
     },
@@ -2972,6 +3108,9 @@
       "github_stars": 169309,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "hugging face transformers apache-2.0 model definition library for pytorch, jax, and tensorflow across text, vision, audio, and multimodal ai. huggingface repo build learn ml-frameworks open-weights transformers pytorch huggingface apache-2.0 load and fine-tune open models reproducibly build multimodal inference pipelines engineers researchers students apache-2.0 osi_open_source"
     },
@@ -3033,6 +3172,9 @@
       "github_stars": 45517,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "langgraph mit-licensed framework for building stateful, multi-actor agent workflows with explicit cycles and persistence. langchain-ai repo build ai-agents workflows langgraph state-machine agents mit model human-in-the-loop approval checkpoints build resilient multi-step agent graphs engineers mit osi_open_source"
     },
@@ -3094,6 +3236,9 @@
       "github_stars": 5450,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "lm studio cli (lms) mit-licensed open-source command-line tool for scripting local model loading and servers with lm studio. lmstudio-ai tool build local-llm offline-ai lm-studio cli local-llm mit automate local model startup in dev scripts inspect local model status from terminal engineers mit osi_open_source"
     },
@@ -3155,6 +3300,9 @@
       "github_stars": 69563,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "mem0 apache-2.0 memory layer for personalized ai agents and assistants across sessions. mem0ai repo build ai-agents memory mem0 agent-memory python apache-2.0 persist structured user preferences across agent sessions combine with local ollama models engineers apache-2.0 osi_open_source"
     },
@@ -3217,6 +3365,9 @@
       "github_stars": 15819,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "shotcut cross-platform gpl-3.0 video editor supporting wide format compatibility without project lock-in. mltframework tool create video-editing shotcut video-editor cross-platform gpl-3.0 cut and export 1080p/4k video on modest laptops add clean audio filters and captions creators beginners virtual_assistants gpl-3.0 osi_open_source"
     },
@@ -3281,6 +3432,9 @@
       "github_stars": 80161,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "obs studio gpl-2.0 open-source screen recording and livestreaming studio for tutorials, demos, and courses. obsproject tool create earn video-recording creator-tools obs-studio screen-recording streaming gpl-2.0 record crisp software walkthroughs and va sop demos capture multi-source podcasts locally creators educators virtual_assistants gpl-2.0 osi_open_source"
     },
@@ -3342,6 +3496,9 @@
       "github_stars": 23845,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "pgvector open-source postgresql extension for vector similarity search alongside relational queries and transactions. pgvector repo build rag databases pgvector postgresql sql hybrid-search keep embeddings and relational permissions in one postgres db avoid running a separate vector store engineers postgresql osi_open_source"
     },
@@ -3403,6 +3560,9 @@
       "github_stars": 35746,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "qdrant apache-2.0 rust-powered vector similarity search engine with filtering and hybrid retrieval. qdrant repo build rag databases qdrant vector-search rust apache-2.0 run fast filtered semantic search locally via docker build production hybrid search engineers apache-2.0 osi_open_source"
     },
@@ -3467,6 +3627,9 @@
       "github_stars": 109162,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "build a large language model (from scratch) apache-2.0 code repository walking step by step through coding, pretraining, and fine-tuning a gpt-style llm in pytorch. rasbt public_course learn build llm-engineering deep-learning llm-from-scratch pytorch transformers apache-2.0 understand attention, tokenization, and fine-tuning internals run clean educational pytorch code engineers students researchers apache-2.0 osi_open_source"
     },
@@ -3528,6 +3691,9 @@
       "github_stars": 53030,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "llamaindex mit-licensed data framework for indexing, retrieving, and structuring context for llm and agent pipelines. run-llama repo build rag ai-agents llamaindex rag workflows mit parse structured documents into queryable indexes build event-driven python agent workflows engineers mit osi_open_source"
     },
@@ -3592,6 +3758,9 @@
       "github_stars": 46527,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "streamlit apache-2.0 framework for turning python data scripts and calculators into interactive web apps quickly. streamlit tool build earn ui-prototyping data-apps streamlit python-apps dashboards apache-2.0 build internal operations calculators for clients deploy free community cloud prototypes engineers founders students apache-2.0 osi_open_source"
     },
@@ -3655,6 +3824,9 @@
       "github_stars": 115493,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "supabase apache-2.0 open-source postgres development platform with auth, storage, edge functions, and pgvector. supabase tool build earn databases backend supabase postgres auth apache-2.0 launch a free-tier postgres + auth backend for client mvps self-host full backend stacks engineers founders apache-2.0 osi_open_source"
     },
@@ -3719,6 +3891,9 @@
       "github_stars": 61572,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "twenty crm agpl-3.0 open-source crm designed as a clean, customizable alternative to closed saas crms. twentyhq tool earn build crm freelancing twenty crm agpl-3.0 client-ops track freelance outreach and client pipelines transparently customize deal stages via api founders freelancers engineers agpl-3.0 osi_open_source"
     },
@@ -3780,6 +3955,9 @@
       "github_stars": 28257,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "vercel ai sdk apache-2.0 typescript toolkit for building provider-agnostic streaming ai interfaces and structured outputs. vercel repo build web-ai structured-output ai-sdk typescript streaming apache-2.0 generate schema-validated objects in typescript switch between model providers cleanly engineers apache-2.0 osi_open_source"
     },
@@ -3842,6 +4020,9 @@
       "github_stars": 18751,
       "momentum_score": null,
       "rank_score": 82.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "windmill self-hostable developer platform turning python, typescript, and sql scripts into workflows and internal uis. windmill-labs workflow build automation developer-tools windmill workflows scripts agpl-3.0 schedule reliable python/ts data pipelines build internal approval forms quickly engineers founders agpl-3.0 osi_open_source"
     },
@@ -3908,6 +4089,10 @@
       "github_stars": 113594,
       "momentum_score": null,
       "rank_score": 80.8,
+      "effort": [
+        "hour",
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "openai whisper mit-licensed multilingual speech recognition model for local audio transcription and srt subtitles. openai model create build earn ai-audio transcription whisper speech-to-text subtitles srt mit transcribe interviews and client meetings locally generate video captions and srt files creators virtual_assistants engineers mit osi_open_source"
     },
@@ -3972,6 +4157,9 @@
       "github_stars": 34985,
       "momentum_score": null,
       "rank_score": 80.1,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "hugging face diffusers apache-2.0 python library for state-of-the-art image, video, and audio diffusion pipelines. huggingface repo build create ai-video ai-image ml-frameworks diffusers diffusion video-pipelines apache-2.0 script reproducible image and video diffusion pipelines fine-tune loras cleanly engineers researchers apache-2.0 osi_open_source"
     },
@@ -4034,6 +4222,7 @@
       "github_stars": 29175,
       "momentum_score": null,
       "rank_score": 80.1,
+      "effort": [],
       "default_visible": true,
       "search_text": "invokeai apache-2.0 unified creative studio for local image generation, canvas compositing, and repeatable workflows. invoke-ai tool create ai-image offline-ai invokeai canvas stable-diffusion apache-2.0 compose layered storyboards with unified canvas manage local models cleanly creators filmmakers apache-2.0 osi_open_source"
     },
@@ -4096,6 +4285,9 @@
       "github_stars": 80396,
       "momentum_score": null,
       "rank_score": 80.1,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "unsloth apache-2.0 toolkit for faster, lower-vram lora fine-tuning of open-weight llms. unslothai tool build fine-tuning local-llm unsloth lora fine-tuning apache-2.0 fine-tune llama, qwen, or mistral models on free colab t4 gpus export fine-tuned models to ollama gguf engineers researchers apache-2.0 osi_open_source"
     },
@@ -4155,6 +4347,9 @@
       "github_stars": 97716,
       "momentum_score": null,
       "rank_score": 80.1,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "vllm apache-2.0 high-throughput, memory-efficient llm inference and serving engine with pagedattention. vllm-project repo build local-llm serving vllm inference-server gpu apache-2.0 serve open-weight models at high concurrency expose openai-compatible gpu endpoints engineers apache-2.0 osi_open_source"
     },
@@ -4218,6 +4413,9 @@
       "github_stars": 10623,
       "momentum_score": null,
       "rank_score": 78.8,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "invoice ninja source-available invoicing, time-tracking, and expense platform with a free hosted tier and self-hosting option. invoiceninja tool earn build freelancing invoicing invoicing freelance-ops elastic-2.0 send clean client invoices and track billable hours manage freelance expense records freelancers virtual_assistants founders elastic-2.0 source_available"
     },
@@ -4282,6 +4480,9 @@
       "github_stars": 18979,
       "momentum_score": null,
       "rank_score": 78.7,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "wan2.2 mixture-of-experts video models next-generation apache-2.0 open video generation models including hybrid 5b text/image-to-video. wan-video model create build ai-video open-weights wan2.2 moe-video text-to-video apache-2.0 run higher-resolution open video synthesis generate product motion shots locally creators engineers filmmakers apache-2.0 osi_open_source"
     },
@@ -4344,6 +4545,9 @@
       "github_stars": 25569,
       "momentum_score": null,
       "rank_score": 76.8,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "letta apache-2.0 stateful agent framework (formerly memgpt) with persistent self-editing memory and api server. letta-ai repo build ai-agents memory letta memgpt stateful-agents apache-2.0 build long-lived stateful agents with explicit memory blocks inspect agent memory steps transparently engineers researchers apache-2.0 osi_open_source"
     },
@@ -4409,6 +4613,9 @@
       "github_stars": 212343,
       "momentum_score": null,
       "rank_score": 76.7,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "n8n source-available fair-code workflow automation platform with 400+ integrations and native ai agent nodes. n8n-io workflow build earn automation no-code ai-agents n8n workflow-automation fair-code ai-nodes connect webhooks, sheets, email, and llms visually self-host internal business automations founders virtual_assistants engineers source_available"
     },
@@ -4470,6 +4677,9 @@
       "github_stars": 7940,
       "momentum_score": null,
       "rank_score": 74.8,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "prompt engineering techniques (nirdiamant) educational repository of structured prompting tutorials under a personal/non-commercial custom license. nirdiamant tutorial learn prompts curricula prompting notebooks noncommercial study prompting patterns in runnable notebooks compare chain-of-thought and structured techniques students engineers personal_noncommercial"
     },
@@ -4533,6 +4743,9 @@
       "github_stars": 3769,
       "momentum_score": null,
       "rank_score": 74.7,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "mochi 1 (genmo) apache-2.0 open video generation model focused on smooth motion fidelity and prompt adherence. genmoai model create build ai-video open-weights mochi video-generation apache-2.0 high-motion open video research and prototyping local comfyui video testing on high-vram gpus researchers engineers filmmakers apache-2.0 osi_open_source"
     },
@@ -4599,6 +4812,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 74.1,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "anthropic academy courses official free anthropic skilljar courses covering introduction to mcp, claude code, and ai fluency. anthropic free_certification_opportunity learn build prompts mcp ai-agents anthropic claude mcp free-certificate take official courses on introduction to mcp and claude fluency earn free course completion certificates engineers students educators founders free_hosted_no_expiry"
     },
@@ -4662,6 +4878,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 74.1,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "clockify (free time tracker) free forever time-tracking and weekly timesheet reporting tool for solo freelancers and va teams. coing / clockify tool earn time-tracking freelancing clockify time-tracking freelance-ops phone-friendly track billable client hours and generate transparent weekly pdf timesheets log project time accurately on mobile virtual_assistants freelancers founders free_hosted_no_expiry"
     },
@@ -4725,6 +4944,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 74.1,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "practical deep learning for coders (fast.ai) completely free, top-down deep learning video course teaching practical pytorch without login or paywalls. jeremy howard & fast.ai public_course learn build deep-learning curricula fastai pytorch top-down free-course train real computer vision and nlp models in lesson 1 follow a code-first deep learning curriculum engineers students free_hosted_no_expiry"
     },
@@ -4792,6 +5014,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 74.1,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "hubspot academy free online training library offering recognized crm, inbound marketing, and digital operations certificates. hubspot free_certification_opportunity earn learn marketing crm va-tools hubspot crm email-marketing free-certificate phone-friendly learn inbound marketing, crm hygiene, and email operations free earn widely recognized free certificates for a va portfolio virtual_assistants freelancers founders students free_hosted_no_expiry"
     },
@@ -4857,6 +5082,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 74.1,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "hugging face learn free open-source courses covering nlp, ai agents, diffusion, audio, and deep reinforcement learning. hugging face public_course learn build llm-engineering ai-agents curricula huggingface nlp agents-course open-source complete free courses on nlp, diffusion, audio, and ai agents earn free community course certificates students engineers creators apache-2.0 free_hosted_no_expiry"
     },
@@ -4921,6 +5149,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 74.1,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "kaggle learn free interactive micro-courses with hosted python/ml notebooks and free completion certificates. kaggle free_certification_opportunity learn machine-learning python kaggle python pandas free-gpu free-certificate learn python, pandas, intro to ml, and genai in bite-sized browser lessons earn free micro-course certificates students beginners engineers free_hosted_no_expiry"
     },
@@ -4984,6 +5215,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 74.1,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "mit 6.s191 introduction to deep learning mit official introductory deep learning bootcamp with public video lectures, slides, and colab labs. mit 6.s191 teaching team public_course learn deep-learning curricula mit deep-learning llms vision learn modern deep learning, transformers, and generative models fast run public colab labs students engineers researchers free_hosted_no_expiry"
     },
@@ -5053,6 +5287,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 74.1,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "obsidian free local-first markdown knowledge base and note app for desktop and mobile with commercial use included. obsidian (dynalist inc.) tool earn learn create knowledge-management va-tools obsidian markdown local-first sop phone-friendly store client sops, prompt libraries, and research notes in local markdown files build an offline second brain on phone or desktop virtual_assistants students engineers creators free_hosted_no_expiry"
     },
@@ -5120,6 +5357,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 74.1,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "tesda philippines — official portal & digital/ai training official philippine government portal linking to free tesda online program (top) digital, va, and ai skills training. tesda (technical education and skills development authority) professional_pathway earn learn filipino-va certifications career-prep tesda philippines free-training digital-skills phone-friendly access official philippine government-backed free digital, va, and ai skills programs verify accredited regional training centers virtual_assistants beginners students freelancers free_hosted_no_expiry"
     },
@@ -5184,6 +5424,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 74.1,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "va & freelance hub (remote jobs & va opportunities) free filipino-focused remote jobs and va opportunity directory maintained by cyrus alcala (linked directly, never scraped). cyrus alcala (va & freelance hub) professional_pathway earn filipino-va remote-jobs vafh remote-jobs philippines va-opportunities phone-friendly browse curated remote va and freelance job opportunities directly move from river skill-building to real job applications virtual_assistants freelancers beginners free_hosted_no_expiry"
     },
@@ -5247,6 +5490,10 @@
       "github_stars": 47123,
       "momentum_score": null,
       "rank_score": 74.1,
+      "effort": [
+        "weekend",
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "datatalksclub data engineering zoomcamp free practical data engineering course covering docker, sql, warehouses, pipelines, and streaming. datatalksclub public_course learn build data-engineering curricula datatalksclub data-engineering sql pipelines build reliable data pipelines before adding ai layers learn docker, terraform, and postgres workflows engineers students free_hosted_no_expiry"
     },
@@ -5310,6 +5557,10 @@
       "github_stars": 7775,
       "momentum_score": null,
       "rank_score": 74.1,
+      "effort": [
+        "weekend",
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "datatalksclub llm zoomcamp free community-driven practical course on rag, evaluation, open-source llms, and agentic search. datatalksclub public_course learn build llm-engineering rag datatalksclub zoomcamp llm rag build an end-to-end evaluated rag project for a portfolio learn practical llm engineering free engineers students free_hosted_no_expiry"
     },
@@ -5371,6 +5622,9 @@
       "github_stars": 15033,
       "momentum_score": null,
       "rank_score": 74.1,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "datatalksclub machine learning zoomcamp free 4-month hands-on machine learning engineering course from regression to model deployment. datatalksclub public_course learn machine-learning mlops datatalksclub zoomcamp ml-deployment learn production ml deployment beyond notebooks complete capstone ml projects free students engineers free_hosted_no_expiry"
     },
@@ -5433,6 +5687,9 @@
       "github_stars": 25148,
       "momentum_score": null,
       "rank_score": 72.7,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "genai agents tutorials (nirdiamant) tutorial collection covering agent patterns from simple tool wrappers to multi-agent workflows (non-commercial license). nirdiamant tutorial learn build ai-agents curricula ai-agents tutorials noncommercial study agent design patterns before productionizing test educational agent notebooks students engineers personal_noncommercial"
     },
@@ -5496,6 +5753,9 @@
       "github_stars": 30556,
       "momentum_score": null,
       "rank_score": 72.7,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "rag techniques (nirdiamant) comprehensive collection of advanced retrieval-augmented generation implementations for personal and academic study. nirdiamant tutorial learn build rag curricula rag retrieval notebooks noncommercial compare chunking, reranking, and query expansion patterns study rag evaluation designs students engineers personal_noncommercial"
     },
@@ -5558,6 +5818,9 @@
       "github_stars": 188214,
       "momentum_score": null,
       "rank_score": 72.7,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "autogpt open-source autonomous agent project (mit core; polyform shield applies to the autogpt_platform folder). significant-gravitas repo build ai-agents automation autogpt agents mit polyform-shield study autonomous agent architectures and benchmarks build workflow blocks under mit core engineers researchers mit source_available"
     },
@@ -5623,6 +5886,9 @@
       "github_stars": 80409,
       "momentum_score": null,
       "rank_score": 72.7,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "dair.ai prompt engineering guide mit-licensed open-source reference guide covering zero-shot, few-shot, chain-of-thought, and rag prompting. dair-ai free_guide learn create prompts curricula prompt-engineering dair-ai guide mit learn structured prompting patterns cleanly reference prompting research papers and examples beginners students creators educators mit osi_open_source"
     },
@@ -5686,6 +5952,9 @@
       "github_stars": 26055,
       "momentum_score": null,
       "rank_score": 72.7,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "neural networks: zero to hero mit-licensed lecture code and notebooks by andrej karpathy building neural networks and gpt from micrograd upward. karpathy public_course learn deep-learning ai-fundamentals karpathy backpropagation gpt mit learn backpropagation and transformers from first principles follow free companion video lectures students engineers researchers mit osi_open_source"
     },
@@ -5750,6 +6019,9 @@
       "github_stars": 162033,
       "momentum_score": null,
       "rank_score": 72.7,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "dify source-available visual llm workflow builder, rag pipeline manager, and agent orchestration platform. langgenius tool build earn automation rag ai-agents dify visual-workflow rag source-available prototype visual rag and workflow automations self-host internal q&a tools founders engineers source_available"
     },
@@ -5815,6 +6087,9 @@
       "github_stars": 65627,
       "momentum_score": null,
       "rank_score": 72.7,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "nocodb source-available open-source airtable alternative that turns any sql database into a collaborative smart spreadsheet. nocodb tool earn build no-code databases va-tools nocodb spreadsheet-db no-code sustainable-use build client trackers and content calendars over postgres/sqlite automate intake views without per-seat lock-in virtual_assistants founders engineers source_available"
     },
@@ -5878,6 +6153,9 @@
       "github_stars": 159700,
       "momentum_score": null,
       "rank_score": 72.7,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "open webui self-hosted extensible webui for ollama and openai-compatible apis with rag and prompt libraries. open-webui tool build earn local-llm rag open-webui ollama-ui self-hosted source-available provide a clean browser chat ui over local ollama share internal knowledge bases locally engineers founders source_available"
     },
@@ -5942,6 +6220,9 @@
       "github_stars": 76195,
       "momentum_score": null,
       "rank_score": 72.7,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "remotion create programmatic videos and motion graphics in react with source-available licensing. remotion-dev tool create build video-editing code-video remotion react-video motion-graphics source-available render data-driven explainer videos from json automate branded caption templates engineers creators founders source_available"
     },
@@ -6005,6 +6286,9 @@
       "github_stars": 15226,
       "momentum_score": null,
       "rank_score": 71.7,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "moviepy mit-licensed python library for programmatic video cutting, compositing, titles, and audio mixing. zulko tool create build video-editing automation moviepy python-video ffmpeg mit automate social video assembly from clips and captions batch render product promos engineers creators mit osi_open_source"
     },
@@ -6067,6 +6351,9 @@
       "github_stars": 33894,
       "momentum_score": null,
       "rank_score": 70.6,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "fish speech multilingual text-to-speech and voice synthesis stack under fish audio community license v1.0. fishaudio model create build ai-audio tts fish-speech tts source-available multilingual narration prototyping local voice synthesis research engineers creators source_available"
     },
@@ -6130,6 +6417,9 @@
       "github_stars": 10424,
       "momentum_score": null,
       "rank_score": 70.6,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "kokoro tts compact 82m-parameter apache-2.0 text-to-speech model for crisp, lightweight voiceover generation. hexgrad model create build ai-audio tts kokoro text-to-speech voiceover apache-2.0 generate scratch narration for video edits run fast local tts without heavy vram creators engineers apache-2.0 osi_open_source"
     },
@@ -6191,6 +6481,9 @@
       "github_stars": 19601,
       "momentum_score": null,
       "rank_score": 69.6,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "liveportrait efficient portrait animation and expression retargeting for still images and videos under mit. klingairesearch tool create ai-video avatar-animation liveportrait portrait-animation mit refine facial expressions in generated shots animate character portraits cleanly creators filmmakers mit osi_open_source"
     },
@@ -6254,6 +6547,9 @@
       "github_stars": 85301,
       "momentum_score": null,
       "rank_score": 68.7,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "llm course (maxime labonne) apache-2.0 curated roadmap and colab notebooks covering llm fundamentals, fine-tuning, quantization, and evaluation. mlabonne public_course learn build llm-engineering fine-tuning llm-course quantization colab apache-2.0 follow a structured llm scientist and engineer roadmap run free colab notebooks for quantization engineers students apache-2.0 osi_open_source"
     },
@@ -6318,6 +6614,9 @@
       "github_stars": 17507,
       "momentum_score": null,
       "rank_score": 68.5,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "wan2.1 open video suite open-weight text-to-video, image-to-video, and video editing models licensed under apache-2.0. wan-video model create build ai-video open-weights wan text-to-video image-to-video apache-2.0 generate short ai video clips locally animate reference product stills creators engineers filmmakers apache-2.0 osi_open_source"
     },
@@ -6383,6 +6682,9 @@
       "github_stars": 39930,
       "momentum_score": null,
       "rank_score": 67.6,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "anthropic prompt engineering interactive tutorial 9-chapter interactive notebook tutorial teaching clear, structured prompting, xml tags, and hallucination reduction. anthropics tutorial learn create prompts curricula anthropic prompting tutorial notebooks practice structured prompting step by step reduce prompt ambiguity and formatting errors beginners students virtual_assistants engineers free_public_with_optional_paid"
     },
@@ -6447,6 +6749,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 67.3,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "claude developer documentation & prompt library open public reference guides for structured prompting, xml context framing, tool use, and evaluation. anthropic free_guide learn build prompts mcp developer-tools claude-docs prompt-engineering structured-outputs mcp reference clear system prompt, tool-use, and evaluation best practices browse structured output patterns engineers founders free_hosted_no_expiry"
     },
@@ -6510,6 +6815,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 67.3,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "stanford cs229 machine learning public stanford university syllabus, mathematical lecture notes, and study references for machine learning. stanford university public_course learn machine-learning math stanford cs229 machine-learning notes study rigorous mathematical foundations of supervised and unsupervised learning download official lecture notes students researchers engineers free_hosted_no_expiry"
     },
@@ -6571,6 +6879,9 @@
       "github_stars": 50288,
       "momentum_score": null,
       "rank_score": 66.6,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "aider apache-2.0 terminal-based ai pair programmer that edits git repositories cleanly with automatic commits. aider-ai tool build coding-assistants ai-agents aider git-workflow cli-coding apache-2.0 refactor modules with git-tracked diffs pair with local ollama or free-tier apis engineers apache-2.0 osi_open_source"
     },
@@ -6635,6 +6946,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 66,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "adobe podcast enhance speech browser-based ai speech cleanup tool that removes background room echo and noise from voice recordings. adobe tool create earn ai-audio noise-removal noise-removal voice-cleanup podcast phone-friendly remove background room echo and fan noise from voice recordings clean phone-recorded voiceovers creators virtual_assistants educators free_tier_limited"
     },
@@ -6700,6 +7014,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 66,
+      "effort": [],
       "default_visible": true,
       "search_text": "comfyui official forum official public forum for comfyui visual workflow builders, custom node authors, and video model users. comfy org & community free_community connect create build communities ai-video comfyui forum video-workflows phone-friendly debug comfyui node graphs and vram issues find verified workflow tips for wan and ltx-video creators filmmakers engineers genuinely_free_membership"
     },
@@ -6768,6 +7083,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 66,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "google ai studio browser-based multimodal prompt and gemini prototyping workbench with a generous free tier and zero gpu requirement. google tool create build learn multimodal prompts prototyping google-ai-studio gemini multimodal no-gpu phone-friendly test multimodal video/audio/image prompts from a browser with zero local gpu prototype structured json schemas creators engineers students virtual_assistants free_tier_limited"
     },
@@ -6833,6 +7151,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 66,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "google colab browser-based hosted jupyter notebook service offering free cpu and limited t4 gpu runtimes. google research tool learn build create notebooks cloud-gpu colab jupyter free-gpu no-local-gpu run python ml tutorials and open models in browser without a local gpu share reproducible notebooks students engineers creators free_tier_limited"
     },
@@ -6898,6 +7219,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 66,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "loom (starter free) async screen and camera recording tool with a free starter plan covering up to 25 five-minute videos. atlassian / loom tool earn create video-recording va-tools loom async-video sop client-updates record async 5-minute walkthroughs to explain sops or portfolio projects to clients share instant browser links instead of heavy files virtual_assistants freelancers founders educators free_tier_limited"
     },
@@ -6959,6 +7283,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 66,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "luma dream machine cloud ai video and keyframe generator with a limited non-commercial free tier usable from a phone browser. luma ai tool create ai-video luma dream-machine ai-video phone-friendly generate keyframe-to-keyframe camera motion shots in browser test lighting and lens prompts on mobile creators filmmakers free_tier_limited"
     },
@@ -7024,6 +7351,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 66,
+      "effort": [],
       "default_visible": true,
       "search_text": "n8n community forum official free public forum for troubleshooting n8n workflows, webhooks, self-hosting, and ai nodes. n8n community free_community connect build earn communities automation n8n automation-forum workflows phone-friendly troubleshoot webhook and api nodes with real builders browse shared self-hosted workflow patterns founders engineers virtual_assistants genuinely_free_membership"
     },
@@ -7088,6 +7416,10 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 66,
+      "effort": [
+        "five-minute",
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "zapier (free plan) hosted no-code automation connector offering 100 tasks/month and two-step zaps on its free tier. zapier workflow earn build automation no-code zapier no-code webhooks phone-friendly connect gmail, slack, google sheets, and forms in simple 2-step zaps prototype client automations before self-hosting virtual_assistants founders freelancers free_tier_limited"
     },
@@ -7155,6 +7487,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 65.3,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "hugging face spaces public cloud showcase of thousands of open-weight ai image, video, audio, and text apps runnable in a browser. hugging face & community tool create build learn demos open-weights no-gpu huggingface-spaces gradio cloud-demos phone-friendly try open image, audio, and video models on a phone without a gpu inspect open model cards and code beginners creators students engineers free_tier_limited"
     },
@@ -7219,6 +7554,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 65.2,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "gimp gpl-3.0 open-source desktop image editor for photo retouching, compositing, and graphic assets. the gimp team tool create earn design image-editing gimp open-source image-editor gpl-3.0 edit product photos and thumbnails offline with zero subscription retouch ai-generated frames locally creators virtual_assistants beginners gpl-3.0-or-later osi_open_source"
     },
@@ -7283,6 +7621,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 65.2,
+      "effort": [
+        "hour"
+      ],
       "default_visible": true,
       "search_text": "lm studio free desktop gui runner for discovering and running quantized gguf and mlx language models offline. element labs (lm studio) tool build create local-llm offline-ai lm-studio gguf desktop-llm offline browse and run quantized gguf/mlx models with a clean desktop ui expose a local openai-compatible server beginners engineers creators free_hosted_no_expiry"
     },
@@ -7346,6 +7687,9 @@
       "github_stars": 12840,
       "momentum_score": null,
       "rank_score": 65.2,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "hunyuanvideo open-weight video foundation model under tencent hunyuan community license with regional exclusions. tencent-hunyuan model create build ai-video open-weights hunyuan-video video-synthesis source-available high-fidelity local video generation research on multimodal diffusion transformers researchers engineers filmmakers source_available"
     },
@@ -7411,6 +7755,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 64.6,
+      "effort": [],
       "default_visible": true,
       "search_text": "bobo to va community ni ante filipino virtual assistant training community offering no-hype free va webinars and fundamentals alongside optional paid deep dives. ante tracey (bobo to va community) public_creator_resource earn connect filipino-va va-fundamentals filipino-va ante-tracey va-fundamentals webinar phone-friendly learn grounded, no-hype va work discipline and fundamentals register for free filipino va webinars before paying for anything virtual_assistants beginners freelancers free_public_with_optional_paid"
     },
@@ -7475,6 +7820,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 64.6,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "cs50's introduction to artificial intelligence with python harvard's free opencourseware ai course covering search, knowledge, uncertainty, optimization, ml, and neural nets. harvard university (cs50) public_course learn ai-fundamentals curricula harvard cs50 python search neural-networks build foundational ai algorithms from search to neural nets watch free lectures on any device students engineers educators cc-by-nc-sa-4.0 free_public_with_optional_paid"
     },
@@ -7540,6 +7888,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 64.6,
+      "effort": [],
       "default_visible": true,
       "search_text": "dan koe — public letters archive free public archive of long-form essays on solo digital work, writing clarity, and value-first creator offers. dan koe public_creator_resource earn create creator-business writing dan-koe solopreneur writing creator-economy phone-friendly study creator-business positioning, value-first writing, and offer clarity read full long-form public letters without signing up creators freelancers founders free_public_with_optional_paid"
     },
@@ -7605,6 +7954,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 64.6,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "deeplearning.ai short courses focused practitioner short courses on mcp, rag, and agent evaluation with free video lesson access. deeplearning.ai public_course learn build ai-agents mcp rag deeplearning-ai short-courses mcp agents watch concise 1-hour technical courses on mcp, rag, and agent evaluation follow industry partner walkthroughs engineers students founders free_public_with_optional_paid"
     },
@@ -7669,6 +8021,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 64.6,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "elements of ai accessible non-coding ai introduction by university of helsinki & minnalearn with a free part 1 certificate. university of helsinki & minnalearn free_certification_opportunity learn ai-fundamentals certifications elements-of-ai beginner-friendly free-certificate phone-friendly understand ai concepts with zero coding or math prerequisites earn a free verified intro certificate beginners students virtual_assistants educators free_public_with_optional_paid"
     },
@@ -7734,6 +8089,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 64.6,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "grow with google — free ai training google portal offering no-cost ai workshops for educators and small teams alongside separate coursera tracks. google public_course learn earn ai-fundamentals educators google educators workplace-ai phone-friendly access no-cost workshops like generative ai for educators explore practical workplace ai lessons educators beginners virtual_assistants founders free_public_with_optional_paid"
     },
@@ -7802,6 +8160,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 64.6,
+      "effort": [],
       "default_visible": true,
       "search_text": "ai automation society (nate herk on skool) free public skool community by nate herk focused on practical n8n and ai workflow automation (skool account required; optional plus tier). nate herk free_community connect earn build communities automation filipino-va nate-herk skool n8n ai-automation phone-friendly join a public free ai & n8n automation community study shared workflow templates and peer q&a founders virtual_assistants freelancers beginners free_public_with_optional_paid"
     },
@@ -7867,6 +8226,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 64.6,
+      "effort": [],
       "default_visible": true,
       "search_text": "sifu yik's substack (ai tips & prompts) public substack publication by sifu yik chan sharing free ai tips and creative prompts alongside an optional paid annual tier. sifu yik chan public_creator_resource connect create learn prompts creator-business sifu-yik substack prompts phone-friendly read free public substack posts on ai tips and creative prompts follow practical short-form prompting ideas creators beginners virtual_assistants free_public_with_optional_paid"
     },
@@ -7930,6 +8290,9 @@
       "github_stars": 165394,
       "momentum_score": null,
       "rank_score": 64.5,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "stable diffusion webui (automatic1111) extensible browser ui for local stable diffusion image generation, controlnet, and extensions. automatic1111 tool create build ai-image offline-ai stable-diffusion webui controlnet agpl-3.0 generate keyframe art with controlnet run local batch image variations creators engineers agpl-3.0 osi_open_source"
     },
@@ -7992,6 +8355,9 @@
       "github_stars": 14226,
       "momentum_score": null,
       "rank_score": 64.5,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "sadtalker audio-driven talking-head animation from a single portrait image under apache-2.0. opentalker tool create ai-video avatar-animation sadtalker talking-head lip-sync apache-2.0 animate still presenter portraits from voiceovers create quick explainer avatars creators educators apache-2.0 osi_open_source"
     },
@@ -8055,6 +8421,9 @@
       "github_stars": 26084,
       "momentum_score": null,
       "rank_score": 64.5,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "flux.1 inference repo (black forest labs) reference inference repository for flux.1 image models (apache-2.0 code; schnell weights apache-2.0, dev non-commercial). black-forest-labs model create build ai-image open-weights flux image-generation apache-2.0 open-weights generate high-detail keyframe imagery with flux.1-schnell reference architecture for dit diffusion engineers creators apache-2.0 osi_open_source"
     },
@@ -8117,6 +8486,9 @@
       "github_stars": 46291,
       "momentum_score": null,
       "rank_score": 64.5,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "coqui tts mpl-2.0 open-source toolkit for deep learning text-to-speech (note model weights have separate cpml terms). coqui-ai tool create build ai-audio tts coqui-tts voice-synthesis mpl-2.0 self-hosted multilingual speech synthesis experiment with tts voice models engineers researchers mpl-2.0 osi_open_source"
     },
@@ -8180,6 +8552,7 @@
       "github_stars": 53977,
       "momentum_score": null,
       "rank_score": 64.5,
+      "effort": [],
       "default_visible": true,
       "search_text": "fooocus streamlined offline image generation interface focused on prompt simplicity and clean defaults. lllyasviel tool create ai-image offline-ai fooocus sdxl image-generation gpl-3.0 create storyboard reference frames offline inpaint product mockups locally creators filmmakers beginners gpl-3.0 osi_open_source"
     },
@@ -8243,6 +8616,9 @@
       "github_stars": 13157,
       "momentum_score": null,
       "rank_score": 64.5,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "stable diffusion webui forge memory-optimized fork of stable diffusion webui with faster inference on lower-vram gpus. lllyasviel tool create build ai-image offline-ai sd-forge low-vram flux agpl-3.0 run flux and sdxl on modest gpus generate character consistency frames creators engineers agpl-3.0 osi_open_source"
     },
@@ -8306,6 +8682,7 @@
       "github_stars": 37711,
       "momentum_score": null,
       "rank_score": 64.5,
+      "effort": [],
       "default_visible": true,
       "search_text": "real-esrgan bsd-3-clause practical image and video frame restoration and super-resolution upscaler. xinntao tool create build ai-image upscaling real-esrgan upscaler restoration bsd-3-clause upscale low-res ai keyframes cleanly restore compressed archival footage creators engineers bsd-3-clause osi_open_source"
     },
@@ -8370,6 +8747,9 @@
       "github_stars": 13235,
       "momentum_score": null,
       "rank_score": 64.5,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "cogvideo & cogvideox apache-2.0 text-to-video and image-to-video models with lora fine-tuning scripts. zai-org model create build ai-video open-weights cogvideox text-to-video lora apache-2.0 fine-tune custom video styles generate 6-second experimental clips engineers researchers creators apache-2.0 osi_open_source"
     },
@@ -8435,6 +8815,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 63.2,
+      "effort": [],
       "default_visible": true,
       "search_text": "ai automation agency hub (morningside / liam ottley on skool) approval-gated free private skool community by morningside education / liam ottley (external skool account required; aaa accelerator upsell). morningside education / liam ottley free_community connect earn communities automation agency-ops liam-ottley skool approval-gated automation connect with ai automation builders and freelance service operators access free introductory resources if approved founders freelancers virtual_assistants application_gated_free"
     },
@@ -8501,6 +8882,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 63.2,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "capcut freemium mobile and web video editor for quick cuts, vertical reels, and captions with pro-tier gates. capcut tool create earn video-editing ai-video capcut mobile-video captions phone-friendly assemble vertical product reels on a phone add quick auto-captions to short clips creators virtual_assistants beginners freemium"
     },
@@ -8567,6 +8951,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 63.2,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "notion (free plan) collaborative workspace and wiki builder with a free individual tier for sops, trackers, and public sample portfolios. notion labs tool earn create knowledge-management va-tools notion portfolio sop client-portal phone-friendly build a clean va sample portfolio and sop hub shareable via public link manage client task boards virtual_assistants freelancers students founders freemium"
     },
@@ -8631,6 +9018,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 63.2,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "photopea free browser-based raster and vector image editor supporting psd, xd, sketch, and pdf files with zero install. ivan kutskir / photopea tool create earn design image-editing photopea psd browser-editor phone-friendly edit psd/png thumbnails and client graphics in a browser without installing software composite storyboards on chromebook or phone creators virtual_assistants beginners freemium"
     },
@@ -8692,6 +9082,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 63.2,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "pika cloud ai video generator providing starter free credits for mobile and browser short-clip experiments. pika labs tool create ai-video pika ai-video cloud-video phone-friendly test short stylized video clips from a phone browser animate product stills quickly creators beginners free_credits_expiring"
     },
@@ -8754,6 +9147,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 63.2,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "runway (free tier) cloud ai video studio offering a one-time 125-credit free allocation to test camera-controlled video shots. runway tool create ai-video video-editing runway gen-3 ai-video free-credits test one-time free credits on camera-controlled video shots use browser video tools without local gpu creators filmmakers free_credits_expiring"
     },
@@ -8812,6 +9208,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 63.1,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "mit opencourseware open course materials published by mit opencourseware. massachusetts institute of technology free_guide learn earn learning-resources learning free-classics select an open lesson and build an answer key from an included example. creators educators freelancers free_hosted_no_expiry"
     },
@@ -8870,6 +9269,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 63.1,
+      "effort": [],
       "default_visible": true,
       "search_text": "handbrake free desktop video transcoder. handbrake team tool learn earn productivity-resources productivity free-classics encode a smaller viewing copy of your own finished video and compare playback with the master. creators educators freelancers gpl-2.0 osi_open_source"
     },
@@ -8928,6 +9328,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 63.1,
+      "effort": [],
       "default_visible": true,
       "search_text": "inkscape free desktop vector graphics editor. inkscape project tool learn earn productivity-resources productivity free-classics build a scalable event logo and export an svg master and a png preview. creators educators freelancers gpl-2.0 osi_open_source"
     },
@@ -8986,6 +9387,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 63.1,
+      "effort": [],
       "default_visible": true,
       "search_text": "krita free desktop digital painting application. krita foundation tool learn earn productivity-resources productivity free-classics paint a reusable storyboard frame in layers and export the flattened image. creators educators freelancers gpl-3.0 osi_open_source"
     },
@@ -9044,6 +9446,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 63.1,
+      "effort": [],
       "default_visible": true,
       "search_text": "libreoffice free desktop office suite that includes the calc spreadsheet. the document foundation tool learn earn productivity-resources productivity free-classics import a quote sheet into calc and verify totals before sending a purchasing recommendation. creators educators freelancers mpl-2.0 osi_open_source"
     },
@@ -9102,6 +9505,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 63.1,
+      "effort": [],
       "default_visible": true,
       "search_text": "vlc media player free desktop media player. videolan tool learn earn productivity-resources productivity free-classics play a local video beside a matching srt file and check subtitle timing. creators educators freelancers gpl-2.0-or-later osi_open_source"
     },
@@ -9160,6 +9564,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "ascii art generator · mcstumble free browser tool from the mcstumble toolbox: ascii art generator. matty mctech / mcstumble tool learn earn text-resources text mcstumble turn a simple icon into a text illustration for a plain-text readme. creators educators freelancers free_hosted_no_expiry"
     },
@@ -9218,6 +9625,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "aspect ratio calculator · mcstumble free browser tool from the mcstumble toolbox: aspect ratio calculator. matty mctech / mcstumble tool create build design-resources design mcstumble calculate a proportional thumbnail size without stretching the picture. creators educators freelancers free_hosted_no_expiry"
     },
@@ -9276,6 +9686,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "audio trimmer & silence remover · mcstumble free browser tool from the mcstumble toolbox: audio trimmer & silence remover. matty mctech / mcstumble tool create build image-resources image mcstumble prepare a short voice sample and check the first and last syllables. creators educators freelancers free_hosted_no_expiry"
     },
@@ -9334,6 +9747,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "ai background remover · mcstumble free browser tool from the mcstumble toolbox: ai background remover. matty mctech / mcstumble tool create build image-resources image mcstumble cut an object from your own product photo for a poster layout. creators educators freelancers free_hosted_no_expiry"
     },
@@ -9392,6 +9808,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "barcode generator · mcstumble free browser tool from the mcstumble toolbox: barcode generator. matty mctech / mcstumble tool create build developer-resources developer mcstumble prepare sample product labels for an inventory mockup. creators educators freelancers free_hosted_no_expiry"
     },
@@ -9450,6 +9869,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "base64 encoder/decoder · mcstumble free browser tool from the mcstumble toolbox: base64 encoder/decoder. matty mctech / mcstumble tool create build developer-resources developer mcstumble round-trip a sample text string for an encoding lesson. creators educators freelancers free_hosted_no_expiry"
     },
@@ -9508,6 +9930,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "bulk image resizer & renamer · mcstumble free browser tool from the mcstumble toolbox: bulk image resizer & renamer. matty mctech / mcstumble tool create build image-resources image mcstumble prepare a consistently named folder of thumbnails from a photo set. creators educators freelancers free_hosted_no_expiry"
     },
@@ -9566,6 +9991,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "color palette generator · mcstumble free browser tool from the mcstumble toolbox: color palette generator. matty mctech / mcstumble tool create build design-resources design mcstumble choose a small set of matching colors for your next presentation. creators educators freelancers free_hosted_no_expiry"
     },
@@ -9624,6 +10052,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "color picker · mcstumble free browser tool from the mcstumble toolbox: color picker. matty mctech / mcstumble tool create build design-resources design mcstumble write down consistent color values for a brand handoff. creators educators freelancers free_hosted_no_expiry"
     },
@@ -9682,6 +10113,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "contrast checker · mcstumble free browser tool from the mcstumble toolbox: contrast checker. matty mctech / mcstumble tool create build design-resources design mcstumble check a flyer’s foreground and background color pair before export. creators educators freelancers free_hosted_no_expiry"
     },
@@ -9740,6 +10174,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "countdown timer · mcstumble free browser tool from the mcstumble toolbox: countdown timer. matty mctech / mcstumble tool learn earn productivity-resources productivity mcstumble time a three-minute presentation rehearsal. creators educators freelancers free_hosted_no_expiry"
     },
@@ -9798,6 +10235,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "cron expression explainer · mcstumble free browser tool from the mcstumble toolbox: cron expression explainer. matty mctech / mcstumble tool create build developer-resources developer mcstumble check the next scheduled times before enabling a recurring job. creators educators freelancers free_hosted_no_expiry"
     },
@@ -9856,6 +10296,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "css & html minifier / beautifier · mcstumble free browser tool from the mcstumble toolbox: css & html minifier / beautifier. matty mctech / mcstumble tool create build developer-resources developer mcstumble make a compact copy of a static page and retain the readable original. creators educators freelancers free_hosted_no_expiry"
     },
@@ -9914,6 +10357,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "csv to json converter · mcstumble free browser tool from the mcstumble toolbox: csv to json converter. matty mctech / mcstumble tool create build developer-resources developer mcstumble turn a small inventory sheet into structured records for a prototype. creators educators freelancers free_hosted_no_expiry"
     },
@@ -9972,6 +10418,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "date calculator & unix timestamp converter · mcstumble free browser tool from the mcstumble toolbox: date calculator & unix timestamp converter. matty mctech / mcstumble tool learn earn productivity-resources productivity mcstumble check the interval between a draft deadline and its delivery date. creators educators freelancers free_hosted_no_expiry"
     },
@@ -10030,6 +10479,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "text diff checker · mcstumble free browser tool from the mcstumble toolbox: text diff checker. matty mctech / mcstumble tool create build developer-resources developer mcstumble compare two revisions of client instructions before sending the final copy. creators educators freelancers free_hosted_no_expiry"
     },
@@ -10088,6 +10540,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "exif data reader · mcstumble free browser tool from the mcstumble toolbox: exif data reader. matty mctech / mcstumble tool create build image-resources image mcstumble inspect your own photo before sharing it to see which metadata is present. creators educators freelancers free_hosted_no_expiry"
     },
@@ -10146,6 +10601,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "fake windows update & blue screen · mcstumble free browser tool from the mcstumble toolbox: fake windows update & blue screen. matty mctech / mcstumble tool learn earn productivity-resources productivity mcstumble create a clearly labeled simulated screen for a storyboard or sketch. creators educators freelancers free_hosted_no_expiry"
     },
@@ -10204,6 +10662,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "fake text message generator · mcstumble free browser tool from the mcstumble toolbox: fake text message generator. matty mctech / mcstumble tool learn earn productivity-resources productivity mcstumble mock up a fictional dialogue for a screenplay and label the result as a simulation. creators educators freelancers free_hosted_no_expiry"
     },
@@ -10262,6 +10723,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "file corrupter · mcstumble free browser tool from the mcstumble toolbox: file corrupter. matty mctech / mcstumble tool create build developer-resources developer mcstumble create a disposable fixture for checking whether a file import shows a helpful error. creators educators freelancers free_hosted_no_expiry"
     },
@@ -10320,6 +10784,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "file type checker · mcstumble free browser tool from the mcstumble toolbox: file type checker. matty mctech / mcstumble tool create build developer-resources developer mcstumble identify a sample file’s format when its extension is ambiguous. creators educators freelancers free_hosted_no_expiry"
     },
@@ -10378,6 +10845,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "find & replace tool · mcstumble free browser tool from the mcstumble toolbox: find & replace tool. matty mctech / mcstumble tool learn earn text-resources text mcstumble update a venue name throughout a draft, then compare it with the original. creators educators freelancers free_hosted_no_expiry"
     },
@@ -10436,6 +10906,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "gif frame extractor · mcstumble free browser tool from the mcstumble toolbox: gif frame extractor. matty mctech / mcstumble tool create build image-resources image mcstumble extract one still from a looping demo to use in its printed instructions. creators educators freelancers free_hosted_no_expiry"
     },
@@ -10494,6 +10967,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "mp4 to gif converter · mcstumble free browser tool from the mcstumble toolbox: mp4 to gif converter. matty mctech / mcstumble tool create build image-resources image mcstumble turn a short recording of your own interface into a looping demo. creators educators freelancers free_hosted_no_expiry"
     },
@@ -10552,6 +11028,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "hash & uuid generator · mcstumble free browser tool from the mcstumble toolbox: hash & uuid generator. matty mctech / mcstumble tool create build developer-resources developer mcstumble compare checksums of a file before and after transferring it. creators educators freelancers free_hosted_no_expiry"
     },
@@ -10610,6 +11089,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "heic to jpg converter · mcstumble free browser tool from the mcstumble toolbox: heic to jpg converter. matty mctech / mcstumble tool create build image-resources image mcstumble make an iphone photo usable in a form that accepts jpeg. creators educators freelancers free_hosted_no_expiry"
     },
@@ -10668,6 +11150,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "html to markdown converter · mcstumble free browser tool from the mcstumble toolbox: html to markdown converter. matty mctech / mcstumble tool learn earn text-resources text mcstumble turn your own formatted instructions into editable markdown. creators educators freelancers free_hosted_no_expiry"
     },
@@ -10726,6 +11211,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "favicon generator · mcstumble free browser tool from the mcstumble toolbox: favicon generator. matty mctech / mcstumble tool create build image-resources image mcstumble generate a favicon package from a square mark you own. creators educators freelancers free_hosted_no_expiry"
     },
@@ -10784,6 +11272,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "blur / pixelate image regions · mcstumble free browser tool from the mcstumble toolbox: blur / pixelate image regions. matty mctech / mcstumble tool create build image-resources image mcstumble cover identifying details on a screenshot and inspect the exported pixels. creators educators freelancers free_hosted_no_expiry"
     },
@@ -10842,6 +11333,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "image color picker · mcstumble free browser tool from the mcstumble toolbox: image color picker. matty mctech / mcstumble tool create build image-resources image mcstumble sample a brand color from a reference image you are allowed to use. creators educators freelancers free_hosted_no_expiry"
     },
@@ -10900,6 +11394,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "image compressor · mcstumble free browser tool from the mcstumble toolbox: image compressor. matty mctech / mcstumble tool create build image-resources image mcstumble shrink a portfolio preview and check that small lettering remains readable. creators educators freelancers free_hosted_no_expiry"
     },
@@ -10958,6 +11455,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "image resizer & cropper · mcstumble free browser tool from the mcstumble toolbox: image resizer & cropper. matty mctech / mcstumble tool create build image-resources image mcstumble make a correctly sized thumbnail from your original photo. creators educators freelancers free_hosted_no_expiry"
     },
@@ -11016,6 +11516,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "image ↔ base64 converter · mcstumble free browser tool from the mcstumble toolbox: image ↔ base64 converter. matty mctech / mcstumble tool create build image-resources image mcstumble embed a small icon in a self-contained html handout. creators educators freelancers free_hosted_no_expiry"
     },
@@ -11074,6 +11577,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "image watermark adder · mcstumble free browser tool from the mcstumble toolbox: image watermark adder. matty mctech / mcstumble tool create build image-resources image mcstumble place a credit on a proof image while keeping the original separate. creators educators freelancers free_hosted_no_expiry"
     },
@@ -11132,6 +11638,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "jpg to png converter (batch) · mcstumble free browser tool from the mcstumble toolbox: jpg to png converter (batch). matty mctech / mcstumble tool create build image-resources image mcstumble convert a jpg into a png copy for an editing workflow. creators educators freelancers free_hosted_no_expiry"
     },
@@ -11190,6 +11699,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "json formatter & validator · mcstumble free browser tool from the mcstumble toolbox: json formatter & validator. matty mctech / mcstumble tool create build developer-resources developer mcstumble format an example json document and check that its brackets balance. creators educators freelancers free_hosted_no_expiry"
     },
@@ -11248,6 +11760,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "json to csv converter · mcstumble free browser tool from the mcstumble toolbox: json to csv converter. matty mctech / mcstumble tool create build developer-resources developer mcstumble create a spreadsheet view of uniform sample records. creators educators freelancers free_hosted_no_expiry"
     },
@@ -11306,6 +11821,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "jwt decoder · mcstumble free browser tool from the mcstumble toolbox: jwt decoder. matty mctech / mcstumble tool create build developer-resources developer mcstumble read the expiry field in a dummy token for a documentation example. creators educators freelancers free_hosted_no_expiry"
     },
@@ -11364,6 +11882,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "kanban board · mcstumble free browser tool from the mcstumble toolbox: kanban board. matty mctech / mcstumble tool learn earn productivity-resources productivity mcstumble track a small project from draft through review to delivery. creators educators freelancers free_hosted_no_expiry"
     },
@@ -11422,6 +11943,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "keep screen awake · mcstumble free browser tool from the mcstumble toolbox: keep screen awake. matty mctech / mcstumble tool learn earn productivity-resources productivity mcstumble keep a reference screen visible while recording a demonstration. creators educators freelancers free_hosted_no_expiry"
     },
@@ -11480,6 +12004,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "i or l checker · mcstumble free browser tool from the mcstumble toolbox: i or l checker. matty mctech / mcstumble tool learn earn text-resources text mcstumble check which characters in a label are capital i or lowercase l before choosing a typeface. creators educators freelancers free_hosted_no_expiry"
     },
@@ -11538,6 +12065,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "layout sample text generator · mcstumble free browser tool from the mcstumble toolbox: layout sample text generator. matty mctech / mcstumble tool learn earn text-resources text mcstumble fill an empty page mockup to check how paragraphs wrap. creators educators freelancers free_hosted_no_expiry"
     },
@@ -11596,6 +12126,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "markdown notes · mcstumble free browser tool from the mcstumble toolbox: markdown notes. matty mctech / mcstumble tool learn earn productivity-resources productivity mcstumble keep a plain-text operating procedure and export a backup. creators educators freelancers free_hosted_no_expiry"
     },
@@ -11654,6 +12187,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "markdown to html converter · mcstumble free browser tool from the mcstumble toolbox: markdown to html converter. matty mctech / mcstumble tool learn earn text-resources text mcstumble preview a formatted event announcement and export its html. creators educators freelancers free_hosted_no_expiry"
     },
@@ -11712,6 +12248,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "meme generator · mcstumble free browser tool from the mcstumble toolbox: meme generator. matty mctech / mcstumble tool create build image-resources image mcstumble caption your own photograph for a community event. creators educators freelancers free_hosted_no_expiry"
     },
@@ -11770,6 +12309,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "photo metadata remover · mcstumble free browser tool from the mcstumble toolbox: photo metadata remover. matty mctech / mcstumble tool create build image-resources image mcstumble make a clean sharing copy of a photo before sending it to a group. creators educators freelancers free_hosted_no_expiry"
     },
@@ -11828,6 +12370,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "og image generator · mcstumble free browser tool from the mcstumble toolbox: og image generator. matty mctech / mcstumble tool create build design-resources design mcstumble design a link preview image that keeps the title readable at small sizes. creators educators freelancers free_hosted_no_expiry"
     },
@@ -11886,6 +12431,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "password generator · mcstumble free browser tool from the mcstumble toolbox: password generator. matty mctech / mcstumble tool learn earn productivity-resources productivity mcstumble generate a random password with the length required by an account. creators educators freelancers free_hosted_no_expiry"
     },
@@ -11944,6 +12492,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "compress pdf · mcstumble free browser tool from the mcstumble toolbox: compress pdf. matty mctech / mcstumble tool learn earn pdf-resources pdf mcstumble make a delivery copy of a pdf for an email attachment. creators educators freelancers free_hosted_no_expiry"
     },
@@ -12002,6 +12553,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "extract pages from pdf · mcstumble free browser tool from the mcstumble toolbox: extract pages from pdf. matty mctech / mcstumble tool learn earn pdf-resources pdf mcstumble export only the agreed pages from a project packet. creators educators freelancers free_hosted_no_expiry"
     },
@@ -12060,6 +12614,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "images to pdf converter · mcstumble free browser tool from the mcstumble toolbox: images to pdf converter. matty mctech / mcstumble tool learn earn pdf-resources pdf mcstumble combine your own scanned pages into one document in reading order. creators educators freelancers free_hosted_no_expiry"
     },
@@ -12118,6 +12675,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "merge pdfs · mcstumble free browser tool from the mcstumble toolbox: merge pdfs. matty mctech / mcstumble tool learn earn pdf-resources pdf mcstumble combine your cover sheet and deliverables into one handoff pdf. creators educators freelancers free_hosted_no_expiry"
     },
@@ -12176,6 +12736,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "split pdf · mcstumble free browser tool from the mcstumble toolbox: split pdf. matty mctech / mcstumble tool learn earn pdf-resources pdf mcstumble divide a long packet into smaller workshop handouts. creators educators freelancers free_hosted_no_expiry"
     },
@@ -12234,6 +12797,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "text to pdf converter · mcstumble free browser tool from the mcstumble toolbox: text to pdf converter. matty mctech / mcstumble tool learn earn pdf-resources pdf mcstumble turn plain-text meeting instructions into a portable pdf handout. creators educators freelancers free_hosted_no_expiry"
     },
@@ -12292,6 +12858,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "pdf to images converter · mcstumble free browser tool from the mcstumble toolbox: pdf to images converter. matty mctech / mcstumble tool learn earn pdf-resources pdf mcstumble export a slide from a pdf as an image for a lesson. creators educators freelancers free_hosted_no_expiry"
     },
@@ -12350,6 +12919,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "unlock pdf · mcstumble free browser tool from the mcstumble toolbox: unlock pdf. matty mctech / mcstumble tool learn earn pdf-resources pdf mcstumble use the known password to make an accessible working copy of a pdf you own. creators educators freelancers free_hosted_no_expiry"
     },
@@ -12408,6 +12980,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "png to jpg converter (batch) · mcstumble free browser tool from the mcstumble toolbox: png to jpg converter (batch). matty mctech / mcstumble tool create build image-resources image mcstumble create a lighter jpeg delivery copy of an opaque png. creators educators freelancers free_hosted_no_expiry"
     },
@@ -12466,6 +13041,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "pomodoro timer · mcstumble free browser tool from the mcstumble toolbox: pomodoro timer. matty mctech / mcstumble tool learn earn productivity-resources productivity mcstumble run a timed editing session followed by a short break. creators educators freelancers free_hosted_no_expiry"
     },
@@ -12524,6 +13102,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "qr code generator · mcstumble free browser tool from the mcstumble toolbox: qr code generator. matty mctech / mcstumble tool create build developer-resources developer mcstumble create a qr code for your own public project and test its destination. creators educators freelancers free_hosted_no_expiry"
     },
@@ -12582,6 +13163,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "qr code scanner · mcstumble free browser tool from the mcstumble toolbox: qr code scanner. matty mctech / mcstumble tool create build developer-resources developer mcstumble check the destination encoded in a flyer’s qr image before sharing. creators educators freelancers free_hosted_no_expiry"
     },
@@ -12640,6 +13224,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "random picker / spinner · mcstumble free browser tool from the mcstumble toolbox: random picker / spinner. matty mctech / mcstumble tool learn earn productivity-resources productivity mcstumble choose a warm-up question from your own list. creators educators freelancers free_hosted_no_expiry"
     },
@@ -12698,6 +13285,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "regex tester · mcstumble free browser tool from the mcstumble toolbox: regex tester. matty mctech / mcstumble tool create build developer-resources developer mcstumble check a text-matching rule against sample product codes. creators educators freelancers free_hosted_no_expiry"
     },
@@ -12756,6 +13346,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "social media crop preview · mcstumble free browser tool from the mcstumble toolbox: social media crop preview. matty mctech / mcstumble tool create build image-resources image mcstumble check that a poster title survives a square and a vertical crop. creators educators freelancers free_hosted_no_expiry"
     },
@@ -12814,6 +13407,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "stopwatch · mcstumble free browser tool from the mcstumble toolbox: stopwatch. matty mctech / mcstumble tool learn earn productivity-resources productivity mcstumble measure how long it takes to complete a workflow by hand. creators educators freelancers free_hosted_no_expiry"
     },
@@ -12872,6 +13468,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "svg optimizer · mcstumble free browser tool from the mcstumble toolbox: svg optimizer. matty mctech / mcstumble tool create build developer-resources developer mcstumble reduce the size of a vector illustration before publishing. creators educators freelancers free_hosted_no_expiry"
     },
@@ -12930,6 +13529,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "svg to png converter · mcstumble free browser tool from the mcstumble toolbox: svg to png converter. matty mctech / mcstumble tool create build image-resources image mcstumble export your own vector logo at the exact size required by a slide. creators educators freelancers free_hosted_no_expiry"
     },
@@ -12988,6 +13590,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "text case converter · mcstumble free browser tool from the mcstumble toolbox: text case converter. matty mctech / mcstumble tool learn earn text-resources text mcstumble normalize a list of headings before pasting them into a handout. creators educators freelancers free_hosted_no_expiry"
     },
@@ -13046,6 +13651,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "text encryptor · mcstumble free browser tool from the mcstumble toolbox: text encryptor. matty mctech / mcstumble tool learn earn text-resources text mcstumble practice a text encryption round trip on a fictional note and confirm the recovered wording. creators educators freelancers free_hosted_no_expiry"
     },
@@ -13104,6 +13712,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "time zone converter · mcstumble free browser tool from the mcstumble toolbox: time zone converter. matty mctech / mcstumble tool learn earn productivity-resources productivity mcstumble find a meeting time that works in manila and your client’s city. creators educators freelancers free_hosted_no_expiry"
     },
@@ -13162,6 +13773,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "typing test · mcstumble free browser tool from the mcstumble toolbox: typing test. matty mctech / mcstumble tool learn earn productivity-resources productivity mcstumble measure a practice session and identify which words caused mistakes. creators educators freelancers free_hosted_no_expiry"
     },
@@ -13220,6 +13834,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "unit converter · mcstumble free browser tool from the mcstumble toolbox: unit converter. matty mctech / mcstumble tool learn earn productivity-resources productivity mcstumble translate a supplier measurement into the units used on your order sheet. creators educators freelancers free_hosted_no_expiry"
     },
@@ -13278,6 +13895,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "url encoder & decoder · mcstumble free browser tool from the mcstumble toolbox: url encoder & decoder. matty mctech / mcstumble tool create build developer-resources developer mcstumble encode a sample search phrase so spaces and punctuation survive in a url. creators educators freelancers free_hosted_no_expiry"
     },
@@ -13336,6 +13956,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "utm url builder · mcstumble free browser tool from the mcstumble toolbox: utm url builder. matty mctech / mcstumble tool create build developer-resources developer mcstumble label a campaign link so the source is clear in an existing reporting system. creators educators freelancers free_hosted_no_expiry"
     },
@@ -13394,6 +14017,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "video silence remover · mcstumble free browser tool from the mcstumble toolbox: video silence remover. matty mctech / mcstumble tool create build image-resources image mcstumble tighten pauses in a rehearsal recording and listen for clipped words. creators educators freelancers free_hosted_no_expiry"
     },
@@ -13452,6 +14078,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "video trimmer · mcstumble free browser tool from the mcstumble toolbox: video trimmer. matty mctech / mcstumble tool create build image-resources image mcstumble trim a screen recording to the moment that demonstrates a task. creators educators freelancers free_hosted_no_expiry"
     },
@@ -13510,6 +14139,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "webp converter (batch) · mcstumble free browser tool from the mcstumble toolbox: webp converter (batch). matty mctech / mcstumble tool create build image-resources image mcstumble create a webp version of a hero image and compare it with the original. creators educators freelancers free_hosted_no_expiry"
     },
@@ -13568,6 +14200,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 61,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "word counter · mcstumble free browser tool from the mcstumble toolbox: word counter. matty mctech / mcstumble tool learn earn text-resources text mcstumble check whether a workshop description fits its word limit before publishing. creators educators freelancers free_hosted_no_expiry"
     },
@@ -13632,6 +14267,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 59.2,
+      "effort": [],
       "default_visible": true,
       "search_text": "artificial intelligence stack exchange public cc by-sa technical q&a site dedicated to artificial intelligence concepts, algorithms, and design. stack exchange community free_community connect learn communities q-and-a stack-exchange q-and-a cc-by-sa phone-friendly search canonical technical q&a on ai theory and architecture ask focused, well-researched questions students engineers researchers cc-by-sa-4.0 genuinely_free_membership"
     },
@@ -13697,6 +14333,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 59.2,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "airtable (free plan) hosted spreadsheet-database hybrid with a free tier supporting unlimited bases up to 1,000 records per base. airtable tool earn build no-code databases va-tools airtable client-crm content-calendar no-code organize client content calendars and intake forms build relational trackers without code virtual_assistants founders creators free_tier_limited"
     },
@@ -13760,6 +14399,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 59.2,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "brevo (free email plan) email marketing and crm platform offering a free plan for up to 300 emails/day for small operations. brevo tool earn marketing email-ops brevo email-marketing crm free-tier practice newsletter setup and transactional email workflows for clients manage small subscriber lists free virtual_assistants founders creators free_tier_limited"
     },
@@ -13825,6 +14467,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 59.2,
+      "effort": [],
       "default_visible": true,
       "search_text": "eleutherai open research community non-profit open-source ai research collective sharing open models, evaluation harnesses, and public discord channels. eleutherai free_community connect learn build communities research eleutherai open-research interpretability evals follow open-science ai interpretability and evaluation projects connect with public research working groups researchers engineers students genuinely_free_membership"
     },
@@ -13887,6 +14530,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 59.2,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "elevenlabs (free tier) hosted ai voice synthesis studio offering 10,000 free monthly non-commercial characters with attribution. elevenlabs tool create ai-audio tts elevenlabs voiceover tts phone-friendly generate natural-sounding test voiceovers in browser preview multilingual narration before committing to a budget creators educators free_tier_limited"
     },
@@ -13952,6 +14598,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 59.2,
+      "effort": [],
       "default_visible": true,
       "search_text": "hugging face forums & discussions open public discourse forum for hugging face transformers, diffusers, spaces, and ai course learners. hugging face community free_community connect learn build communities open-weights huggingface forum troubleshooting phone-friendly ask technical questions on transformers, diffusers, and spaces read public troubleshooting threads without signing up engineers students researchers genuinely_free_membership"
     },
@@ -14017,6 +14664,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 59.2,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "ibm skillsbuild free ibm learning platform offering ai fundamentals, data, and workplace readiness courses with digital badges. ibm free_certification_opportunity learn earn certifications ai-fundamentals ibm free-badges career-skills phone-friendly earn free ai fundamentals and workplace digital badges follow beginner-friendly career tracks students beginners virtual_assistants educators genuinely_free_membership"
     },
@@ -14081,6 +14731,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 59.2,
+      "effort": [],
       "default_visible": true,
       "search_text": "kaggle discussions public peer-learning forum for machine learning datasets, competition solutions, and beginner q&a. kaggle community free_community connect learn communities machine-learning kaggle competitions peer-learning phone-friendly read winning competition writeups and feature engineering discussions ask beginner ml questions students engineers beginners genuinely_free_membership"
     },
@@ -14142,6 +14793,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 59.2,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "kling ai cloud ai image-to-video and text-to-video platform offering limited renewing free credits in browser. kling ai tool create ai-video kling ai-video image-to-video phone-friendly generate short motion clips from still product photography experiment with camera motion presets on mobile creators filmmakers free_tier_limited"
     },
@@ -14203,6 +14857,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 59.2,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "krea ai browser creative canvas and upscaling suite with daily free compute units for image and video tests. krea tool create ai-image ai-video krea real-time-canvas upscaling phone-friendly sketch quick visual concepts on real-time canvas test lightweight image enhancement creators free_tier_limited"
     },
@@ -14266,6 +14923,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 59.2,
+      "effort": [],
       "default_visible": true,
       "search_text": "openai developer community forum public developer forum covering prompt engineering, structured outputs, function calling, and api patterns. openai developer community free_community connect build communities developer-tools openai-community forum prompting api-design read public api pattern discussions and structured-output troubleshooting learn common integration pitfalls engineers founders genuinely_free_membership"
     },
@@ -14330,6 +14988,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 59.2,
+      "effort": [],
       "default_visible": true,
       "search_text": "pytorch discuss forum official public discourse forum for pytorch model training, cuda debugging, and framework questions. pytorch community free_community connect build communities deep-learning pytorch forum debugging deep-learning debug tensor shapes, cuda errors, and training bottlenecks read official maintainer answers engineers researchers students genuinely_free_membership"
     },
@@ -14392,6 +15051,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 59.2,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "suno browser-based ai music and soundtrack generator with daily free credits for non-commercial prototyping. suno tool create ai-audio music suno ai-music soundtrack phone-friendly draft background music ideas for personal reels prototype vocal/instrumental jingles on phone creators beginners free_tier_limited"
     },
@@ -14455,6 +15117,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 59.2,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "trello (free plan) visual kanban task-board app with a free plan supporting up to 10 boards per workspace on web and mobile. atlassian / trello tool earn project-management va-tools trello kanban task-tracking phone-friendly manage client kanban boards on mobile or desktop organize daily va task checklists clearly virtual_assistants freelancers founders free_tier_limited"
     },
@@ -14517,6 +15182,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 59,
+      "effort": [],
       "default_visible": true,
       "search_text": "davinci resolve (free edition) professional non-linear video editor, fairlight audio mixer, and color grader with a free edition (no watermark). blackmagic design tool create video-editing ai-video davinci-resolve color-grading editing free-edition edit and color-grade ai and camera footage together mix audio cleanly for short films filmmakers creators freemium"
     },
@@ -14581,6 +15247,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 57.8,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "google skills (cloud & ai learning paths) google cloud training portal with free introductory generative ai modules and optional paid hands-on lab tiers. google cloud public_course learn build generative-ai cloud google-skills vertex-ai gemini learning-paths study introduction to generative ai and responsible ai modules follow structured cloud ai learning paths students engineers beginners free_public_with_optional_paid"
     },
@@ -14645,6 +15314,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 57.8,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "learn prompting open-access prompt engineering written guide for beginners and practitioners, paired with optional paid courses. learn prompting free_guide learn create prompts curricula prompt-engineering beginner-friendly guide learn structured prompting fundamentals and defensive prompt design read mobile-friendly lessons beginners students virtual_assistants creators free_public_with_optional_paid"
     },
@@ -14710,6 +15382,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 57.8,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "microsoft learn ai & copilot training free modular self-paced microsoft training paths covering ai fundamentals, prompt craft, and cloud ai. microsoft public_course learn earn ai-fundamentals curricula microsoft-learn ai-fundamentals career-paths phone-friendly follow modular self-paced ai and productivity learning paths prepare for foundational cloud/ai concepts free students virtual_assistants engineers educators free_public_with_optional_paid"
     },
@@ -14774,6 +15449,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 57.1,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "cloudflare pages global static-site hosting platform with unlimited free bandwidth and 500 builds/month on the free tier. cloudflare tool build earn hosting static-sites cloudflare-pages static-hosting free-tier cdn host a fast, zero-cost portfolio or client landing site on a global cdn deploy static builds from github automatically engineers freelancers founders free_tier_limited"
     },
@@ -14835,6 +15513,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 57.1,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "descript transcript-driven video and audio editor with a limited 1-hour/month free tier. descript tool create video-editing transcription descript text-based-editing captions edit talking-head clips by deleting transcript text draft quick rough cuts from interviews creators educators free_tier_limited"
     },
@@ -14901,6 +15582,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 57.1,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "github pages free static https hosting directly from public github repositories for portfolios and project documentation. github tool build earn learn hosting static-sites github-pages portfolio static-hosting free-tier publish a free static portfolio or project documentation site from a public repo host html/css/js demos cleanly students engineers freelancers educators free_tier_limited"
     },
@@ -14965,6 +15649,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 56.4,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "grammarly (free writing assistant) freemium browser and mobile keyboard assistant catching spelling, grammar, and punctuation mistakes. grammarly tool earn create writing-qa va-tools grammarly proofreading writing phone-friendly catch spelling and punctuation errors in client emails quickly check tone clarity on mobile keyboards or desktop virtual_assistants students freelancers freemium"
     },
@@ -15028,6 +15715,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 56.4,
+      "effort": [
+        "five-minute"
+      ],
       "default_visible": true,
       "search_text": "microsoft clipchamp browser-based video editor offering unlimited 1080p exports without watermarks on its free plan. microsoft tool create earn video-editing clipchamp browser-video 1080p no-watermark assemble 1080p presentation and social clips in a browser add built-in text overlays cleanly beginners virtual_assistants educators freemium"
     },
@@ -15090,6 +15780,9 @@
       "github_stars": 3768,
       "momentum_score": null,
       "rank_score": 56.4,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "fast.ai course22 notebooks official jupyter notebooks for fast.ai practical deep learning for coders (repo has no explicit license file; link-only). fastai repo learn build deep-learning notebooks fastai jupyter deep-learning run fast.ai lesson notebooks in google colab or kaggle inspect clean pytorch training examples students engineers source_available"
     },
@@ -15148,6 +15841,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 53.6,
+      "effort": [
+        "instant"
+      ],
       "default_visible": true,
       "search_text": "draw.io free diagramming editor that runs in the browser. draw.io tool learn earn productivity-resources productivity free-classics map an intake workflow with a branch for incomplete requests and export it as a diagram. creators educators freelancers apache-2.0 free_hosted_no_expiry"
     },
@@ -15206,6 +15902,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 53.6,
+      "effort": [],
       "default_visible": true,
       "search_text": "zotero free desktop reference manager for collecting sources and building bibliographies. corporation for digital scholarship tool learn earn productivity-resources productivity free-classics collect three sources into one library and export an attributed bibliography. creators educators freelancers agpl-3.0 free_public_with_optional_paid"
     },
@@ -15266,6 +15963,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 64.5,
+      "effort": [],
       "default_visible": true,
       "search_text": "ben's bites — ai newsletter archive substack newsletter on ai products and founders (publication states 119,000+ subscribers). in a 25-post archive sample on 2026-11-29 every post was marked audience 'everyone' (publicly readable). ben's bites public_creator_resource learn connect generative-ai communities newsletter ai-news substack follow ai product launches and commentary beginners builders creators free_hosted_no_expiry"
     },
@@ -15325,6 +16023,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 56.4,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "cloudflare workers ai — 10,000 free neurons per day workers ai is included in the free and paid workers plans. the pricing page states a free allocation of 10,000 neurons per day, resetting at 00:00 utc, and $0.011 per 1,000 neurons above that on the paid plan. cloudflare tool build developer-resources ai-agents cloudflare workers-ai inference free-tier run hosted open models from a worker within the free daily allocation developers builders free_tier_limited"
     },
@@ -15387,6 +16088,10 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 65.2,
+      "effort": [
+        "instant",
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "comfyui official documentation official docs for comfyui, an open-source node-based interface and inference engine for image, video, audio and 3d generation. covers install on windows, macos and linux, first generation, concepts and custom nodes. comfy org tutorial learn create build ai-image ai-video comfyui node-based docs open-source install comfyui and run a first workflow learn nodes, workflows and custom nodes creators builders gpl-3.0 free_hosted_no_expiry"
     },
@@ -15447,6 +16152,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 53.6,
+      "effort": [],
       "default_visible": true,
       "search_text": "curious refuge — ai filmmaking school (free newsletter, paid courses) ai storytelling school describing itself as based in a working hollywood studio. courses are sold as a paid membership; the site offers a free weekly newsletter and a 'try free' entry whose terms were not detailed on the page. curious refuge public_creator_resource learn create ai-video generative-ai filmmaking newsletter paid-courses follow a free weekly ai film news newsletter compare with paid course options before committing creators filmmakers freemium"
     },
@@ -15507,6 +16213,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 57.1,
+      "effort": [],
       "default_visible": true,
       "search_text": "freesound — collaborative database of cc-licensed sounds collaborative sound library run since 2005 from universitat pompeu fabra. each sound carries cc0, cc by or cc by-nc; by requires credit and by-nc excludes commercial use. downloads require a registered, logged-in account. freesound (music technology group, upf) public_creator_resource create ai-audio sound-effects creative-commons cc0 audio-samples find sounds for video, games and music check each sound licence before reuse creators musicians video_editors genuinely_free_membership"
     },
@@ -15568,6 +16275,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 56.4,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "gemini developer api — free tier pricing and limits google's gemini api pricing page says you can start building free of charge with limited access to certain models; some newer models are not on the free tier. free-tier content may be used to improve google products. google tool build learn developer-resources generative-ai gemini api free-tier google-ai-studio prototype with gemini models at no cost within limits check which models are on the free tier first developers builders free_tier_limited"
     },
@@ -15630,6 +16340,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 63.1,
+      "effort": [],
       "default_visible": true,
       "search_text": "langflow — open-source visual builder for ai agents and rag open-source, python-based framework with a visual editor for building ai applications, agents and mcp flows. docs state it does not force a specific llm or vector store. langflow tool build learn ai-agents no-code langflow agents mcp rag visual-builder prototype agent and rag flows visually serve flows as apis or mcp tools builders developers mit osi_open_source"
     },
@@ -15689,6 +16400,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 65.2,
+      "effort": [],
       "default_visible": true,
       "search_text": "mixkit — free stock video, music and sound effects envato-run library of free stock video, music, sound effects and templates. the licence page says items can be used in commercial and non-commercial projects, with a separate licence per item type, including a 'stock video restricted license'. mixkit (envato) public_creator_resource create video-editing ai-audio stock-video stock-music sound-effects royalty-free find free clips, music and sound effects for edits creators video_editors free_hosted_no_expiry"
     },
@@ -15752,6 +16464,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 64.5,
+      "effort": [
+        "weekend"
+      ],
       "default_visible": true,
       "search_text": "openai academy — public courses, events and collections openai's learning hub with live and on-demand events and topic collections for work, builders, education and public service. public collection pages are readable without signing in; pages fetched did not state a price. openai public_course learn build ai-fundamentals generative-ai openai chatgpt codex events learn chatgpt and codex workflows join livestream events and watch replays beginners professionals educators builders free_hosted_no_expiry"
     },
@@ -15813,6 +16528,9 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 56.4,
+      "effort": [
+        "project-agent"
+      ],
       "default_visible": true,
       "search_text": "openrouter — free model variants (:free) openrouter lists models whose id ends in ':free'. docs state 20 requests per minute and 50 or 1,000 requests per day depending on credits ever purchased. on 2026-11-29 the public models api listed 10 ':free' ids, while the pricing page said '25+ free models'; check the live list. openrouter tool build learn developer-resources ai-agents openrouter api free-models llm try llms through one api without spending credits prototype agents under daily request caps developers builders free_tier_limited"
     },
@@ -15876,6 +16594,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 55,
+      "effort": [],
       "default_visible": true,
       "search_text": "the rundown ai — free step-by-step ai guides guide library from the rundown university. its guides page states '227 free step-by-step guides' and that guides are free. courses are free to start; recordings and the rest of each course need pro. the rundown ai free_guide learn earn generative-ai ai-fundamentals guides how-to chatgpt claude gemini follow task-based guides for chatgpt, claude, gemini and perplexity learn practical ai workflows for work beginners professionals students free_public_with_optional_paid"
     },
@@ -15939,6 +16658,7 @@
       "github_stars": null,
       "momentum_score": null,
       "rank_score": 55,
+      "effort": [],
       "default_visible": true,
       "search_text": "vibe coders ph — filipino ai builder community filipino, remote-first community for building with ai tools. its faq says the discord community, blog and guides are free and that the ai builder cohort is a paid, mentor-led program (cohort 2 waitlist; pricing not announced). vibe coders ph free_community connect learn build communities filipino-va philippines vibe-coding discord community join a filipino ai builder community try the free 7-day challenge and beginner guides beginners filipino_builders creators free_public_with_optional_paid"
     }

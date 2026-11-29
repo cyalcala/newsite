@@ -43,6 +43,9 @@ function renderCatalogPage(data) {
   const totalDefault = defaultResources.length;
   const totalPages = Math.max(1, Math.ceil(totalDefault / PAGE_SIZE));
 
+  const effortOptions = (data.m2 ? data.m2.modes : [])
+    .map((m) => `<option value="${escapeAttr(m.slug)}">${escapeHtml(m.title)} — ${escapeHtml(m.time_label)}</option>`)
+    .join('');
   const typeOptions = Object.entries(RESOURCE_TYPE_LABELS)
     .map(([val, label]) => `<option value="${escapeAttr(val)}">${escapeHtml(label)}</option>`)
     .join('');
@@ -125,6 +128,14 @@ function renderCatalogPage(data) {
             <option value="">Any device</option>
             <option value="phone">Phone-friendly</option>
             <option value="no-gpu">No GPU required</option>
+          </select>
+        </div>
+
+        <div class="river-filter-field">
+          <label for="river-filter-effort">Effort</label>
+          <select id="river-filter-effort" name="effort">
+            <option value="">Any effort</option>
+            ${effortOptions}
           </select>
         </div>
 

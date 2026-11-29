@@ -2060,3 +2060,54 @@ body.river-motion-paused .river-hero-water {
     transition: none;
   }
 }
+
+/* M2: effort modes, quick wins, alternatives, ranking */
+.river-m2-criteria {
+  margin-bottom: 24px;
+  padding: 16px 20px;
+  border-radius: 12px;
+  background: var(--river-surface);
+  border: 1px solid var(--river-rule);
+}
+
+.river-m2-h {
+  font-family: var(--font-display);
+  font-size: 20px;
+  margin: 0;
+}
+
+.river-m2-table-wrap {
+  overflow-x: auto;
+  margin: 16px 0;
+}
+
+.river-m2-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.river-m2-table th,
+.river-m2-table td {
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--river-rule);
+}
+
+.river-m2-table thead th {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.river-filter-field input[type="search"] {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid rgb(20 25 31 / 24%);
+  background: var(--river-surface);
+  color: var(--river-ink);
+  font-family: inherit;
+  font-size: 14.5px;
+}

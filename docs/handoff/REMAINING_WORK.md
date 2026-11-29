@@ -40,3 +40,9 @@ Observe the first scheduled editorial review and check retention of local intake
 - 30 records with placeholder terms "Proprietary / Upstream Terms" and `commercial_use: allowed` were moved to `unknown` with text saying terms were not verified. No vendor terms pages were read, so none was upgraded. Owners should verify real terms (e.g. Notion, Loom, DaVinci Resolve, Google AI Studio, forum ToS) and restore `allowed` only with a cited clause. 33 further placeholder records remain (noncommercial_only/restricted/unknown) and also need real licence text.
 - 85 records had summary = use_cases[0] = free_portion verbatim. Summaries are now neutral descriptions (title-derived for the 77 McStumble tools; one-line product descriptions for 8 classics) and free_portion states the listing fact. Remaining gap: the 77 McStumble records still share identical `limits`/`cost_notes` text, `use_cases` are editorial example tasks not publisher claims, and per-tool descriptions from the publisher pages were not collected.
 - Not addressed (from challenger F2/F4): templated hardware strings ("Standard laptop/desktop (8 GB RAM)" x70, "Any modern phone or desktop browser" x55), identical content-level `rank.reasons`, and `canonical_url` trailing-slash normalisation in the snapshot.
+
+## After M2
+- Run Playwright e2e/axe for new pages and the catalog Effort filter; add an e2e spec.
+- Effort is estimated from setup type (no timing data in catalog): consider adding recorded duration to resource schema.
+- `no-credit-card` collection has 1 member because the catalog has no card field; enrich records via verified evidence.
+- Alternatives list is editorial (22 paid tools); extend as new catalog resources land.

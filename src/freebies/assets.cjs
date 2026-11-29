@@ -5,6 +5,7 @@ const path = require('node:path');
 const { escapeXml, safeHref } = require('./escape.cjs');
 const { loadFreebiesData } = require('./data.cjs');
 const { generateOgImages } = require('./og/generate.cjs');
+const { buildM2Artifacts } = require('./m2.cjs');
 
 function buildVersionPayload(data) {
   const v = data.versionDoc || {};
@@ -94,6 +95,12 @@ function emitStaticArtifacts(rootDir = process.cwd(), options = {}) {
     as_of: data.evalNow, maximum: 20, method: 'Documented evidence in ten dimensions; ties ordered by slug.',
     resources: rankings
   }, null, 2) + '\n');
+
+  const m2Artifacts = buildM2Artifacts(data.m2);
+  fs.writeFileSync(path.join(dataDir, 'effort.json'), JSON.stringify(m2Artifacts.effort, null, 2) + '\n');
+  fs.writeFileSync(path.join(dataDir, 'quick-wins.json'), JSON.stringify(m2Artifacts.quickWins, null, 2) + '\n');
+  fs.writeFileSync(path.join(dataDir, 'alternatives.json'), JSON.stringify(m2Artifacts.alternatives, null, 2) + '\n');
+  if (m2Artifacts.ranking) fs.writeFileSync(path.join(dataDir, 'ranking.json'), JSON.stringify(m2Artifacts.ranking, null, 2) + '\n');
 
   return generateOgImages(data, ogDir, options).then((ogFiles) => ({
     versionPath: path.join(dataDir, 'version.json'),

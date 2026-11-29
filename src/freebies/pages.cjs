@@ -15,6 +15,7 @@ const {
   renderKitsIndexPage,
   renderTracksIndexPage
 } = require('./templates/collections.cjs');
+const { buildM2Pages } = require('./templates/m2.cjs');
 const {
   renderLatestPage,
   renderRecapPage,
@@ -55,6 +56,7 @@ function buildFreebiesPages(options = {}) {
     renderCatalogPage(data),
     renderStartHerePage(data),
     renderCollectionsIndexPage(data),
+    ...buildM2Pages(data),
     renderKitsIndexPage(data),
     renderTracksIndexPage(data),
     renderLatestPage(data),
