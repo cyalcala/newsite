@@ -108,6 +108,15 @@
     "automation": ["no-code", "workflow-automation", "n8n", "activepieces", "zapier"],
     "captions": ["srt", "subtitles", "transcription", "whisper"],
     "course": ["curricula", "public-course", "free-certificate", "tutorials"],
-    "community": ["communities", "forum", "skool", "q-and-a"]
+    "community": ["communities", "forum", "skool", "q-and-a"],
+    "libre": ["free", "open-source", "osi_open_source", "free_hosted_no_expiry", "walang bayad"],
+    "walang bayad": ["free", "no-account", "open-source", "free_hosted_no_expiry"],
+    "cellphone": ["phone-friendly", "mobile-video", "android", "ios", "phone"],
+    "selpon": ["phone-friendly", "mobile-video", "android", "ios", "phone"],
+    "trabaho": ["filipino-va", "remote-jobs", "vafh", "freelancing", "va-tools"],
+    "negosyo": ["freelancing", "automation", "marketing", "small-business", "commercial"],
+    "boses": ["voice-cleanup", "tts", "audio", "noise-removal", "subtitles"],
+    "pelikula": ["ai-video", "filmmaking", "storyboard", "video-editing"],
+    "walang coding": ["no-code", "browser", "prompt", "template", "beginner"]
   }
 }

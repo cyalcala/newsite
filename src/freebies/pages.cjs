@@ -53,6 +53,7 @@ function buildFreebiesPages(options = {}) {
     require('./pocket/page.cjs').page,
     ...require('./toolkit/pages.cjs').pages,
     require('./library/page.cjs').renderLibrary(data),
+    require('./templates/filipino.cjs').renderFilipinoGuidePage(data),
     renderCatalogPage(data),
     renderStartHerePage(data),
     renderCollectionsIndexPage(data),

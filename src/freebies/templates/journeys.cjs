@@ -255,7 +255,7 @@ function renderStartHerePage(data) {
   <div class="river-container">
     <p class="river-kicker">Beginner Orientation · Zero Account Required</p>
     <h1 id="river-start-heading">Start Here: Find Your First Useful Free AI Resource</h1>
-    <p class="river-lead">New to AI tools or working from a phone or basic laptop? Pick one calm path below — every resource shows access terms and device needs upfront.</p>
+    <p class="river-lead">New to AI tools or working from a phone or basic laptop? Pick one calm path below — every resource shows access terms and device needs upfront. <a href="/freebies/filipino/">Basahin sa Filipino / Taglish →</a></p>
   </div>
 </section>
 
@@ -268,19 +268,23 @@ ${firstPicks.length ? `<section class="river-section" aria-labelledby="river-sta
 
 <section class="river-section" aria-labelledby="river-start-device-heading">
   <div class="river-container">
-    <h2 id="river-start-device-heading">1. Pick by your device</h2>
+    <h2 id="river-start-device-heading">1. Pick by your device &amp; setup</h2>
     <div class="river-explore-grid">
       <a class="river-doorway" href="/freebies/catalog/?device=phone">
         <h3>Phone-only &amp; Browser-first</h3>
-        <p>Resources tested or documented to work smoothly in a mobile browser without desktop installs.</p>
+        <p>Resources documented to work smoothly on a mobile or web browser without desktop installs.</p>
       </a>
-      <a class="river-doorway" href="/freebies/catalog/?device=no-gpu">
-        <h3>Standard Laptop (No GPU)</h3>
-        <p>Lightweight tools, hosted free tiers, CPU-friendly models, and public courses requiring zero dedicated graphics card.</p>
+      <a class="river-doorway" href="/freebies/catalog/?device=no-gpu&amp;no_code=1">
+        <h3>Standard Laptop (No GPU, No Coding)</h3>
+        <p>Lightweight tools, hosted free tiers, and public courses requiring zero dedicated graphics card or coding.</p>
       </a>
       <a class="river-doorway" href="/freebies/catalog/?access=osi_open_source">
         <h3>Open Source Only</h3>
         <p>Repositories and tools with verified OSI-approved licenses you can inspect, run, and adapt.</p>
+      </a>
+      <a class="river-doorway" href="/freebies/filipino/">
+        <h3>Filipino &amp; Taglish Guide</h3>
+        <p>Gabay sa Filipino para sa cellphone users, students, freelancers, at low-data internet.</p>
       </a>
     </div>
   </div>

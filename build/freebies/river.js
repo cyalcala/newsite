@@ -23,9 +23,18 @@
   const SAVED_KEY = 'river_saved_resources_v1';
   const LAST_SEEN_KEY = 'river_last_seen_v1';
   const MOTION_KEY = 'river_motion_paused_v1';
+  const LITE_KEY = 'river_lite_mode_v1';
   const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
   const UNSAFE_KEYS = new Set(['__proto__', 'constructor', 'prototype']);
   const VALID_SORTS = new Set(['latest', 'updated', 'trending', 'useful']);
+  const NO_CODE_SETUPS = new Set(['web_browser', 'web browser', 'web_docs', 'desktop_or_mobile_app']);
+  const NO_CODE_TYPES = new Set(['public_course', 'free_guide', 'free_community', 'prompt', 'template']);
+  const LOCAL_SETUPS = new Set([
+    'desktop_installer', 'desktop installer', 'local_cli', 'local_python_pkg', 'local_python_ui',
+    'local_python_weights', 'local_node', 'local_db_extension', 'docker_self_hosted',
+    'web_or_docker', 'web_or_self_hosted', 'pip_or_desktop_install', 'colab_or_local', 'desktop_or_mobile_app'
+  ]);
+  const MOBILE_WEB_OS = new Set(['android', 'ios', 'web', 'browser', 'cross_platform']);
 
   const ACCESS_LABELS = {
     osi_open_source: 'Open Source (OSI)',
@@ -118,6 +127,11 @@
     return '';
   }
 
+  function parseBoolFlag(params, key) {
+    const raw = (params.get(key) || '').trim().toLowerCase();
+    return raw === '1' || raw === 'true';
+  }
+
   function parseCatalogQuery(searchString) {
     const rawSearch = typeof searchString === 'string' ? searchString : '';
     const params = new URLSearchParams(rawSearch.startsWith('?') ? rawSearch.slice(1) : rawSearch);
@@ -131,8 +145,11 @@
     const effort = /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(rawEffort) && rawEffort.length <= 40 ? rawEffort : '';
     const rawSort = (params.get('sort') || 'latest').trim();
     const sort = VALID_SORTS.has(rawSort) ? rawSort : 'latest';
-    const rawTrials = (params.get('include_trials') || '').trim().toLowerCase();
-    const include_trials = rawTrials === '1' || rawTrials === 'true';
+    const include_trials = parseBoolFlag(params, 'include_trials');
+    const no_account = parseBoolFlag(params, 'no_account');
+    const no_code = parseBoolFlag(params, 'no_code');
+    const commercial = parseBoolFlag(params, 'commercial');
+    const local = parseBoolFlag(params, 'local');
     const view = (params.get('view') || '').trim().toLowerCase() === 'compact' ? 'compact' : 'cards';
     const rawPage = Number.parseInt(params.get('page') || '1', 10);
     const page = Number.isInteger(rawPage) && rawPage > 0 ? rawPage : 1;
@@ -147,6 +164,10 @@
       effort,
       sort,
       include_trials,
+      no_account,
+      no_code,
+      commercial,
+      local,
       view,
       page
     };
@@ -165,6 +186,10 @@
     if (s.effort && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(s.effort))) params.set('effort', String(s.effort));
     if (s.sort && VALID_SORTS.has(s.sort) && s.sort !== 'latest') params.set('sort', s.sort);
     if (s.include_trials === true) params.set('include_trials', '1');
+    if (s.no_account === true) params.set('no_account', '1');
+    if (s.no_code === true) params.set('no_code', '1');
+    if (s.commercial === true) params.set('commercial', '1');
+    if (s.local === true) params.set('local', '1');
     if (s.view === 'compact') params.set('view', 'compact');
     if (Number.isInteger(s.page) && s.page > 1) params.set('page', String(s.page));
     const qs = params.toString();
@@ -350,6 +375,14 @@
     return 0;
   }
 
+  function isPhoneCompatibleItem(item) {
+    if (item.phone_friendly !== true) return false;
+    if (Array.isArray(item.os) && item.os.length > 0) {
+      return item.os.some(function (o) { return MOBILE_WEB_OS.has(String(o).toLowerCase()); });
+    }
+    return true;
+  }
+
   function filterCatalogItems(items, state, synonymsMap) {
     const list = Array.isArray(items) ? items : [];
     const s = state || {};
@@ -367,8 +400,12 @@
       if (s.access && item.access_class !== s.access) continue;
       if (s.level && item.skill_level !== s.level) continue;
       if (s.effort && (!Array.isArray(item.effort) || !item.effort.includes(s.effort))) continue;
-      if (device === 'phone' && item.phone_friendly !== true) continue;
+      if (device === 'phone' && !isPhoneCompatibleItem(item)) continue;
       if (device === 'no-gpu' && item.gpu_required !== false) continue;
+      if (s.no_account === true && (item.registration_required !== false || item.account_required !== false)) continue;
+      if (s.no_code === true && !NO_CODE_SETUPS.has(item.setup) && !NO_CODE_TYPES.has(item.resource_type)) continue;
+      if (s.commercial === true && item.commercial_use !== 'allowed') continue;
+      if (s.local === true && !LOCAL_SETUPS.has(item.setup)) continue;
 
       const matchScore = scoreQueryMatch(item, queryInfo);
       if (queryInfo.normalizedQuery && matchScore <= 0) continue;
@@ -911,6 +948,10 @@
     const effortSelect = document.getElementById('river-filter-effort');
     const sortSelect = document.getElementById('river-filter-sort');
     const trialsCheckbox = document.getElementById('river-filter-trials');
+    const noAccountCheckbox = document.getElementById('river-filter-no-account');
+    const noCodeCheckbox = document.getElementById('river-filter-no-code');
+    const commercialCheckbox = document.getElementById('river-filter-commercial');
+    const localCheckbox = document.getElementById('river-filter-local');
     const viewToggleBtn = form.querySelector('[data-river-view-toggle]');
     const countEl = document.getElementById('river-catalog-count');
     const liveEl = document.getElementById('river-catalog-live');
@@ -931,6 +972,10 @@
       if (effortSelect) effortSelect.value = state.effort;
       if (sortSelect) sortSelect.value = state.sort;
       if (trialsCheckbox) trialsCheckbox.checked = state.include_trials;
+      if (noAccountCheckbox) noAccountCheckbox.checked = state.no_account;
+      if (noCodeCheckbox) noCodeCheckbox.checked = state.no_code;
+      if (commercialCheckbox) commercialCheckbox.checked = state.commercial;
+      if (localCheckbox) localCheckbox.checked = state.local;
       if (viewToggleBtn) {
         const isCompact = state.view === 'compact';
         viewToggleBtn.setAttribute('aria-pressed', isCompact ? 'true' : 'false');
@@ -953,6 +998,10 @@
         effort: effortSelect ? effortSelect.value : '',
         sort: sortSelect && VALID_SORTS.has(sortSelect.value) ? sortSelect.value : 'latest',
         include_trials: Boolean(trialsCheckbox && trialsCheckbox.checked),
+        no_account: Boolean(noAccountCheckbox && noAccountCheckbox.checked),
+        no_code: Boolean(noCodeCheckbox && noCodeCheckbox.checked),
+        commercial: Boolean(commercialCheckbox && commercialCheckbox.checked),
+        local: Boolean(localCheckbox && localCheckbox.checked),
         view: state.view === 'compact' ? 'compact' : 'cards',
         page: resetPage ? 1 : state.page
       };
@@ -1046,7 +1095,10 @@
       applyAndRender(true);
     });
 
-    const changeControls = [journeySelect, typeSelect, accessSelect, levelSelect, deviceSelect, effortSelect, sortSelect, trialsCheckbox];
+    const changeControls = [
+      journeySelect, typeSelect, accessSelect, levelSelect, deviceSelect, effortSelect,
+      sortSelect, trialsCheckbox, noAccountCheckbox, noCodeCheckbox, commercialCheckbox, localCheckbox
+    ];
     for (let i = 0; i < changeControls.length; i += 1) {
       const ctrl = changeControls[i];
       if (ctrl) {
@@ -1236,12 +1288,12 @@
 
     function scheduleNextPoll() {
       clearTimeout(pollTimer);
-      if (document.visibilityState !== 'visible') return;
+      if (document.visibilityState !== 'visible' || isLiteMode()) return;
       pollTimer = setTimeout(checkVersion, computeNextPollDelayMs(errorCount));
     }
 
     document.addEventListener('visibilitychange', function () {
-      if (document.visibilityState === 'visible') {
+      if (document.visibilityState === 'visible' && !isLiteMode()) {
         clearTimeout(pollTimer);
         checkVersion();
       } else {
@@ -1249,7 +1301,46 @@
       }
     });
 
-    checkVersion();
+    if (!isLiteMode()) checkVersion();
+  }
+
+  function detectSaveData() {
+    if (typeof navigator === 'undefined') return false;
+    const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+    if (!conn) return false;
+    return conn.saveData === true || /^(slow-2g|2g)$/i.test(String(conn.effectiveType || ''));
+  }
+
+  function isLiteMode() {
+    if (typeof window === 'undefined') return false;
+    const stored = readStorage(LITE_KEY);
+    if (stored === '1') return true;
+    if (stored === '0') return false;
+    return detectSaveData();
+  }
+
+  function initLiteToggle() {
+    const btns = document.querySelectorAll('[data-river-lite-toggle]');
+    function applyLiteState() {
+      const lite = isLiteMode();
+      if (lite) {
+        document.body.classList.add('river-lite-mode');
+      } else {
+        document.body.classList.remove('river-lite-mode');
+      }
+      for (let i = 0; i < btns.length; i += 1) {
+        btns[i].setAttribute('aria-pressed', lite ? 'true' : 'false');
+        btns[i].textContent = lite ? 'Data-saver mode: On' : 'Data-saver mode: Off';
+      }
+    }
+    for (let i = 0; i < btns.length; i += 1) {
+      btns[i].addEventListener('click', function () {
+        const next = !isLiteMode();
+        writeStorage(LITE_KEY, next ? '1' : '0');
+        applyLiteState();
+      });
+    }
+    applyLiteState();
   }
 
   function initDelegatedInteractions() {
@@ -1282,6 +1373,16 @@
         renderSavedListPage();
         const statusEl = document.getElementById('river-saved-status');
         if (statusEl) statusEl.textContent = 'Bookmark removed.';
+        return;
+      }
+
+      const copyTextBtn = e.target.closest('[data-copy-text]');
+      if (copyTextBtn) {
+        const text = copyTextBtn.getAttribute('data-copy-text') || '';
+        const okLabel = copyTextBtn.getAttribute('data-copy-label') || 'Copied to clipboard.';
+        copyTextToClipboard(text).then(function (ok) {
+          announceShareStatus(copyTextBtn, ok ? okLabel : 'Could not access clipboard. Value: ' + text);
+        });
         return;
       }
 
@@ -1396,6 +1497,7 @@
       menu.open = false;
       menu.querySelector('summary')?.focus();
     });
+    initLiteToggle();
     initMotionToggle();
     initCatalog();
     initAlternativesSearch();
@@ -1410,6 +1512,9 @@
     SAVED_KEY,
     LAST_SEEN_KEY,
     MOTION_KEY,
+    LITE_KEY,
+    detectSaveData,
+    isLiteMode,
     parseCatalogQuery,
     serializeCatalogQuery,
     normalizeDeviceFilter,

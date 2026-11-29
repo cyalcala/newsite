@@ -2111,3 +2111,33 @@ body.river-motion-paused .river-hero-water {
   font-family: inherit;
   font-size: 14.5px;
 }
+
+/* M3: Accessibility filters & Low-bandwidth / Data-saver mode */
+.river-filter-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  align-items: center;
+}
+
+.river-subfooter-prefs {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+body.river-lite-mode .river-reference-art,
+body.river-lite-mode .river-discovery-art,
+body.river-lite-mode .river-card .river-card-thumb,
+body.river-lite-mode .river-detail-thumb,
+body.river-lite-mode .river-hero-art,
+body.river-lite-mode .river-journey-icon,
+body.river-lite-mode .river-journey-hero-img,
+body.river-lite-mode .river-reference-collection img {
+  display: none;
+}
+
+body.river-lite-mode .river-hero-water {
+  animation: none;
+}

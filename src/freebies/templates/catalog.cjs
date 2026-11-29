@@ -127,7 +127,7 @@ function renderCatalogPage(data) {
           <select id="river-filter-device" name="device">
             <option value="">Any device</option>
             <option value="phone">Phone-friendly</option>
-            <option value="no-gpu">No GPU required</option>
+            <option value="no-gpu">No GPU / low-spec PC</option>
           </select>
         </div>
 
@@ -151,10 +151,28 @@ function renderCatalogPage(data) {
       </div>
 
       <div class="river-filter-toolbar">
-        <label class="river-checkbox-label">
-          <input type="checkbox" id="river-filter-trials" name="include_trials" value="1">
-          <span>Include opt-in free trials</span>
-        </label>
+        <div class="river-filter-checks">
+          <label class="river-checkbox-label">
+            <input type="checkbox" id="river-filter-no-account" name="no_account" value="1">
+            <span>No account</span>
+          </label>
+          <label class="river-checkbox-label">
+            <input type="checkbox" id="river-filter-no-code" name="no_code" value="1">
+            <span>No coding</span>
+          </label>
+          <label class="river-checkbox-label">
+            <input type="checkbox" id="river-filter-commercial" name="commercial" value="1">
+            <span>Commercial use allowed</span>
+          </label>
+          <label class="river-checkbox-label">
+            <input type="checkbox" id="river-filter-local" name="local" value="1">
+            <span>Download / self-host / offline</span>
+          </label>
+          <label class="river-checkbox-label">
+            <input type="checkbox" id="river-filter-trials" name="include_trials" value="1">
+            <span>Include opt-in free trials</span>
+          </label>
+        </div>
         <div class="river-filter-actions">
           <button type="button" class="river-btn river-btn-secondary" data-river-view-toggle aria-pressed="false">Compact list</button>
           <button type="button" class="river-btn river-btn-ghost" data-river-reset>Reset filters</button>
