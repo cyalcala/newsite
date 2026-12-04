@@ -358,6 +358,12 @@ async function publishUnderLease(
     }
   }
 
+  const withdrawnInRun = new Set(
+    stagedRes.rows
+      .filter((r) => String(r.action) === 'withdraw')
+      .map((r) => String(r.stable_id))
+  );
+
   const actionable: ParsedIntent[] = [];
   let blocked = 0;
 
@@ -392,7 +398,8 @@ async function publishUnderLease(
         eligible && source.allowed_hosts.includes(new URL(String(payload.canonical_url)).hostname);
       if (rawRow.candidate_state !== 'qualified' || rawRow.candidate_pending_observation !== null ||
           Number(rawRow.candidate_version) !== Number(row.content_version) || payload.source_id !== sourceId ||
-          !sourceAllowed || suppressedSet.has(row.stable_id) || !eligible || !options.validateResource?.(payload)) {
+          !sourceAllowed || suppressedSet.has(row.stable_id) || withdrawnInRun.has(row.stable_id) ||
+          !eligible || !options.validateResource?.(payload)) {
         blocked += 1;
         if (!dryRun) {
           await lakeDb.execute(
@@ -402,7 +409,9 @@ async function publishUnderLease(
             [
               suppressedSet.has(row.stable_id)
                 ? 'Blocked by catalog_suppressions anti-resurrection guard'
-                : 'Blocked by source, candidate, or eligibility gate',
+                : withdrawnInRun.has(row.stable_id)
+                  ? 'Blocked by a withdrawal in the same publication run'
+                  : 'Blocked by source, candidate, or eligibility gate',
               row.intent_key
             ]
           );
@@ -499,7 +508,7 @@ async function publishUnderLease(
       const resource = payload as unknown as Resource;
       const firstPublishedAt = resource.first_published_at || nowIso;
       const updatedAt = resource.updated_at || nowIso;
-      const lastVerifiedAt = resource.verification?.last_verified_at || nowIso;
+      const lastVerifiedAt = resource.verification.last_verified_at;
       const normalizedResource: Resource = {
         ...resource,
         first_published_at: firstPublishedAt,
