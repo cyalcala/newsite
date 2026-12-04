@@ -239,7 +239,7 @@ function emitStaticArtifacts(rootDir = process.cwd(), options = {}) {
     const factors = assessUsefulness(resource, data.evalNow, data.kits);
     return { title: resource.title, slug: resource.slug, source: resource.canonical_url,
       access: resource.access.class, score: factors.reduce((total, item) => total + item.value, 0), factors };
-  }).sort((a,b) => b.score - a.score || a.slug.localeCompare(b.slug));
+  }).sort((a,b) => b.score - a.score || (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0));
   fs.writeFileSync(path.join(dataDir, 'usefulness.json'), JSON.stringify({
     as_of: data.evalNow, maximum: 20, method: 'Documented evidence in ten dimensions; ties ordered by slug.',
     resources: rankings

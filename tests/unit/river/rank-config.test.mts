@@ -31,7 +31,7 @@ test('explainRank components sum to the unclamped score and match reasons one-to
 });
 
 test('changing a weight in the config changes the score (ranking is configurable, not hardcoded)', () => {
-  const tweaked = { ...RANKING_CONFIG, verification_bonus: { ...RANKING_CONFIG.verification_bonus, editorially_curated: 0 } };
+  const tweaked = { ...RANKING_CONFIG, verification_bonus: { discovered: 0, source_verified: 0, editorially_curated: 0, hands_on_tested: 0 } };
   assert.equal(explainRank(base, tweaked).score, rankResource(base).score - 10);
   const noRecency = { ...RANKING_CONFIG, recency_bonus: [] };
   assert.equal(explainRank(base, noRecency).score, rankResource(base).score - 10);

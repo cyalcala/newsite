@@ -36,7 +36,7 @@ function rankOf(r) {
 }
 
 function byRankThenSlug(a, b) {
-  return rankOf(b) - rankOf(a) || a.slug.localeCompare(b.slug);
+  return rankOf(b) - rankOf(a) || (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0);
 }
 
 /** Returns Map(stable_id -> string[] effort slugs), modeMembers Map(slug -> resource[]), and unclassified resource[]. */

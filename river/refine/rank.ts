@@ -1,3 +1,4 @@
+import { createRequire } from 'node:module';
 import type {
   AccessClass,
   ResourceMetrics,
@@ -5,6 +6,18 @@ import type {
   VerificationLevel
 } from '../shared/types.ts';
 import rankingConfigJson from '../../content/freebies/ranking.config.json' with { type: 'json' };
+
+const require = createRequire(import.meta.url);
+const { VALID_ACCESS_CLASSES } = require('../shared/eligibility.cjs') as {
+  VALID_ACCESS_CLASSES: readonly string[];
+};
+const VALID_ACCESS_CLASS_SET = new Set(VALID_ACCESS_CLASSES);
+const VERIFICATION_LEVEL_ORDER = [
+  'discovered',
+  'source_verified',
+  'editorially_curated',
+  'hands_on_tested'
+] as const;
 
 export interface RecencyBand { max_age_days: number; points: number; label: string }
 export interface RankingConfig {
@@ -33,15 +46,34 @@ export function validateRankingConfig(raw: unknown): RankingConfig {
   if (!vb || typeof vb !== 'object' || Array.isArray(vb)) {
     throw new Error('Invalid ranking config: verification_bonus must be an object');
   }
-  for (const req of ['discovered', 'source_verified', 'editorially_curated', 'hands_on_tested']) {
+  for (const req of VERIFICATION_LEVEL_ORDER) {
     if (!Object.hasOwn(vb, req)) throw new Error(`Invalid ranking config: verification_bonus.${req} is required`);
   }
   for (const [k, v] of Object.entries(vb)) {
+    if (!(VERIFICATION_LEVEL_ORDER as readonly string[]).includes(k)) {
+      throw new Error(`Invalid ranking config: verification_bonus.${k} is not a recognized verification level`);
+    }
     if (!isFiniteInRange(v, 0, 30)) throw new Error(`Invalid ranking config: verification_bonus.${k} must be 0..30`);
+  }
+  {
+    for (let i = 1; i < VERIFICATION_LEVEL_ORDER.length; i++) {
+      const prev = vb[VERIFICATION_LEVEL_ORDER[i - 1]] as number;
+      const cur = vb[VERIFICATION_LEVEL_ORDER[i]] as number;
+      if (!(prev <= cur)) {
+        throw new Error(
+          `Invalid ranking config: verification_bonus must be monotone (${VERIFICATION_LEVEL_ORDER[i - 1]} <= ${VERIFICATION_LEVEL_ORDER[i]})`
+        );
+      }
+    }
   }
   if (!Array.isArray(c.recency_bonus)) {
     throw new Error('Invalid ranking config: recency_bonus must be an array');
   }
+  if (c.recency_bonus.length > 10) {
+    throw new Error('Invalid ranking config: recency_bonus must have at most 10 bands');
+  }
+  let prevMaxAge = -Infinity;
+  let prevPoints = Infinity;
   for (const band of c.recency_bonus) {
     if (!band || typeof band !== 'object') throw new Error('Invalid ranking config: recency_bonus band must be object');
     const b = band as Record<string, unknown>;
@@ -54,6 +86,16 @@ export function validateRankingConfig(raw: unknown): RankingConfig {
     if (typeof b.label !== 'string' || !b.label.trim()) {
       throw new Error('Invalid ranking config: recency_bonus.label must be non-empty');
     }
+    const maxAge = b.max_age_days as number;
+    const points = b.points as number;
+    if (!(maxAge > prevMaxAge)) {
+      throw new Error('Invalid ranking config: recency_bonus.max_age_days must be strictly increasing in array order');
+    }
+    if (!(points <= prevPoints)) {
+      throw new Error('Invalid ranking config: recency_bonus.points must be non-increasing in array order');
+    }
+    prevMaxAge = maxAge;
+    prevPoints = points;
   }
   const checkMod = (name: 'permanent_access' | 'trial_penalty', min: number, max: number) => {
     const m = c[name] as Record<string, unknown> | undefined;
@@ -67,6 +109,28 @@ export function validateRankingConfig(raw: unknown): RankingConfig {
   };
   checkMod('permanent_access', 0, 30);
   checkMod('trial_penalty', -50, 0);
+  const permanentClasses = (c.permanent_access as { classes: string[] }).classes;
+  const trialClasses = (c.trial_penalty as { classes: string[] }).classes;
+  const checkUniqueKnownClasses = (name: string, classes: string[]) => {
+    const seen = new Set<string>();
+    for (const cls of classes) {
+      if (!VALID_ACCESS_CLASS_SET.has(cls)) {
+        throw new Error(`Invalid ranking config: ${name}.classes contains unknown access class '${cls}'`);
+      }
+      if (seen.has(cls)) {
+        throw new Error(`Invalid ranking config: ${name}.classes contains duplicate access class '${cls}'`);
+      }
+      seen.add(cls);
+    }
+  };
+  checkUniqueKnownClasses('permanent_access', permanentClasses);
+  checkUniqueKnownClasses('trial_penalty', trialClasses);
+  const trialSet = new Set(trialClasses);
+  for (const cls of permanentClasses) {
+    if (trialSet.has(cls)) {
+      throw new Error(`Invalid ranking config: permanent_access and trial_penalty classes must be disjoint ('${cls}')`);
+    }
+  }
   const mom = c.momentum as Record<string, unknown> | undefined;
   if (!mom || typeof mom !== 'object' || Array.isArray(mom) || !isFiniteInRange(mom.max_points, 0, 30)) {
     throw new Error('Invalid ranking config: momentum.max_points must be 0..30');
@@ -239,7 +303,7 @@ export function explainRank(input: RankResourceInput, config: RankingConfig = RA
 
   if (input.upstreamUpdatedAt) {
     const updMs = Date.parse(input.upstreamUpdatedAt);
-    if (Number.isFinite(updMs) && Number.isFinite(nowMs)) {
+    if (Number.isFinite(updMs) && Number.isFinite(nowMs) && updMs <= nowMs + 86_400_000) {
       const ageDays = Math.max(0, (nowMs - updMs) / 86_400_000);
       const band = [...safeConfig.recency_bonus]
         .sort((a, b) => a.max_age_days - b.max_age_days)

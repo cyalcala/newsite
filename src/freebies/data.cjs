@@ -429,7 +429,16 @@ function loadFreebiesData(options = {}) {
       });
     }
   }
-  changes.sort((a, b) => Date.parse(b.at) - Date.parse(a.at));
+  // NaN-safe and consistent; ties keep snapshot order (Array.prototype.sort is stable).
+  const changeTime = (c) => {
+    const ms = Date.parse(c.at);
+    return Number.isFinite(ms) ? ms : -Infinity;
+  };
+  changes.sort((a, b) => {
+    const ta = changeTime(a);
+    const tb = changeTime(b);
+    return ta === tb ? 0 : ta > tb ? -1 : 1;
+  });
 
   const todaysFlowItems = changes.filter((c) => c.eligible && c.default_visible).slice(0, 3);
   const rssItems = changes.filter((c) => c.eligible && c.default_visible);
