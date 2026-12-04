@@ -89,3 +89,7 @@ Verified on Node `22.23.5` against the final build (`357` static pages, Snapshot
 ## Direct resource access redesign
 
 The final one-tap, keyboard filter and query-return journeys passed on six browser profiles. The search test used a known catalog entry and asserted that the primary publisher link appeared in the viewport. Manual capture inspection also covered 320 × 568, 390 × 844 and 1280 × 800. The production-like mobile performance and accessibility gates passed. See [direct access review](../freebies/direct-access-review.md).
+
+## Catalog history navigation test
+
+The [full browser run at `732fdb5`](https://github.com/cyalcala/newsite/actions/runs/46251972190) reported 823 passed, four skipped and one failure. Firefox mobile reported an aborted Bricolage Grotesque font request in the catalog search, filter and Back navigation case after its URL, search and scroll assertions had passed. The test now waits for the detail document and its fonts before going back and retains its strict console assertion. Local Node 22 checks passed, including build, static validation, CSS lint, 164 repository tests, eight offline Jev tests, and five repetitions each on desktop and mobile Chromium. The local proxy blocked the Playwright Firefox download. See [PR checks](https://github.com/cyalcala/newsite/pull/1/checks) for the full browser matrix on the fix.

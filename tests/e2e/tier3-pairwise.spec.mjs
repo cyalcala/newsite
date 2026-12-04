@@ -81,6 +81,10 @@ test.describe('Tier 3 — Pairwise Cross-Feature Integration', () => {
     await detailLink.click();
     await expect(page).toHaveURL(/\/freebies\/r\/.+/);
 
+    // Let the detail page's fonts finish loading before leaving the page.
+    await page.waitForLoadState('load');
+    await page.evaluate(() => document.fonts.ready);
+
     await page.goBack();
     await expect(page).toHaveURL(filteredUrl);
     await expect(page.locator('main input[type="search"], main input[name="q"]').first()).toHaveValue('ai');
