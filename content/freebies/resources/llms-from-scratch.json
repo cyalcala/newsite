@@ -1,0 +1,103 @@
+{
+  "stable_id": "github:rasbt/LLMs-from-scratch",
+  "slug": "llms-from-scratch",
+  "title": "Build a Large Language Model (From Scratch)",
+  "summary": "Apache-2.0 code repository walking step by step through coding, pretraining, and fine-tuning a GPT-style LLM in PyTorch.",
+  "canonical_url": "https://github.com/rasbt/LLMs-from-scratch",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "rasbt",
+    "url": "https://github.com/rasbt"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "llm-engineering",
+    "deep-learning"
+  ],
+  "tags": [
+    "llm-from-scratch",
+    "pytorch",
+    "transformers",
+    "apache-2.0"
+  ],
+  "use_cases": [
+    "Understand attention, tokenization, and fine-tuning internals",
+    "Run clean educational PyTorch code"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "students",
+    "researchers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "All code notebooks and exercises are Apache-2.0 free; companion Manning print book is optional.",
+    "upsell": "Optional companion book sold separately by Manning.",
+    "evidence_url": "https://github.com/rasbt/LLMs-from-scratch/blob/main/LICENSE.txt"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "code": "Apache-2.0",
+    "weights": null,
+    "content": "Apache-2.0",
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/rasbt/LLMs-from-scratch/blob/main/LICENSE.txt"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "colab_or_local"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:46.612Z",
+    "evidence_urls": [
+      "https://github.com/rasbt/LLMs-from-scratch",
+      "https://github.com/rasbt/LLMs-from-scratch/blob/main/LICENSE.txt"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:46.612Z",
+  "upstream_updated_at": "2026-11-26T15:25:17Z",
+  "first_published_at": "2026-11-28T03:16:46.612Z",
+  "updated_at": "2026-11-28T03:16:46.612Z",
+  "metrics": {
+    "github_stars": 109162,
+    "forks": 16873,
+    "archived": false,
+    "last_push_at": "2026-11-26T15:25:17Z"
+  },
+  "rank": {
+    "score": 94,
+    "reasons": [
+      "Verified Apache-2.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

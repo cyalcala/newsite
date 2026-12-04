@@ -1,0 +1,90 @@
+{
+  "stable_id": "curated:inkscape",
+  "slug": "inkscape",
+  "title": "Inkscape",
+  "summary": "Free desktop vector graphics editor.",
+  "canonical_url": "https://inkscape.org/",
+  "source_id": "classic_inkscape",
+  "contributor": {
+    "name": "Inkscape Project",
+    "url": "https://inkscape.org/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "learn",
+    "earn"
+  ],
+  "categories": [
+    "productivity-resources"
+  ],
+  "tags": [
+    "productivity",
+    "free-classics"
+  ],
+  "use_cases": [
+    "Build a scalable event logo and export an SVG master and a PNG preview."
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "educators",
+    "freelancers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free desktop software. Install on your own computer; processing uses your hardware.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware.",
+    "region": null,
+    "free_portion": "Free desktop software.",
+    "upsell": null,
+    "evidence_url": "https://inkscape.org/"
+  },
+  "license": {
+    "spdx": "GPL-2.0",
+    "code": "GNU GPL version 2. Artwork and third-party content have separate rights.",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://inkscape.org/about/license/"
+  },
+  "requirements": {
+    "os": [
+      "cross_platform"
+    ],
+    "hardware": null,
+    "gpu_required": null,
+    "phone_friendly": null,
+    "setup": "desktop installer"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T14:28:20.596Z",
+    "evidence_urls": [
+      "https://inkscape.org/",
+      "https://inkscape.org/about/license/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T14:28:20.596Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T14:28:20.596Z",
+  "updated_at": "2026-11-28T14:28:20.596Z",
+  "metrics": null,
+  "rank": {
+    "score": 0,
+    "reasons": [
+      "Publisher and free access checked; refinery computes the publication score."
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

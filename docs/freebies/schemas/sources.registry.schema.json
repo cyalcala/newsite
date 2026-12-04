@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cyrusalcala.com/freebies/schemas/sources.registry.schema.json",
+  "title": "AI Freebies River Source Registry",
+  "description": "Frozen Contract C-2/D4 schema for content/freebies/sources.registry.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "updated_at", "sources"],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_id",
+          "name",
+          "kind",
+          "allowed_hosts",
+          "terms_evidence",
+          "collection_allowed",
+          "publication_allowed",
+          "compliance_state",
+          "operational_state",
+          "content_scope",
+          "rate_budget",
+          "cadence",
+          "kill_switch",
+          "lease_expires_at"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9_-]*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "github_api",
+              "curated_allowlist",
+              "official_docs",
+              "university_course",
+              "huggingface",
+              "rss",
+              "community",
+              "other_allowlisted"
+            ]
+          },
+          "allowed_hosts": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9.-]+\\.[a-z]{2,}$"
+            }
+          },
+          "allowed_endpoints": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            }
+          },
+          "terms_evidence": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["url", "sha256", "captured_at", "robots_checked"],
+            "properties": {
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "captured_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "robots_checked": {
+                "type": "boolean"
+              },
+              "notes": {
+                "type": "string"
+              }
+            }
+          },
+          "collection_allowed": {
+            "type": "boolean"
+          },
+          "publication_allowed": {
+            "type": "boolean"
+          },
+          "compliance_state": {
+            "type": "string",
+            "enum": [
+              "needs_review",
+              "allowed",
+              "conditional",
+              "awaiting_permission",
+              "blocked",
+              "deprecated"
+            ]
+          },
+          "operational_state": {
+            "type": "string",
+            "enum": [
+              "candidate",
+              "shadow",
+              "active",
+              "review_due",
+              "degraded",
+              "quarantined",
+              "paused",
+              "retired"
+            ]
+          },
+          "content_scope": {
+            "type": "string",
+            "const": "metadata_only"
+          },
+          "rate_budget": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["requests_per_hour", "requests_per_run"],
+            "properties": {
+              "requests_per_hour": { "type": "integer", "minimum": 1 },
+              "requests_per_run": { "type": "integer", "minimum": 1 },
+              "min_interval_seconds": { "type": "integer", "minimum": 0 }
+            }
+          },
+          "cadence": {
+            "type": "string",
+            "enum": ["30m", "hourly", "daily", "weekly", "manual"]
+          },
+          "kill_switch": {
+            "type": "boolean"
+          },
+          "lease_expires_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "opt_out": {
+            "type": "boolean"
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

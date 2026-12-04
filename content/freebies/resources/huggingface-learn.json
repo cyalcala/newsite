@@ -1,0 +1,99 @@
+{
+  "stable_id": "curated:huggingface-learn",
+  "slug": "huggingface-learn",
+  "title": "Hugging Face Learn",
+  "summary": "Free open-source courses covering NLP, AI Agents, Diffusion, Audio, and Deep Reinforcement Learning.",
+  "canonical_url": "https://huggingface.co/learn",
+  "source_id": "huggingface",
+  "contributor": {
+    "name": "Hugging Face",
+    "url": "https://huggingface.co/learn"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "llm-engineering",
+    "ai-agents",
+    "curricula"
+  ],
+  "tags": [
+    "huggingface",
+    "nlp",
+    "agents-course",
+    "open-source"
+  ],
+  "use_cases": [
+    "Complete free courses on NLP, Diffusion, Audio, and AI Agents",
+    "Earn free community course certificates"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "students",
+    "engineers",
+    "creators"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Course reading is open without account; optional Hub exercises/certificates use a free HF account.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "100% free open educational courses.",
+    "region": null,
+    "free_portion": "All chapters, quizzes, and Colab notebooks across NLP, Agents, Diffusion, and RL courses.",
+    "upsell": null,
+    "evidence_url": "https://huggingface.co/learn"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "code": null,
+    "weights": null,
+    "content": "Apache-2.0",
+    "commercial_use": "allowed",
+    "evidence_url": "https://huggingface.co/learn"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:25.224Z",
+    "evidence_urls": [
+      "https://huggingface.co/learn"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:25.224Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:25.224Z",
+  "updated_at": "2026-11-28T03:16:25.224Z",
+  "metrics": null,
+  "rank": {
+    "score": 95,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [
+      "ai-agents-and-mcp"
+    ],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "journeys": [
+    {
+      "id": "learn",
+      "title": "Learn",
+      "subtitle": "Foundations, open courses, and certifications",
+      "description": "Start with clear fundamentals and free AI literacy pathways."
+    },
+    {
+      "id": "earn",
+      "title": "Earn",
+      "subtitle": "VA skills, freelancing readiness, and remote work",
+      "description": "Build practical digital skills and connect to VA Freelance Hub."
+    }
+  ]
+}

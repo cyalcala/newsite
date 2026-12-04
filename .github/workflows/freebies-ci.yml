@@ -1,0 +1,113 @@
+name: AI Freebies River CI
+
+on:
+  push:
+    branches:
+      - main
+      - 'feat/**'
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Workflow to run
+        type: choice
+        options:
+          - verify
+          - discovery
+        default: verify
+
+concurrency:
+  group: freebies-ci-${{ github.ref }}${{ inputs.mode == 'discovery' && '-discovery' || '' }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Audit, Lint, Test, Build & Validate
+    if: inputs.mode != 'discovery'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Audit production dependencies
+        run: npm audit --omit=dev
+
+      - name: Lint Freebies CSS
+        run: npm run lint:css
+
+      - name: Run unit, contract, and integration tests (mocks only)
+        run: npm test
+
+      - name: Run Jev offline regression tests
+        run: npm run test:jev:offline
+
+      - name: Build static site
+        run: npm run build
+
+      - name: Validate static site and Freebies contracts
+        run: npm run validate
+
+  browser:
+    name: Playwright (${{ matrix.browser }})
+    if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.mode != 'discovery')
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build static site
+        run: npm run build
+
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps ${{ matrix.browser }}
+
+      - name: Verify browser behavior and accessibility
+        run: npm run test:e2e -- --project=${{ matrix.browser }}-desktop --project=${{ matrix.browser }}-mobile --workers=2 --retries=0
+
+  discovery:
+    name: Public discovery connectivity
+    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'discovery'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Check approved source endpoints
+        run: node scripts/check-river-discovery.mjs

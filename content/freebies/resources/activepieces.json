@@ -1,0 +1,107 @@
+{
+  "stable_id": "github:activepieces/activepieces",
+  "slug": "activepieces",
+  "title": "Activepieces",
+  "summary": "MIT-core open-source no-code and AI workflow automation alternative with clean TypeScript pieces.",
+  "canonical_url": "https://github.com/activepieces/activepieces",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "activepieces",
+    "url": "https://github.com/activepieces"
+  },
+  "resource_type": "workflow",
+  "journeys": [
+    "build",
+    "earn"
+  ],
+  "categories": [
+    "automation",
+    "no-code"
+  ],
+  "tags": [
+    "activepieces",
+    "automation",
+    "no-code",
+    "mit"
+  ],
+  "use_cases": [
+    "Automate form-to-sheet and email follow-ups",
+    "Self-host client workflow automations"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "founders",
+    "virtual_assistants",
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Core is MIT; Enterprise Edition packages under packages/ee require commercial license.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/activepieces/activepieces/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT (outside packages/ee)",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/activepieces/activepieces/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "docker_self_hosted"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:39.458Z",
+    "evidence_urls": [
+      "https://github.com/activepieces/activepieces",
+      "https://github.com/activepieces/activepieces/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:39.458Z",
+  "upstream_updated_at": "2026-11-28T01:04:38Z",
+  "first_published_at": "2026-11-28T03:16:39.458Z",
+  "updated_at": "2026-11-28T03:16:39.458Z",
+  "metrics": {
+    "github_stars": 25759,
+    "forks": 4529,
+    "archived": false,
+    "last_push_at": "2026-11-28T01:04:38Z"
+  },
+  "rank": {
+    "score": 91,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "no-code-automation-starter"
+    ],
+    "tracks": [],
+    "lab": [
+      "stack-matcher"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

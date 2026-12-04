@@ -1,0 +1,109 @@
+{
+  "stable_id": "github:Wan-Video/Wan2.1",
+  "slug": "wan-2-1",
+  "title": "Wan2.1 Open Video Suite",
+  "summary": "Open-weight text-to-video, image-to-video, and video editing models licensed under Apache-2.0.",
+  "canonical_url": "https://github.com/Wan-Video/Wan2.1",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "Wan-Video",
+    "url": "https://github.com/Wan-Video"
+  },
+  "resource_type": "model",
+  "journeys": [
+    "create",
+    "build"
+  ],
+  "categories": [
+    "ai-video",
+    "open-weights"
+  ],
+  "tags": [
+    "wan",
+    "text-to-video",
+    "image-to-video",
+    "apache-2.0"
+  ],
+  "use_cases": [
+    "Generate short AI video clips locally",
+    "Animate reference product stills"
+  ],
+  "skill_level": "advanced",
+  "audience": [
+    "creators",
+    "engineers",
+    "filmmakers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Apache-2.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/Wan-Video/Wan2.1/blob/main/LICENSE.txt"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0",
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/Wan-Video/Wan2.1/blob/main/LICENSE.txt"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+    "gpu_required": true,
+    "phone_friendly": false,
+    "setup": "local_python_weights"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:25.838Z",
+    "evidence_urls": [
+      "https://github.com/Wan-Video/Wan2.1",
+      "https://github.com/Wan-Video/Wan2.1/blob/main/LICENSE.txt"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:25.838Z",
+  "upstream_updated_at": "2026-03-05T09:38:07Z",
+  "first_published_at": "2026-11-28T03:16:25.838Z",
+  "updated_at": "2026-11-28T03:16:25.838Z",
+  "metrics": {
+    "github_stars": 17507,
+    "forks": 4114,
+    "archived": false,
+    "last_push_at": "2026-03-05T09:38:07Z"
+  },
+  "rank": {
+    "score": 90,
+    "reasons": [
+      "Verified Apache-2.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-filmmaking-on-a-budget"
+    ],
+    "tracks": [
+      "ai-filmmaking"
+    ],
+    "lab": [
+      "shot-list"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

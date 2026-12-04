@@ -1,0 +1,106 @@
+{
+  "stable_id": "github:danielmiessler/Fabric",
+  "slug": "fabric-ai",
+  "title": "Fabric",
+  "summary": "MIT-licensed open-source framework of reusable, crowd-vetted prompt patterns for everyday CLI workflows.",
+  "canonical_url": "https://github.com/danielmiessler/Fabric",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "danielmiessler",
+    "url": "https://github.com/danielmiessler"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build",
+    "create",
+    "earn"
+  ],
+  "categories": [
+    "prompts",
+    "cli-workflows"
+  ],
+  "tags": [
+    "fabric",
+    "prompt-patterns",
+    "cli",
+    "mit"
+  ],
+  "use_cases": [
+    "Pipe transcripts into structured summaries",
+    "Study clean Markdown prompt pattern design"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "creators",
+    "virtual_assistants"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/danielmiessler/Fabric/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/danielmiessler/Fabric/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "local_cli"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:38.476Z",
+    "evidence_urls": [
+      "https://github.com/danielmiessler/Fabric",
+      "https://github.com/danielmiessler/Fabric/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:38.476Z",
+  "upstream_updated_at": "2026-11-27T23:03:25Z",
+  "first_published_at": "2026-11-28T03:16:38.476Z",
+  "updated_at": "2026-11-28T03:16:38.476Z",
+  "metrics": {
+    "github_stars": 44789,
+    "forks": 4374,
+    "archived": false,
+    "last_push_at": "2026-11-27T23:03:25Z"
+  },
+  "rank": {
+    "score": 89,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": [
+      "prompt-builder"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

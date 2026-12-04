@@ -1,0 +1,94 @@
+{
+  "date": "2026-11-28",
+  "node": "22.23.5",
+  "playwright": "1.65.1",
+  "full_local_matrix": {
+    "chromium-desktop": 129,
+    "firefox-desktop": 129,
+    "webkit-desktop": 129,
+    "chromium-mobile": 129,
+    "webkit-mobile": 129,
+    "firefox-mobile": 129
+  },
+  "final_focused_browser_matrix": {
+    "chromium-desktop": 8,
+    "firefox-desktop": 8,
+    "webkit-desktop": 8,
+    "chromium-mobile": 8,
+    "webkit-mobile": 8,
+    "firefox-mobile": 8
+  },
+  "unit_contract_integration": 110,
+  "jev_offline": 8,
+  "npm_audit_vulnerabilities": {
+    "production": 0,
+    "full": 0
+  },
+  "simulated_mobile_lighthouse_medians": {
+    "/freebies/r/elements-of-ai/": {
+      "runs": 3,
+      "performance": 100,
+      "accessibility": 100,
+      "lcp_ms": 1506,
+      "tbt_ms": 3,
+      "cls": 0.0005
+    },
+    "/work/ai-freebies-river/": {
+      "runs": 3,
+      "performance": 100,
+      "accessibility": 100,
+      "lcp_ms": 1356,
+      "tbt_ms": 0,
+      "cls": 0.0006
+    },
+    "/freebies/catalog/": {
+      "runs": 3,
+      "performance": 97,
+      "accessibility": 100,
+      "lcp_ms": 2108,
+      "tbt_ms": 2,
+      "cls": 0
+    },
+    "/freebies/": {
+      "runs": 3,
+      "performance": 92,
+      "accessibility": 100,
+      "lcp_ms": 3235,
+      "tbt_ms": 51,
+      "cls": 0.0007
+    },
+    "/freebies/lab/": {
+      "runs": 3,
+      "performance": 97,
+      "accessibility": 100,
+      "lcp_ms": 1654,
+      "tbt_ms": 0,
+      "cls": 0.085
+    },
+    "/freebies/kits/filipino-starter-path/": {
+      "runs": 3,
+      "performance": 100,
+      "accessibility": 100,
+      "lcp_ms": 1506,
+      "tbt_ms": 0,
+      "cls": 0.0133
+    }
+  },
+  "impeccable": {
+    "version": "4.11.1",
+    "exit_code": 2,
+    "by_severity": {
+      "warning": 789,
+      "advisory": 169
+    },
+    "by_rule": {
+      "cramped-padding": 402,
+      "flat-type-hierarchy": 167,
+      "cream-palette": 192,
+      "dark-glow": 192,
+      "em-dash-overuse": 2,
+      "marketing-buzzword": 2,
+      "tight-leading": 1
+    }
+  }
+}

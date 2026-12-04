@@ -1,0 +1,96 @@
+{
+  "stable_id": "curated:buffer-free-plan",
+  "slug": "buffer-free-plan",
+  "title": "Buffer (Free Plan)",
+  "summary": "Social media scheduling with a free-forever plan for up to three channels.",
+  "canonical_url": "https://buffer.com/pricing",
+  "source_id": "buffer",
+  "contributor": {
+    "name": "Buffer",
+    "url": "https://buffer.com/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "earn",
+    "create"
+  ],
+  "categories": [
+    "marketing",
+    "scheduling",
+    "va-tools"
+  ],
+  "tags": [
+    "social-media",
+    "scheduling",
+    "content-calendar",
+    "marketing"
+  ],
+  "use_cases": [
+    "Schedule a week of client social posts",
+    "Keep a small content idea backlog"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "virtual_assistants",
+    "creators",
+    "freelancers"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "Free plan: up to 3 channels, 10 scheduled posts per channel, 100 ideas and 1 user.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free forever; paid plans are priced per channel.",
+    "region": null,
+    "free_portion": "Free-forever plan for up to 3 channels.",
+    "upsell": "Paid per-channel plans; a 14-day trial is offered.",
+    "evidence_url": "https://buffer.com/pricing"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://buffer.com/pricing"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": null,
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web browser or mobile app"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-12-04T08:04:05.000Z",
+    "evidence_urls": [
+      "https://buffer.com/pricing"
+    ]
+  },
+  "first_discovered_at": "2026-12-04T08:04:05.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-12-04T08:04:05.000Z",
+  "updated_at": "2026-12-04T08:04:05.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 0,
+    "reasons": [
+      "Publisher and free access checked; refinery computes the publication score."
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

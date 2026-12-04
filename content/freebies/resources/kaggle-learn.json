@@ -1,0 +1,96 @@
+{
+  "stable_id": "curated:kaggle-learn",
+  "slug": "kaggle-learn",
+  "title": "Kaggle Learn",
+  "summary": "Free interactive micro-courses with hosted Python/ML notebooks and free completion certificates.",
+  "canonical_url": "https://www.kaggle.com/learn",
+  "source_id": "kaggle_learn",
+  "contributor": {
+    "name": "Kaggle",
+    "url": "https://www.kaggle.com/learn"
+  },
+  "resource_type": "free_certification_opportunity",
+  "journeys": [
+    "learn"
+  ],
+  "categories": [
+    "machine-learning",
+    "python"
+  ],
+  "tags": [
+    "kaggle",
+    "python",
+    "pandas",
+    "free-gpu",
+    "free-certificate"
+  ],
+  "use_cases": [
+    "Learn Python, Pandas, Intro to ML, and GenAI in bite-sized browser lessons",
+    "Earn free micro-course certificates"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "students",
+    "beginners",
+    "engineers"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Free Kaggle account required for interactive notebook execution and certificates; weekly free GPU quota applies.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "No cost; free hosted notebooks and certificates.",
+    "region": null,
+    "free_portion": "All micro-courses, interactive notebooks, and completion certificates.",
+    "upsell": null,
+    "evidence_url": "https://www.kaggle.com/learn"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://www.kaggle.com/learn"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:25.401Z",
+    "evidence_urls": [
+      "https://www.kaggle.com/learn"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:25.401Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:25.401Z",
+  "updated_at": "2026-11-28T03:16:25.401Z",
+  "metrics": null,
+  "rank": {
+    "score": 94,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

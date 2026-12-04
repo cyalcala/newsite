@@ -1,0 +1,100 @@
+{
+  "stable_id": "github:chroma-core/chroma",
+  "slug": "chroma",
+  "title": "Chroma",
+  "summary": "Apache-2.0 AI-native open-source embedding and vector database for local or server-backed retrieval.",
+  "canonical_url": "https://github.com/chroma-core/chroma",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "chroma-core",
+    "url": "https://github.com/chroma-core"
+  },
+  "resource_type": "repo",
+  "journeys": [
+    "build"
+  ],
+  "categories": [
+    "rag",
+    "databases"
+  ],
+  "tags": [
+    "chroma",
+    "embeddings",
+    "rag",
+    "apache-2.0"
+  ],
+  "use_cases": [
+    "Prototype local document search in Python",
+    "Store embeddings cleanly for RAG apps"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Apache-2.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/chroma-core/chroma/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "code": "Apache-2.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/chroma-core/chroma/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "local_python_pkg"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:40.791Z",
+    "evidence_urls": [
+      "https://github.com/chroma-core/chroma",
+      "https://github.com/chroma-core/chroma/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:40.791Z",
+  "upstream_updated_at": "2026-11-28T02:53:25Z",
+  "first_published_at": "2026-11-28T03:16:40.791Z",
+  "updated_at": "2026-11-28T03:16:40.791Z",
+  "metrics": {
+    "github_stars": 29798,
+    "forks": 2631,
+    "archived": false,
+    "last_push_at": "2026-11-28T02:53:25Z"
+  },
+  "rank": {
+    "score": 88,
+    "reasons": [
+      "Verified Apache-2.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

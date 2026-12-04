@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 96" width="120" height="96" aria-hidden="true">
+  <defs>
+    <linearGradient id="learnBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e3f3ff"/>
+      <stop offset="100%" stop-color="#d7f3f5"/>
+    </linearGradient>
+    <linearGradient id="lanternGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff4b8"/>
+      <stop offset="100%" stop-color="#f6c453"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="112" height="88" rx="14" fill="url(#learnBg)"/>
+  <!-- Riverside water ribbon -->
+  <path d="M8 76 Q36 68 62 75 T112 73 L112 88 Q60 90 8 88 Z" fill="#9de2ea" opacity="0.75"/>
+  <!-- Open book (riverside library) -->
+  <path d="M24 62 Q40 54 58 61 L58 34 Q40 28 24 35 Z" fill="#ffffff" stroke="#0b4f8a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M92 62 Q76 54 58 61 L58 34 Q76 28 92 35 Z" fill="#f5f9ff" stroke="#0b4f8a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M31 42 L50 39 M31 48 L50 45 M31 54 L48 51" stroke="#6aa6d6" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M66 39 L85 42 M66 45 L85 48 M68 51 L85 54" stroke="#6aa6d6" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Warm study lantern -->
+  <circle cx="88" cy="24" r="11" fill="#ffeaa3" opacity="0.45"/>
+  <path d="M88 11 L88 15 M82 15 L94 15 L96 29 L80 29 Z" fill="url(#lanternGlow)" stroke="#0b4f8a" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M78 30 L98 30" stroke="#0b4f8a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Leaf accent -->
+  <path d="M22 25 C28 16, 39 18, 41 26 C33 30, 26 29, 22 25 Z" fill="#5cb88a"/>
+</svg>

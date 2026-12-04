@@ -1,0 +1,106 @@
+{
+  "stable_id": "curated:obsidian",
+  "slug": "obsidian",
+  "title": "Obsidian",
+  "summary": "Free local-first Markdown knowledge base and note app for desktop and mobile with commercial use included.",
+  "canonical_url": "https://obsidian.md/",
+  "source_id": "curated_earn_web",
+  "contributor": {
+    "name": "Obsidian (Dynalist Inc.)",
+    "url": "https://obsidian.md/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "earn",
+    "learn",
+    "create"
+  ],
+  "categories": [
+    "knowledge-management",
+    "va-tools"
+  ],
+  "tags": [
+    "obsidian",
+    "markdown",
+    "local-first",
+    "sop",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Store client SOPs, prompt libraries, and research notes in local Markdown files",
+    "Build an offline second brain on phone or desktop"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "virtual_assistants",
+    "students",
+    "engineers",
+    "creators"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Core app is 100% free including commercial use (since Feb 2025 license update); Obsidian Sync and Publish are optional paid add-ons.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Free for personal and commercial use; optional paid Sync ($4–5/mo) or Catalyst.",
+    "region": null,
+    "free_portion": "Full local Markdown knowledge base, graph view, mobile/desktop apps, and community plugins.",
+    "upsell": "Optional paid Obsidian Sync and Obsidian Publish.",
+    "evidence_url": "https://obsidian.md/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://obsidian.md/"
+  },
+  "requirements": {
+    "os": [
+      "windows",
+      "macos",
+      "linux",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "desktop_or_mobile_app"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:27.467Z",
+    "evidence_urls": [
+      "https://obsidian.md/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:27.467Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:27.467Z",
+  "updated_at": "2026-11-28T03:16:27.467Z",
+  "metrics": null,
+  "rank": {
+    "score": 94,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-powered-va-workflow",
+      "filipino-starter-path"
+    ],
+    "tracks": [
+      "practical-ai-for-va"
+    ],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

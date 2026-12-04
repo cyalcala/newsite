@@ -1,0 +1,139 @@
+{
+  "page1_success": {
+    "total_count": 3,
+    "incomplete_results": false,
+    "items": [
+      {
+        "id": 700001,
+        "name": "open-inference-cli",
+        "full_name": "opensource-tools-org/open-inference-cli",
+        "html_url": "https://github.com/opensource-tools-org/open-inference-cli",
+        "description": "Fast local CLI for quantized LLM inference on CPU and GPU.",
+        "stargazers_count": 1240,
+        "forks_count": 115,
+        "archived": false,
+        "disabled": false,
+        "pushed_at": "2026-11-26T10:00:00Z",
+        "updated_at": "2026-11-26T10:00:00Z",
+        "topics": ["ai-tools", "llm", "cli"],
+        "owner": {
+          "login": "opensource-tools-org",
+          "html_url": "https://github.com/opensource-tools-org"
+        },
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit"
+        },
+        "latest_release": {
+          "tag_name": "v1.4.0",
+          "published_at": "2026-11-20T00:00:00Z",
+          "html_url": "https://github.com/opensource-tools-org/open-inference-cli/releases/tag/v1.4.0"
+        }
+      },
+      {
+        "id": 700002,
+        "name": "unlicensed-prompt-pack",
+        "full_name": "community-lab/unlicensed-prompt-pack",
+        "html_url": "https://github.com/community-lab/unlicensed-prompt-pack",
+        "description": "Prompt engineering examples without an explicit license file.",
+        "stargazers_count": 320,
+        "forks_count": 28,
+        "archived": false,
+        "disabled": false,
+        "pushed_at": "2026-11-22T08:00:00Z",
+        "updated_at": "2026-11-22T08:00:00Z",
+        "topics": ["prompts", "ai-tools"],
+        "owner": {
+          "login": "community-lab",
+          "html_url": "https://github.com/community-lab"
+        },
+        "license": null
+      }
+    ]
+  },
+  "page2_success": {
+    "total_count": 3,
+    "incomplete_results": false,
+    "items": [
+      {
+        "id": 700003,
+        "name": "legacy-vision-kit",
+        "full_name": "pytorch-community/legacy-vision-kit",
+        "html_url": "https://github.com/pytorch-community/legacy-vision-kit",
+        "description": "Archived computer vision helper scripts.",
+        "stargazers_count": 510,
+        "forks_count": 44,
+        "archived": true,
+        "disabled": false,
+        "pushed_at": "2025-05-01T00:00:00Z",
+        "updated_at": "2025-05-01T00:00:00Z",
+        "topics": ["ai-tools", "vision"],
+        "owner": {
+          "login": "pytorch-community",
+          "html_url": "https://github.com/pytorch-community"
+        },
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0"
+        }
+      }
+    ]
+  },
+  "renamed_repo_update": {
+    "total_count": 1,
+    "incomplete_results": false,
+    "items": [
+      {
+        "id": 700001,
+        "name": "open-llm-runner",
+        "full_name": "ai-builders-collective/open-llm-runner",
+        "html_url": "https://github.com/ai-builders-collective/open-llm-runner",
+        "description": "Fast local CLI for quantized LLM inference on CPU and GPU (renamed org).",
+        "stargazers_count": 1390,
+        "forks_count": 130,
+        "archived": false,
+        "disabled": false,
+        "pushed_at": "2026-11-28T01:00:00Z",
+        "updated_at": "2026-11-28T01:00:00Z",
+        "topics": ["ai-tools", "llm", "cli"],
+        "owner": {
+          "login": "ai-builders-collective",
+          "html_url": "https://github.com/ai-builders-collective"
+        },
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit"
+        }
+      }
+    ]
+  },
+  "noassertion_license_repo": {
+    "id": 700004,
+    "name": "custom-license-weights",
+    "full_name": "huggingface-mirror/custom-license-weights",
+    "html_url": "https://github.com/huggingface-mirror/custom-license-weights",
+    "description": "Model evaluation scripts with custom non-SPDX license.",
+    "stargazers_count": 210,
+    "forks_count": 19,
+    "archived": false,
+    "pushed_at": "2026-11-25T12:00:00Z",
+    "updated_at": "2026-11-25T12:00:00Z",
+    "topics": ["model", "evaluation"],
+    "owner": {
+      "login": "huggingface-mirror",
+      "html_url": "https://github.com/huggingface-mirror"
+    },
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null
+    }
+  }
+}

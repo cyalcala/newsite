@@ -1,0 +1,104 @@
+{
+  "stable_id": "github:AUTOMATIC1111/stable-diffusion-webui",
+  "slug": "stable-diffusion-webui",
+  "title": "Stable Diffusion WebUI (AUTOMATIC1111)",
+  "summary": "Extensible browser UI for local Stable Diffusion image generation, ControlNet, and extensions.",
+  "canonical_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "AUTOMATIC1111",
+    "url": "https://github.com/AUTOMATIC1111"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create",
+    "build"
+  ],
+  "categories": [
+    "ai-image",
+    "offline-ai"
+  ],
+  "tags": [
+    "stable-diffusion",
+    "webui",
+    "controlnet",
+    "agpl-3.0"
+  ],
+  "use_cases": [
+    "Generate keyframe art with ControlNet",
+    "Run local batch image variations"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "creators",
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under AGPL-3.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/master/LICENSE.txt"
+  },
+  "license": {
+    "spdx": "AGPL-3.0",
+    "code": "AGPL-3.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/master/LICENSE.txt"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+    "gpu_required": true,
+    "phone_friendly": false,
+    "setup": "local_python_ui"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:25.876Z",
+    "evidence_urls": [
+      "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+      "https://github.com/AUTOMATIC1111/stable-diffusion-webui/blob/master/LICENSE.txt"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:25.876Z",
+  "upstream_updated_at": "2026-03-02T07:00:53Z",
+  "first_published_at": "2026-11-28T03:16:25.876Z",
+  "updated_at": "2026-11-28T03:16:25.876Z",
+  "metrics": {
+    "github_stars": 165394,
+    "forks": 30984,
+    "archived": false,
+    "last_push_at": "2026-03-02T07:00:53Z"
+  },
+  "rank": {
+    "score": 86,
+    "reasons": [
+      "Verified AGPL-3.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": [
+      "prompt-builder"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

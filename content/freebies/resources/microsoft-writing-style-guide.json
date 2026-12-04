@@ -1,0 +1,92 @@
+{
+  "stable_id": "curated:microsoft-writing-style-guide",
+  "slug": "microsoft-writing-style-guide",
+  "title": "Microsoft Writing Style Guide",
+  "summary": "Microsoft's public guide to writing style and terminology for apps, websites and technical content.",
+  "canonical_url": "https://learn.microsoft.com/en-us/style-guide/welcome/",
+  "source_id": "microsoft_learn",
+  "contributor": {
+    "name": "Microsoft Learn",
+    "url": "https://learn.microsoft.com/"
+  },
+  "resource_type": "free_guide",
+  "journeys": [
+    "learn",
+    "earn"
+  ],
+  "categories": [
+    "writing",
+    "documentation"
+  ],
+  "tags": [
+    "technical-writing",
+    "style-guide",
+    "terminology"
+  ],
+  "use_cases": [
+    "Check product and UI terminology in a draft",
+    "Adopt a plain, friendly voice for help content"
+  ],
+  "skill_level": "all_levels",
+  "audience": [
+    "professionals",
+    "virtual_assistants",
+    "engineers"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": null,
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Publicly readable; no price is listed.",
+    "region": null,
+    "free_portion": "The full guide is publicly readable.",
+    "upsell": null,
+    "evidence_url": "https://learn.microsoft.com/en-us/style-guide/welcome/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://learn.microsoft.com/en-us/style-guide/welcome/"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": null,
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-12-04T08:03:51.000Z",
+    "evidence_urls": [
+      "https://learn.microsoft.com/en-us/style-guide/welcome/"
+    ]
+  },
+  "first_discovered_at": "2026-12-04T08:03:51.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-12-04T08:03:51.000Z",
+  "updated_at": "2026-12-04T08:03:51.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 0,
+    "reasons": [
+      "Publisher and free access checked; refinery computes the publication score."
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

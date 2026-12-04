@@ -1,0 +1,100 @@
+{
+  "stable_id": "github:run-llama/llama_index",
+  "slug": "llamaindex",
+  "title": "LlamaIndex",
+  "summary": "MIT-licensed data framework for indexing, retrieving, and structuring context for LLM and agent pipelines.",
+  "canonical_url": "https://github.com/run-llama/llama_index",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "run-llama",
+    "url": "https://github.com/run-llama"
+  },
+  "resource_type": "repo",
+  "journeys": [
+    "build"
+  ],
+  "categories": [
+    "rag",
+    "ai-agents"
+  ],
+  "tags": [
+    "llamaindex",
+    "rag",
+    "workflows",
+    "mit"
+  ],
+  "use_cases": [
+    "Parse structured documents into queryable indexes",
+    "Build event-driven Python agent workflows"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/run-llama/llama_index/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/run-llama/llama_index/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "local_python_pkg"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:42.884Z",
+    "evidence_urls": [
+      "https://github.com/run-llama/llama_index",
+      "https://github.com/run-llama/llama_index/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:42.884Z",
+  "upstream_updated_at": "2026-11-26T17:46:19Z",
+  "first_published_at": "2026-11-28T03:16:42.884Z",
+  "updated_at": "2026-11-28T03:16:42.884Z",
+  "metrics": {
+    "github_stars": 53030,
+    "forks": 8658,
+    "archived": false,
+    "last_push_at": "2026-11-26T17:46:19Z"
+  },
+  "rank": {
+    "score": 90,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

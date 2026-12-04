@@ -1,0 +1,111 @@
+{
+  "stable_id": "github:Mintplex-Labs/anything-llm",
+  "slug": "anythingllm",
+  "title": "AnythingLLM",
+  "summary": "MIT-licensed all-in-one desktop and Docker AI app for chatting with local documents, Ollama, and MCP tools.",
+  "canonical_url": "https://github.com/Mintplex-Labs/anything-llm",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "Mintplex-Labs",
+    "url": "https://github.com/Mintplex-Labs"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build",
+    "earn"
+  ],
+  "categories": [
+    "local-llm",
+    "rag",
+    "offline-ai"
+  ],
+  "tags": [
+    "anythingllm",
+    "local-rag",
+    "desktop-app",
+    "mit"
+  ],
+  "use_cases": [
+    "Query PDFs and SOPs locally without cloud uploads",
+    "Connect Ollama + local embeddings in one installer"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "virtual_assistants",
+    "founders",
+    "beginners",
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/Mintplex-Labs/anything-llm/blob/master/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/Mintplex-Labs/anything-llm/blob/master/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "8 GB+ RAM",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "desktop_installer"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:42.568Z",
+    "evidence_urls": [
+      "https://github.com/Mintplex-Labs/anything-llm",
+      "https://github.com/Mintplex-Labs/anything-llm/blob/master/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:42.568Z",
+  "upstream_updated_at": "2026-11-24T21:12:02Z",
+  "first_published_at": "2026-11-28T03:16:42.568Z",
+  "updated_at": "2026-11-28T03:16:42.568Z",
+  "metrics": {
+    "github_stars": 68709,
+    "forks": 7769,
+    "archived": false,
+    "last_push_at": "2026-11-24T21:12:02Z"
+  },
+  "rank": {
+    "score": 92,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-powered-va-workflow"
+    ],
+    "tracks": [
+      "practical-ai-for-va"
+    ],
+    "lab": [
+      "stack-matcher"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

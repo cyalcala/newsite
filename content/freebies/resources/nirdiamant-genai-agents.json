@@ -1,0 +1,101 @@
+{
+  "stable_id": "github:NirDiamant/GenAI_Agents",
+  "slug": "nirdiamant-genai-agents",
+  "title": "GenAI Agents Tutorials (NirDiamant)",
+  "summary": "Tutorial collection covering agent patterns from simple tool wrappers to multi-agent workflows (non-commercial license).",
+  "canonical_url": "https://github.com/NirDiamant/GenAI_Agents",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "NirDiamant",
+    "url": "https://github.com/NirDiamant"
+  },
+  "resource_type": "tutorial",
+  "journeys": [
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "ai-agents",
+    "curricula"
+  ],
+  "tags": [
+    "ai-agents",
+    "tutorials",
+    "noncommercial"
+  ],
+  "use_cases": [
+    "Study agent design patterns before productionizing",
+    "Test educational agent notebooks"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "students",
+    "engineers"
+  ],
+  "access": {
+    "class": "personal_noncommercial",
+    "limits": "Personal, academic, and non-commercial use only per repository LICENSE.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Custom Non-Commercial License license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/NirDiamant/GenAI_Agents/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": null,
+    "code": "Custom Non-Commercial License",
+    "weights": null,
+    "content": null,
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://github.com/NirDiamant/GenAI_Agents/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "colab_or_local"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:47.763Z",
+    "evidence_urls": [
+      "https://github.com/NirDiamant/GenAI_Agents",
+      "https://github.com/NirDiamant/GenAI_Agents/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:47.763Z",
+  "upstream_updated_at": "2026-11-24T09:20:28Z",
+  "first_published_at": "2026-11-28T03:16:47.763Z",
+  "updated_at": "2026-11-28T03:16:47.763Z",
+  "metrics": {
+    "github_stars": 25148,
+    "forks": 4207,
+    "archived": false,
+    "last_push_at": "2026-11-24T09:20:28Z"
+  },
+  "rank": {
+    "score": 84,
+    "reasons": [
+      "Verified upstream license file",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

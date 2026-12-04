@@ -1,0 +1,106 @@
+{
+  "stable_id": "github:lllyasviel/Fooocus",
+  "slug": "fooocus",
+  "title": "Fooocus",
+  "summary": "Streamlined offline image generation interface focused on prompt simplicity and clean defaults.",
+  "canonical_url": "https://github.com/lllyasviel/Fooocus",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "lllyasviel",
+    "url": "https://github.com/lllyasviel"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "ai-image",
+    "offline-ai"
+  ],
+  "tags": [
+    "fooocus",
+    "sdxl",
+    "image-generation",
+    "gpl-3.0"
+  ],
+  "use_cases": [
+    "Create storyboard reference frames offline",
+    "Inpaint product mockups locally"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "filmmakers",
+    "beginners"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under GPL-3.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/lllyasviel/Fooocus/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "GPL-3.0",
+    "code": "GPL-3.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/lllyasviel/Fooocus/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+    "gpu_required": true,
+    "phone_friendly": false,
+    "setup": "desktop_installer"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:25.927Z",
+    "evidence_urls": [
+      "https://github.com/lllyasviel/Fooocus",
+      "https://github.com/lllyasviel/Fooocus/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:25.927Z",
+  "upstream_updated_at": "2025-12-01T19:17:07Z",
+  "first_published_at": "2026-11-28T03:16:25.927Z",
+  "updated_at": "2026-11-28T03:16:25.927Z",
+  "metrics": {
+    "github_stars": 53977,
+    "forks": 8613,
+    "archived": false,
+    "last_push_at": "2025-12-01T19:17:07Z"
+  },
+  "rank": {
+    "score": 87,
+    "reasons": [
+      "Verified GPL-3.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "cinematic-video-prompt-toolkit"
+    ],
+    "tracks": [],
+    "lab": [
+      "prompt-builder"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

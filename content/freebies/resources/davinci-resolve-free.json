@@ -1,0 +1,98 @@
+{
+  "stable_id": "curated:davinci-resolve-free",
+  "slug": "davinci-resolve-free",
+  "title": "DaVinci Resolve (Free Edition)",
+  "summary": "Professional non-linear video editor, Fairlight audio mixer, and color grader with a free edition (no watermark).",
+  "canonical_url": "https://www.blackmagicdesign.com/products/davinciresolve",
+  "source_id": "curated_creative_web",
+  "contributor": {
+    "name": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/products/davinciresolve"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "video-editing",
+    "ai-video"
+  ],
+  "tags": [
+    "davinci-resolve",
+    "color-grading",
+    "editing",
+    "free-edition"
+  ],
+  "use_cases": [
+    "Edit and color-grade AI and camera footage together",
+    "Mix audio cleanly for short films"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "filmmakers",
+    "creators"
+  ],
+  "access": {
+    "class": "freemium",
+    "limits": "Free version caps output at 4K 60fps and omits Studio-only neural AI tools; requires download registration.",
+    "registration_required": true,
+    "account_required": false,
+    "cost_notes": "Free edition has no watermark or time expiry; DaVinci Resolve Studio is a one-time paid upgrade.",
+    "region": null,
+    "free_portion": "Full non-linear editor, Cut, Fusion, Fairlight audio, and primary color grading.",
+    "upsell": "DaVinci Resolve Studio ($295 one-time) unlocks multi-GPU, noise reduction, and extra AI effects.",
+    "evidence_url": "https://www.blackmagicdesign.com/products/davinciresolve"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://www.blackmagicdesign.com/products/davinciresolve"
+  },
+  "requirements": {
+    "os": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "hardware": "16 GB RAM desktop/laptop",
+    "gpu_required": true,
+    "phone_friendly": false,
+    "setup": "desktop_installer"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:22.790Z",
+    "evidence_urls": [
+      "https://www.blackmagicdesign.com/products/davinciresolve"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:22.790Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:22.790Z",
+  "updated_at": "2026-11-28T03:16:22.790Z",
+  "metrics": null,
+  "rank": {
+    "score": 93,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-filmmaking-on-a-budget"
+    ],
+    "tracks": [
+      "ai-filmmaking"
+    ],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

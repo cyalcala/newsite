@@ -1,0 +1,103 @@
+{
+  "stable_id": "github:langgenius/dify",
+  "slug": "dify",
+  "title": "Dify",
+  "summary": "Source-available visual LLM workflow builder, RAG pipeline manager, and agent orchestration platform.",
+  "canonical_url": "https://github.com/langgenius/dify",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "langgenius",
+    "url": "https://github.com/langgenius"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build",
+    "earn"
+  ],
+  "categories": [
+    "automation",
+    "rag",
+    "ai-agents"
+  ],
+  "tags": [
+    "dify",
+    "visual-workflow",
+    "rag",
+    "source-available"
+  ],
+  "use_cases": [
+    "Prototype visual RAG and workflow automations",
+    "Self-host internal Q&A tools"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "founders",
+    "engineers"
+  ],
+  "access": {
+    "class": "source_available",
+    "limits": "Free to self-host; commercial multi-tenant SaaS or branding removal restricted under Dify License.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Dify Open Source License (modified Apache-2.0) license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/langgenius/dify/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": null,
+    "code": "Dify Open Source License (modified Apache-2.0)",
+    "weights": null,
+    "content": null,
+    "commercial_use": "restricted",
+    "evidence_url": "https://github.com/langgenius/dify/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "docker_self_hosted"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:38.957Z",
+    "evidence_urls": [
+      "https://github.com/langgenius/dify",
+      "https://github.com/langgenius/dify/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:38.957Z",
+  "upstream_updated_at": "2026-11-28T01:21:05Z",
+  "first_published_at": "2026-11-28T03:16:38.957Z",
+  "updated_at": "2026-11-28T03:16:38.957Z",
+  "metrics": {
+    "github_stars": 162033,
+    "forks": 25566,
+    "archived": false,
+    "last_push_at": "2026-11-28T01:21:05Z"
+  },
+  "rank": {
+    "score": 88,
+    "reasons": [
+      "Verified upstream license file",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

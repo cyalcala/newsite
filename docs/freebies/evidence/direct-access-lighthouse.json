@@ -1,0 +1,62 @@
+{
+  "/freebies/r/mcstumble-bulk-image-resizer/": [
+    {
+      "performance": 94,
+      "accessibility": 100,
+      "cls": 0.00198821543278641,
+      "lcp_ms": 2940
+    },
+    {
+      "performance": 95,
+      "accessibility": 100,
+      "cls": 0.00198821543278641,
+      "lcp_ms": 2787
+    },
+    {
+      "performance": 95,
+      "accessibility": 100,
+      "cls": 0.00198821543278641,
+      "lcp_ms": 2862
+    }
+  ],
+  "/freebies/": [
+    {
+      "performance": 90,
+      "accessibility": 100,
+      "cls": 0.007987533094549411,
+      "lcp_ms": 3331
+    },
+    {
+      "performance": 91,
+      "accessibility": 100,
+      "cls": 0.008877542509314176,
+      "lcp_ms": 3289
+    },
+    {
+      "performance": 91,
+      "accessibility": 100,
+      "cls": 0.008877542509314176,
+      "lcp_ms": 3318
+    }
+  ],
+  "/freebies/catalog/?q=bulk+image+resizer": [
+    {
+      "performance": 96,
+      "accessibility": 100,
+      "cls": 0,
+      "lcp_ms": 2760
+    },
+    {
+      "performance": 96,
+      "accessibility": 100,
+      "cls": 0,
+      "lcp_ms": 2751
+    },
+    {
+      "performance": 95,
+      "accessibility": 100,
+      "cls": 0,
+      "lcp_ms": 2841
+    }
+  ]
+}

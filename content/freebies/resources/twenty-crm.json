@@ -1,0 +1,103 @@
+{
+  "stable_id": "github:twentyhq/twenty",
+  "slug": "twenty-crm",
+  "title": "Twenty CRM",
+  "summary": "AGPL-3.0 open-source CRM designed as a clean, customizable alternative to closed SaaS CRMs.",
+  "canonical_url": "https://github.com/twentyhq/twenty",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "twentyhq",
+    "url": "https://github.com/twentyhq"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "earn",
+    "build"
+  ],
+  "categories": [
+    "crm",
+    "freelancing"
+  ],
+  "tags": [
+    "twenty",
+    "crm",
+    "agpl-3.0",
+    "client-ops"
+  ],
+  "use_cases": [
+    "Track freelance outreach and client pipelines transparently",
+    "Customize deal stages via API"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "founders",
+    "freelancers",
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Core CRM is AGPL-3.0; enterprise modules carry commercial terms.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under AGPL-3.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/twentyhq/twenty/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "AGPL-3.0",
+    "code": "AGPL-3.0 (+ EE directory)",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/twentyhq/twenty/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "docker_self_hosted"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:48.980Z",
+    "evidence_urls": [
+      "https://github.com/twentyhq/twenty",
+      "https://github.com/twentyhq/twenty/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:48.980Z",
+  "upstream_updated_at": "2026-11-28T02:11:42Z",
+  "first_published_at": "2026-11-28T03:16:48.980Z",
+  "updated_at": "2026-11-28T03:16:48.980Z",
+  "metrics": {
+    "github_stars": 61572,
+    "forks": 10214,
+    "archived": false,
+    "last_push_at": "2026-11-28T02:11:42Z"
+  },
+  "rank": {
+    "score": 87,
+    "reasons": [
+      "Verified AGPL-3.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

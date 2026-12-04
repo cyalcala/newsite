@@ -1,0 +1,96 @@
+{
+  "stable_id": "curated:ai-stack-exchange",
+  "slug": "ai-stack-exchange",
+  "title": "Artificial Intelligence Stack Exchange",
+  "summary": "Public CC BY-SA technical Q&A site dedicated to artificial intelligence concepts, algorithms, and design.",
+  "canonical_url": "https://ai.stackexchange.com/",
+  "source_id": "curated_communities_web",
+  "contributor": {
+    "name": "Stack Exchange Community",
+    "url": "https://ai.stackexchange.com/"
+  },
+  "resource_type": "free_community",
+  "journeys": [
+    "connect",
+    "learn"
+  ],
+  "categories": [
+    "communities",
+    "q-and-a"
+  ],
+  "tags": [
+    "stack-exchange",
+    "q-and-a",
+    "cc-by-sa",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Search canonical technical Q&A on AI theory and architecture",
+    "Ask focused, well-researched questions"
+  ],
+  "skill_level": "all_levels",
+  "audience": [
+    "students",
+    "engineers",
+    "researchers"
+  ],
+  "access": {
+    "class": "genuinely_free_membership",
+    "limits": "Publicly readable with no login; free account needed to ask or vote.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "100% free Q&A community.",
+    "region": null,
+    "free_portion": "All public Q&A archives under CC BY-SA.",
+    "upsell": null,
+    "evidence_url": "https://ai.stackexchange.com/"
+  },
+  "license": {
+    "spdx": "CC-BY-SA-4.0",
+    "code": null,
+    "weights": null,
+    "content": "CC BY-SA 4.0",
+    "commercial_use": "allowed",
+    "evidence_url": "https://ai.stackexchange.com/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:30.086Z",
+    "evidence_urls": [
+      "https://ai.stackexchange.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:30.086Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:30.086Z",
+  "updated_at": "2026-11-28T03:16:30.086Z",
+  "metrics": null,
+  "rank": {
+    "score": 87,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

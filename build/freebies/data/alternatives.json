@@ -1,0 +1,1400 @@
+{
+  "schema_version": "1.0.0",
+  "method_note": "Maps a paid tool to free catalog resources that do a related job. Listing is not a claim of feature parity. Access limits, upsell, device needs and licence shown for each option are copied from the catalog record at build time, never written by hand.",
+  "alternatives": [
+    {
+      "slug": "adobe-photoshop",
+      "paid_tool": "Adobe Photoshop",
+      "job": "Image editing and retouching",
+      "aliases": [
+        "photoshop",
+        "psd",
+        "photo editor",
+        "image editor",
+        "retouching",
+        "adobe"
+      ],
+      "options": [
+        {
+          "stable_id": "curated:gimp",
+          "slug": "gimp",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Desktop application only (Windows, macOS, Linux).",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "desktop installer",
+            "hardware": "4 GB RAM desktop/laptop",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "GPL-3.0-or-later"
+          }
+        },
+        {
+          "stable_id": "curated:photopea",
+          "slug": "photopea",
+          "tradeoffs": {
+            "access": "Freemium (Core Free)",
+            "limits": "Ad-supported free version in browser; no account needed.",
+            "upsell": "Optional Photopea Premium subscription removes ads.",
+            "signup": "No sign-up recorded",
+            "setup": "web browser",
+            "hardware": "Any modern phone or desktop browser",
+            "gpu": "No GPU required",
+            "phone": "Phone friendly",
+            "commercial": "Unknown",
+            "license": "Unknown"
+          }
+        },
+        {
+          "stable_id": "curated:krita",
+          "slug": "krita",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free desktop software. Install on your own computer; processing uses your hardware.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "desktop installer",
+            "hardware": "Unknown",
+            "gpu": "Unknown",
+            "phone": "Unknown",
+            "commercial": "allowed",
+            "license": "GPL-3.0"
+          }
+        },
+        {
+          "stable_id": "curated:mcstumble-background-remover",
+          "slug": "mcstumble-background-remover",
+          "tradeoffs": {
+            "access": "Free Hosted (No Expiry)",
+            "limits": "Runs background removal on your device. Preview difficult edges before export.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "web browser",
+            "hardware": "Unknown",
+            "gpu": "Unknown",
+            "phone": "Unknown",
+            "commercial": "Unknown",
+            "license": "Unknown"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "adobe-illustrator",
+      "paid_tool": "Adobe Illustrator",
+      "job": "Vector graphics",
+      "aliases": [
+        "illustrator",
+        "vector",
+        "svg editor",
+        "logo design",
+        "adobe"
+      ],
+      "options": [
+        {
+          "stable_id": "curated:inkscape",
+          "slug": "inkscape",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free desktop software. Install on your own computer; processing uses your hardware.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "desktop installer",
+            "hardware": "Unknown",
+            "gpu": "Unknown",
+            "phone": "Unknown",
+            "commercial": "allowed",
+            "license": "GPL-2.0"
+          }
+        },
+        {
+          "stable_id": "curated:drawio",
+          "slug": "drawio",
+          "tradeoffs": {
+            "access": "Free Hosted (No Expiry)",
+            "limits": "The browser editor is free. Team integrations may have separate terms.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "web browser",
+            "hardware": "Unknown",
+            "gpu": "Unknown",
+            "phone": "Unknown",
+            "commercial": "allowed",
+            "license": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "adobe-premiere-pro",
+      "paid_tool": "Adobe Premiere Pro / Final Cut Pro",
+      "job": "Video editing",
+      "aliases": [
+        "premiere",
+        "final cut",
+        "video editor",
+        "video editing",
+        "editing software"
+      ],
+      "options": [
+        {
+          "stable_id": "github:KDE/kdenlive",
+          "slug": "kdenlive",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "desktop installer",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "GPL-3.0"
+          }
+        },
+        {
+          "stable_id": "github:mltframework/shotcut",
+          "slug": "shotcut",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "desktop installer",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "GPL-3.0"
+          }
+        },
+        {
+          "stable_id": "curated:capcut-web",
+          "slug": "capcut-web",
+          "tradeoffs": {
+            "access": "Freemium (Core Free)",
+            "limits": "Account required for cloud exports; many Pro effects, templates, and auto-caption quotas are paywalled.",
+            "upsell": "CapCut Pro subscription for advanced AI effects, stock assets, and higher export caps.",
+            "signup": "Sign-up or account required",
+            "setup": "web browser",
+            "hardware": "Smartphone or browser",
+            "gpu": "No GPU required",
+            "phone": "Phone friendly",
+            "commercial": "restricted",
+            "license": "Unknown"
+          }
+        },
+        {
+          "stable_id": "curated:davinci-resolve-free",
+          "slug": "davinci-resolve-free",
+          "tradeoffs": {
+            "access": "Freemium (Core Free)",
+            "limits": "Free version caps output at 4K 60fps and omits Studio-only neural AI tools; requires download registration.",
+            "upsell": "DaVinci Resolve Studio ($295 one-time) unlocks multi-GPU, noise reduction, and extra AI effects.",
+            "signup": "Sign-up or account required",
+            "setup": "desktop installer",
+            "hardware": "16 GB RAM desktop/laptop",
+            "gpu": "GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "Unknown",
+            "license": "Unknown"
+          }
+        },
+        {
+          "stable_id": "curated:microsoft-clipchamp",
+          "slug": "microsoft-clipchamp",
+          "tradeoffs": {
+            "access": "Freemium (Core Free)",
+            "limits": "Microsoft account required; 4K export and premium stock/filters require paid plan.",
+            "upsell": "Clipchamp Premium / Microsoft 365 plans.",
+            "signup": "Sign-up or account required",
+            "setup": "web browser",
+            "hardware": "Any modern phone or desktop browser",
+            "gpu": "No GPU required",
+            "phone": "Phone friendly",
+            "commercial": "Unknown",
+            "license": "Unknown"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "adobe-audition",
+      "paid_tool": "Adobe Audition",
+      "job": "Audio editing and cleanup",
+      "aliases": [
+        "audition",
+        "audio editor",
+        "noise removal",
+        "podcast editing",
+        "clean audio"
+      ],
+      "options": [
+        {
+          "stable_id": "github:audacity/audacity",
+          "slug": "audacity",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "desktop installer",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "GPL-3.0"
+          }
+        },
+        {
+          "stable_id": "github:FFmpeg/FFmpeg",
+          "slug": "ffmpeg",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local cli",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "LGPL-2.1-or-later"
+          }
+        },
+        {
+          "stable_id": "curated:adobe-podcast-enhance",
+          "slug": "adobe-podcast-enhance",
+          "tradeoffs": {
+            "access": "Free Tier (Limited)",
+            "limits": "Free Adobe account required; daily file duration and size limits apply, and bulk/strength sliders require Express Premium.",
+            "upsell": "Adobe Express Premium increases duration caps, file size, and strength adjustment.",
+            "signup": "Sign-up or account required",
+            "setup": "web browser",
+            "hardware": "Any modern phone or desktop browser",
+            "gpu": "No GPU required",
+            "phone": "Phone friendly",
+            "commercial": "Unknown",
+            "license": "Unknown"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "chatgpt-plus",
+      "paid_tool": "ChatGPT Plus / paid AI chat assistants",
+      "job": "Chat assistant you can run yourself",
+      "aliases": [
+        "chatgpt",
+        "claude pro",
+        "gemini advanced",
+        "ai chat",
+        "llm",
+        "local llm",
+        "private ai",
+        "offline ai"
+      ],
+      "options": [
+        {
+          "stable_id": "github:Mintplex-Labs/anything-llm",
+          "slug": "anythingllm",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "desktop installer",
+            "hardware": "8 GB+ RAM",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "MIT"
+          }
+        },
+        {
+          "stable_id": "github:janhq/jan",
+          "slug": "jan-ai",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "desktop installer",
+            "hardware": "8 GB+ RAM",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "Apache-2.0"
+          }
+        },
+        {
+          "stable_id": "github:ollama/ollama",
+          "slug": "ollama",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "desktop installer",
+            "hardware": "8–16 GB RAM (GPU optional)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "MIT"
+          }
+        },
+        {
+          "stable_id": "github:open-webui/open-webui",
+          "slug": "open-webui",
+          "tradeoffs": {
+            "access": "Source Available",
+            "limits": "Free for self-hosting; commercial white-labeling/large-team branding requires compliance with Open WebUI License.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "docker self hosted",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "restricted",
+            "license": "Open WebUI License (Apache-2.0 derivative with branding/enterprise terms)"
+          }
+        },
+        {
+          "stable_id": "curated:lm-studio",
+          "slug": "lm-studio",
+          "tradeoffs": {
+            "access": "Free Hosted (No Expiry)",
+            "limits": "Proprietary freeware desktop app; free for personal and workplace use under LM Studio terms.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "desktop installer",
+            "hardware": "8–16 GB RAM (Apple Silicon or GPU recommended)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "Unknown",
+            "license": "Unknown"
+          }
+        },
+        {
+          "stable_id": "curated:openrouter-free-models",
+          "slug": "openrouter-free-models",
+          "tradeoffs": {
+            "access": "Free Tier (Limited)",
+            "limits": "Free variants only: 20 requests/min; 50 requests/day if under 10 credits purchased all time, 1,000/day at 10 or more. Needs an OpenRouter account and API key. Which models are free changes; the live models API returned 10 ':free' IDs on 2026-11-29.",
+            "upsell": "Paid models and higher limits by purchasing credits.",
+            "signup": "Sign-up or account required",
+            "setup": "account and api key",
+            "hardware": "Internet connection and an API key; no local GPU",
+            "gpu": "No GPU required",
+            "phone": "Unknown",
+            "commercial": "Unknown",
+            "license": "Unknown"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "github-copilot",
+      "paid_tool": "GitHub Copilot / Cursor",
+      "job": "AI coding assistant",
+      "aliases": [
+        "copilot",
+        "cursor",
+        "code assistant",
+        "coding assistant",
+        "ai coding",
+        "autocomplete"
+      ],
+      "options": [
+        {
+          "stable_id": "github:cline/cline",
+          "slug": "cline",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "ide extension",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "Apache-2.0"
+          }
+        },
+        {
+          "stable_id": "github:continuedev/continue",
+          "slug": "continue-dev",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "ide extension",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "Apache-2.0"
+          }
+        },
+        {
+          "stable_id": "github:anomalyco/opencode",
+          "slug": "opencode",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local cli",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "MIT"
+          }
+        },
+        {
+          "stable_id": "github:OpenHands/OpenHands",
+          "slug": "openhands",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "docker self hosted",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "MIT"
+          }
+        },
+        {
+          "stable_id": "github:Aider-AI/aider",
+          "slug": "aider",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local cli",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "elevenlabs-paid",
+      "paid_tool": "ElevenLabs paid plans",
+      "job": "Text-to-speech and voice synthesis",
+      "aliases": [
+        "elevenlabs",
+        "tts",
+        "text to speech",
+        "voiceover",
+        "voice generator",
+        "ai voice"
+      ],
+      "options": [
+        {
+          "stable_id": "github:OHF-Voice/piper1-gpl",
+          "slug": "piper-tts",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local cli",
+            "hardware": "4 GB RAM CPU",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "GPL-3.0"
+          }
+        },
+        {
+          "stable_id": "github:fishaudio/fish-speech",
+          "slug": "fish-speech",
+          "tradeoffs": {
+            "access": "Source Available",
+            "limits": "Source-available with commercial restrictions under Fish Audio Community License v1.0.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local python weights",
+            "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+            "gpu": "GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "restricted",
+            "license": "Fish Audio Community License v1.0"
+          }
+        },
+        {
+          "stable_id": "github:hexgrad/kokoro",
+          "slug": "kokoro-tts",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local python pkg",
+            "hardware": "CPU or modest GPU",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "Apache-2.0"
+          }
+        },
+        {
+          "stable_id": "github:coqui-ai/TTS",
+          "slug": "coqui-tts",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Code is MPL-2.0; XTTS weights carry non-commercial CPML restrictions unless licensed.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local python pkg",
+            "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+            "gpu": "GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "restricted",
+            "license": "MPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "midjourney",
+      "paid_tool": "Midjourney / DALL-E",
+      "job": "AI image generation",
+      "aliases": [
+        "midjourney",
+        "dall-e",
+        "dalle",
+        "image generator",
+        "ai art",
+        "text to image",
+        "stable diffusion"
+      ],
+      "options": [
+        {
+          "stable_id": "github:Comfy-Org/ComfyUI",
+          "slug": "comfyui",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local python ui",
+            "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+            "gpu": "GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "GPL-3.0"
+          }
+        },
+        {
+          "stable_id": "github:invoke-ai/InvokeAI",
+          "slug": "invokeai",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "desktop installer",
+            "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+            "gpu": "GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "Apache-2.0"
+          }
+        },
+        {
+          "stable_id": "github:black-forest-labs/flux",
+          "slug": "flux-black-forest-labs",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Code and FLUX.1-schnell weights are Apache-2.0; FLUX.1-dev weights are non-commercial.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local python weights",
+            "hardware": "12 GB+ VRAM GPU (or quantized GGUF)",
+            "gpu": "GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "restricted",
+            "license": "Apache-2.0"
+          }
+        },
+        {
+          "stable_id": "github:lllyasviel/Fooocus",
+          "slug": "fooocus",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "desktop installer",
+            "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+            "gpu": "GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "GPL-3.0"
+          }
+        },
+        {
+          "stable_id": "github:lllyasviel/stable-diffusion-webui-forge",
+          "slug": "stable-diffusion-webui-forge",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local python ui",
+            "hardware": "4–8 GB VRAM GPU",
+            "gpu": "GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "AGPL-3.0"
+          }
+        },
+        {
+          "stable_id": "curated:krea-ai",
+          "slug": "krea-ai",
+          "tradeoffs": {
+            "access": "Free Tier (Limited)",
+            "limits": "Account required; free compute units cap daily generations and video renders.",
+            "upsell": "Basic, Pro, and Max subscriptions.",
+            "signup": "Sign-up or account required",
+            "setup": "web browser",
+            "hardware": "Any modern phone or desktop browser",
+            "gpu": "No GPU required",
+            "phone": "Phone friendly",
+            "commercial": "restricted",
+            "license": "Unknown"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "sora-veo-runway",
+      "paid_tool": "Sora / Veo / Runway paid tiers",
+      "job": "AI video generation",
+      "aliases": [
+        "sora",
+        "veo",
+        "runway",
+        "ai video",
+        "text to video",
+        "image to video",
+        "video generator"
+      ],
+      "options": [
+        {
+          "stable_id": "github:Lightricks/LTX-Video",
+          "slug": "ltx-video",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local python weights",
+            "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+            "gpu": "GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "Apache-2.0"
+          }
+        },
+        {
+          "stable_id": "github:Wan-Video/Wan2.2",
+          "slug": "wan-2-2",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local python weights",
+            "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+            "gpu": "GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "Apache-2.0"
+          }
+        },
+        {
+          "stable_id": "curated:luma-dream-machine",
+          "slug": "luma-dream-machine",
+          "tradeoffs": {
+            "access": "Free Tier (Limited)",
+            "limits": "Account required; free tier limits monthly generations, resolution, and commercial usage.",
+            "upsell": "Lite, Plus, and Unlimited subscriptions.",
+            "signup": "Sign-up or account required",
+            "setup": "web browser",
+            "hardware": "Any modern phone or desktop browser",
+            "gpu": "No GPU required",
+            "phone": "Phone friendly",
+            "commercial": "noncommercial only",
+            "license": "Unknown"
+          }
+        },
+        {
+          "stable_id": "github:Tencent-Hunyuan/HunyuanVideo",
+          "slug": "hunyuan-video",
+          "tradeoffs": {
+            "access": "Source Available",
+            "limits": "Source-available; commercial limits at 100M MAU; excluded in EU, UK, and South Korea.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local python weights",
+            "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+            "gpu": "GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "restricted",
+            "license": "Tencent Hunyuan Community License"
+          }
+        },
+        {
+          "stable_id": "github:zai-org/CogVideo",
+          "slug": "cogvideo",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local python weights",
+            "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+            "gpu": "GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "Apache-2.0"
+          }
+        },
+        {
+          "stable_id": "curated:kling-ai",
+          "slug": "kling-ai",
+          "tradeoffs": {
+            "access": "Free Tier (Limited)",
+            "limits": "Account required; free tier grants capped daily/monthly credits with watermarked output and queue waits.",
+            "upsell": "Standard, Pro, and Premier credit memberships.",
+            "signup": "Sign-up or account required",
+            "setup": "web browser",
+            "hardware": "Any modern phone or desktop browser",
+            "gpu": "No GPU required",
+            "phone": "Phone friendly",
+            "commercial": "restricted",
+            "license": "Unknown"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "zapier-make",
+      "paid_tool": "Zapier / Make paid plans",
+      "job": "Workflow automation",
+      "aliases": [
+        "zapier",
+        "make.com",
+        "integromat",
+        "automation",
+        "no-code automation",
+        "workflow"
+      ],
+      "options": [
+        {
+          "stable_id": "github:activepieces/activepieces",
+          "slug": "activepieces",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Core is MIT; Enterprise Edition packages under packages/ee require commercial license.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "docker self hosted",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "MIT"
+          }
+        },
+        {
+          "stable_id": "github:windmill-labs/windmill",
+          "slug": "windmill",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "AGPL-3.0 open-source core; enterprise features require commercial plan.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "docker self hosted",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "AGPL-3.0"
+          }
+        },
+        {
+          "stable_id": "github:n8n-io/n8n",
+          "slug": "n8n",
+          "tradeoffs": {
+            "access": "Source Available",
+            "limits": "Free to self-host for internal business use; selling hosted n8n or white-labeling is restricted.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "docker self hosted",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "restricted",
+            "license": "Sustainable Use License v1.0"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "airtable",
+      "paid_tool": "Airtable",
+      "job": "Spreadsheet-database",
+      "aliases": [
+        "airtable",
+        "database",
+        "spreadsheet database",
+        "no-code database"
+      ],
+      "options": [
+        {
+          "stable_id": "github:nocodb/nocodb",
+          "slug": "nocodb",
+          "tradeoffs": {
+            "access": "Source Available",
+            "limits": "Free for internal self-hosting and hosted free plan; commercial resale restricted.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "docker self hosted",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "restricted",
+            "license": "Functional Source / Sustainable Use License"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "notion-paid",
+      "paid_tool": "Notion paid plans",
+      "job": "Notes and knowledge base",
+      "aliases": [
+        "notion",
+        "notes",
+        "wiki",
+        "knowledge base",
+        "second brain"
+      ],
+      "options": [
+        {
+          "stable_id": "curated:obsidian",
+          "slug": "obsidian",
+          "tradeoffs": {
+            "access": "Free Hosted (No Expiry)",
+            "limits": "Core app is 100% free including commercial use (since Feb 2025 license update); Obsidian Sync and Publish are optional paid add-ons.",
+            "upsell": "Optional paid Obsidian Sync and Obsidian Publish.",
+            "signup": "No sign-up recorded",
+            "setup": "desktop or mobile app",
+            "hardware": "Any modern phone or desktop browser",
+            "gpu": "No GPU required",
+            "phone": "Phone friendly",
+            "commercial": "Unknown",
+            "license": "Unknown"
+          }
+        },
+        {
+          "stable_id": "curated:notion-free",
+          "slug": "notion-free",
+          "tradeoffs": {
+            "access": "Freemium (Core Free)",
+            "limits": "Free plan allows unlimited personal blocks and up to 10 guests, with 5 MB file upload limit and capped Notion AI trial uses.",
+            "upsell": "Plus/Business plans and Notion AI add-on.",
+            "signup": "Sign-up or account required",
+            "setup": "web browser",
+            "hardware": "Any modern phone or desktop browser",
+            "gpu": "No GPU required",
+            "phone": "Phone friendly",
+            "commercial": "Unknown",
+            "license": "Unknown"
+          }
+        },
+        {
+          "stable_id": "curated:mcstumble-markdown-notes",
+          "slug": "mcstumble-markdown-notes",
+          "tradeoffs": {
+            "access": "Free Hosted (No Expiry)",
+            "limits": "Works with Markdown notes. Keep an independent copy of important text.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "web browser",
+            "hardware": "Unknown",
+            "gpu": "Unknown",
+            "phone": "Unknown",
+            "commercial": "Unknown",
+            "license": "Unknown"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "microsoft-office",
+      "paid_tool": "Microsoft Office",
+      "job": "Office suite",
+      "aliases": [
+        "microsoft office",
+        "word",
+        "excel",
+        "powerpoint",
+        "office suite",
+        "docs"
+      ],
+      "options": [
+        {
+          "stable_id": "curated:libreoffice",
+          "slug": "libreoffice",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free desktop software. Install on your own computer; processing uses your hardware.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "desktop installer",
+            "hardware": "Unknown",
+            "gpu": "Unknown",
+            "phone": "Unknown",
+            "commercial": "allowed",
+            "license": "MPL-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "salesforce-hubspot-crm",
+      "paid_tool": "Salesforce / HubSpot paid CRM",
+      "job": "Customer relationship management",
+      "aliases": [
+        "salesforce",
+        "hubspot",
+        "crm",
+        "sales pipeline"
+      ],
+      "options": [
+        {
+          "stable_id": "github:twentyhq/twenty",
+          "slug": "twenty-crm",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Core CRM is AGPL-3.0; enterprise modules carry commercial terms.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "docker self hosted",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "AGPL-3.0"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "otter-transcription",
+      "paid_tool": "Otter / paid transcription",
+      "job": "Speech-to-text transcription",
+      "aliases": [
+        "otter",
+        "transcription",
+        "speech to text",
+        "subtitles",
+        "captions",
+        "whisper"
+      ],
+      "options": [
+        {
+          "stable_id": "github:SYSTRAN/faster-whisper",
+          "slug": "faster-whisper",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local cli",
+            "hardware": "8 GB RAM (CPU int8 or GPU)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "MIT"
+          }
+        },
+        {
+          "stable_id": "github:ggml-org/whisper.cpp",
+          "slug": "whisper-cpp",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local cli",
+            "hardware": "4–8 GB RAM CPU",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "MIT"
+          }
+        },
+        {
+          "stable_id": "github:openai/whisper",
+          "slug": "openai-whisper",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local cli",
+            "hardware": "8 GB RAM (GPU accelerates large models)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "MIT"
+          }
+        },
+        {
+          "stable_id": "curated:descript",
+          "slug": "descript",
+          "tradeoffs": {
+            "access": "Free Tier (Limited)",
+            "limits": "Free plan includes 1 transcription hour/month and 720p watermarked exports on restricted features.",
+            "upsell": "Hobbyist and Creator paid plans.",
+            "signup": "Sign-up or account required",
+            "setup": "web browser",
+            "hardware": "Standard laptop/desktop",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "restricted",
+            "license": "Unknown"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "topaz-upscaler",
+      "paid_tool": "Topaz Gigapixel / Video AI",
+      "job": "AI upscaling",
+      "aliases": [
+        "topaz",
+        "upscale",
+        "upscaler",
+        "enhance image",
+        "super resolution"
+      ],
+      "options": [
+        {
+          "stable_id": "github:upscayl/upscayl",
+          "slug": "upscayl",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "desktop installer",
+            "hardware": "Vulkan-compatible GPU",
+            "gpu": "GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "AGPL-3.0"
+          }
+        },
+        {
+          "stable_id": "github:chaiNNer-org/chaiNNer",
+          "slug": "chainner",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "desktop installer",
+            "hardware": "8 GB RAM (GPU optional for ONNX/PyTorch)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "GPL-3.0"
+          }
+        },
+        {
+          "stable_id": "github:xinntao/Real-ESRGAN",
+          "slug": "real-esrgan",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local cli",
+            "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+            "gpu": "GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "grammarly-premium",
+      "paid_tool": "Grammarly Premium",
+      "job": "Grammar and writing checks",
+      "aliases": [
+        "grammarly",
+        "grammar",
+        "spellcheck",
+        "proofreading",
+        "writing assistant"
+      ],
+      "options": [
+        {
+          "stable_id": "github:languagetool-org/languagetool",
+          "slug": "languagetool",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "web or self hosted",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Phone friendly",
+            "commercial": "allowed",
+            "license": "LGPL-2.1"
+          }
+        },
+        {
+          "stable_id": "curated:grammarly-free",
+          "slug": "grammarly-free",
+          "tradeoffs": {
+            "access": "Freemium (Core Free)",
+            "limits": "Account required; free plan covers basic spelling, grammar, and punctuation while clarity rewrites and tone tools require Pro.",
+            "upsell": "Grammarly Pro monthly/annual subscription.",
+            "signup": "Sign-up or account required",
+            "setup": "web browser",
+            "hardware": "Any modern phone or desktop browser",
+            "gpu": "No GPU required",
+            "phone": "Phone friendly",
+            "commercial": "Unknown",
+            "license": "Unknown"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "pinecone-vector-db",
+      "paid_tool": "Pinecone / hosted vector databases",
+      "job": "Vector search for RAG",
+      "aliases": [
+        "pinecone",
+        "vector database",
+        "vector db",
+        "rag",
+        "embeddings",
+        "semantic search"
+      ],
+      "options": [
+        {
+          "stable_id": "github:chroma-core/chroma",
+          "slug": "chroma",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local python pkg",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "Apache-2.0"
+          }
+        },
+        {
+          "stable_id": "github:pgvector/pgvector",
+          "slug": "pgvector",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "local db extension",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "PostgreSQL"
+          }
+        },
+        {
+          "stable_id": "github:qdrant/qdrant",
+          "slug": "qdrant",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "docker self hosted",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "loom-paid",
+      "paid_tool": "Loom paid plans",
+      "job": "Screen recording",
+      "aliases": [
+        "loom",
+        "screen recorder",
+        "screen recording",
+        "screencast"
+      ],
+      "options": [
+        {
+          "stable_id": "github:obsproject/obs-studio",
+          "slug": "obs-studio",
+          "tradeoffs": {
+            "access": "Open Source (OSI)",
+            "limits": "Free source code; local or cloud compute costs apply.",
+            "upsell": "None recorded",
+            "signup": "No sign-up recorded",
+            "setup": "desktop installer",
+            "hardware": "Standard laptop/desktop (8 GB RAM)",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "allowed",
+            "license": "GPL-2.0"
+          }
+        },
+        {
+          "stable_id": "curated:loom-free",
+          "slug": "loom-free",
+          "tradeoffs": {
+            "access": "Free Tier (Limited)",
+            "limits": "Free Starter plan caps recordings at 25 videos/person and 5 minutes per video.",
+            "upsell": "Loom Business and Business + AI subscriptions.",
+            "signup": "Sign-up or account required",
+            "setup": "web browser",
+            "hardware": "Any modern phone or desktop browser",
+            "gpu": "No GPU required",
+            "phone": "Phone friendly",
+            "commercial": "Unknown",
+            "license": "Unknown"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "stock-media",
+      "paid_tool": "Envato / Shutterstock stock media",
+      "job": "Stock video, music and sound effects",
+      "aliases": [
+        "envato",
+        "shutterstock",
+        "stock video",
+        "stock music",
+        "sound effects",
+        "royalty free"
+      ],
+      "options": [
+        {
+          "stable_id": "curated:mixkit",
+          "slug": "mixkit",
+          "tradeoffs": {
+            "access": "Free Hosted (No Expiry)",
+            "limits": "Free items under per-type Mixkit licences; some video falls under a 'Restricted' licence. Check the licence shown on each item. Whether downloads need an account was not verified.",
+            "upsell": "Envato Elements subscription (paid).",
+            "signup": "Unknown",
+            "setup": "web browser",
+            "hardware": "Web browser to browse and download",
+            "gpu": "No GPU required",
+            "phone": "Unknown",
+            "commercial": "Unknown",
+            "license": "Unknown"
+          }
+        },
+        {
+          "stable_id": "curated:freesound",
+          "slug": "freesound",
+          "tradeoffs": {
+            "access": "Free Public Community",
+            "limits": "Free account needed to download. Licence varies per sound (CC0 / CC BY 4.0 / CC BY-NC 4.0); credit is needed for BY and NC sounds cannot be used commercially. AI-training use is allowed only if each sound's licence is respected.",
+            "upsell": "None recorded",
+            "signup": "Sign-up or account required",
+            "setup": "web browser",
+            "hardware": "Web browser to search and download",
+            "gpu": "No GPU required",
+            "phone": "Unknown",
+            "commercial": "Unknown",
+            "license": "Unknown"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "paid-static-hosting",
+      "paid_tool": "Paid static hosting plans",
+      "job": "Website hosting",
+      "aliases": [
+        "netlify",
+        "vercel",
+        "hosting",
+        "static hosting",
+        "deploy website"
+      ],
+      "options": [
+        {
+          "stable_id": "curated:cloudflare-pages",
+          "slug": "cloudflare-pages",
+          "tradeoffs": {
+            "access": "Free Tier (Limited)",
+            "limits": "Free plan includes unlimited static requests/bandwidth, 500 builds/month, and 1 concurrent build.",
+            "upsell": "Workers Paid / Pages Pro for higher build concurrency and server Functions.",
+            "signup": "Sign-up or account required",
+            "setup": "web browser",
+            "hardware": "Any modern phone or desktop browser",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "Unknown",
+            "license": "Unknown"
+          }
+        },
+        {
+          "stable_id": "curated:github-pages",
+          "slug": "github-pages",
+          "tradeoffs": {
+            "access": "Free Tier (Limited)",
+            "limits": "Free GitHub account and public repository required on the free plan. Published sites are capped at 1 GB, with a 100 GB/month soft bandwidth limit.",
+            "upsell": "GitHub Pro for private repository GitHub Pages.",
+            "signup": "Sign-up or account required",
+            "setup": "web browser",
+            "hardware": "Any modern phone or desktop browser",
+            "gpu": "No GPU required",
+            "phone": "Not phone friendly",
+            "commercial": "restricted",
+            "license": "Unknown"
+          }
+        }
+      ]
+    }
+  ]
+}

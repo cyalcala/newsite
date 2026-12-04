@@ -1,0 +1,97 @@
+{
+  "stable_id": "curated:sifu-yik-substack",
+  "slug": "sifu-yik-substack",
+  "title": "Sifu Yik's Substack (AI Tips & Prompts)",
+  "summary": "Public Substack publication by Sifu Yik Chan sharing free AI tips and creative prompts alongside an optional paid annual tier.",
+  "canonical_url": "https://sifuyik.substack.com/",
+  "source_id": "sifu_yik",
+  "contributor": {
+    "name": "Sifu Yik Chan",
+    "url": "https://sifuyik.substack.com/"
+  },
+  "resource_type": "public_creator_resource",
+  "journeys": [
+    "connect",
+    "create",
+    "learn"
+  ],
+  "categories": [
+    "prompts",
+    "creator-business"
+  ],
+  "tags": [
+    "sifu-yik",
+    "substack",
+    "prompts",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Read free public Substack posts on AI tips and creative prompts",
+    "Follow practical short-form prompting ideas"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "beginners",
+    "virtual_assistants"
+  ],
+  "access": {
+    "class": "free_public_with_optional_paid",
+    "limits": "Public Substack posts are readable without an account; full prompt library/training upgrades require paid Substack ($199/yr). No Skool community page verified.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Public posts free; optional paid Substack tier ($199/year).",
+    "region": null,
+    "free_portion": "Free public Substack issues and preview posts.",
+    "upsell": "Paid Substack subscription ($199/year).",
+    "evidence_url": "https://sifuyik.substack.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://sifuyik.substack.com/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:30.864Z",
+    "evidence_urls": [
+      "https://sifuyik.substack.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:30.864Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:30.864Z",
+  "updated_at": "2026-11-28T03:16:30.864Z",
+  "metrics": null,
+  "rank": {
+    "score": 83,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

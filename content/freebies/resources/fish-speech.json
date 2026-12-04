@@ -1,0 +1,101 @@
+{
+  "stable_id": "github:fishaudio/fish-speech",
+  "slug": "fish-speech",
+  "title": "Fish Speech",
+  "summary": "Multilingual text-to-speech and voice synthesis stack under Fish Audio Community License v1.0.",
+  "canonical_url": "https://github.com/fishaudio/fish-speech",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "fishaudio",
+    "url": "https://github.com/fishaudio"
+  },
+  "resource_type": "model",
+  "journeys": [
+    "create",
+    "build"
+  ],
+  "categories": [
+    "ai-audio",
+    "tts"
+  ],
+  "tags": [
+    "fish-speech",
+    "tts",
+    "source-available"
+  ],
+  "use_cases": [
+    "Multilingual narration prototyping",
+    "Local voice synthesis research"
+  ],
+  "skill_level": "advanced",
+  "audience": [
+    "engineers",
+    "creators"
+  ],
+  "access": {
+    "class": "source_available",
+    "limits": "Source-available with commercial restrictions under Fish Audio Community License v1.0.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Fish Audio Community License v1.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/fishaudio/fish-speech/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": null,
+    "code": "Fish Audio Community License v1.0",
+    "weights": "Fish Audio Community License v1.0",
+    "content": null,
+    "commercial_use": "restricted",
+    "evidence_url": "https://github.com/fishaudio/fish-speech/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+    "gpu_required": true,
+    "phone_friendly": false,
+    "setup": "local_python_weights"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:33.657Z",
+    "evidence_urls": [
+      "https://github.com/fishaudio/fish-speech",
+      "https://github.com/fishaudio/fish-speech/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:33.657Z",
+  "upstream_updated_at": "2026-11-14T10:03:36Z",
+  "first_published_at": "2026-11-28T03:16:33.657Z",
+  "updated_at": "2026-11-28T03:16:33.657Z",
+  "metrics": {
+    "github_stars": 33894,
+    "forks": 2967,
+    "archived": false,
+    "last_push_at": "2026-11-14T10:03:36Z"
+  },
+  "rank": {
+    "score": 83,
+    "reasons": [
+      "Verified upstream license file",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

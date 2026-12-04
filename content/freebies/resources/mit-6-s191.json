@@ -1,0 +1,96 @@
+{
+  "stable_id": "curated:mit-6-s191",
+  "slug": "mit-6-s191",
+  "title": "MIT 6.S191 Introduction to Deep Learning",
+  "summary": "MIT official introductory deep learning bootcamp with public video lectures, slides, and Colab labs.",
+  "canonical_url": "https://introtodeeplearning.com/",
+  "source_id": "mit_6s191",
+  "contributor": {
+    "name": "MIT 6.S191 Teaching Team",
+    "url": "https://introtodeeplearning.com/"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn"
+  ],
+  "categories": [
+    "deep-learning",
+    "curricula"
+  ],
+  "tags": [
+    "mit",
+    "deep-learning",
+    "llms",
+    "vision"
+  ],
+  "use_cases": [
+    "Learn modern deep learning, transformers, and generative models fast",
+    "Run public Colab labs"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "students",
+    "engineers",
+    "researchers"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Open public lectures, slides, and Colab software labs; no registration required.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "100% free public MIT course materials.",
+    "region": null,
+    "free_portion": "All video lectures, lecture slides, and Colab labs.",
+    "upsell": null,
+    "evidence_url": "https://introtodeeplearning.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": "MIT for software and accompanying documentation in the course repository",
+    "weights": null,
+    "content": "The repository licence covers its software and accompanying documentation. Reuse rights for lecture videos and other materials outside the repository were not verified.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://github.com/MITDeepLearning/introtodeeplearning/blob/master/LICENSE.md"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:24.881Z",
+    "evidence_urls": [
+      "https://introtodeeplearning.com/",
+      "https://github.com/MITDeepLearning/introtodeeplearning/blob/master/LICENSE.md"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:24.881Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:24.881Z",
+  "updated_at": "2026-11-28T03:16:24.881Z",
+  "metrics": null,
+  "rank": {
+    "score": 94,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

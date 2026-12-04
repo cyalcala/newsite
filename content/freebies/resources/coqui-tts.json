@@ -1,0 +1,101 @@
+{
+  "stable_id": "github:coqui-ai/TTS",
+  "slug": "coqui-tts",
+  "title": "Coqui TTS",
+  "summary": "MPL-2.0 open-source toolkit for deep learning text-to-speech (note model weights have separate CPML terms).",
+  "canonical_url": "https://github.com/coqui-ai/TTS",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "coqui-ai",
+    "url": "https://github.com/coqui-ai"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create",
+    "build"
+  ],
+  "categories": [
+    "ai-audio",
+    "tts"
+  ],
+  "tags": [
+    "coqui-tts",
+    "voice-synthesis",
+    "mpl-2.0"
+  ],
+  "use_cases": [
+    "Self-hosted multilingual speech synthesis",
+    "Experiment with TTS voice models"
+  ],
+  "skill_level": "advanced",
+  "audience": [
+    "engineers",
+    "researchers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Code is MPL-2.0; XTTS weights carry non-commercial CPML restrictions unless licensed.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MPL-2.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/coqui-ai/TTS/blob/dev/LICENSE.txt"
+  },
+  "license": {
+    "spdx": "MPL-2.0",
+    "code": "MPL-2.0",
+    "weights": "Mixed: check individual model weights (XTTS uses Coqui Public Model License)",
+    "content": null,
+    "commercial_use": "restricted",
+    "evidence_url": "https://github.com/coqui-ai/TTS/blob/dev/LICENSE.txt"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+    "gpu_required": true,
+    "phone_friendly": false,
+    "setup": "local_python_pkg"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:33.567Z",
+    "evidence_urls": [
+      "https://github.com/coqui-ai/TTS",
+      "https://github.com/coqui-ai/TTS/blob/dev/LICENSE.txt"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:33.567Z",
+  "upstream_updated_at": "2024-08-16T12:07:14Z",
+  "first_published_at": "2026-11-28T03:16:33.567Z",
+  "updated_at": "2026-11-28T03:16:33.567Z",
+  "metrics": {
+    "github_stars": 46291,
+    "forks": 6162,
+    "archived": false,
+    "last_push_at": "2024-08-16T12:07:14Z"
+  },
+  "rank": {
+    "score": 82,
+    "reasons": [
+      "Verified MPL-2.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

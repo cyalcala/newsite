@@ -1,0 +1,109 @@
+{
+  "stable_id": "github:modelcontextprotocol/servers",
+  "slug": "mcp-servers",
+  "title": "Model Context Protocol (MCP) Reference Servers",
+  "summary": "Official collection of reference MCP servers connecting AI clients to filesystems, git, fetch, and memory.",
+  "canonical_url": "https://github.com/modelcontextprotocol/servers",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "modelcontextprotocol",
+    "url": "https://github.com/modelcontextprotocol"
+  },
+  "resource_type": "repo",
+  "journeys": [
+    "build",
+    "learn"
+  ],
+  "categories": [
+    "mcp",
+    "ai-agents"
+  ],
+  "tags": [
+    "mcp",
+    "model-context-protocol",
+    "reference-servers",
+    "agents"
+  ],
+  "use_cases": [
+    "Connect local LLMs safely to read-only files",
+    "Build standardized tool integrations"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "builders"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/modelcontextprotocol/servers/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT / Apache-2.0 (transitioning per LICENSE)",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/modelcontextprotocol/servers/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "local_cli"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:34.283Z",
+    "evidence_urls": [
+      "https://github.com/modelcontextprotocol/servers",
+      "https://github.com/modelcontextprotocol/servers/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:34.283Z",
+  "upstream_updated_at": "2026-11-27T10:34:05Z",
+  "first_published_at": "2026-11-28T03:16:34.283Z",
+  "updated_at": "2026-11-28T03:16:34.283Z",
+  "metrics": {
+    "github_stars": 92301,
+    "forks": 11999,
+    "archived": false,
+    "last_push_at": "2026-11-27T10:34:05Z"
+  },
+  "rank": {
+    "score": 95,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-agent-and-mcp-starter"
+    ],
+    "tracks": [
+      "ai-agents-and-mcp"
+    ],
+    "lab": [
+      "template-validator",
+      "stack-matcher"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

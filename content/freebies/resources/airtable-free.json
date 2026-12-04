@@ -1,0 +1,97 @@
+{
+  "stable_id": "curated:airtable-free",
+  "slug": "airtable-free",
+  "title": "Airtable (Free Plan)",
+  "summary": "Hosted spreadsheet-database hybrid with a free tier supporting unlimited bases up to 1,000 records per base.",
+  "canonical_url": "https://www.airtable.com/",
+  "source_id": "curated_earn_web",
+  "contributor": {
+    "name": "Airtable",
+    "url": "https://www.airtable.com/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "earn",
+    "build"
+  ],
+  "categories": [
+    "no-code",
+    "databases",
+    "va-tools"
+  ],
+  "tags": [
+    "airtable",
+    "client-crm",
+    "content-calendar",
+    "no-code"
+  ],
+  "use_cases": [
+    "Organize client content calendars and intake forms",
+    "Build relational trackers without code"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "virtual_assistants",
+    "founders",
+    "creators"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "Free plan caps at 1,000 records per base, 1 GB attachments, and up to 5 editors.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free plan for solo/small bases; Team/Business plans billed per seat.",
+    "region": null,
+    "free_portion": "Unlimited bases with up to 1,000 records/base and basic Interface views.",
+    "upsell": "Team and Business per-seat subscriptions.",
+    "evidence_url": "https://www.airtable.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://www.airtable.com/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:27.352Z",
+    "evidence_urls": [
+      "https://www.airtable.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:27.352Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:27.352Z",
+  "updated_at": "2026-11-28T03:16:27.352Z",
+  "metrics": null,
+  "rank": {
+    "score": 87,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

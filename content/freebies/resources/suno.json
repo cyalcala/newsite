@@ -1,0 +1,96 @@
+{
+  "stable_id": "curated:suno",
+  "slug": "suno",
+  "title": "Suno",
+  "summary": "Browser-based AI music and soundtrack generator with daily free credits for non-commercial prototyping.",
+  "canonical_url": "https://suno.com/",
+  "source_id": "curated_creative_web",
+  "contributor": {
+    "name": "Suno",
+    "url": "https://suno.com/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "ai-audio",
+    "music"
+  ],
+  "tags": [
+    "suno",
+    "ai-music",
+    "soundtrack",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Draft background music ideas for personal reels",
+    "Prototype vocal/instrumental jingles on phone"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "beginners"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "50 credits renew daily according to Suno’s help centre. Free output is for lawful personal, noncommercial use.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free daily credits are strictly non-commercial; Pro/Premier required for commercial rights.",
+    "region": null,
+    "free_portion": "Daily renewing free song generation credits for personal testing.",
+    "upsell": "Pro and Premier monthly subscriptions for commercial usage rights.",
+    "evidence_url": "https://help.suno.com/en/articles/9601601"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Free and Basic tier outputs are for lawful personal, noncommercial use. Remixes made through the service also carry a noncommercial restriction.",
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://suno.com/terms"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-29T09:31:15.183Z",
+    "evidence_urls": [
+      "https://suno.com/",
+      "https://suno.com/terms",
+      "https://help.suno.com/en/articles/9601601"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:24.100Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:24.100Z",
+  "updated_at": "2026-11-28T03:16:24.100Z",
+  "metrics": null,
+  "rank": {
+    "score": 84,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

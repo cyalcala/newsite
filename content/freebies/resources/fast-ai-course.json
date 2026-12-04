@@ -1,0 +1,95 @@
+{
+  "stable_id": "curated:fast-ai-course",
+  "slug": "fast-ai-course",
+  "title": "Practical Deep Learning for Coders (fast.ai)",
+  "summary": "Completely free, top-down deep learning video course teaching practical PyTorch without login or paywalls.",
+  "canonical_url": "https://course.fast.ai/",
+  "source_id": "fast_ai",
+  "contributor": {
+    "name": "Jeremy Howard & fast.ai",
+    "url": "https://course.fast.ai/"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "deep-learning",
+    "curricula"
+  ],
+  "tags": [
+    "fastai",
+    "pytorch",
+    "top-down",
+    "free-course"
+  ],
+  "use_cases": [
+    "Train real computer vision and NLP models in lesson 1",
+    "Follow a code-first deep learning curriculum"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "students"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Completely free videos and web chapters with no login or ads.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "100% free course.",
+    "region": null,
+    "free_portion": "Full video lectures, transcripts, and notebooks.",
+    "upsell": null,
+    "evidence_url": "https://course.fast.ai/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://course.fast.ai/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:25.691Z",
+    "evidence_urls": [
+      "https://course.fast.ai/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:25.691Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:25.691Z",
+  "updated_at": "2026-11-28T03:16:25.691Z",
+  "metrics": null,
+  "rank": {
+    "score": 94,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

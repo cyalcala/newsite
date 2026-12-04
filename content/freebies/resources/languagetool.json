@@ -1,0 +1,109 @@
+{
+  "stable_id": "github:languagetool-org/languagetool",
+  "slug": "languagetool",
+  "title": "LanguageTool",
+  "summary": "LGPL-2.1 open-source multilingual grammar, spelling, and style checker usable free in browsers or self-hosted.",
+  "canonical_url": "https://github.com/languagetool-org/languagetool",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "languagetool-org",
+    "url": "https://github.com/languagetool-org"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "earn",
+    "create"
+  ],
+  "categories": [
+    "writing-qa",
+    "va-tools"
+  ],
+  "tags": [
+    "languagetool",
+    "grammar",
+    "proofreading",
+    "lgpl-2.1"
+  ],
+  "use_cases": [
+    "Proofread client emails, SOPs, and proposals without AI fluff",
+    "Self-host private grammar checking"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "virtual_assistants",
+    "freelancers",
+    "creators",
+    "students"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under LGPL-2.1 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/languagetool-org/languagetool/blob/master/COPYING.txt"
+  },
+  "license": {
+    "spdx": "LGPL-2.1",
+    "code": "LGPL-2.1",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/languagetool-org/languagetool/blob/master/COPYING.txt"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_or_self_hosted"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:48.755Z",
+    "evidence_urls": [
+      "https://github.com/languagetool-org/languagetool",
+      "https://github.com/languagetool-org/languagetool/blob/master/COPYING.txt"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:48.755Z",
+  "upstream_updated_at": "2026-11-27T17:25:10Z",
+  "first_published_at": "2026-11-28T03:16:48.755Z",
+  "updated_at": "2026-11-28T03:16:48.755Z",
+  "metrics": {
+    "github_stars": 15312,
+    "forks": 1609,
+    "archived": false,
+    "last_push_at": "2026-11-27T17:25:10Z"
+  },
+  "rank": {
+    "score": 90,
+    "reasons": [
+      "Verified LGPL-2.1 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-powered-va-workflow",
+      "filipino-starter-path"
+    ],
+    "tracks": [
+      "practical-ai-for-va"
+    ],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

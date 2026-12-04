@@ -1,0 +1,109 @@
+{
+  "stable_id": "github:KDE/kdenlive",
+  "slug": "kdenlive",
+  "title": "Kdenlive",
+  "summary": "Free, open-source non-linear video editor for Linux, Windows, and macOS with multi-track timelines.",
+  "canonical_url": "https://github.com/KDE/kdenlive",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "KDE",
+    "url": "https://github.com/KDE"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "video-editing",
+    "ai-video"
+  ],
+  "tags": [
+    "kdenlive",
+    "video-editor",
+    "open-source",
+    "gpl-3.0"
+  ],
+  "use_cases": [
+    "Assemble AI-generated B-roll with voiceovers and subtitles",
+    "Color-grade and export finished films"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "filmmakers",
+    "educators"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under GPL-3.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/KDE/kdenlive/blob/master/COPYING"
+  },
+  "license": {
+    "spdx": "GPL-3.0",
+    "code": "GPL-3.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/KDE/kdenlive/blob/master/COPYING"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "desktop_installer"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:31.072Z",
+    "evidence_urls": [
+      "https://github.com/KDE/kdenlive",
+      "https://github.com/KDE/kdenlive/blob/master/COPYING"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:31.072Z",
+  "upstream_updated_at": "2026-11-28T02:14:22Z",
+  "first_published_at": "2026-11-28T03:16:31.072Z",
+  "updated_at": "2026-11-28T03:16:31.072Z",
+  "metrics": {
+    "github_stars": 6206,
+    "forks": 594,
+    "archived": false,
+    "last_push_at": "2026-11-28T02:14:22Z"
+  },
+  "rank": {
+    "score": 89,
+    "reasons": [
+      "Verified GPL-3.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-filmmaking-on-a-budget",
+      "cinematic-video-prompt-toolkit"
+    ],
+    "tracks": [
+      "ai-filmmaking"
+    ],
+    "lab": [
+      "caption-validator"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

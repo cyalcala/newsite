@@ -1,0 +1,102 @@
+{
+  "stable_id": "github:black-forest-labs/flux",
+  "slug": "flux-black-forest-labs",
+  "title": "FLUX.1 Inference Repo (Black Forest Labs)",
+  "summary": "Reference inference repository for FLUX.1 image models (Apache-2.0 code; schnell weights Apache-2.0, dev non-commercial).",
+  "canonical_url": "https://github.com/black-forest-labs/flux",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "black-forest-labs",
+    "url": "https://github.com/black-forest-labs"
+  },
+  "resource_type": "model",
+  "journeys": [
+    "create",
+    "build"
+  ],
+  "categories": [
+    "ai-image",
+    "open-weights"
+  ],
+  "tags": [
+    "flux",
+    "image-generation",
+    "apache-2.0",
+    "open-weights"
+  ],
+  "use_cases": [
+    "Generate high-detail keyframe imagery with FLUX.1-schnell",
+    "Reference architecture for DiT diffusion"
+  ],
+  "skill_level": "advanced",
+  "audience": [
+    "engineers",
+    "creators"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Code and FLUX.1-schnell weights are Apache-2.0; FLUX.1-dev weights are non-commercial.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Apache-2.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/black-forest-labs/flux/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "code": "Apache-2.0",
+    "weights": "FLUX.1-schnell: Apache-2.0; FLUX.1-dev: Non-Commercial License",
+    "content": null,
+    "commercial_use": "restricted",
+    "evidence_url": "https://github.com/black-forest-labs/flux/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "12 GB+ VRAM GPU (or quantized GGUF)",
+    "gpu_required": true,
+    "phone_friendly": false,
+    "setup": "local_python_weights"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:33.893Z",
+    "evidence_urls": [
+      "https://github.com/black-forest-labs/flux",
+      "https://github.com/black-forest-labs/flux/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:33.893Z",
+  "upstream_updated_at": "2025-07-31T13:58:55Z",
+  "first_published_at": "2026-11-28T03:16:33.893Z",
+  "updated_at": "2026-11-28T03:16:33.893Z",
+  "metrics": {
+    "github_stars": 26084,
+    "forks": 1936,
+    "archived": false,
+    "last_push_at": "2025-07-31T13:58:55Z"
+  },
+  "rank": {
+    "score": 90,
+    "reasons": [
+      "Verified Apache-2.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,97 @@
+{
+  "stable_id": "curated:elevenlabs",
+  "slug": "elevenlabs",
+  "title": "ElevenLabs (Free Tier)",
+  "summary": "Hosted AI voice synthesis studio offering 10,000 free monthly non-commercial characters with attribution.",
+  "canonical_url": "https://elevenlabs.io/",
+  "source_id": "curated_creative_web",
+  "contributor": {
+    "name": "ElevenLabs",
+    "url": "https://elevenlabs.io/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "ai-audio",
+    "tts"
+  ],
+  "tags": [
+    "elevenlabs",
+    "voiceover",
+    "tts",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Generate natural-sounding test voiceovers in browser",
+    "Preview multilingual narration before committing to a budget"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "educators"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "Free tier caps usage at 10,000 characters/month and requires attribution with no commercial license.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free tier non-commercial only with attribution; Starter+ plans add commercial license.",
+    "region": null,
+    "free_portion": "10,000 monthly credits in browser TTS studio.",
+    "upsell": "Starter, Creator, and Pro paid plans.",
+    "evidence_url": "https://elevenlabs.io/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Free-plan outputs cannot be used commercially. Public sharing requires ElevenLabs attribution. Eleven Music has separate attribution wording.",
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-29T09:31:15.183Z",
+    "evidence_urls": [
+      "https://elevenlabs.io/",
+      "https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:24.140Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:24.140Z",
+  "updated_at": "2026-11-28T03:16:24.140Z",
+  "metrics": null,
+  "rank": {
+    "score": 84,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": [
+      "budget-planner"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

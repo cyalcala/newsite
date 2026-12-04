@@ -1,0 +1,108 @@
+{
+  "stable_id": "github:SYSTRAN/faster-whisper",
+  "slug": "faster-whisper",
+  "title": "Faster-Whisper",
+  "summary": "CTranslate2-accelerated Whisper reimplementation offering up to 4x faster transcription with lower memory.",
+  "canonical_url": "https://github.com/SYSTRAN/faster-whisper",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "SYSTRAN",
+    "url": "https://github.com/SYSTRAN"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create",
+    "build",
+    "earn"
+  ],
+  "categories": [
+    "ai-audio",
+    "transcription"
+  ],
+  "tags": [
+    "faster-whisper",
+    "ctranslate2",
+    "transcription",
+    "mit"
+  ],
+  "use_cases": [
+    "Batch transcribe podcast and video audio on CPU/GPU",
+    "Export timestamped captions for editing"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "creators",
+    "virtual_assistants"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "8 GB RAM (CPU int8 or GPU)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "local_cli"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:28.460Z",
+    "evidence_urls": [
+      "https://github.com/SYSTRAN/faster-whisper",
+      "https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:28.460Z",
+  "upstream_updated_at": "2026-11-25T18:03:50Z",
+  "first_published_at": "2026-11-28T03:16:28.460Z",
+  "updated_at": "2026-11-28T03:16:28.460Z",
+  "metrics": {
+    "github_stars": 27074,
+    "forks": 2310,
+    "archived": false,
+    "last_push_at": "2026-11-25T18:03:50Z"
+  },
+  "rank": {
+    "score": 90,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-filmmaking-on-a-budget"
+    ],
+    "tracks": [],
+    "lab": [
+      "caption-validator"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

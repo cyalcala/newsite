@@ -1,0 +1,97 @@
+{
+  "stable_id": "curated:ibm-skillsbuild",
+  "slug": "ibm-skillsbuild",
+  "title": "IBM SkillsBuild",
+  "summary": "Free IBM learning platform offering AI fundamentals, data, and workplace readiness courses with digital badges.",
+  "canonical_url": "https://skillsbuild.org/",
+  "source_id": "ibm_skillsbuild",
+  "contributor": {
+    "name": "IBM",
+    "url": "https://skillsbuild.org/"
+  },
+  "resource_type": "free_certification_opportunity",
+  "journeys": [
+    "learn",
+    "earn"
+  ],
+  "categories": [
+    "certifications",
+    "ai-fundamentals"
+  ],
+  "tags": [
+    "ibm",
+    "free-badges",
+    "career-skills",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Earn free AI fundamentals and workplace digital badges",
+    "Follow beginner-friendly career tracks"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "students",
+    "beginners",
+    "virtual_assistants",
+    "educators"
+  ],
+  "access": {
+    "class": "genuinely_free_membership",
+    "limits": "Free IBM SkillsBuild account required to save progress and claim Credly digital badges.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "100% free courses and digital credentials.",
+    "region": null,
+    "free_portion": "Full catalog of AI, cloud, data, and workplace readiness courses and badges.",
+    "upsell": null,
+    "evidence_url": "https://skillsbuild.org/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://skillsbuild.org/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:25.748Z",
+    "evidence_urls": [
+      "https://skillsbuild.org/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:25.748Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:25.748Z",
+  "updated_at": "2026-11-28T03:16:25.748Z",
+  "metrics": null,
+  "rank": {
+    "score": 89,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

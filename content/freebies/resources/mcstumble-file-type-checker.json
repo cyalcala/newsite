@@ -1,0 +1,90 @@
+{
+  "stable_id": "curated:mcstumble-file-type-checker",
+  "slug": "mcstumble-file-type-checker",
+  "title": "File Type Checker · McStumble",
+  "summary": "Free browser tool from the McStumble toolbox: File Type Checker.",
+  "canonical_url": "https://mcstumble.com/tools/file-type-checker",
+  "source_id": "mcstumble",
+  "contributor": {
+    "name": "Matty McTech / McStumble",
+    "url": "https://mcstumble.com/about"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create",
+    "build"
+  ],
+  "categories": [
+    "developer-resources"
+  ],
+  "tags": [
+    "developer",
+    "mcstumble"
+  ],
+  "use_cases": [
+    "Identify a sample file’s format when its extension is ambiguous."
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "educators",
+    "freelancers"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Compares file signatures and extensions. The result does not assess the file for malware.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Listed in the publisher’s free browser toolbox. Exact usage caps are unconfirmed.",
+    "region": null,
+    "free_portion": "Listed in the publisher’s free browser toolbox.",
+    "upsell": null,
+    "evidence_url": "https://mcstumble.com/tools"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": null,
+    "commercial_use": "unknown",
+    "evidence_url": "https://mcstumble.com/tools/file-type-checker"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": null,
+    "gpu_required": null,
+    "phone_friendly": null,
+    "setup": "web browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T14:28:20.596Z",
+    "evidence_urls": [
+      "https://mcstumble.com/tools/file-type-checker",
+      "https://mcstumble.com/tools"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T14:28:20.596Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T14:28:20.596Z",
+  "updated_at": "2026-11-28T14:28:20.596Z",
+  "metrics": null,
+  "rank": {
+    "score": 0,
+    "reasons": [
+      "Publisher and free access checked; refinery computes the publication score."
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

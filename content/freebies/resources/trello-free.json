@@ -1,0 +1,95 @@
+{
+  "stable_id": "curated:trello-free",
+  "slug": "trello-free",
+  "title": "Trello (Free Plan)",
+  "summary": "Visual Kanban task-board app with a free plan supporting up to 10 boards per workspace on web and mobile.",
+  "canonical_url": "https://trello.com/",
+  "source_id": "curated_earn_web",
+  "contributor": {
+    "name": "Atlassian / Trello",
+    "url": "https://trello.com/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "earn"
+  ],
+  "categories": [
+    "project-management",
+    "va-tools"
+  ],
+  "tags": [
+    "trello",
+    "kanban",
+    "task-tracking",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Manage client Kanban boards on mobile or desktop",
+    "Organize daily VA task checklists clearly"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "virtual_assistants",
+    "freelancers",
+    "founders"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "Free plan limits workspaces to 10 boards and 10 collaborators, with 10 MB attachment size caps.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free for up to 10 boards per workspace.",
+    "region": null,
+    "free_portion": "Unlimited cards, up to 10 boards per workspace, and mobile apps.",
+    "upsell": "Standard and Premium Atlassian Trello plans.",
+    "evidence_url": "https://trello.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://trello.com/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:28.910Z",
+    "evidence_urls": [
+      "https://trello.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:28.910Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:28.910Z",
+  "updated_at": "2026-11-28T03:16:28.910Z",
+  "metrics": null,
+  "rank": {
+    "score": 87,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

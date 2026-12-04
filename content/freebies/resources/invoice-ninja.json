@@ -1,0 +1,104 @@
+{
+  "stable_id": "github:invoiceninja/invoiceninja",
+  "slug": "invoice-ninja",
+  "title": "Invoice Ninja",
+  "summary": "Source-available invoicing, time-tracking, and expense platform with a free hosted tier and self-hosting option.",
+  "canonical_url": "https://github.com/invoiceninja/invoiceninja",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "invoiceninja",
+    "url": "https://github.com/invoiceninja"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "earn",
+    "build"
+  ],
+  "categories": [
+    "freelancing",
+    "invoicing"
+  ],
+  "tags": [
+    "invoicing",
+    "freelance-ops",
+    "elastic-2.0"
+  ],
+  "use_cases": [
+    "Send clean client invoices and track billable hours",
+    "Manage freelance expense records"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "freelancers",
+    "virtual_assistants",
+    "founders"
+  ],
+  "access": {
+    "class": "source_available",
+    "limits": "Free to self-host for internal billing or use hosted free tier (up to 5 clients); SaaS resale restricted.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Elastic-2.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/invoiceninja/invoiceninja/blob/v5-stable/LICENSE"
+  },
+  "license": {
+    "spdx": "Elastic-2.0",
+    "code": "Elastic License 2.0 (ELv2)",
+    "weights": null,
+    "content": null,
+    "commercial_use": "restricted",
+    "evidence_url": "https://github.com/invoiceninja/invoiceninja/blob/v5-stable/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_or_self_hosted"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:48.405Z",
+    "evidence_urls": [
+      "https://github.com/invoiceninja/invoiceninja",
+      "https://github.com/invoiceninja/invoiceninja/blob/v5-stable/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:48.405Z",
+  "upstream_updated_at": "2026-11-27T20:27:11Z",
+  "first_published_at": "2026-11-28T03:16:48.405Z",
+  "updated_at": "2026-11-28T03:16:48.405Z",
+  "metrics": {
+    "github_stars": 10623,
+    "forks": 2820,
+    "archived": false,
+    "last_push_at": "2026-11-27T20:27:11Z"
+  },
+  "rank": {
+    "score": 88,
+    "reasons": [
+      "Verified Elastic-2.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "filipino-starter-path"
+    ],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

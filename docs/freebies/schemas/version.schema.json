@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cyrusalcala.com/freebies/schemas/version.schema.json",
+  "title": "AI Freebies River Version Endpoint",
+  "description": "Frozen Contract C-4 schema for /freebies/data/version.json and data/freebies/version.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "catalog_version",
+    "generated_at",
+    "last_success_at",
+    "pipeline_status"
+  ],
+  "properties": {
+    "catalog_version": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "last_success_at": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "pipeline_status": {
+      "type": "string",
+      "enum": ["ok", "stale", "paused", "degraded"]
+    }
+  }
+}

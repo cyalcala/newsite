@@ -118,6 +118,7 @@ const footerHtml = `
         <a href="https://www.linkedin.com/in/cyrusalcala/" target="_blank" rel="noopener">LinkedIn ↗</a>
         <a href="https://github.com/cyalcala" target="_blank" rel="noopener">GitHub ↗</a>
         <a href="/lab/">The Lab ↗</a>
+        <a href="/freebies/">AI Freebies River ↗</a>
         <a href="${contact.resumeUrl}" target="_blank" rel="noopener">Résumé ↗</a>
       </nav>
     </div>
@@ -128,7 +129,85 @@ const footerHtml = `
   </div>
 </footer>`;
 
+const defaultRiverHeaderHtml = `
+      <header class="river-header">
+        <div class="river-header-inner">
+          <a class="river-brand" href="/freebies/">
+            <span class="river-brand-title">AI Freebies River</span>
+            <span class="river-brand-byline">by Cyrus Alcala</span>
+          </a>
+          <nav class="river-nav" aria-label="AI Freebies River navigation">
+            <a href="/freebies/">Discover</a>
+            <a href="/freebies/learn/">Learn</a>
+            <a href="/freebies/create/">Create</a>
+            <a href="/freebies/build/">Build</a>
+            <a href="/freebies/earn/">Earn</a>
+            <a href="/freebies/connect/">Connect</a>
+          </nav>
+          <details class="river-mobile-nav">
+            <summary>Menu</summary>
+            <nav aria-label="Mobile River navigation">
+              <a href="/freebies/">Discover</a>
+              <a href="/freebies/learn/">Learn</a>
+              <a href="/freebies/create/">Create</a>
+              <a href="/freebies/build/">Build</a>
+              <a href="/freebies/earn/">Earn</a>
+              <a href="/freebies/connect/">Connect</a>
+            </nav>
+          </details>
+        </div>
+      </header>`;
+
+function escapeHtml(value) {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+function escapeAttr(value) {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+function copyDirRecursive(srcDir, destDir) {
+  fs.mkdirSync(destDir, { recursive: true });
+  for (const entry of fs.readdirSync(srcDir, { withFileTypes: true })) {
+    const srcPath = path.join(srcDir, entry.name);
+    const destPath = path.join(destDir, entry.name);
+    if (entry.isDirectory()) {
+      copyDirRecursive(srcPath, destPath);
+    } else if (entry.isFile()) {
+      fs.copyFileSync(srcPath, destPath);
+    }
+  }
+}
+
+function copyLabStaticAssets(srcDir, destDir) {
+  for (const entry of fs.readdirSync(srcDir, { withFileTypes: true })) {
+    const srcPath = path.join(srcDir, entry.name);
+    const destPath = path.join(destDir, entry.name);
+    if (entry.isDirectory()) {
+      copyLabStaticAssets(srcPath, destPath);
+    } else if (
+      entry.isFile() &&
+      /\.(?:css|js|json|svg|png|webp|avif)$/i.test(entry.name) &&
+      !/\.test\./i.test(entry.name)
+    ) {
+      fs.mkdirSync(path.dirname(destPath), { recursive: true });
+      fs.copyFileSync(srcPath, destPath);
+    }
+  }
+}
+
 const version = '20260923';
+
+// Clean ONLY generated freebies output; NEVER clean build/ (media live only in build/).
+fs.rmSync('build/freebies', { recursive: true, force: true });
 
 for (const page of pages) {
   const isHome = page.path === '/';
@@ -143,6 +222,13 @@ for (const page of pages) {
       <a class="skip" href="#main">Skip to content</a>
       ${page.body}
       ${inquiryDialogHtml}
+    `;
+  } else if (page.layout === 'river') {
+    bodyContent = `
+      <a class="skip" href="#main">Skip to content</a>
+      ${page.headerHtml || defaultRiverHeaderHtml}
+      <main id="main">${page.body}</main>
+      ${page.footerHtml || footerHtml}
     `;
   } else {
     bodyContent = `
@@ -170,25 +256,30 @@ for (const page of pages) {
     `;
   }
 
-  const html = `<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>${page.title} — Cyrus Alcala</title>
-  <meta name="description" content="${page.description}">
-  <link rel="canonical" href="https://cyrusalcala.com${page.path}">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="${page.title} — Cyrus Alcala">
-  <meta property="og:description" content="${page.description}">
-  <meta property="og:url" content="https://cyrusalcala.com${page.path}">
-  <meta property="og:image" content="https://cyrusalcala.com/assets/social-card.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#ece7de">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/site.css?v=${version}">
-  <script src="/site.js?v=${version}" defer></script>
-  <script type="application/ld+json">${JSON.stringify({
+  const isRiver = page.layout === 'river';
+  const titleSuffix = page.titleSuffix !== undefined ? page.titleSuffix : ' — Cyrus Alcala';
+  const fullTitle = `${page.title}${titleSuffix}`;
+  const canonicalUrl = `https://cyrusalcala.com${page.path}`;
+  const ogImageUrl = page.ogImage
+    ? (page.ogImage.startsWith('/') ? `https://cyrusalcala.com${page.ogImage}` : page.ogImage)
+    : 'https://cyrusalcala.com/assets/social-card.png';
+  const renderedTitle = isRiver ? escapeHtml(fullTitle) : fullTitle;
+  const renderedOgTitle = isRiver ? escapeAttr(fullTitle) : fullTitle;
+  const renderedDescription = isRiver ? escapeAttr(page.description) : page.description;
+  const renderedCanonical = isRiver ? escapeAttr(canonicalUrl) : canonicalUrl;
+  const renderedOgImage = isRiver ? escapeAttr(ogImageUrl) : ogImageUrl;
+  const robotsTag = page.robots ? `\n  <meta name="robots" content="${escapeAttr(page.robots)}">` : '';
+  const includeSiteCss = page.includeSiteCss !== false;
+  const siteCssTag = includeSiteCss ? `\n  <link rel="stylesheet" href="/site.css?v=${version}">` : '';
+  const extraCssTags = Array.isArray(page.css)
+    ? page.css.map((href) => `\n  <link rel="stylesheet" href="${escapeAttr(href.includes('?') ? href : `${href}?v=${version}`)}">`).join('')
+    : '';
+  const extraJsTags = Array.isArray(page.js)
+    ? page.js.map((src) => `\n  <script src="${escapeAttr(src.includes('?') ? src : `${src}?v=${version}`)}" defer></script>`).join('')
+    : '';
+  const headExtraTag = page.headExtra ? `\n  ${page.headExtra}` : '';
+  const siteJsTag = isRiver ? '' : `\n  <script src="/site.js?v=${version}" defer></script>`;
+  const defaultJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: 'Cyrus Alcala',
@@ -196,24 +287,129 @@ for (const page of pages) {
     image: 'https://cyrusalcala.com/assets/headshot-dark.webp',
     sameAs: ['https://github.com/cyalcala', 'https://www.linkedin.com/in/cyrusalcala/'],
     knowsAbout: ['Web design', 'Technical writing', 'Knowledge management', 'AI automation']
-  })}</script>
+  };
+  const jsonLdTag = page.jsonLd === null
+    ? ''
+    : `\n  <script type="application/ld+json">${JSON.stringify(page.jsonLd !== undefined ? page.jsonLd : defaultJsonLd).replace(/</g, '\\u003c')}</script>`;
+  const bodyClass = page.bodyClass !== undefined
+    ? page.bodyClass
+    : (isRiver ? 'river-layout' : '');
+  const bodyOpenTag = bodyClass ? `<body class="${escapeAttr(bodyClass)}">` : '<body>';
+
+  const html = `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>${renderedTitle}</title>
+  <meta name="description" content="${renderedDescription}">${robotsTag}
+  <link rel="canonical" href="${renderedCanonical}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="${renderedOgTitle}">
+  <meta property="og:description" content="${renderedDescription}">
+  <meta property="og:url" content="${renderedCanonical}">
+  <meta property="og:image" content="${renderedOgImage}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ece7de">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">${siteCssTag}${extraCssTags}${siteJsTag}${extraJsTags}${headExtraTag}${jsonLdTag}
 </head>
-<body>
+${bodyOpenTag}
   ${bodyContent}
 </body>
 </html>`;
 
   const out = isHome ? 'build/index.html' : `build${page.path}index.html`;
   fs.mkdirSync(path.dirname(out), { recursive: true });
-  fs.writeFileSync(out, html);
+  const isNewRiverPage = isRiver || page.bodyClass === 'river-case';
+  fs.writeFileSync(out, isNewRiverPage ? html.replace(/^[\t ]+$/gm, '') : html);
 }
 
 fs.writeFileSync('build/site.css', fs.readFileSync('src/fonts.css', 'utf8') + '\n' + fs.readFileSync('src/site.css', 'utf8'));
 fs.copyFileSync('src/site.js', 'build/site.js');
+
+for (const stylesheet of ['river.css', 'home.css', 'library.css']) {
+  const source = `src/freebies/${stylesheet}`;
+  if (fs.existsSync(source)) {
+    fs.mkdirSync('build/freebies', { recursive: true });
+    fs.copyFileSync(source, `build/freebies/${stylesheet}`);
+  }
+}
+if (fs.existsSync('src/freebies/river.js')) {
+  fs.mkdirSync('build/freebies', { recursive: true });
+  fs.copyFileSync('src/freebies/river.js', 'build/freebies/river.js');
+}
+if (fs.existsSync('src/freebies/case.css')) {
+  fs.mkdirSync('build/freebies/sharing', { recursive: true });
+  fs.copyFileSync('src/freebies/case.css', 'build/freebies/sharing/case.css');
+}
+if (fs.existsSync('src/freebies/lab')) {
+  copyLabStaticAssets('src/freebies/lab', 'build/freebies/lab');
+}
+if (fs.existsSync('assets/freebies')) {
+  copyDirRecursive('assets/freebies', 'build/freebies/assets');
+}
+const toolkitHeaders = [];
+if (fs.existsSync('src/freebies/toolkit/build.cjs')) {
+  require('../src/freebies/toolkit/build.cjs')(root);
+  for (const item of require('../src/freebies/toolkit/pages.cjs').items) {
+    toolkitHeaders.push(`/freebies/toolkit/downloads/${item.id}.txt`, `  Content-Disposition: attachment; filename="${item.id}.html"`);
+  }
+}
+if (fs.existsSync('assets/freebies-sharing')) {
+  copyDirRecursive('assets/freebies-sharing', 'build/freebies/sharing');
+}
+if (fs.existsSync('src/freebies/assets.cjs')) {
+  const freebiesAssets = require('../src/freebies/assets.cjs');
+  if (typeof freebiesAssets === 'function') {
+    freebiesAssets(root);
+  } else if (freebiesAssets && typeof freebiesAssets.emitStaticArtifacts === 'function') {
+    freebiesAssets.emitStaticArtifacts(root);
+  }
+  if (fs.existsSync('build/freebies/llms.txt')) {
+    fs.copyFileSync('build/freebies/llms.txt', 'build/llms.txt');
+  }
+}
+
 fs.writeFileSync('build/robots.txt', 'User-agent: *\nAllow: /\nSitemap: https://cyrusalcala.com/sitemap.xml\n');
-fs.writeFileSync('build/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + pages.filter(p => p.path != '/404/').map(p => `<url><loc>https://cyrusalcala.com${p.path}</loc></url>`).join('') + '</urlset>');
+fs.writeFileSync(
+  'build/sitemap.xml',
+  '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+    pages
+      .filter((p) => p.path != '/404/' && !(p.robots && /\bnoindex\b/i.test(p.robots)))
+      .map((p) => `<url><loc>https://cyrusalcala.com${p.path}</loc></url>`)
+      .join('') +
+    '</urlset>'
+);
 fs.writeFileSync('build/favicon.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#ece7de"/><text x="12" y="48" font-family="Georgia" font-size="55" fill="#141312">c</text><circle cx="50" cy="46" r="5" fill="#0c30ff"/></svg>');
-fs.writeFileSync('build/_headers', '/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n/site.css\n  Cache-Control: public, max-age=0, must-revalidate\n/site.js\n  Cache-Control: public, max-age=0, must-revalidate\n/assets/*\n  Cache-Control: public, max-age=86400\n/assets/Cyrus-Alcala-Resume-2026.pdf\n  Content-Type: application/pdf\n  Content-Disposition: inline; filename="Cyrus-Alcala-Resume-2026.pdf"\n  Cache-Control: public, max-age=3600\n');
+
+const baseHeaders = '/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n/site.css\n  Cache-Control: public, max-age=0, must-revalidate\n/site.js\n  Cache-Control: public, max-age=0, must-revalidate\n/assets/*\n  Cache-Control: public, max-age=86400\n/assets/Cyrus-Alcala-Resume-2026.pdf\n  Content-Type: application/pdf\n  Content-Disposition: inline; filename="Cyrus-Alcala-Resume-2026.pdf"\n  Cache-Control: public, max-age=3600\n/llms.txt\n  Content-Type: text/plain; charset=utf-8\n  Cache-Control: public, max-age=300, must-revalidate\n';
+const freebiesHeaders = [
+  '/freebies/*',
+  "  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'",
+  '  Permissions-Policy: camera=(), microphone=(), geolocation=()',
+  '/freebies/toolkit/sw.js',
+  '  Cache-Control: no-cache',
+  '/freebies/toolkit/*.webmanifest',
+  '  Content-Type: application/manifest+json',
+  ...toolkitHeaders,
+  '/freebies/llms.txt',
+  '  Content-Type: text/plain; charset=utf-8',
+  '  Cache-Control: public, max-age=300, must-revalidate',
+  '/freebies/data/version.json',
+  '  Cache-Control: public, max-age=60, must-revalidate',
+  '/freebies/data/*.json',
+  '  Cache-Control: public, max-age=300, must-revalidate',
+  '/freebies/feed.xml',
+  '  Content-Type: application/rss+xml; charset=utf-8',
+  '  Cache-Control: public, max-age=300',
+  '/freebies/assets/*',
+  '  Cache-Control: public, max-age=86400',
+  '/freebies/og/*',
+  '  Cache-Control: public, max-age=86400',
+  ''
+].join('\n');
+fs.writeFileSync('build/_headers', baseHeaders + freebiesHeaders);
+
 fs.writeFileSync('build/_redirects', `/resume ${contact.resumeUrl} 302\n/resume/ ${contact.resumeUrl} 302\n`);
 fs.mkdirSync('build/resume', { recursive: true });
 fs.writeFileSync('build/resume/index.html', `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cyrus Alcala — Résumé</title><meta http-equiv="refresh" content="0; url=${contact.resumeUrl}"><link rel="canonical" href="https://cyrusalcala.com${contact.resumeUrl}"><script>window.location.replace("${contact.resumeUrl}");</script></head><body><p>Opening Cyrus Alcala's résumé... If it does not open automatically, <a href="${contact.resumeUrl}">click here to view and download the PDF</a>.</p></body></html>`);

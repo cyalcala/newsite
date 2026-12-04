@@ -1,0 +1,108 @@
+{
+  "stable_id": "curated:google-ai-studio",
+  "slug": "google-ai-studio",
+  "title": "Google AI Studio",
+  "summary": "Browser-based multimodal prompt and Gemini prototyping workbench with a generous free tier and zero GPU requirement.",
+  "canonical_url": "https://aistudio.google.com/welcome",
+  "source_id": "google_ai",
+  "contributor": {
+    "name": "Google",
+    "url": "https://aistudio.google.com/welcome"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create",
+    "build",
+    "learn"
+  ],
+  "categories": [
+    "multimodal",
+    "prompts",
+    "prototyping"
+  ],
+  "tags": [
+    "google-ai-studio",
+    "gemini",
+    "multimodal",
+    "no-gpu",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Test multimodal video/audio/image prompts from a browser with zero local GPU",
+    "Prototype structured JSON schemas"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "engineers",
+    "students",
+    "virtual_assistants"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "Google account required; free tier enforces RPM/TPM rate limits and prompts on the free tier may be used for model improvement per Google terms.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "No fee on the free tier; pay-as-you-go billing required for higher rate limits and data privacy.",
+    "region": null,
+    "free_portion": "Interactive web playground and free-tier Gemini API quota.",
+    "upsell": "Paid Google Cloud billing tier for higher quotas and zero prompt logging.",
+    "evidence_url": "https://aistudio.google.com/welcome"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://aistudio.google.com/welcome"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:22.859Z",
+    "evidence_urls": [
+      "https://aistudio.google.com/welcome"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:22.859Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:22.859Z",
+  "updated_at": "2026-11-28T03:16:22.859Z",
+  "metrics": null,
+  "rank": {
+    "score": 92,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "cinematic-video-prompt-toolkit",
+      "ai-powered-va-workflow"
+    ],
+    "tracks": [
+      "ai-filmmaking"
+    ],
+    "lab": [
+      "prompt-builder",
+      "template-validator"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

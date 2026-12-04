@@ -1,0 +1,101 @@
+{
+  "stable_id": "github:fastai/course22",
+  "slug": "fastai-course22-notebooks",
+  "title": "fast.ai Course22 Notebooks",
+  "summary": "Official Jupyter notebooks for fast.ai Practical Deep Learning for Coders (repo has no explicit license file; link-only).",
+  "canonical_url": "https://github.com/fastai/course22",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "fastai",
+    "url": "https://github.com/fastai"
+  },
+  "resource_type": "repo",
+  "journeys": [
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "deep-learning",
+    "notebooks"
+  ],
+  "tags": [
+    "fastai",
+    "jupyter",
+    "deep-learning"
+  ],
+  "use_cases": [
+    "Run fast.ai lesson notebooks in Google Colab or Kaggle",
+    "Inspect clean PyTorch training examples"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "students",
+    "engineers"
+  ],
+  "access": {
+    "class": "source_available",
+    "limits": "Public notebooks on GitHub; no explicit license declared—use for personal study only.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public course notebook repository with no explicit LICENSE file (link-only; do not redistribute).",
+    "upsell": null,
+    "evidence_url": "https://github.com/fastai/course22/blob/master/README.md"
+  },
+  "license": {
+    "spdx": null,
+    "code": "No explicit LICENSE file in repository (link only, do not redistribute)",
+    "weights": null,
+    "content": "No licence declared: GitHub API reports license null for fastai/course22 and no root LICENSE file was found (checked 2026-11-29). Reuse rights not granted; link only.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://github.com/fastai/course22/blob/master/README.md"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "colab_or_local"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:45.067Z",
+    "evidence_urls": [
+      "https://github.com/fastai/course22",
+      "https://github.com/fastai/course22/blob/master/README.md"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:45.067Z",
+  "upstream_updated_at": "2024-10-08T01:46:50Z",
+  "first_published_at": "2026-11-28T03:16:45.067Z",
+  "updated_at": "2026-11-28T03:16:45.067Z",
+  "metrics": {
+    "github_stars": 3768,
+    "forks": 1350,
+    "archived": false,
+    "last_push_at": "2024-10-08T01:46:50Z"
+  },
+  "rank": {
+    "score": 82,
+    "reasons": [
+      "Verified upstream repository and official course terms",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

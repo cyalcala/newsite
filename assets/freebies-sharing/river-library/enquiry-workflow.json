@@ -1,0 +1,46 @@
+{
+  "name": "River practice · clean a sample enquiry list",
+  "nodes": [
+    {
+      "id": "22222222-1111-4111-8111-111111111111",
+      "name": "Start example",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "22222222-2222-4222-8222-222222222222",
+      "name": "Check enquiries",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        0
+      ],
+      "parameters": {
+        "jsCode": "const rows = [\n  { name: 'Ana', email: ' ANA@example.invalid ' },\n  { name: 'Jo', email: '' },\n  { name: 'Ana again', email: 'ana@example.invalid' }\n];\nconst seen = new Set();\nreturn rows.map(row => {\n  const email = row.email.trim().toLowerCase();\n  const status = !email ? 'needs email' : seen.has(email) ? 'duplicate' : 'ready';\n  if (email) seen.add(email);\n  return { json: { name: row.name, email, status } };\n});"
+      }
+    }
+  ],
+  "connections": {
+    "Start example": {
+      "main": [
+        [
+          {
+            "node": "Check enquiries",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

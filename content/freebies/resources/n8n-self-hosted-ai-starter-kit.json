@@ -1,0 +1,108 @@
+{
+  "stable_id": "github:n8n-io/self-hosted-ai-starter-kit",
+  "slug": "n8n-self-hosted-ai-starter-kit",
+  "title": "n8n Self-Hosted AI Starter Kit",
+  "summary": "Apache-2.0 Docker Compose starter kit bundling self-hosted n8n with Ollama, Qdrant, and PostgreSQL for local AI workflows.",
+  "canonical_url": "https://github.com/n8n-io/self-hosted-ai-starter-kit",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "n8n-io",
+    "url": "https://github.com/n8n-io"
+  },
+  "resource_type": "repo",
+  "journeys": [
+    "build",
+    "earn"
+  ],
+  "categories": [
+    "automation",
+    "ai-agents",
+    "local-ai"
+  ],
+  "tags": [
+    "n8n",
+    "self-hosted",
+    "docker",
+    "ollama",
+    "local-llm",
+    "workflow-automation"
+  ],
+  "use_cases": [
+    "Spin up a local n8n + Ollama + Qdrant stack with one Docker Compose command",
+    "Run private AI workflow automations without cloud API fees"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "builders",
+    "engineers",
+    "founders"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Starter kit code is Apache-2.0; bundled n8n core remains governed by n8n's Sustainable Use License and requires your own hardware.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No fee for the starter kit; runs on user-provided CPU or GPU hardware.",
+    "region": null,
+    "free_portion": "Full Docker Compose repository and example workflows on GitHub.",
+    "upsell": null,
+    "evidence_url": "https://github.com/n8n-io/self-hosted-ai-starter-kit/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "code": "Apache-2.0 (starter kit); bundled n8n under Sustainable Use License v1.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/n8n-io/self-hosted-ai-starter-kit/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB+ RAM; GPU optional for Ollama)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "docker_self_hosted"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-29T08:00:00.000Z",
+    "evidence_urls": [
+      "https://github.com/n8n-io/self-hosted-ai-starter-kit",
+      "https://github.com/n8n-io/self-hosted-ai-starter-kit/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-29T08:00:00.000Z",
+  "upstream_updated_at": "2026-11-27T12:49:58Z",
+  "first_published_at": "2026-11-29T08:00:00.000Z",
+  "updated_at": "2026-11-29T08:00:00.000Z",
+  "metrics": {
+    "github_stars": 15404,
+    "forks": 3812,
+    "archived": false,
+    "last_push_at": "2026-11-27T12:49:58Z"
+  },
+  "rank": {
+    "score": 88,
+    "reasons": [
+      "Verified Apache-2.0 LICENSE file and active repo",
+      "15,404 GitHub stars and recent push on 2026-11-27",
+      "Zero-subscription local Docker Compose workflow stack"
+    ]
+  },
+  "related": {
+    "kits": [
+      "no-code-automation-starter"
+    ],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

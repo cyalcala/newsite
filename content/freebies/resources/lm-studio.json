@@ -1,0 +1,96 @@
+{
+  "stable_id": "curated:lm-studio",
+  "slug": "lm-studio",
+  "title": "LM Studio",
+  "summary": "Free desktop GUI runner for discovering and running quantized GGUF and MLX language models offline.",
+  "canonical_url": "https://lmstudio.ai/",
+  "source_id": "curated_creative_web",
+  "contributor": {
+    "name": "Element Labs (LM Studio)",
+    "url": "https://lmstudio.ai/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build",
+    "create"
+  ],
+  "categories": [
+    "local-llm",
+    "offline-ai"
+  ],
+  "tags": [
+    "lm-studio",
+    "gguf",
+    "desktop-llm",
+    "offline"
+  ],
+  "use_cases": [
+    "Browse and run quantized GGUF/MLX models with a clean desktop UI",
+    "Expose a local OpenAI-compatible server"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "beginners",
+    "engineers",
+    "creators"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Proprietary freeware desktop app; free for personal and workplace use under LM Studio terms.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; local hardware RAM/GPU required.",
+    "region": null,
+    "free_portion": "Full desktop GGUF/MLX runner and local API server.",
+    "upsell": null,
+    "evidence_url": "https://lmstudio.ai/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://lmstudio.ai/"
+  },
+  "requirements": {
+    "os": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "hardware": "8–16 GB RAM (Apple Silicon or GPU recommended)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "desktop_installer"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:24.554Z",
+    "evidence_urls": [
+      "https://lmstudio.ai/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:24.554Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:24.554Z",
+  "updated_at": "2026-11-28T03:16:24.554Z",
+  "metrics": null,
+  "rank": {
+    "score": 90,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,95 @@
+{
+  "stable_id": "curated:openai-developer-community",
+  "slug": "openai-developer-community",
+  "title": "OpenAI Developer Community Forum",
+  "summary": "Public developer forum covering prompt engineering, structured outputs, function calling, and API patterns.",
+  "canonical_url": "https://community.openai.com/",
+  "source_id": "curated_communities_web",
+  "contributor": {
+    "name": "OpenAI Developer Community",
+    "url": "https://community.openai.com/"
+  },
+  "resource_type": "free_community",
+  "journeys": [
+    "connect",
+    "build"
+  ],
+  "categories": [
+    "communities",
+    "developer-tools"
+  ],
+  "tags": [
+    "openai-community",
+    "forum",
+    "prompting",
+    "api-design"
+  ],
+  "use_cases": [
+    "Read public API pattern discussions and structured-output troubleshooting",
+    "Learn common integration pitfalls"
+  ],
+  "skill_level": "all_levels",
+  "audience": [
+    "engineers",
+    "founders"
+  ],
+  "access": {
+    "class": "genuinely_free_membership",
+    "limits": "Publicly readable without login; free account needed to post.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "100% free public developer forum.",
+    "region": null,
+    "free_portion": "Public technical threads and community guides.",
+    "upsell": null,
+    "evidence_url": "https://community.openai.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://community.openai.com/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:30.113Z",
+    "evidence_urls": [
+      "https://community.openai.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:30.113Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:30.113Z",
+  "updated_at": "2026-11-28T03:16:30.113Z",
+  "metrics": null,
+  "rank": {
+    "score": 85,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

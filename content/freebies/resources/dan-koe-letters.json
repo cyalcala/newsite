@@ -1,0 +1,99 @@
+{
+  "stable_id": "curated:dan-koe-letters",
+  "slug": "dan-koe-letters",
+  "title": "Dan Koe — Public Letters Archive",
+  "summary": "Free public archive of long-form essays on solo digital work, writing clarity, and value-first creator offers.",
+  "canonical_url": "https://thedankoe.com/letters/",
+  "source_id": "dan_koe",
+  "contributor": {
+    "name": "Dan Koe",
+    "url": "https://thedankoe.com/letters/"
+  },
+  "resource_type": "public_creator_resource",
+  "journeys": [
+    "earn",
+    "create"
+  ],
+  "categories": [
+    "creator-business",
+    "writing"
+  ],
+  "tags": [
+    "dan-koe",
+    "solopreneur",
+    "writing",
+    "creator-economy",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Study creator-business positioning, value-first writing, and offer clarity",
+    "Read full long-form public letters without signing up"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "freelancers",
+    "founders"
+  ],
+  "access": {
+    "class": "free_public_with_optional_paid",
+    "limits": "Public letters archive on thedankoe.com/letters/ and letters.thedankoe.com are free to read; paid cohorts/products are separate.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Public essays and newsletter archive are free.",
+    "region": null,
+    "free_portion": "Full archive of public creator-economy and personal-leverage essays.",
+    "upsell": "Optional paid courses, Kortex software, and cohorts.",
+    "evidence_url": "https://thedankoe.com/letters/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://thedankoe.com/letters/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:29.096Z",
+    "evidence_urls": [
+      "https://thedankoe.com/letters/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:29.096Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:29.096Z",
+  "updated_at": "2026-11-28T03:16:29.096Z",
+  "metrics": null,
+  "rank": {
+    "score": 86,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "filipino-starter-path"
+    ],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

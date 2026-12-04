@@ -1,0 +1,101 @@
+{
+  "stable_id": "github:invoke-ai/InvokeAI",
+  "slug": "invokeai",
+  "title": "InvokeAI",
+  "summary": "Apache-2.0 unified creative studio for local image generation, canvas compositing, and repeatable workflows.",
+  "canonical_url": "https://github.com/invoke-ai/InvokeAI",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "invoke-ai",
+    "url": "https://github.com/invoke-ai"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "ai-image",
+    "offline-ai"
+  ],
+  "tags": [
+    "invokeai",
+    "canvas",
+    "stable-diffusion",
+    "apache-2.0"
+  ],
+  "use_cases": [
+    "Compose layered storyboards with unified canvas",
+    "Manage local models cleanly"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "creators",
+    "filmmakers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Apache-2.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/invoke-ai/InvokeAI/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "code": "Apache-2.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/invoke-ai/InvokeAI/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+    "gpu_required": true,
+    "phone_friendly": false,
+    "setup": "desktop_installer"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:34.084Z",
+    "evidence_urls": [
+      "https://github.com/invoke-ai/InvokeAI",
+      "https://github.com/invoke-ai/InvokeAI/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:34.084Z",
+  "upstream_updated_at": "2026-11-27T15:11:17Z",
+  "first_published_at": "2026-11-28T03:16:34.084Z",
+  "updated_at": "2026-11-28T03:16:34.084Z",
+  "metrics": {
+    "github_stars": 29175,
+    "forks": 3133,
+    "archived": false,
+    "last_push_at": "2026-11-27T15:11:17Z"
+  },
+  "rank": {
+    "score": 87,
+    "reasons": [
+      "Verified Apache-2.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,101 @@
+{
+  "stable_id": "curated:comfyui-official-forum",
+  "slug": "comfyui-official-forum",
+  "title": "ComfyUI Official Forum",
+  "summary": "Official public forum for ComfyUI visual workflow builders, custom node authors, and video model users.",
+  "canonical_url": "https://forum.comfy.org/",
+  "source_id": "comfy_org",
+  "contributor": {
+    "name": "Comfy Org & Community",
+    "url": "https://forum.comfy.org/"
+  },
+  "resource_type": "free_community",
+  "journeys": [
+    "connect",
+    "create",
+    "build"
+  ],
+  "categories": [
+    "communities",
+    "ai-video"
+  ],
+  "tags": [
+    "comfyui",
+    "forum",
+    "video-workflows",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Debug ComfyUI node graphs and VRAM issues",
+    "Find verified workflow tips for Wan and LTX-Video"
+  ],
+  "skill_level": "all_levels",
+  "audience": [
+    "creators",
+    "filmmakers",
+    "engineers"
+  ],
+  "access": {
+    "class": "genuinely_free_membership",
+    "limits": "Publicly readable without login; free forum account required to post.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "100% free official forum.",
+    "region": null,
+    "free_portion": "All troubleshooting guides, workflow threads, and announcements.",
+    "upsell": null,
+    "evidence_url": "https://forum.comfy.org/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://forum.comfy.org/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:29.866Z",
+    "evidence_urls": [
+      "https://forum.comfy.org/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:29.866Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:29.866Z",
+  "updated_at": "2026-11-28T03:16:29.866Z",
+  "metrics": null,
+  "rank": {
+    "score": 89,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-filmmaking-on-a-budget"
+    ],
+    "tracks": [
+      "ai-filmmaking"
+    ],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

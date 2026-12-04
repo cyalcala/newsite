@@ -1,0 +1,98 @@
+{
+  "stable_id": "curated:adobe-podcast-enhance",
+  "slug": "adobe-podcast-enhance",
+  "title": "Adobe Podcast Enhance Speech",
+  "summary": "Browser-based AI speech cleanup tool that removes background room echo and noise from voice recordings.",
+  "canonical_url": "https://podcast.adobe.com/en/enhance",
+  "source_id": "curated_creative_web",
+  "contributor": {
+    "name": "Adobe",
+    "url": "https://podcast.adobe.com/en/enhance"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create",
+    "earn"
+  ],
+  "categories": [
+    "ai-audio",
+    "noise-removal"
+  ],
+  "tags": [
+    "noise-removal",
+    "voice-cleanup",
+    "podcast",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Remove background room echo and fan noise from voice recordings",
+    "Clean phone-recorded voiceovers"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "virtual_assistants",
+    "educators"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "Free Adobe account required; daily file duration and size limits apply, and bulk/strength sliders require Express Premium.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free tier has no fee within daily audio duration limits.",
+    "region": null,
+    "free_portion": "Single-track speech cleanup for standard voice clips in browser.",
+    "upsell": "Adobe Express Premium increases duration caps, file size, and strength adjustment.",
+    "evidence_url": "https://podcast.adobe.com/en/enhance"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://podcast.adobe.com/en/enhance"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:22.825Z",
+    "evidence_urls": [
+      "https://podcast.adobe.com/en/enhance"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:22.825Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:22.825Z",
+  "updated_at": "2026-11-28T03:16:22.825Z",
+  "metrics": null,
+  "rank": {
+    "score": 89,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-filmmaking-on-a-budget"
+    ],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

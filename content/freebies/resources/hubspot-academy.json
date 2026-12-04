@@ -1,0 +1,104 @@
+{
+  "stable_id": "curated:hubspot-academy",
+  "slug": "hubspot-academy",
+  "title": "HubSpot Academy",
+  "summary": "Free online training library offering recognized CRM, inbound marketing, and digital operations certificates.",
+  "canonical_url": "https://academy.hubspot.com/",
+  "source_id": "hubspot_academy",
+  "contributor": {
+    "name": "HubSpot",
+    "url": "https://academy.hubspot.com/"
+  },
+  "resource_type": "free_certification_opportunity",
+  "journeys": [
+    "earn",
+    "learn"
+  ],
+  "categories": [
+    "marketing",
+    "crm",
+    "va-tools"
+  ],
+  "tags": [
+    "hubspot",
+    "crm",
+    "email-marketing",
+    "free-certificate",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Learn inbound marketing, CRM hygiene, and email operations free",
+    "Earn widely recognized free certificates for a VA portfolio"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "virtual_assistants",
+    "freelancers",
+    "founders",
+    "students"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Free HubSpot Academy account required to track progress and issue certificates.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "100% free courses and certifications; HubSpot CRM paid tiers are optional for businesses.",
+    "region": null,
+    "free_portion": "Hundreds of free marketing, sales, CRM, and operations courses + certificates.",
+    "upsell": "Optional paid HubSpot SaaS plans for business teams.",
+    "evidence_url": "https://academy.hubspot.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://academy.hubspot.com/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:26.669Z",
+    "evidence_urls": [
+      "https://academy.hubspot.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:26.669Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:26.669Z",
+  "updated_at": "2026-11-28T03:16:26.669Z",
+  "metrics": null,
+  "rank": {
+    "score": 93,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "filipino-starter-path",
+      "ai-powered-va-workflow"
+    ],
+    "tracks": [
+      "practical-ai-for-va"
+    ],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

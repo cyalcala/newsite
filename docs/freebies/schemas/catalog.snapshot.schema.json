@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cyrusalcala.com/freebies/schemas/catalog.snapshot.schema.json",
+  "title": "AI Freebies River Catalog Snapshot",
+  "description": "Frozen Contract C-1 output of river export-snapshot and sole catalog build input for /freebies/.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "catalog_version",
+    "generated_at",
+    "last_success_at",
+    "last_attempt_at",
+    "pipeline_status",
+    "counts",
+    "resources",
+    "unavailable",
+    "changes"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "catalog_version": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "last_success_at": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "last_attempt_at": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "pipeline_status": {
+      "type": "string",
+      "enum": ["ok", "stale", "paused", "degraded"]
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "active",
+        "fetched",
+        "observed",
+        "qualified",
+        "held",
+        "quarantined",
+        "withdrawn",
+        "expired",
+        "first_published",
+        "updated",
+        "replayed"
+      ],
+      "properties": {
+        "active": { "type": ["integer", "null"], "minimum": 0 },
+        "fetched": { "type": ["integer", "null"], "minimum": 0 },
+        "observed": { "type": ["integer", "null"], "minimum": 0 },
+        "qualified": { "type": ["integer", "null"], "minimum": 0 },
+        "held": { "type": ["integer", "null"], "minimum": 0 },
+        "quarantined": { "type": ["integer", "null"], "minimum": 0 },
+        "withdrawn": { "type": ["integer", "null"], "minimum": 0 },
+        "expired": { "type": ["integer", "null"], "minimum": 0 },
+        "first_published": { "type": ["integer", "null"], "minimum": 0 },
+        "updated": { "type": ["integer", "null"], "minimum": 0 },
+        "replayed": { "type": ["integer", "null"], "minimum": 0 }
+      }
+    },
+    "resources": {
+      "type": "array",
+      "items": {
+        "$ref": "./resource.schema.json"
+      }
+    },
+    "unavailable": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "stable_id",
+          "slug",
+          "title",
+          "reason",
+          "alternative_stable_id",
+          "at"
+        ],
+        "properties": {
+          "stable_id": {
+            "type": "string",
+            "minLength": 3
+          },
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "enum": ["withdrawn", "expired"]
+          },
+          "alternative_stable_id": {
+            "type": ["string", "null"]
+          },
+          "at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      }
+    },
+    "changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "stable_id",
+          "action",
+          "at",
+          "catalog_version"
+        ],
+        "properties": {
+          "stable_id": {
+            "type": "string",
+            "minLength": 3
+          },
+          "action": {
+            "type": "string",
+            "enum": ["published", "updated", "withdrawn", "expired"]
+          },
+          "at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "catalog_version": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    }
+  }
+}

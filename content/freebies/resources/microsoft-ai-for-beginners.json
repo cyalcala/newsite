@@ -1,0 +1,104 @@
+{
+  "stable_id": "github:microsoft/AI-For-Beginners",
+  "slug": "microsoft-ai-for-beginners",
+  "title": "Microsoft AI for Beginners",
+  "summary": "12-week, 24-lesson MIT-licensed curriculum covering symbolic AI, neural networks, vision, NLP, and ethics.",
+  "canonical_url": "https://github.com/microsoft/AI-For-Beginners",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "microsoft",
+    "url": "https://github.com/microsoft"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn"
+  ],
+  "categories": [
+    "ai-fundamentals",
+    "curricula"
+  ],
+  "tags": [
+    "microsoft",
+    "curriculum",
+    "neural-networks",
+    "mit"
+  ],
+  "use_cases": [
+    "Follow a structured 12-week AI foundation path",
+    "Reuse open MIT lesson notebooks in classrooms"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "students",
+    "beginners",
+    "educators"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/microsoft/AI-For-Beginners/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": "MIT",
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/microsoft/AI-For-Beginners/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_or_notebooks"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:44.267Z",
+    "evidence_urls": [
+      "https://github.com/microsoft/AI-For-Beginners",
+      "https://github.com/microsoft/AI-For-Beginners/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:44.267Z",
+  "upstream_updated_at": "2026-11-15T19:46:34Z",
+  "first_published_at": "2026-11-28T03:16:44.267Z",
+  "updated_at": "2026-11-28T03:16:44.267Z",
+  "metrics": {
+    "github_stars": 71315,
+    "forks": 13889,
+    "archived": false,
+    "last_push_at": "2026-11-15T19:46:34Z"
+  },
+  "rank": {
+    "score": 94,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": [
+      "stack-matcher"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,32 @@
+{
+  "ai-powered-va-workflow": {
+    "title": "Write a client handoff",
+    "file": "client-handoff.md",
+    "steps": "Open the fictional print-shop notes in any text editor. Draft the client message, then check each commitment against its numbered source."
+  },
+  "no-code-automation-starter": {
+    "title": "Clean three customer enquiries",
+    "file": "enquiry-workflow.json",
+    "steps": "On a computer with local n8n, import the JSON from a file and run Start example. The three rows should read ready, needs email and duplicate. On a phone, inspect the sample rows and predict each status."
+  },
+  "cinematic-video-prompt-toolkit": {
+    "title": "Plan a 15-second product reel",
+    "file": "storyboard.csv",
+    "steps": "Open the CSV in a spreadsheet. Replace the product and shot descriptions, film three clips, then check the cuts at 4, 10 and 15 seconds."
+  },
+  "ai-filmmaking-on-a-budget": {
+    "title": "Caption a 12-second repair demo",
+    "file": "captions.srt",
+    "steps": "Open the SRT as text, replace the three lines, then import it beside a 12-second clip in a subtitle editor. Play through the 4- and 8-second boundaries."
+  },
+  "ai-agent-and-mcp-starter": {
+    "title": "Test a small-business FAQ assistant",
+    "file": "faq-checks.json",
+    "steps": "Open the JSON and give your assistant only the two source notes. Ask the four questions separately. Compare each answer with the expected facts, including both handoffs to a human."
+  },
+  "filipino-starter-path": {
+    "title": "Make a proof-of-work sample",
+    "file": "work-sample.md",
+    "steps": "Use River’s Offer comparison to reproduce the school-club quote. Save the result and fill in the evidence fields before sharing your example."
+  }
+}

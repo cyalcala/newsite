@@ -7,3 +7,13 @@ node_modules/
 !.env.example
 *jev777*
 jev777.txt
+.agents/
+.river-local/
+test-results/
+playwright-report/
+playwright/.cache/
+.lighthouseci/
+river/worker/wrangler.owner.toml
+formal/lean/.lake/
+formal/tla/states/
+formal/tla/*.bin

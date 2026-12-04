@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "slug": "ai-filmmaking",
+  "title": "AI Filmmaking Track: Story, Prompts, Open Video & Finishing",
+  "summary": "A progressive, non-hype curriculum moving from shot planning and camera prompting to open-weight video generation, clean dialogue audio, and watermark-free editing.",
+  "topic": "ai_filmmaking",
+  "journeys": [
+    "create",
+    "learn",
+    "build"
+  ],
+  "skill_level": "beginner",
+  "prerequisites": [
+    "No prior film school or coding background required",
+    "Phone/browser path works for Lessons 1–4; local open-weight rendering requires an 8–16 GB VRAM GPU"
+  ],
+  "lessons": [
+    {
+      "lesson_number": 1,
+      "title": "Lesson 1: Cinematic Shot Planning Before Generation",
+      "objective": "Translate a vague product or story idea into a disciplined 3-shot sequence with camera distance, single movement, lighting, and sound.",
+      "duration_estimate": "30 minutes",
+      "resource_stable_ids": [
+        "github:dair-ai/Prompt-Engineering-Guide",
+        "curated:google-ai-studio"
+      ],
+      "official_sources": [
+        {
+          "label": "DAIR.AI Prompt Engineering Guide",
+          "url": "https://github.com/dair-ai/Prompt-Engineering-Guide"
+        },
+        {
+          "label": "Google AI Studio",
+          "url": "https://aistudio.google.com/welcome"
+        }
+      ],
+      "checklist": [
+        "Define shot size, camera motion, lighting, and 1 physical action per shot",
+        "Keep each clip under 5 seconds to prevent temporal morphing",
+        "Export a structured shot sheet in /freebies/lab/shot-list/"
+      ],
+      "phone_no_gpu_note": "100% doable on a phone browser using /freebies/lab/shot-list/."
+    },
+    {
+      "lesson_number": 2,
+      "title": "Lesson 2: Keyframe Consistency & Cloud Credit Discipline",
+      "objective": "Lock visual continuity using reference stills before animating video on free cloud tiers or Hugging Face Spaces.",
+      "duration_estimate": "45 minutes",
+      "resource_stable_ids": [
+        "curated:huggingface-spaces",
+        "curated:luma-dream-machine",
+        "curated:runway"
+      ],
+      "official_sources": [
+        {
+          "label": "Hugging Face Spaces",
+          "url": "https://huggingface.co/spaces"
+        },
+        {
+          "label": "Runway",
+          "url": "https://runway.com/"
+        }
+      ],
+      "checklist": [
+        "Generate or photograph 3 consistent start keyframes",
+        "Log free credit usage in /freebies/lab/budget-planner/",
+        "Verify commercial vs. non-commercial license terms on chosen free tier"
+      ],
+      "phone_no_gpu_note": "Run all tests in mobile browser via Hugging Face Spaces, Luma, Pika, or Runway free credits."
+    },
+    {
+      "lesson_number": 3,
+      "title": "Lesson 3: Local Open-Weight Video Pipelines (ComfyUI, Wan2.2, LTX-Video)",
+      "objective": "Understand node-based reproducible pipelines and license boundaries when running open video models locally.",
+      "duration_estimate": "60 minutes",
+      "resource_stable_ids": [
+        "github:Comfy-Org/ComfyUI",
+        "github:Wan-Video/Wan2.2",
+        "github:Lightricks/LTX-Video"
+      ],
+      "official_sources": [
+        {
+          "label": "ComfyUI Repository",
+          "url": "https://github.com/Comfy-Org/ComfyUI"
+        },
+        {
+          "label": "ComfyUI Official Forum",
+          "url": "https://forum.comfy.org/"
+        }
+      ],
+      "checklist": [
+        "Verify Apache-2.0 vs. source-available license terms on chosen model weights",
+        "Keep workflow JSONs versioned for reproducibility",
+        "Ask node troubleshooting questions on forum.comfy.org if VRAM errors appear"
+      ],
+      "phone_no_gpu_note": "If you lack an 8–16 GB VRAM GPU, inspect ComfyUI workflow screenshots on mobile and execute generations via Hugging Face Spaces."
+    },
+    {
+      "lesson_number": 4,
+      "title": "Lesson 4: Clean Audio, SRT Captions & Watermark-Free Editing",
+      "objective": "Pair generated visuals with clean speech, accurate subtitles, and cohesive pacing in Kdenlive, DaVinci Resolve Free, or CapCut.",
+      "duration_estimate": "45 minutes",
+      "resource_stable_ids": [
+        "github:openai/whisper",
+        "github:KDE/kdenlive",
+        "github:FFmpeg/FFmpeg"
+      ],
+      "official_sources": [
+        {
+          "label": "Kdenlive Repository",
+          "url": "https://github.com/KDE/kdenlive"
+        },
+        {
+          "label": "FFmpeg Repository",
+          "url": "https://github.com/FFmpeg/FFmpeg"
+        }
+      ],
+      "checklist": [
+        "Clean background fan/room noise before mixing dialogue",
+        "Validate SRT caption timecodes in /freebies/lab/caption-validator/",
+        "Export final cut at 1080p with consistent audio loudness"
+      ],
+      "phone_no_gpu_note": "Clean voice in Adobe Podcast Enhance mobile web, format SRT in AI Lab, and cut in CapCut mobile free timeline."
+    }
+  ],
+  "project": {
+    "title": "15-Second Silent or Voiceover Product Short",
+    "brief": "Plan, generate/animate, caption, and edit a 3-shot 15-second film using only verified open or free-tier tools, documenting exact model licenses and compute notes.",
+    "deliverables": [
+      "3-shot JSON specification exported from Shot-List Composer",
+      "Validated .srt caption file",
+      "Final 1080p MP4 clip + 1-paragraph license & tool attribution note"
+    ],
+    "verification_checklist": [
+      "No unverified commercial claims on free-tier non-commercial outputs",
+      "Audio levels clear and free of clipping",
+      "Captions synced and free of overlapping timestamps"
+    ]
+  },
+  "checklists": [
+    "Verify whether model weights allow commercial client work (e.g., Apache-2.0 Wan2.2/LTX-Video vs. non-commercial cloud free tiers).",
+    "Test 1 prompt variable at a time so renders are reproducible.",
+    "Keep local hardware or cloud queue limits in mind before promising tight client turnarounds."
+  ],
+  "official_sources": [
+    {
+      "label": "Comfy Org",
+      "url": "https://comfy.org/",
+      "attribution": "Comfy Org contributors"
+    },
+    {
+      "label": "Wan-Video (Apache-2.0)",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "attribution": "Wan-Video contributors"
+    },
+    {
+      "label": "Kdenlive (GPL-3.0)",
+      "url": "https://github.com/KDE/kdenlive",
+      "attribution": "KDE Kdenlive contributors"
+    }
+  ],
+  "limitations": [
+    "Local video generation requires significant GPU VRAM (8–24 GB depending on model and quantization).",
+    "Free cloud tiers impose watermarks, daily queues, or non-commercial licenses; check Production Budget Planner before scaling."
+  ],
+  "next_actions": [
+    {
+      "label": "Open AI Filmmaking on a Budget Kit",
+      "href": "/freebies/kits/ai-filmmaking-on-a-budget/",
+      "kind": "kit"
+    },
+    {
+      "label": "Open Shot-List Composer in AI Lab",
+      "href": "/freebies/lab/shot-list/",
+      "kind": "lab"
+    }
+  ],
+  "editorial_origin": "editorial",
+  "last_reviewed_at": "2026-11-28T03:25:00Z"
+}

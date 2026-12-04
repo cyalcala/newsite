@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0.0",
+  "platform": "AI Freebies River",
+  "base_url": "https://cyrusalcala.com/freebies/",
+  "catalog_version": 17,
+  "generated_at": "2026-12-04T08:09:26.672Z",
+  "last_success_at": "2026-12-04T08:09:26.094Z",
+  "pipeline_status": "ok",
+  "active_count": 277,
+  "default_visible_count": 277,
+  "endpoints": [
+    {
+      "path": "/freebies/llms.txt",
+      "format": "text/plain",
+      "purpose": "Concise machine-readable entry guide for LLMs and agents"
+    },
+    {
+      "path": "/freebies/data/version.json",
+      "format": "application/json",
+      "schema": "docs/freebies/schemas/version.schema.json",
+      "purpose": "Lightweight freshness & pipeline status check (ETag supported)"
+    },
+    {
+      "path": "/freebies/data/catalog.json",
+      "format": "application/json",
+      "schema": "docs/freebies/schemas/catalog.snapshot.schema.json",
+      "purpose": "Full active resource index with stable_ids, access, limits, license, effort bands, and rank"
+    },
+    {
+      "path": "/freebies/data/effort.json",
+      "format": "application/json",
+      "schema": "docs/freebies/schemas/effort-modes.schema.json",
+      "purpose": "Effort band rules, counts, unclassified IDs, and matching stable_ids"
+    },
+    {
+      "path": "/freebies/data/quick-wins.json",
+      "format": "application/json",
+      "schema": "docs/freebies/schemas/quick-wins.schema.json",
+      "purpose": "Quick-win collection rules, caveats, counts, and matching stable_ids"
+    },
+    {
+      "path": "/freebies/data/alternatives.json",
+      "format": "application/json",
+      "schema": "docs/freebies/schemas/alternatives.schema.json",
+      "purpose": "Paid tool -> free catalog options with copied tradeoffs"
+    },
+    {
+      "path": "/freebies/data/ranking.json",
+      "format": "application/json",
+      "schema": "docs/freebies/schemas/ranking-config.schema.json",
+      "purpose": "Transparent weights and never-used signals"
+    },
+    {
+      "path": "/freebies/data/usefulness.json",
+      "format": "application/json",
+      "purpose": "10-factor documented evidence scores for default-visible resources"
+    },
+    {
+      "path": "/freebies/data/licensing.json",
+      "format": "application/json",
+      "purpose": "Two-tier licensing manifest (owned materials vs third-party upstream licenses)"
+    },
+    {
+      "path": "/freebies/feed.xml",
+      "format": "application/rss+xml",
+      "purpose": "Chronological RSS 2.0 feed of verified additions and updates"
+    }
+  ],
+  "query_interface": {
+    "catalog_html_route": "/freebies/catalog/",
+    "supported_params": [
+      "q",
+      "journey",
+      "type",
+      "access",
+      "level",
+      "device",
+      "effort",
+      "no_account",
+      "no_code",
+      "commercial",
+      "local",
+      "include_trials",
+      "sort",
+      "page"
+    ],
+    "note": "All filtering is deterministic client-side or agent-side over /freebies/data/catalog.json with zero per-request DB reads."
+  },
+  "verification_states": [
+    "discovered",
+    "source_verified",
+    "editorially_curated",
+    "hands_on_tested"
+  ],
+  "lifecycle_states": [
+    "active",
+    "withdrawn",
+    "expired",
+    "suppressed"
+  ],
+  "mcp_evaluation": {
+    "hosted_server_deployed": false,
+    "decision": "Static JSON endpoints + llms.txt preferred over a live hosted MCP server under Cloudflare Pages zero-spend free-tier constraints.",
+    "rationale": "Edge-cached JSON endpoints require zero runtime Worker CPU or D1 reads per visitor/agent call; a local stdio MCP client can wrap catalog.json and alternatives.json offline."
+  },
+  "caching_and_rate_limits": {
+    "version_cache_control": "public, max-age=60, must-revalidate",
+    "catalog_cache_control": "public, max-age=300, must-revalidate",
+    "agent_guidance": "Poll /freebies/data/version.json with If-None-Match before re-fetching catalog.json; respect standard HTTP 429/503 backoff if rate-limited by CDN."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-04T08:09:26.672Z",
+  "owned_original_materials": {
+    "author": "Cyrus Alcala (AI Freebies River Editorial)",
+    "authorization_status": "approved",
+    "approved_at": "2026-11-29T08:00:00Z",
+    "commercial_reuse_policy": "Owner-approved open reuse: legitimate copying, adaptation, teaching, commercial use, and redistribution are permitted for River-authored materials under the SPDX license assigned to each category below.",
+    "license_schedule": [
+      {
+        "category": "Original prompts & prompt packs",
+        "proposed_spdx": "CC0-1.0",
+        "status": "approved",
+        "paths": [
+          "/freebies/lab/prompt-builder/pocket-guide/",
+          "content/freebies/templates/cinematic-video-prompt-pack.md",
+          "content/freebies/templates/mcp-agent-starter-prompts.md"
+        ]
+      },
+      {
+        "category": "Original educational guides, checklists & worked examples",
+        "proposed_spdx": "CC-BY-4.0",
+        "status": "approved",
+        "paths": [
+          "/freebies/filipino/",
+          "/freebies/start/",
+          "content/freebies/templates/va-ai-workflow-checklist.md",
+          "content/freebies/templates/filipino-va-sample-portfolio-brief.txt",
+          "docs/freebies/sharing/river-library/"
+        ]
+      },
+      {
+        "category": "Original code, Field Kit HTML tools & workflow templates",
+        "proposed_spdx": "MIT",
+        "status": "approved",
+        "paths": [
+          "/freebies/toolkit/",
+          "/freebies/lab/",
+          "content/freebies/templates/ai-filmmaking-shot-list.json",
+          "docs/freebies/sharing/river-library/enquiry-workflow.json"
+        ]
+      }
+    ]
+  },
+  "third_party_catalog_resources": {
+    "relicensing_permitted": false,
+    "policy": "Third-party resources remain governed strictly by their original upstream licenses and terms. Unknown or unverified terms remain labeled as \"unknown\".",
+    "active_commercial_use_counts": {
+      "allowed": 97,
+      "noncommercial_only": 21,
+      "restricted": 19,
+      "unknown": 140
+    }
+  }
+}

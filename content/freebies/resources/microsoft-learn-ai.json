@@ -1,0 +1,98 @@
+{
+  "stable_id": "curated:microsoft-learn-ai",
+  "slug": "microsoft-learn-ai",
+  "title": "Microsoft Learn AI & Copilot Training",
+  "summary": "Free modular self-paced Microsoft training paths covering AI fundamentals, prompt craft, and cloud AI.",
+  "canonical_url": "https://learn.microsoft.com/en-us/training/",
+  "source_id": "microsoft_learn",
+  "contributor": {
+    "name": "Microsoft",
+    "url": "https://learn.microsoft.com/en-us/training/"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn",
+    "earn"
+  ],
+  "categories": [
+    "ai-fundamentals",
+    "curricula"
+  ],
+  "tags": [
+    "microsoft-learn",
+    "ai-fundamentals",
+    "career-paths",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Follow modular self-paced AI and productivity learning paths",
+    "Prepare for foundational cloud/AI concepts free"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "students",
+    "virtual_assistants",
+    "engineers",
+    "educators"
+  ],
+  "access": {
+    "class": "free_public_with_optional_paid",
+    "limits": "Learning modules are completely free without login; official proctored certification exams are paid.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Self-paced training modules are free; optional proctored certification exams incur exam fees.",
+    "region": null,
+    "free_portion": "All self-paced interactive reading modules and knowledge checks.",
+    "upsell": "Paid Microsoft Certification exams.",
+    "evidence_url": "https://learn.microsoft.com/en-us/training/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Microsoft Learn terms limit service materials to personal and noncommercial use unless specified otherwise. Individual material can state separate terms.",
+    "commercial_use": "restricted",
+    "evidence_url": "https://learn.microsoft.com/en-us/legal/termsofuse"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-29T09:33:31.404Z",
+    "evidence_urls": [
+      "https://learn.microsoft.com/en-us/training/",
+      "https://learn.microsoft.com/en-us/legal/termsofuse"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:26.439Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:26.439Z",
+  "updated_at": "2026-11-28T03:16:26.439Z",
+  "metrics": null,
+  "rank": {
+    "score": 91,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

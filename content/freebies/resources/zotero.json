@@ -1,0 +1,90 @@
+{
+  "stable_id": "curated:zotero",
+  "slug": "zotero",
+  "title": "Zotero",
+  "summary": "Free desktop reference manager for collecting sources and building bibliographies.",
+  "canonical_url": "https://www.zotero.org/",
+  "source_id": "classic_zotero",
+  "contributor": {
+    "name": "Corporation for Digital Scholarship",
+    "url": "https://www.zotero.org/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "learn",
+    "earn"
+  ],
+  "categories": [
+    "productivity-resources"
+  ],
+  "tags": [
+    "productivity",
+    "free-classics"
+  ],
+  "use_cases": [
+    "Collect three sources into one library and export an attributed bibliography."
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "educators",
+    "freelancers"
+  ],
+  "access": {
+    "class": "free_public_with_optional_paid",
+    "limits": "Free desktop software. Install on your own computer; processing uses your hardware. Optional online file storage has separate limits.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware. Optional online file storage has separate limits.",
+    "region": null,
+    "free_portion": "Free desktop software.",
+    "upsell": "Optional paid Zotero Storage: 2 GB $20/yr, 6 GB $60/yr, unlimited $120/yr (300 MB free), per zotero.org/storage on 2026-11-29",
+    "evidence_url": "https://www.zotero.org/storage"
+  },
+  "license": {
+    "spdx": "AGPL-3.0",
+    "code": "AGPL version 3 for software except where indicated. Optional file storage is a separate service.",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://www.zotero.org/support/licensing"
+  },
+  "requirements": {
+    "os": [
+      "cross_platform"
+    ],
+    "hardware": null,
+    "gpu_required": null,
+    "phone_friendly": null,
+    "setup": "desktop installer"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T14:28:20.596Z",
+    "evidence_urls": [
+      "https://www.zotero.org/",
+      "https://www.zotero.org/support/licensing"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T14:28:20.596Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T14:28:20.596Z",
+  "updated_at": "2026-11-28T14:28:20.596Z",
+  "metrics": null,
+  "rank": {
+    "score": 0,
+    "reasons": [
+      "Publisher and free access checked; refinery computes the publication score."
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

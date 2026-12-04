@@ -1,0 +1,100 @@
+{
+  "stable_id": "github:DataTalksClub/machine-learning-zoomcamp",
+  "slug": "datatalks-ml-zoomcamp",
+  "title": "DataTalksClub Machine Learning Zoomcamp",
+  "summary": "Free 4-month hands-on machine learning engineering course from regression to model deployment.",
+  "canonical_url": "https://github.com/DataTalksClub/machine-learning-zoomcamp",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "DataTalksClub",
+    "url": "https://github.com/DataTalksClub"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn"
+  ],
+  "categories": [
+    "machine-learning",
+    "mlops"
+  ],
+  "tags": [
+    "datatalksclub",
+    "zoomcamp",
+    "ml-deployment"
+  ],
+  "use_cases": [
+    "Learn production ML deployment beyond notebooks",
+    "Complete capstone ML projects free"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "students",
+    "engineers"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "All lectures, code, and self-paced homework are free.",
+    "upsell": null,
+    "evidence_url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/main/README.md"
+  },
+  "license": {
+    "spdx": null,
+    "code": "Public GitHub curriculum (no top-level LICENSE file)",
+    "weights": null,
+    "content": "No licence declared: GitHub API reports license null for DataTalksClub/machine-learning-zoomcamp and no root LICENSE file was found (checked 2026-11-29). Reuse rights not granted; link only.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/main/README.md"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_or_notebooks"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:45.941Z",
+    "evidence_urls": [
+      "https://github.com/DataTalksClub/machine-learning-zoomcamp",
+      "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/main/README.md"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:45.941Z",
+  "upstream_updated_at": "2026-11-26T16:24:29Z",
+  "first_published_at": "2026-11-28T03:16:45.941Z",
+  "updated_at": "2026-11-28T03:16:45.941Z",
+  "metrics": {
+    "github_stars": 15033,
+    "forks": 3322,
+    "archived": false,
+    "last_push_at": "2026-11-26T16:24:29Z"
+  },
+  "rank": {
+    "score": 89,
+    "reasons": [
+      "Verified upstream license file",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

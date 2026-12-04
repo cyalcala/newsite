@@ -1,0 +1,107 @@
+{
+  "stable_id": "curated:huggingface-spaces",
+  "slug": "huggingface-spaces",
+  "title": "Hugging Face Spaces",
+  "summary": "Public cloud showcase of thousands of open-weight AI image, video, audio, and text apps runnable in a browser.",
+  "canonical_url": "https://huggingface.co/spaces",
+  "source_id": "huggingface",
+  "contributor": {
+    "name": "Hugging Face & Community",
+    "url": "https://huggingface.co/spaces"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create",
+    "build",
+    "learn"
+  ],
+  "categories": [
+    "demos",
+    "open-weights",
+    "no-gpu"
+  ],
+  "tags": [
+    "huggingface-spaces",
+    "gradio",
+    "cloud-demos",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Try open image, audio, and video models on a phone without a GPU",
+    "Inspect open model cards and code"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "beginners",
+    "creators",
+    "students",
+    "engineers"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "Public ZeroGPU / CPU Spaces share queues and daily compute quotas; optional free HF account increases quota.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Free public usage; optional paid HF Pro or dedicated GPU Spaces.",
+    "region": null,
+    "free_portion": "Thousands of public interactive AI apps runnable directly in mobile or desktop browsers.",
+    "upsell": "Hugging Face PRO ($9/mo) or dedicated GPU hardware upgrades.",
+    "evidence_url": "https://huggingface.co/spaces"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Spaces authors own their own content. Check the licence for the individual Space, models and assets before republishing them or using them commercially.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://huggingface.co/terms-of-service"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-29T09:31:15.183Z",
+    "evidence_urls": [
+      "https://huggingface.co/spaces",
+      "https://huggingface.co/terms-of-service"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:22.879Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:22.879Z",
+  "updated_at": "2026-11-28T03:16:22.879Z",
+  "metrics": null,
+  "rank": {
+    "score": 93,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-filmmaking-on-a-budget",
+      "cinematic-video-prompt-toolkit"
+    ],
+    "tracks": [
+      "ai-filmmaking"
+    ],
+    "lab": [
+      "stack-matcher"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

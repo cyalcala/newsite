@@ -1,0 +1,96 @@
+{
+  "stable_id": "curated:cloudflare-pages",
+  "slug": "cloudflare-pages",
+  "title": "Cloudflare Pages",
+  "summary": "Global static-site hosting platform with unlimited free bandwidth and 500 builds/month on the free tier.",
+  "canonical_url": "https://www.cloudflare.com/products/pages/",
+  "source_id": "curated_earn_web",
+  "contributor": {
+    "name": "Cloudflare",
+    "url": "https://www.cloudflare.com/products/pages/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build",
+    "earn"
+  ],
+  "categories": [
+    "hosting",
+    "static-sites"
+  ],
+  "tags": [
+    "cloudflare-pages",
+    "static-hosting",
+    "free-tier",
+    "cdn"
+  ],
+  "use_cases": [
+    "Host a fast, zero-cost portfolio or client landing site on a global CDN",
+    "Deploy static builds from GitHub automatically"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "freelancers",
+    "founders"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "Free plan includes unlimited static requests/bandwidth, 500 builds/month, and 1 concurrent build.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Generous free tier for static sites; custom domain registration billed separately if used.",
+    "region": null,
+    "free_portion": "Unlimited static sites and bandwidth on pages.dev subdomains or custom domains.",
+    "upsell": "Workers Paid / Pages Pro for higher build concurrency and server Functions.",
+    "evidence_url": "https://www.cloudflare.com/products/pages/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://www.cloudflare.com/products/pages/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:28.160Z",
+    "evidence_urls": [
+      "https://www.cloudflare.com/products/pages/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:28.160Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:28.160Z",
+  "updated_at": "2026-11-28T03:16:28.160Z",
+  "metrics": null,
+  "rank": {
+    "score": 93,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,272 @@
+{
+  "schema_version": "1.0.0",
+  "slug": "filipino-starter-path",
+  "title": "Filipino Starter Path: Beginner to AI-Powered VA & Freelancer",
+  "summary": "A 5-stage, zero-hype pathway from foundational Virtual Assistant training and practical AI workflows to sample portfolio work, free communities, and verified remote opportunities on VA Freelance Hub.",
+  "goal": "Build verifiable VA & AI operational skills, assemble 2 honest self-directed sample deliverables, join grounded peer communities, and apply directly via VA Freelance Hub—with no paid courses or income guarantees.",
+  "audience": [
+    "Filipino beginners exploring Virtual Assistant work",
+    "Career shifters with phone-only or modest laptops",
+    "Freelancers adding practical AI & automation skills"
+  ],
+  "journeys": [
+    "earn",
+    "learn",
+    "connect"
+  ],
+  "prerequisites": [
+    "Basic English reading/writing comprehension and reliable internet access",
+    "Honesty rule: sample portfolio work must be labeled as self-directed practice, never fabricated client results",
+    "No income, job placement, or certification acceptance is guaranteed"
+  ],
+  "editorial_origin": "editorial",
+  "authored_by": "Cyrus Alcala (AI Freebies River Editorial)",
+  "update_policy": {
+    "cadence": "monthly",
+    "last_reviewed_at": "2026-11-28T03:25:00Z",
+    "notes": "Verify TESDA portal access, Bobo To VA webinar status, Skool group access terms, and VA Freelance Hub availability monthly."
+  },
+  "resource_choices": [
+    {
+      "stable_id": "curated:tesda-ph",
+      "role_in_kit": "Stage 1 — Accredited Philippine digital & career training",
+      "why_chosen": "Official government-backed free training pathways (start at tesda.gov.ph; e-TESDA TOP requires free registration).",
+      "fallback_alternative": "curated:hubspot-academy"
+    },
+    {
+      "stable_id": "curated:boboto-va-community",
+      "role_in_kit": "Stage 1 — Grounded Filipino VA fundamentals",
+      "why_chosen": "Ante Tracey's free VA webinars and Stage 1 discipline without hype or get-rich-quick claims (paid deep dives are optional).",
+      "fallback_alternative": "curated:hubspot-academy"
+    },
+    {
+      "stable_id": "curated:hubspot-academy",
+      "role_in_kit": "Stage 1/2 — Free CRM & digital marketing certificates",
+      "why_chosen": "Widely recognized free certificates in CRM, inbound ops, and email workflows (free account required).",
+      "fallback_alternative": null
+    },
+    {
+      "stable_id": "github:languagetool-org/languagetool",
+      "role_in_kit": "Stage 2 — Accurate client-writing quality check",
+      "why_chosen": "LGPL-2.1 grammar & style checker that improves accuracy without generic AI fluff.",
+      "fallback_alternative": null
+    },
+    {
+      "stable_id": "github:n8n-io/n8n",
+      "role_in_kit": "Stage 2 — Practical AI & workflow automation skill",
+      "why_chosen": "In-demand workflow automation builder (free to self-host internally; check Sustainable Use License terms).",
+      "fallback_alternative": "curated:zapier-free"
+    },
+    {
+      "stable_id": "curated:notion-free",
+      "role_in_kit": "Stage 3 — Shareable sample portfolio & SOP hub",
+      "why_chosen": "Free individual workspace allowing clean public read-only sample portfolio pages on mobile or desktop.",
+      "fallback_alternative": "curated:photopea"
+    },
+    {
+      "stable_id": "curated:loom-free",
+      "role_in_kit": "Stage 3 — Async portfolio walkthrough videos",
+      "why_chosen": "Free Starter plan records up to 25 5-minute walkthroughs to show how your sample SOPs actually work.",
+      "fallback_alternative": null
+    },
+    {
+      "stable_id": "curated:dan-koe-letters",
+      "role_in_kit": "Stage 3 — Clear creator/freelancer positioning & writing",
+      "why_chosen": "Free public letters archive on value clarity and solo digital leverage (no signup required).",
+      "fallback_alternative": null
+    },
+    {
+      "stable_id": "curated:nate-herk-ai-automation-society",
+      "role_in_kit": "Stage 4 — Free public AI automation community",
+      "why_chosen": "Nate Herk's public Skool group for workflow templates and peer Q&A (requires Skool account; optional Plus upsell).",
+      "fallback_alternative": "curated:ai-automation-agency-hub"
+    },
+    {
+      "stable_id": "curated:ai-automation-agency-hub",
+      "role_in_kit": "Stage 4 — Approval-gated automation peer community",
+      "why_chosen": "Morningside Education / Liam Ottley free private Skool group (requires Skool account & approval; AAA Accelerator upsell).",
+      "fallback_alternative": null
+    },
+    {
+      "stable_id": "curated:va-freelance-hub",
+      "role_in_kit": "Stage 5 — Real remote VA & freelance job opportunities",
+      "why_chosen": "Verified free opportunity board at https://remotejobs-ph.pages.dev/—River builds skills, VAFH connects you to openings.",
+      "fallback_alternative": null
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Stage 1: Build VA fundamentals and reputable free training",
+      "instruction": "Start with disciplined VA expectations, communication basics, and accredited free foundations through TESDA Philippines, Bobo To VA Community free webinars, and HubSpot Academy.",
+      "resource_stable_ids": [
+        "curated:tesda-ph",
+        "curated:boboto-va-community",
+        "curated:hubspot-academy"
+      ],
+      "actionable_output": "1 completed HubSpot Academy or TESDA module + personal notes on core VA etiquette and time-zone discipline",
+      "next_action": "Move to Stage 2 to add practical AI and quality-control workflows",
+      "phone_no_gpu_alternative": "All three portals run cleanly on a smartphone browser; watch free webinars and complete lessons on mobile without a GPU.",
+      "prerequisites": [
+        "Free learner accounts for TESDA TOP / HubSpot Academy; webinar signup for Bobo To VA (paid deep dives optional)"
+      ]
+    },
+    {
+      "step_number": 2,
+      "title": "Stage 2: Practice daily AI tools, writing QA, and starter automation",
+      "instruction": "Learn how to use LanguageTool for accurate proofreading, Photopea for quick graphics, and n8n (or Zapier free) for repetitive form/email workflows—always stripping client PII before prompting.",
+      "resource_stable_ids": [
+        "github:languagetool-org/languagetool",
+        "curated:photopea",
+        "github:n8n-io/n8n"
+      ],
+      "actionable_output": "1 proofread SOP draft + 1 mapped 3-step intake workflow diagram",
+      "next_action": "Package your practice outputs into a shareable sample portfolio in Stage 3",
+      "phone_no_gpu_alternative": "Use LanguageTool web, Photopea in mobile browser, and /freebies/lab/prompt-builder/ without installing desktop apps or needing a GPU.",
+      "prerequisites": [
+        "Read our VA AI Workflow Checklist template before using any hosted AI tool"
+      ]
+    },
+    {
+      "step_number": 3,
+      "title": "Stage 3: Build an honest sample portfolio that proves real work",
+      "instruction": "Create 2 self-directed sample deliverables in a free Notion workspace (e.g., an inbox triage SOP and a 3-minute Loom walkthrough), applying clear writing and offer positioning ideas from Dan Koe's public letters.",
+      "resource_stable_ids": [
+        "curated:notion-free",
+        "curated:loom-free",
+        "curated:dan-koe-letters"
+      ],
+      "actionable_output": "1 public read-only Notion sample portfolio page with 2 labeled self-directed projects and 1 short walkthrough video",
+      "next_action": "Join relevant free communities in Stage 4 for peer feedback and accountability",
+      "phone_no_gpu_alternative": "Build the Notion portfolio page and read Dan Koe's public letters directly on your phone; use Clockify mobile if practicing time-tracking logs.",
+      "prerequisites": [
+        "Label every item 'Self-directed sample project'; never fabricate client names or earnings"
+      ]
+    },
+    {
+      "step_number": 4,
+      "title": "Stage 4: Join relevant free communities with clear boundaries",
+      "instruction": "Participate in Nate Herk's free public AI Automation Society on Skool, Bobo To VA's community, or apply to Morningside's AI Automation Agency Hub—asking specific technical questions without buying paid tiers prematurely.",
+      "resource_stable_ids": [
+        "curated:nate-herk-ai-automation-society",
+        "curated:ai-automation-agency-hub",
+        "curated:boboto-va-community"
+      ],
+      "actionable_output": "1 thoughtful question posted or 1 peer workflow studied and adapted in your notes",
+      "next_action": "Move to Stage 5 to explore real remote opportunities on VA Freelance Hub",
+      "phone_no_gpu_alternative": "Skool communities and Bobo To VA pages work smoothly in mobile browsers or the Skool app.",
+      "prerequisites": [
+        "External Skool account required for Skool groups; approval-gated groups do not guarantee acceptance; paid Plus/Accelerator upgrades are optional"
+      ]
+    },
+    {
+      "step_number": 5,
+      "title": "Stage 5: Explore real remote opportunities via VA Freelance Hub",
+      "instruction": "When your sample portfolio and core admin/AI workflow checklists are ready, visit VA Freelance Hub (https://remotejobs-ph.pages.dev/) to browse active remote VA and freelance listings, tailoring your pitch with Invoice Ninja and Clockify readiness.",
+      "resource_stable_ids": [
+        "curated:va-freelance-hub",
+        "github:invoiceninja/invoiceninja",
+        "curated:clockify-free"
+      ],
+      "actionable_output": "3 targeted, tailored applications using your honest sample portfolio link",
+      "next_action": "Keep refining deliverables with the Practical AI for VAs learning track",
+      "phone_no_gpu_alternative": "VA Freelance Hub and Clockify both work directly on mobile phones with zero GPU or desktop install.",
+      "prerequisites": [
+        "River helps you prepare skills; VA Freelance Hub lists external opportunities; neither platform guarantees hiring or income"
+      ]
+    }
+  ],
+  "free_limitations": [
+    "No income, client acquisition, or job placement is guaranteed by completing this path.",
+    "External accounts are required for TESDA TOP, HubSpot Academy, Notion, Loom, Clockify, and Skool communities.",
+    "Skool communities (Nate Herk, Liam Ottley) and Bobo To VA host optional paid tiers/deep dives; you never need to buy an upsell to complete this starter path.",
+    "AI Automation Agency Hub (Morningside/Liam Ottley) is approval-gated—acceptance is at their moderators' discretion."
+  ],
+  "alternatives": [
+    {
+      "name": "Cal.com Open Scheduling",
+      "stable_id": "github:calcom/cal.diy",
+      "when_to_use": "When you start booking discovery calls across time zones.",
+      "limitations": "Requires free Cal.com account for hosted solo plan."
+    },
+    {
+      "name": "Obsidian",
+      "stable_id": "curated:obsidian",
+      "when_to_use": "When you prefer offline local Markdown files over Notion's cloud workspace.",
+      "limitations": "Sharing public web pages requires manual export or paid Obsidian Publish."
+    }
+  ],
+  "phone_no_gpu_options": [
+    {
+      "title": "Complete 5-Stage Smartphone Path",
+      "stable_id": "curated:va-freelance-hub",
+      "notes": "Stages 1–5 can be followed entirely on a smartphone using browser portals (TESDA, HubSpot, LanguageTool, Photopea, Notion, Skool, and VA Freelance Hub at https://remotejobs-ph.pages.dev/)."
+    }
+  ],
+  "prompts": [
+    {
+      "id": "va-sample-portfolio-pitch",
+      "title": "Honest Sample-Backed Outreach Draft",
+      "prompt_text": "Draft a concise 120-word outreach message from a {{target_role}} applying for {{opportunity_type}}.\nVerified Skills: {{verified_skills}}\nHonest Sample Link: {{sample_link}}\nConstraints:\n- No exaggerated claims, fake past clients, or buzzwords.\n- Mention one specific operational problem the sample addresses.",
+      "placeholders": [
+        {
+          "name": "target_role",
+          "description": "Specific VA or ops role",
+          "example": "Operations & Content Virtual Assistant"
+        },
+        {
+          "name": "opportunity_type",
+          "description": "Role listed on VA Freelance Hub",
+          "example": "Part-time Podcast & Newsletter VA"
+        },
+        {
+          "name": "verified_skills",
+          "description": "Skills actually practiced",
+          "example": "SOP documentation in Notion, LanguageTool proofreading, SRT caption formatting"
+        },
+        {
+          "name": "sample_link",
+          "description": "Link to your self-directed sample deliverable",
+          "example": "https://notion.so/sample-sop-portfolio"
+        }
+      ],
+      "example_input": "target_role=Operations & Content Virtual Assistant, opportunity_type=Part-time Podcast & Newsletter VA, verified_skills=SOP documentation in Notion, LanguageTool proofreading, SRT caption formatting, sample_link=https://notion.so/sample-sop-portfolio",
+      "example_output": "Hi — I saw your Part-time Podcast & Newsletter VA opening and put together a short self-directed sample showing how I organize episode notes, clean SRT captions, and proofread newsletter drafts before scheduling.\n\nYou can review the 2-minute SOP walkthrough here: https://notion.so/sample-sop-portfolio.\n\nIf clean turnaround and documented checklists would help your weekly publishing cadence, I would be glad to answer any questions or complete a short paid/test task.",
+      "iteration_guidance": "Verify spelling with LanguageTool and customize the first sentence to match the actual job post on VA Freelance Hub.",
+      "origin": "original_river"
+    },
+    {
+      "id": "filipino-starter-path-practice",
+      "title": "Make a proof-of-work sample",
+      "prompt_text": "Write a two-sentence portfolio caption using {{brief}}. Name the deliverable, the check and its limit. Identify fictional practice data.",
+      "placeholders": [
+        {
+          "name": "brief",
+          "description": "Practice facts or your own anonymized brief",
+          "example": "Practice print quote: 80 copies. A costs 12 pesos each. B costs 9 pesos each plus 200 delivery."
+        }
+      ],
+      "example_input": "Practice print quote: 80 copies. A costs 12 pesos each. B costs 9 pesos each plus 200 delivery.",
+      "example_output": "Practice sample: I compared two quotes for 80 programmes and checked the totals of ₱960 and ₱920. Supplier availability still needs confirmation.",
+      "iteration_guidance": "Recalculate for 66 and 67 copies. Explain which supplier wins at each quantity.",
+      "origin": "original_river"
+    }
+  ],
+  "external_links": [
+    {
+      "label": "VA & Freelance Hub — Browse Remote VA Opportunities",
+      "url": "https://remotejobs-ph.pages.dev/",
+      "note": "Verified public opportunity directory by Cyrus Alcala (no login required to browse)."
+    },
+    {
+      "label": "TESDA AI & Digital Careers Announcement",
+      "url": "https://tesda.gov.ph/Media/NewsDetail/21500",
+      "note": "Official TESDA press release on free flexible AI, cloud, and digital paths."
+    }
+  ],
+  "related_lab_tools": [
+    "prompt-builder",
+    "caption-validator",
+    "stack-matcher"
+  ]
+}

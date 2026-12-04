@@ -1,0 +1,100 @@
+{
+  "stable_id": "curated:va-freelance-hub",
+  "slug": "va-freelance-hub",
+  "title": "VA & Freelance Hub (Remote Jobs & VA Opportunities)",
+  "summary": "Free Filipino-focused remote jobs and VA opportunity directory maintained by Cyrus Alcala (linked directly, never scraped).",
+  "canonical_url": "https://remotejobs-ph.pages.dev/",
+  "source_id": "vafh",
+  "contributor": {
+    "name": "Cyrus Alcala (VA & Freelance Hub)",
+    "url": "https://remotejobs-ph.pages.dev/"
+  },
+  "resource_type": "professional_pathway",
+  "journeys": [
+    "earn"
+  ],
+  "categories": [
+    "filipino-va",
+    "remote-jobs"
+  ],
+  "tags": [
+    "vafh",
+    "remote-jobs",
+    "philippines",
+    "va-opportunities",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Browse curated remote VA and freelance job opportunities directly",
+    "Move from River skill-building to real job applications"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "virtual_assistants",
+    "freelancers",
+    "beginners"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Completely free public job board; River links out to VAFH directly rather than importing job listings.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "100% free to browse; never guarantees employment or income.",
+    "region": "Philippines / Remote Worldwide",
+    "free_portion": "Full remote VA & freelance opportunity directory.",
+    "upsell": null,
+    "evidence_url": "https://remotejobs-ph.pages.dev/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://remotejobs-ph.pages.dev/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:29.017Z",
+    "evidence_urls": [
+      "https://remotejobs-ph.pages.dev/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:29.017Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:29.017Z",
+  "updated_at": "2026-11-28T03:16:29.017Z",
+  "metrics": null,
+  "rank": {
+    "score": 96,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "filipino-starter-path"
+    ],
+    "tracks": [
+      "practical-ai-for-va"
+    ],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

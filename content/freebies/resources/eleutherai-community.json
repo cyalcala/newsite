@@ -1,0 +1,97 @@
+{
+  "stable_id": "curated:eleutherai-community",
+  "slug": "eleutherai-community",
+  "title": "EleutherAI Open Research Community",
+  "summary": "Non-profit open-source AI research collective sharing open models, evaluation harnesses, and public Discord channels.",
+  "canonical_url": "https://eleuther.ai/",
+  "source_id": "curated_communities_web",
+  "contributor": {
+    "name": "EleutherAI",
+    "url": "https://eleuther.ai/"
+  },
+  "resource_type": "free_community",
+  "journeys": [
+    "connect",
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "communities",
+    "research"
+  ],
+  "tags": [
+    "eleutherai",
+    "open-research",
+    "interpretability",
+    "evals"
+  ],
+  "use_cases": [
+    "Follow open-science AI interpretability and evaluation projects",
+    "Connect with public research working groups"
+  ],
+  "skill_level": "advanced",
+  "audience": [
+    "researchers",
+    "engineers",
+    "students"
+  ],
+  "access": {
+    "class": "genuinely_free_membership",
+    "limits": "Public website and open research resources require no account; Discord participation requires a Discord account.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "100% non-profit open research collective.",
+    "region": null,
+    "free_portion": "Open models, datasets, evaluation harness, and public Discord research channels.",
+    "upsell": null,
+    "evidence_url": "https://eleuther.ai/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://eleuther.ai/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:30.049Z",
+    "evidence_urls": [
+      "https://eleuther.ai/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:30.049Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:30.049Z",
+  "updated_at": "2026-11-28T03:16:30.049Z",
+  "metrics": null,
+  "rank": {
+    "score": 88,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

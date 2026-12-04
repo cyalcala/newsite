@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-11-29T07:00:00Z",
+  "method_note": "Effort is estimated from recorded setup type, account requirements and resource type. The catalog stores no per-resource timing, so these are honest bands, not timed tests.",
+  "modes": [
+    {
+      "slug": "instant",
+      "title": "Instant",
+      "time_label": "Open and use now",
+      "order": 1,
+      "summary": "Browser-based or read-online resources that record no account and no registration. Nothing to install.",
+      "caveat": "No-account status is as recorded at last verification; vendors can change sign-in rules.",
+      "rule": {
+        "all": [
+          { "field": "access.account_required", "op": "is_false" },
+          { "field": "access.registration_required", "op": "is_false" },
+          { "field": "requirements.setup", "op": "in", "value": ["web_browser", "web browser", "web_docs"] },
+          { "field": "resource_type", "op": "in", "value": ["tool", "prompt", "template", "free_guide", "tutorial", "workflow"] }
+        ]
+      }
+    },
+    {
+      "slug": "five-minute",
+      "title": "5-minute",
+      "time_label": "Typically ~5 minutes",
+      "order": 2,
+      "summary": "Browser or notebook resources where a free sign-up or account is recorded. No install, usually one short setup step.",
+      "caveat": "Sign-up time and any free-tier limits vary; read the limits on each resource before relying on it.",
+      "rule": {
+        "all": [
+          { "field": "requirements.setup", "op": "in", "value": ["web_browser", "web browser", "web_or_notebooks", "colab_or_local"] },
+          { "any": [
+            { "field": "access.account_required", "op": "is_true" },
+            { "field": "access.registration_required", "op": "is_true" }
+          ] },
+          { "field": "resource_type", "op": "in", "value": ["tool", "prompt", "template", "free_guide", "tutorial", "workflow", "model"] }
+        ]
+      }
+    },
+    {
+      "slug": "hour",
+      "title": "One hour",
+      "time_label": "Typically ~1 hour setup",
+      "order": 3,
+      "summary": "Install-and-try desktop apps and command-line tools that are not recorded as needing a GPU.",
+      "caveat": "Install time and hardware needs vary. GPU need must be recorded as not required; unknown does not qualify.",
+      "rule": {
+        "all": [
+          { "field": "requirements.setup", "op": "in", "value": ["desktop_installer", "desktop installer", "local_cli", "pip_or_desktop_install", "desktop_or_mobile_app"] },
+          { "field": "requirements.gpu_required", "op": "is_false" },
+          { "field": "resource_type", "op": "in", "value": ["tool", "workflow", "model", "free_guide", "tutorial", "template"] }
+        ]
+      }
+    },
+    {
+      "slug": "weekend",
+      "title": "Weekend",
+      "time_label": "Multi-hour / weekend study",
+      "order": 4,
+      "summary": "Courses, tutorials, pathways and certification routes that reward sustained study.",
+      "caveat": "Course length is not recorded in the catalog (single tutorials may take less time). Check each provider's own syllabus for hours.",
+      "rule": {
+        "any": [
+          { "field": "resource_type", "op": "in", "value": ["public_course", "free_certification_opportunity", "professional_pathway", "tutorial"] }
+        ]
+      }
+    },
+    {
+      "slug": "project-agent",
+      "title": "Project / agent",
+      "time_label": "Project or agent build",
+      "order": 5,
+      "summary": "Repositories, models and self-hosted or API-driven stacks for building something real, including agents and automations.",
+      "caveat": "Expect setup work, your own compute or API keys, and licence checks before client use.",
+      "rule": {
+        "any": [
+          { "field": "resource_type", "op": "in", "value": ["repo", "model", "workflow"] },
+          { "field": "requirements.setup", "op": "in", "value": ["docker_self_hosted", "web_or_docker", "web_or_self_hosted", "local_python_pkg", "local_python_ui", "local_python_weights", "local_node", "ide_extension", "local_db_extension", "account_and_api_token", "account_and_api_key"] }
+        ]
+      }
+    }
+  ]
+}

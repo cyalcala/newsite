@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 96" width="120" height="96" aria-hidden="true">
+  <defs>
+    <linearGradient id="connectBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e5f6f7"/>
+      <stop offset="100%" stop-color="#f2ecfb"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="112" height="88" rx="14" fill="url(#connectBg)"/>
+  <!-- Gathering pavilion roof -->
+  <path d="M18 36 L60 16 L102 36 Z" fill="#ffffff" stroke="#0b4f8a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M28 36 L28 70 M92 36 L92 70 M18 72 L102 72" stroke="#0b4f8a" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Warm campfire center -->
+  <path d="M60 46 C66 53, 68 62, 60 66 C52 62, 54 53, 60 46 Z" fill="#ff9f4a"/>
+  <path d="M60 52 C63 56, 64 61, 60 64 C56 61, 57 56, 60 52 Z" fill="#ffe680"/>
+  <!-- Shared community nodes -->
+  <path d="M40 52 L60 42 L80 52" fill="none" stroke="#0d8a94" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <circle cx="40" cy="52" r="7" fill="#ffffff" stroke="#0d8a94" stroke-width="2"/>
+  <circle cx="80" cy="52" r="7" fill="#ffffff" stroke="#6b5ca5" stroke-width="2"/>
+  <circle cx="60" cy="34" r="6" fill="#ffffff" stroke="#0b4f8a" stroke-width="2"/>
+</svg>

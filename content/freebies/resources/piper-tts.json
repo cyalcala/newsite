@@ -1,0 +1,104 @@
+{
+  "stable_id": "github:OHF-Voice/piper1-gpl",
+  "slug": "piper-tts",
+  "title": "Piper TTS (OHF-Voice)",
+  "summary": "Fast, local neural text-to-speech engine designed to run offline even on Raspberry Pi and CPU hardware.",
+  "canonical_url": "https://github.com/OHF-Voice/piper1-gpl",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "OHF-Voice",
+    "url": "https://github.com/OHF-Voice"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create",
+    "build"
+  ],
+  "categories": [
+    "ai-audio",
+    "tts",
+    "offline-ai"
+  ],
+  "tags": [
+    "piper",
+    "offline-tts",
+    "cpu-friendly",
+    "gpl-3.0"
+  ],
+  "use_cases": [
+    "Offline voice synthesis on low-spec hardware",
+    "Accessibility narration and local assistant speech"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "creators",
+    "educators"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under GPL-3.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/OHF-Voice/piper1-gpl/blob/main/COPYING"
+  },
+  "license": {
+    "spdx": "GPL-3.0",
+    "code": "GPL-3.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/OHF-Voice/piper1-gpl/blob/main/COPYING"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "4 GB RAM CPU",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "local_cli"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:28.963Z",
+    "evidence_urls": [
+      "https://github.com/OHF-Voice/piper1-gpl",
+      "https://github.com/OHF-Voice/piper1-gpl/blob/main/COPYING"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:28.963Z",
+  "upstream_updated_at": "2026-11-28T01:33:00Z",
+  "first_published_at": "2026-11-28T03:16:28.963Z",
+  "updated_at": "2026-11-28T03:16:28.963Z",
+  "metrics": {
+    "github_stars": 6433,
+    "forks": 651,
+    "archived": false,
+    "last_push_at": "2026-11-28T01:33:00Z"
+  },
+  "rank": {
+    "score": 85,
+    "reasons": [
+      "Verified GPL-3.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

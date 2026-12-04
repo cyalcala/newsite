@@ -1,0 +1,105 @@
+{
+  "stable_id": "github:upscayl/upscayl",
+  "slug": "upscayl",
+  "title": "Upscayl",
+  "summary": "Free, open-source desktop AI image upscaler using Vulkan NCNN models across Linux, macOS, and Windows.",
+  "canonical_url": "https://github.com/upscayl/upscayl",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "upscayl",
+    "url": "https://github.com/upscayl"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "ai-image",
+    "upscaling",
+    "offline-ai"
+  ],
+  "tags": [
+    "upscayl",
+    "desktop-app",
+    "upscaling",
+    "agpl-3.0"
+  ],
+  "use_cases": [
+    "Upscale product photos and thumbnails offline",
+    "Batch sharpen client graphics"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "virtual_assistants",
+    "beginners"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under AGPL-3.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/upscayl/upscayl/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "AGPL-3.0",
+    "code": "AGPL-3.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/upscayl/upscayl/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Vulkan-compatible GPU",
+    "gpu_required": true,
+    "phone_friendly": false,
+    "setup": "desktop_installer"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:32.139Z",
+    "evidence_urls": [
+      "https://github.com/upscayl/upscayl",
+      "https://github.com/upscayl/upscayl/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:32.139Z",
+  "upstream_updated_at": "2026-11-26T02:13:55Z",
+  "first_published_at": "2026-11-28T03:16:32.139Z",
+  "updated_at": "2026-11-28T03:16:32.139Z",
+  "metrics": {
+    "github_stars": 53347,
+    "forks": 2834,
+    "archived": false,
+    "last_push_at": "2026-11-26T02:13:55Z"
+  },
+  "rank": {
+    "score": 88,
+    "reasons": [
+      "Verified AGPL-3.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-filmmaking-on-a-budget"
+    ],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

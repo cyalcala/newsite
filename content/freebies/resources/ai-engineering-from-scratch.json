@@ -1,0 +1,102 @@
+{
+  "stable_id": "github:rohitg00/ai-engineering-from-scratch",
+  "slug": "ai-engineering-from-scratch",
+  "title": "AI Engineering from Scratch",
+  "summary": "MIT-licensed open AI engineering repository covering math, LLMs, RAG, agents, MCP, and deployment phases.",
+  "canonical_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "rohitg00",
+    "url": "https://github.com/rohitg00"
+  },
+  "resource_type": "free_guide",
+  "journeys": [
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "ai-engineering",
+    "curricula"
+  ],
+  "tags": [
+    "ai-engineering",
+    "roadmap",
+    "mcp",
+    "mit"
+  ],
+  "use_cases": [
+    "Bridge from Python basics to LLM and agent engineering",
+    "Reference end-to-end phase checklists"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "students"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/rohitg00/ai-engineering-from-scratch/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": "MIT",
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/rohitg00/ai-engineering-from-scratch/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_docs"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:44.760Z",
+    "evidence_urls": [
+      "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "https://github.com/rohitg00/ai-engineering-from-scratch/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:44.760Z",
+  "upstream_updated_at": "2026-11-27T14:19:38Z",
+  "first_published_at": "2026-11-28T03:16:44.760Z",
+  "updated_at": "2026-11-28T03:16:44.760Z",
+  "metrics": {
+    "github_stars": 80895,
+    "forks": 14509,
+    "archived": false,
+    "last_push_at": "2026-11-27T14:19:38Z"
+  },
+  "rank": {
+    "score": 90,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

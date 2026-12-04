@@ -1,0 +1,911 @@
+/* The landing page uses the reference's blue glass surfaces over a single scene. */
+.river-header-home {
+  position: absolute;
+  inset: 0 0 auto;
+  background: linear-gradient(180deg, rgb(2 24 69 / 64%), transparent);
+  border: 0;
+  backdrop-filter: none;
+}
+
+.river-header-home .river-header-inner {
+  max-width: 1440px;
+  min-height: 54px;
+  padding: 5px 16px 5px clamp(22px, 11.2vw, 161px);
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: clamp(14px, 5vw, 70px);
+}
+
+.river-header-home .river-brand {
+  min-height: 42px;
+}
+
+.river-header-home .river-brand-mark {
+  width: 49px;
+  height: 30px;
+  color: #7ff1ff;
+  filter: drop-shadow(0 0 6px rgb(72 231 255 / 60%));
+}
+
+.river-header-home .river-brand-title,
+.river-header-home .river-brand-byline {
+  color: #fff;
+  text-shadow: 0 1px 6px #112c57;
+}
+
+.river-header-home .river-brand-title {
+  font-size: 19px;
+}
+
+.river-home-nav {
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+  gap: clamp(4px, 1vw, 15px);
+}
+
+.river-home-nav .river-nav-link,
+.river-home-icon-link {
+  color: #fff;
+  text-shadow: 0 1px 5px #002a59;
+}
+
+.river-home-nav .river-nav-link {
+  gap: 7px;
+  min-height: 34px;
+  border-radius: 40px;
+  padding: 4px 11px;
+  white-space: nowrap;
+}
+
+.river-home-nav .river-nav-link:hover {
+  background: #064889;
+  color: #fff;
+}
+
+.river-home-nav .river-nav-link[aria-current="page"] {
+  background: linear-gradient(110deg, #0877b4 16%, #4256bd 62%, #7650af);
+  border: 1px solid #a5e7ff;
+  box-shadow: inset 0 0 8px rgb(217 251 255 / 32%), 0 0 10px rgb(99 226 255 / 34%);
+}
+
+.river-home-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.river-home-icon-link {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid rgb(172 234 255 / 68%);
+  background: #06417a;
+  cursor: pointer;
+  list-style: none;
+}
+
+.river-home-icon-link::-webkit-details-marker {
+  display: none;
+}
+
+.river-home-more {
+  position: relative;
+}
+
+.river-home-more .river-home-icon-link {
+  width: 42px;
+  height: 42px;
+  background: #071930;
+  color: #91f6ff;
+  border-width: 2px;
+  box-shadow: 0 0 10px rgb(130 228 255 / 45%);
+}
+
+.river-reference-scene {
+  position: relative;
+  isolation: isolate;
+  min-height: 720px;
+  background: #07415d;
+  color: #fff;
+}
+
+.river-reference-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(220px, 20.55vw, 292px);
+  gap: 20px;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding: 65px 12px 18px clamp(26px, 9.5vw, 137px);
+}
+
+.river-reference-hero {
+  position: static;
+  overflow: visible;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+.river-reference-art {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: -1;
+  height: clamp(620px, 56.25vw, 855px);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.river-reference-art :where(picture, picture img) {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.river-reference-art::after {
+  position: absolute;
+  inset: 0;
+  content: '';
+  background: radial-gradient(ellipse 37% 39% at 51% 21%, rgb(1 31 82 / 64%), transparent 100%), linear-gradient(transparent 95%, rgb(7 65 93 / 40%));
+}
+
+.river-reference-art .river-hero-water {
+  position: absolute;
+  top: 44%;
+  left: 0;
+  width: 100%;
+  height: 54%;
+  mix-blend-mode: screen;
+  opacity: 0;
+  will-change: auto;
+  animation: river-reference-glint 3.8s ease-in-out 750ms 1;
+}
+
+@keyframes river-reference-glint {
+  0%, 100% { opacity: 0; transform: translateX(-6px); }
+  45% { opacity: 0.26; transform: translateX(6px); }
+}
+
+.river-reference-intro {
+  max-width: 592px;
+  margin-inline: auto clamp(24px, 4.77vw, 70px);
+  text-align: center;
+  color: #fff;
+  text-shadow: 0 2px 8px #092d66;
+}
+
+.river-reference-kicker {
+  margin: 0 0 2px;
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.river-reference-intro h1 {
+  margin: 0;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: clamp(38px, 5.08vw, 70px);
+  font-weight: 750;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+}
+
+.river-reference-intro h1 em {
+  color: #7cf3ff;
+  font-style: italic;
+}
+
+.river-reference-lead {
+  margin: 3px 0 7px;
+  font-size: clamp(14px, 1.35vw, 18px);
+  line-height: 1.27;
+  font-weight: 550;
+}
+
+.river-reference-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 43px;
+  max-width: 480px;
+  margin-inline: auto;
+  padding: 2px 3px 2px 15px;
+  border: 1px solid #def7ff;
+  border-radius: 999px;
+  background: #f3f8ff;
+  box-shadow: 0 3px 16px rgb(4 57 115 / 62%), 0 0 14px rgb(185 243 255 / 50%);
+  color: #122c57;
+  text-shadow: none;
+}
+
+.river-reference-search-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.river-reference-search input {
+  width: 100%;
+  min-width: 0;
+  min-height: 36px;
+  padding: 0;
+  color: #152a50;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  font: inherit;
+  font-size: 13px;
+}
+
+.river-reference-search input::placeholder {
+  color: #425478;
+  opacity: 1;
+}
+
+.river-reference-search button {
+  flex: 0 0 42px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: #e3d7ff;
+  color: #532b9c;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.river-reference-chips,
+.river-reference-discovery-head nav,
+.river-reference-explore {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.river-reference-chips {
+  margin-block: 9px 0;
+}
+
+.river-reference-chips a,
+.river-reference-discovery-head :where(nav a) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 28px;
+  padding: 3px 10px;
+  border: 1px solid #acdff4;
+  border-radius: 999px;
+  color: #fff;
+  background: #164773;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.river-reference-chips svg {
+  width: 15px;
+  height: 15px;
+}
+
+.river-reference-pathways {
+  margin-block: 17px 22px;
+  margin-inline-start: clamp(0px, calc(29vw - 245px), 128px);
+}
+
+.river-reference-pathways ul,
+.river-discovery-grid,
+.river-reference-feed {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.river-reference-pathways ul,
+.river-discovery-grid {
+  display: grid;
+  gap: 6px;
+}
+
+.river-reference-pathways ul {
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+}
+
+.river-reference-path {
+  display: flex;
+  min-height: 106px;
+  height: 100%;
+  align-items: center;
+  flex-direction: column;
+  padding: 5px 4px 8px;
+  border: 1px solid #b7f1ff;
+  border-radius: 15px;
+  background: linear-gradient(151deg, rgb(23 110 145 / 97%), #09325f 64%);
+  box-shadow: inset 0 0 10px rgb(145 241 255 / 32%), 0 1px 8px rgb(14 112 151 / 57%);
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  text-shadow: 0 1px 4px #052149;
+}
+
+.river-reference-path:hover {
+  background: #13567c;
+}
+
+.river-reference-path-icon {
+  font-size: 29px;
+  line-height: 1.35;
+}
+
+.river-reference-path-name {
+  font-size: 13px;
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+.river-reference-path-description {
+  font-size: 10.5px;
+  line-height: 1.06;
+  margin-top: 3px;
+}
+
+.river-reference-discoveries {
+  min-width: 0;
+}
+
+.river-reference-discovery-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  min-height: 49px;
+  margin: 0 -5px 4px;
+  padding: 6px 7px;
+  border-radius: 14px;
+  background: linear-gradient(90deg, #eefbff 48%, rgb(240 252 255 / 90%));
+  color: #132b4b;
+}
+
+.river-reference-discovery-head h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(17px, 1.55vw, 24px);
+  line-height: 1.12;
+  font-weight: 750;
+}
+
+.river-reference-discovery-head :where(nav a) {
+  background: #fff;
+  border-color: #b9dff4;
+  color: #142b47;
+  font-size: 11px;
+}
+
+.river-reference-discovery-head :where(nav a:first-child) {
+  background: #5b48b9;
+  color: #fff;
+}
+
+.river-discovery-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.river-discovery-grid > li {
+  min-width: 0;
+}
+
+.river-discovery-card {
+  height: 100%;
+  border: 1px solid #bbebfd;
+  border-radius: 13px;
+  overflow: hidden;
+  background: #f3faff;
+  color: #13283e;
+  box-shadow: 0 3px 12px rgb(6 47 77 / 46%);
+}
+
+.river-discovery-art {
+  position: relative;
+  aspect-ratio: 416 / 168;
+  background: #175472;
+}
+
+.river-discovery-art img,
+.river-reference-collection img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.river-discovery-type,
+.river-discovery-access {
+  display: inline-block;
+  max-width: 100%;
+  padding: 2px 7px;
+  border-radius: 99px;
+  font-size: 11px;
+  font-weight: 680;
+  line-height: 1.4;
+}
+
+.river-discovery-type {
+  position: absolute;
+  top: 5px;
+  left: 6px;
+  background: #6042a3;
+  color: #fff;
+}
+
+.river-discovery-grid > li:nth-child(2) .river-discovery-type {
+  background: #933744;
+}
+
+.river-discovery-access {
+  color: #17466b;
+  background: #d9edfa;
+}
+
+.river-discovery-copy {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 3px;
+  padding: 5px 7px 8px;
+}
+
+.river-discovery-copy h3,
+.river-reference-panel h2,
+.river-reference-panel h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 740;
+  line-height: 1.15;
+}
+
+.river-discovery-copy :where(h3) a,
+.river-reference-feed a,
+.river-reference-collection {
+  color: inherit;
+  text-decoration: none;
+}
+
+.river-discovery-copy :where(h3) a:where(:hover),
+.river-reference-feed a:where(:hover),
+.river-reference-collection:where(:hover) h3 {
+  text-decoration: underline;
+}
+
+.river-discovery-copy p,
+.river-discovery-copy .river-discovery-access {
+  grid-column: 1 / -1;
+  justify-self: start;
+  margin: 0;
+}
+
+.river-discovery-copy p {
+  display: -webkit-box;
+  min-height: 2.4em;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  font-size: 11px;
+  line-height: 1.2;
+}
+
+.river-discovery-save {
+  display: grid;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  margin-top: -2px;
+  border: 0;
+  border-radius: 6px;
+  background: #e7f2ff;
+  color: #104f99;
+  font-size: 0;
+  cursor: pointer;
+}
+
+.river-discovery-save::before {
+  content: '';
+  width: 9px;
+  height: 13px;
+  background: currentcolor;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 74%, 0 100%, 0 10%, 18% 10%, 18% 73%, 50% 56%, 82% 73%, 82% 18%, 0 18%);
+}
+
+.river-discovery-save[aria-pressed="true"]::before {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 74%, 0 100%);
+}
+
+.river-reference-rail {
+  display: grid;
+  align-self: start;
+  gap: 9px;
+  padding-top: 59px;
+}
+
+.river-reference-panel {
+  min-width: 0;
+  min-height: 248px;
+  padding: 11px 15px 12px;
+  border: 1px solid #bceeff;
+  border-radius: 19px;
+  background: linear-gradient(152deg, rgb(29 90 127 / 96%), #092849 55%, #164d7c);
+  color: #fff;
+  box-shadow: inset 0 0 16px rgb(157 230 255 / 36%), 0 2px 13px rgb(38 146 192 / 60%);
+}
+
+.river-reference-panel h2 {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 16px;
+}
+
+.river-reference-flow-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #74f484;
+  box-shadow: 0 0 8px rgb(110 250 151 / 60%);
+}
+
+.river-reference-published,
+.river-reference-quiet,
+.river-reference-feed p,
+.river-reference-feed time,
+.river-reference-collection p {
+  margin: 0;
+  color: #dcefff;
+  font-size: 11px;
+  line-height: 1.2;
+}
+
+.river-reference-published {
+  margin: 2px 0 7px 20px;
+}
+
+.river-reference-feed li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 1px 7px;
+  min-height: 45px;
+  padding: 7px 0;
+  border-top: 1px solid rgb(186 231 250 / 26%);
+}
+
+.river-reference-feed-icon {
+  display: grid;
+  grid-row: span 2;
+  align-self: center;
+  width: 24px;
+  height: 24px;
+  place-items: center;
+  border-radius: 50%;
+  background: #4a479f;
+  color: #fff;
+}
+
+.river-reference-feed-icon svg {
+  width: 15px;
+  height: 15px;
+}
+
+.river-reference-feed h3,
+.river-reference-feed p {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.river-reference-feed h3 {
+  font-size: 12px;
+}
+
+.river-reference-feed time {
+  grid-column: 3;
+  padding-top: 2px;
+  font-size: 10px;
+}
+
+.river-reference-all {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 31px;
+  margin-top: 7px;
+  padding: 2px 6px;
+  border: 1px solid #9fdbfb;
+  border-radius: 999px;
+  background: linear-gradient(100deg, #056fa8, #5145a8 70%, #7650a1);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.river-reference-all svg {
+  width: 17px;
+  height: 17px;
+}
+
+.river-reference-featured {
+  min-height: 217px;
+  padding: 10px 10px 12px;
+}
+
+.river-reference-featured h2 {
+  margin: 0 3px 8px;
+}
+
+.river-reference-collection {
+  position: relative;
+  display: block;
+  border-radius: 9px;
+  background: #0b385d;
+}
+
+.river-reference-collection img {
+  height: 67px;
+  object-fit: cover;
+  border: 1px solid #80bfeb;
+  border-radius: 8px;
+}
+
+.river-reference-collection > div {
+  padding: 8px 35px 12px 7px;
+}
+
+.river-reference-collection h3 {
+  font-size: 15px;
+}
+
+.river-reference-collection p {
+  display: -webkit-box;
+  margin-top: 4px;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  font-size: 12px;
+  line-height: 1.3;
+}
+
+.river-reference-collection-arrow {
+  position: absolute;
+  right: 5px;
+  bottom: 13px;
+  display: grid;
+  width: 27px;
+  height: 27px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e8f6ff;
+  color: #0d4478;
+}
+
+.river-reference-collection-arrow svg {
+  width: 16px;
+  height: 16px;
+}
+
+.river-reference-explore {
+  justify-content: flex-start;
+  gap: 8px 14px;
+  margin-top: 51px;
+  padding: 10px;
+  font-size: 13px;
+}
+
+.river-reference-explore a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  color: #fff;
+}
+
+.river-reference-explore > span {
+  font-weight: 750;
+}
+
+.river-reference-preferences {
+  padding-block: 12px;
+}
+
+.river-reference-preferences .river-motion-btn {
+  min-height: 40px;
+  box-shadow: none;
+}
+
+.river-reference-preferences .river-motion-btn:disabled {
+  cursor: default;
+}
+
+:where(.river-header-home, .river-reference-scene) :where(a, button, input, summary):focus-visible {
+  outline: 3px solid #dcfbff;
+  outline-offset: 2px;
+}
+
+.river-reference-search input:focus-visible,
+.river-discovery-copy :where(a, button):focus-visible,
+.river-reference-discovery-head :where(a):focus-visible {
+  outline-color: #143e77;
+}
+
+@media (width <= 1080px) {
+  .river-header-home .river-header-inner {
+    gap: 13px;
+    padding-inline: 18px;
+  }
+
+  .river-reference-grid {
+    padding-inline: 22px 15px;
+  }
+
+  .river-reference-intro {
+    margin-inline: 18% 0;
+  }
+
+  .river-reference-pathways {
+    margin-inline-start: 0;
+  }
+
+  .river-reference-discovery-head {
+    flex-wrap: wrap;
+  }
+}
+
+@media (width <= 920px) {
+  .river-reference-grid {
+    grid-template-columns: minmax(0, 1fr);
+    padding-inline: 16px;
+  }
+
+  .river-reference-rail {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-top: 0;
+  }
+
+  .river-reference-intro {
+    margin-inline: auto;
+  }
+
+  .river-reference-explore {
+    margin-top: 14px;
+  }
+}
+
+@media (width <= 800px) {
+  .river-header-home .river-header-inner {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .river-header-home .river-home-nav,
+  .river-home-tools {
+    display: none;
+  }
+
+  .river-header-home .river-mobile-nav {
+    display: block;
+  }
+
+  .river-header-home .river-mobile-summary {
+    border-color: #9adbff;
+    background: #084175;
+    color: #fff;
+  }
+}
+
+@media (width <= 640px) {
+  .river-reference-grid {
+    gap: 14px;
+    padding-top: 72px;
+  }
+
+  .river-reference-art {
+    height: 585px;
+  }
+
+  .river-reference-art :where(picture img) {
+    object-position: 18% top;
+  }
+
+  .river-reference-art::after {
+    background: linear-gradient(180deg, rgb(3 32 79 / 75%), rgb(4 39 77 / 50%) 36%, transparent 56%, #07415d 100%);
+  }
+
+  .river-reference-lead {
+    margin-block: 6px 14px;
+  }
+
+  .river-reference-feed a {
+    display: block;
+    min-height: 24px;
+  }
+
+  .river-reference-collection img {
+    height: auto;
+  }
+
+  .river-reference-chips a,
+  .river-reference-discovery-head :where(nav a) {
+    min-height: 32px;
+  }
+
+  .river-reference-pathways {
+    margin-block: 23px 15px;
+  }
+
+  .river-reference-pathways ul {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .river-reference-path {
+    min-height: 91px;
+  }
+
+  .river-reference-path-icon {
+    font-size: 24px;
+  }
+
+  .river-reference-discovery-head {
+    padding: 9px 6px;
+  }
+
+  .river-discovery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .river-discovery-copy {
+    gap: 4px;
+  }
+
+  .river-discovery-copy h3 a {
+    display: inline-block;
+    min-height: 25px;
+  }
+
+  .river-reference-rail {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .river-reference-art .river-hero-water {
+    animation: none;
+  }
+}
+
+.river-pocket-link { color: inherit; text-decoration: underline; text-underline-offset: 0.18em; }
+
+.river-discovery-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2px 5px;
+}
+
+.river-discovery-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 40px;
+  color: #124d74;
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

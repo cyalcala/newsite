@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cinematic Shot-List Composer (L2) — AI Freebies River · Cyrus Alcala</title>
+  <meta name="description" content="Plan multi-shot image and video prompt sequences with camera movement, lighting, negative constraints, aspect ratio, and total runtime.">
+  <link rel="canonical" href="https://cyrusalcala.com/freebies/lab/shot-list/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cinematic Shot-List Composer (L2) — AI Freebies River · Cyrus Alcala">
+  <meta property="og:description" content="Plan multi-shot image and video prompt sequences with camera movement, lighting, negative constraints, aspect ratio, and total runtime.">
+  <meta property="og:url" content="https://cyrusalcala.com/freebies/lab/shot-list/">
+  <meta property="og:image" content="https://cyrusalcala.com/assets/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ece7de">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/site.css?v=20260923">
+  <link rel="stylesheet" href="/freebies/river.css?v=20260923">
+  <link rel="stylesheet" href="/freebies/lab/lab.css?v=20260923">
+  <script src="/freebies/river.js?v=20260923" defer></script>
+  <script src="/freebies/lab/tools/common.js?v=20260923" defer></script>
+  <script src="/freebies/lab/tools/shot-list.js?v=20260923" defer></script>
+  <script src="/freebies/lab/lab.js?v=20260923" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Cyrus Alcala","url":"https://cyrusalcala.com","image":"https://cyrusalcala.com/assets/headshot-dark.webp","sameAs":["https://github.com/cyalcala","https://www.linkedin.com/in/cyrusalcala/"],"knowsAbout":["Web design","Technical writing","Knowledge management","AI automation"]}</script>
+</head>
+<body class="river-layout">
+
+      <a class="skip" href="#main">Skip to content</a>
+      <header class="river-header">
+  <div class="river-header-inner">
+    <a class="river-brand" href="/freebies/">
+      <svg class="river-brand-mark" viewBox="0 0 36 24" width="32" height="22" aria-hidden="true">
+        <path d="M2 15 C8 7, 14 21, 20 12 C25 5, 30 14, 34 9" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M4 20 C10 14, 16 23, 22 17 C27 12, 31 18, 34 15" fill="none" stroke="#0d8a94" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="river-brand-text">
+        <span class="river-brand-title">AI Freebies River</span>
+        <span class="river-brand-byline">by Cyrus Alcala</span>
+      </span>
+    </a>
+    <nav class="river-nav" aria-label="AI Freebies River navigation">
+      <div class="river-nav-primary"><a class="river-nav-link" href="/freebies/">Discover</a><a class="river-nav-link" href="/freebies/learn/">Learn</a><a class="river-nav-link" href="/freebies/create/">Create</a><a class="river-nav-link" href="/freebies/build/">Build</a><a class="river-nav-link" href="/freebies/earn/">Earn</a><a class="river-nav-link" href="/freebies/connect/">Connect</a></div>
+      <div class="river-nav-utility"><a class="river-nav-utility-link" href="/freebies/collections/">Collections</a><a class="river-nav-utility-link" href="/freebies/effort/">Effort</a><a class="river-nav-utility-link" href="/freebies/alternatives/">Alternatives</a><a class="river-nav-utility-link" href="/freebies/lab/" aria-current="page">Lab</a><a class="river-nav-utility-link" href="/freebies/saved/">Saved</a><a class="river-nav-utility-link" href="/freebies/about/">About</a></div>
+    </nav>
+    <details class="river-mobile-nav">
+      <summary class="river-mobile-summary">Menu</summary>
+      <nav class="river-mobile-drawer" aria-label="Mobile River navigation">
+        <a class="river-mobile-link" href="/freebies/">Discover</a><a class="river-mobile-link" href="/freebies/learn/">Learn</a><a class="river-mobile-link" href="/freebies/create/">Create</a><a class="river-mobile-link" href="/freebies/build/">Build</a><a class="river-mobile-link" href="/freebies/earn/">Earn</a><a class="river-mobile-link" href="/freebies/connect/">Connect</a><a class="river-mobile-link" href="/freebies/collections/">Collections</a><a class="river-mobile-link" href="/freebies/effort/">Effort</a><a class="river-mobile-link" href="/freebies/alternatives/">Alternatives</a><a class="river-mobile-link" href="/freebies/lab/" aria-current="page">Lab</a><a class="river-mobile-link" href="/freebies/saved/">Saved</a><a class="river-mobile-link" href="/freebies/about/">About</a>
+      </nav>
+    </details>
+  </div>
+</header>
+      <main id="main">
+      <div class="lab-shell">
+
+    <nav class="lab-breadcrumb" aria-label="Breadcrumb">
+      <a href="/freebies/">AI Freebies River</a>
+      <span aria-hidden="true">/</span>
+      <a href="/freebies/lab/">AI Lab</a>
+      <span aria-hidden="true">/</span><span>Shot-List Composer</span>
+    </nav>
+        <section class="lab-hero">
+          <span class="lab-eyebrow">L2 · SHOT-LIST &amp; PROMPT COMPOSER</span>
+          <h1>Cinematic Shot-List &amp; Image/Video Prompt Composer</h1>
+          <p>Structure shots with consistent framing, camera movement, lighting, aspect ratios, and negative constraints. Calculates shot count and total runtime locally.</p>
+        </section>
+
+        <nav class="lab-switcher" aria-label="AI Lab tool switcher"><a class="lab-switcher-link" href="/freebies/lab/">All 6 Lab Tools</a><a class="lab-switcher-link" href="/freebies/lab/prompt-builder/">L1 · Prompt Builder</a><a class="lab-switcher-link" href="/freebies/lab/shot-list/" aria-current="page">L2 · Shot-List Composer</a><a class="lab-switcher-link" href="/freebies/lab/template-validator/">L3 · Template &amp; Schema Validator</a><a class="lab-switcher-link" href="/freebies/lab/stack-matcher/">L4 · AI Stack Matcher</a><a class="lab-switcher-link" href="/freebies/lab/caption-validator/">L5 · Caption &amp; SRT Validator</a><a class="lab-switcher-link" href="/freebies/lab/budget-planner/">L6 · Budget Planner</a></nav>
+
+        <section class="lab-workspace" data-lab-tool="shot-list" aria-label="Shot-List Composer workspace">
+          <div class="lab-panel">
+            <div class="lab-panel-header">
+              <h2>1. Sequence &amp; Shots</h2>
+              <div class="lab-toolbar">
+                <button type="button" class="lab-btn" data-lab-action="load-sample">Load sample</button>
+                <button type="button" class="lab-btn" data-lab-action="reset">Reset</button>
+              </div>
+            </div>
+
+            <div class="lab-field-row">
+              <div class="lab-field">
+                <label class="lab-label" for="l2-title">Project title</label>
+                <input class="lab-input" id="l2-title" type="text" value="Morning Pour — Neighborhood Roaster Short">
+              </div>
+              <div class="lab-field">
+                <label class="lab-label" for="l2-ratio">Default aspect ratio</label>
+                <select class="lab-select" id="l2-ratio">
+                  <option value="16:9">16:9</option><option value="9:16" selected>9:16</option><option value="1:1">1:1</option><option value="4:5">4:5</option><option value="21:9">21:9</option>
+                </select>
+              </div>
+            </div>
+            <div class="lab-field">
+              <label class="lab-label" for="l2-style">Global look / film style</label>
+              <input class="lab-input" id="l2-style" type="text" value="35mm Kodak Portra warmth, tactile documentary realism, shallow depth of field">
+            </div>
+
+            <div data-lab-el="l2-shots"></div>
+
+            <div class="lab-toolbar">
+              <button type="button" class="lab-btn lab-btn-primary" data-lab-action="add-shot">Add shot</button>
+            </div>
+          </div>
+
+          <div class="lab-panel">
+            <div class="lab-panel-header">
+              <h2>2. Compiled Shot Sheet</h2>
+            </div>
+            <div class="lab-status" data-lab-status role="status" aria-live="polite" aria-atomic="true">Ready — sequence compiled locally.</div>
+            <div class="lab-metrics-bar">
+              <div class="lab-metric">
+                <span class="lab-metric-label">Total shots</span>
+                <span class="lab-metric-value" data-lab-el="l2-total-shots">3</span>
+              </div>
+              <div class="lab-metric">
+                <span class="lab-metric-label">Total runtime</span>
+                <span class="lab-metric-value" data-lab-el="l2-total-duration">12s</span>
+              </div>
+            </div>
+            <div class="lab-toolbar" role="group" aria-label="Shot-list export format">
+              <button type="button" class="lab-btn lab-btn-tab" data-lab-tab="markdown" aria-pressed="true">Markdown</button>
+              <button type="button" class="lab-btn lab-btn-tab" data-lab-tab="plain_text" aria-pressed="false">Plain Text</button>
+              <button type="button" class="lab-btn lab-btn-tab" data-lab-tab="json" aria-pressed="false">JSON</button>
+            </div>
+            <div class="lab-toolbar">
+              <button type="button" class="lab-btn lab-btn-primary" data-lab-action="copy">Copy shot list</button>
+              <button type="button" class="lab-btn" data-lab-action="download-md">Download .md</button>
+              <button type="button" class="lab-btn" data-lab-action="download-json">Download .json</button>
+            </div>
+            <pre class="lab-pre" data-lab-el="l2-output" tabindex="0" role="region" aria-label="Compiled shot-list output"># Morning Pour — Neighborhood Roaster Short
+
+- **Total Shots:** 3
+- **Total Runtime:** 12s
+- **Default Aspect Ratio:** `9:16`
+- **Global Look / Style:** 35mm Kodak Portra warmth, tactile documentary realism, shallow depth of field
+
+| # | Title | Shot / Movement | Lighting | Ratio | Duration |
+|---|---|---|---|---|---|
+| 1 | Roastery Dawn Exterior | Establishing Wide / Slow Push-In | Golden Hour Natural | 9:16 | 3.5s |
+| 2 | Pour-Over Bloom | Close-Up / Static Tripod | Warm Practical Interior | 9:16 | 4.5s |
+| 3 | First Cup Hand-Off | Medium Shot / Pull-Back Reveal | Soft Overcast Daylight | 9:16 | 4s |
+
+## Per-Shot Prompts
+
+### Shot 1: Roastery Dawn Exterior (3.5s · 9:16)
+- **Image Prompt:** Establishing Wide framing. Sunlight hits steam rising from a small corner coffee bar as shutters roll open. Golden Hour Natural lighting. 28mm anamorphic clean, 35mm Kodak Portra warmth, tactile documentary realism, shallow depth of field. Aspect ratio 9:16. Avoid: text overlays, watermarks, oversaturated neon, warped signage.
+- **Video Prompt:** [3.5s] Establishing Wide with Slow Push-In. Sunlight hits steam rising from a small corner coffee bar as shutters roll open. Golden Hour Natural lighting. 28mm anamorphic clean, 35mm Kodak Portra warmth, tactile documentary realism, shallow depth of field. Aspect ratio 9:16. Negative constraints: text overlays, watermarks, oversaturated neon, warped signage.
+
+### Shot 2: Pour-Over Bloom (4.5s · 9:16)
+- **Image Prompt:** Close-Up framing. Hot water spirals slowly from a gooseneck kettle over freshly ground coffee blooming in a ceramic dripper. Warm Practical Interior lighting. 50mm macro f/2.0, 35mm Kodak Portra warmth, tactile documentary realism, shallow depth of field. Aspect ratio 9:16. Avoid: blurry hands, extra fingers, plastic glare, flickering exposure.
+- **Video Prompt:** [4.5s] Close-Up with Static Tripod. Hot water spirals slowly from a gooseneck kettle over freshly ground coffee blooming in a ceramic dripper. Warm Practical Interior lighting. 50mm macro f/2.0, 35mm Kodak Portra warmth, tactile documentary realism, shallow depth of field. Aspect ratio 9:16. Negative constraints: blurry hands, extra fingers, plastic glare, flickering exposure.
+
+### Shot 3: First Cup Hand-Off (4s · 9:16)
+- **Image Prompt:** Medium Shot framing. Barista slides a warm stoneware mug across a timber counter to a smiling customer. Soft Overcast Daylight lighting. 35mm prime natural skin tones, 35mm Kodak Portra warmth, tactile documentary realism, shallow depth of field. Aspect ratio 9:16. Avoid: distorted faces, text labels on cup, artificial HDR halo.
+- **Video Prompt:** [4s] Medium Shot with Pull-Back Reveal. Barista slides a warm stoneware mug across a timber counter to a smiling customer. Soft Overcast Daylight lighting. 35mm prime natural skin tones, 35mm Kodak Portra warmth, tactile documentary realism, shallow depth of field. Aspect ratio 9:16. Negative constraints: distorted faces, text labels on cup, artificial HDR halo.</pre>
+          </div>
+        </section>
+
+        <section class="lab-example-box" aria-labelledby="l2-example-heading">
+          <h2 id="l2-example-heading">Real Example Output (Plain Text Shot Prompts)</h2>
+          <p>Sample 3-shot sequence showing deterministic image and video prompts per shot:</p>
+          <pre class="lab-pre" tabindex="0" role="region" aria-label="Example shot-list output">MORNING POUR — NEIGHBORHOOD ROASTER SHORT
+Total Shots: 3 | Total Runtime: 12s | Global Style: 35mm Kodak Portra warmth, tactile documentary realism, shallow depth of field
+
+SHOT 1: Roastery Dawn Exterior (3.5s, 9:16)
+  Image Prompt: Establishing Wide framing. Sunlight hits steam rising from a small corner coffee bar as shutters roll open. Golden Hour Natural lighting. 28mm anamorphic clean, 35mm Kodak Portra warmth, tactile documentary realism, shallow depth of field. Aspect ratio 9:16. Avoid: text overlays, watermarks, oversaturated neon, warped signage.
+  Video Prompt: [3.5s] Establishing Wide with Slow Push-In. Sunlight hits steam rising from a small corner coffee bar as shutters roll open. Golden Hour Natural lighting. 28mm anamorphic clean, 35mm Kodak Portra warmth, tactile documentary realism, shallow depth of field. Aspect ratio 9:16. Negative constraints: text overlays, watermarks, oversaturated neon, warped signage.
+
+SHOT 2: Pour-Over Bloom (4.5s, 9:16)
+  Image Prompt: Close-Up framing. Hot water spirals slowly from a gooseneck kettle over freshly ground coffee blooming in a ceramic dripper. Warm Practical Interior lighting. 50mm macro f/2.0, 35mm Kodak Portra warmth, tactile documentary realism, shallow depth of field. Aspect ratio 9:16. Avoid: blurry hands, extra fingers, plastic glare, flickering exposure.
+  Video Prompt: [4.5s] Close-Up with Static Tripod. Hot water spirals slowly from a gooseneck kettle over freshly ground coffee blooming in a ceramic dripper. Warm Practical Interior lighting. 50mm macro f/2.0, 35mm Kodak Portra warmth, tactile documentary realism, shallow depth of field. Aspect ratio 9:16. Negative constraints: blurry hands, extra fingers, plastic glare, flickering exposure.
+
+SHOT 3: First Cup Hand-Off (4s, 9:16)
+  Image Prompt: Medium Shot framing. Barista slides a warm stoneware mug across a timber counter to a smiling customer. Soft Overcast Daylight lighting. 35mm prime natural skin tones, 35mm Kodak Portra warmth, tactile documentary realism, shallow depth of field. Aspect ratio 9:16. Avoid: distorted faces, text labels on cup, artificial HDR halo.
+  Video Prompt: [4s] Medium Shot with Pull-Back Reveal. Barista slides a warm stoneware mug across a timber counter to a smiling customer. Soft Overcast Daylight lighting. 35mm prime natural skin tones, 35mm Kodak Portra warmth, tactile documentary realism, shallow depth of field. Aspect ratio 9:16. Negative constraints: distorted faces, text labels on cup, artificial HDR halo.</pre>
+        </section>
+      </div></main>
+      <footer class="river-subfooter" aria-label="AI Freebies River information and links">
+  <div class="river-container river-subfooter-grid">
+    <div class="river-subfooter-brand">
+      <p class="river-subfooter-title">AI Freebies River · curated by <a href="/about/">Cyrus Alcala</a></p>
+      <p class="river-subfooter-note">Open, static-first directory of free AI learning, creative, builder, and community resources. No accounts, no tracking pixels, no paid placement.</p>
+      <div class="river-subfooter-prefs">
+        <button type="button" class="river-btn river-btn-ghost" data-river-lite-toggle aria-pressed="false">Data-saver mode: Off</button>
+      </div>
+    </div>
+    <nav class="river-subfooter-links" aria-label="River directory and portfolio links">
+      <a href="/freebies/start/">Start Here</a>
+      <a href="/freebies/filipino/">Filipino / Taglish Guide</a>
+      <a href="/freebies/catalog/">Full Catalog</a>
+      <a href="/freebies/collections/">Collections &amp; Tracks</a>
+      <a href="/freebies/quick-wins/">Quick Wins</a>
+      <a href="/freebies/ranking/">How Ranking Works</a>
+      <a href="/freebies/lab/">AI Lab</a>
+      <a href="/freebies/saved/">Saved Bookmarks</a>
+      <a href="/freebies/about/">Methodology &amp; Takedown</a>
+      <a href="/freebies/feed.xml">RSS Feed</a>
+      <a href="https://remotejobs-ph.pages.dev/" target="_blank" rel="noopener noreferrer">VA Freelance Hub ↗</a>
+      <a href="/work/">Portfolio Work</a>
+      <a href="/about/">About Cyrus</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

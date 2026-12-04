@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0.0",
+  "slug": "no-code-automation-starter",
+  "title": "No-Code Automation Starter",
+  "summary": "Design and ship reliable form-to-sheet, notification, and AI-assisted triage workflows using open-source n8n or Activepieces—plus a zero-setup Zapier browser path.",
+  "goal": "Automate a repetitive intake or reporting task end-to-end with deterministic validation, error notifications, and clear human handoff.",
+  "audience": [
+    "Founders and small business operators",
+    "Virtual Assistants learning automation",
+    "No-code builders"
+  ],
+  "journeys": [
+    "build",
+    "earn",
+    "connect"
+  ],
+  "prerequisites": [
+    "Map the manual 4-step workflow on paper before connecting any automation node",
+    "Keep sensitive credentials in environment/vault settings, never inside prompts"
+  ],
+  "editorial_origin": "editorial",
+  "authored_by": "Cyrus Alcala (AI Freebies River Editorial)",
+  "update_policy": {
+    "cadence": "monthly",
+    "last_reviewed_at": "2026-11-28T03:25:00Z",
+    "notes": "Monitor n8n Sustainable Use License, Activepieces MIT core, and Zapier free-tier task limits."
+  },
+  "resource_choices": [
+    {
+      "stable_id": "github:n8n-io/n8n",
+      "role_in_kit": "Visual workflow engine with AI & webhook nodes",
+      "why_chosen": "Rich visual node ecosystem; free to self-host for internal business automation under Sustainable Use License v1.0.",
+      "fallback_alternative": "github:activepieces/activepieces"
+    },
+    {
+      "stable_id": "github:activepieces/activepieces",
+      "role_in_kit": "MIT-core open-source automation alternative",
+      "why_chosen": "MIT license on core packages allows broader commercial customization without fair-code resale limits.",
+      "fallback_alternative": "curated:zapier-free"
+    },
+    {
+      "stable_id": "curated:zapier-free",
+      "role_in_kit": "Zero-install cloud 2-step starter",
+      "why_chosen": "Runs in any phone or desktop browser without Docker/server setup (100 tasks/month free).",
+      "fallback_alternative": null
+    },
+    {
+      "stable_id": "curated:n8n-community-forum",
+      "role_in_kit": "Official troubleshooting community",
+      "why_chosen": "Publicly readable Q&A threads for debugging webhooks, JSON payloads, and self-hosting.",
+      "fallback_alternative": "curated:nate-herk-ai-automation-society"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Define trigger, schema, and failure path deterministically",
+      "instruction": "Pick one concrete trigger (e.g., new form submission) and define the exact JSON fields required before adding any AI step. Use deterministic branching for routing and validation.",
+      "resource_stable_ids": [
+        "curated:zapier-free"
+      ],
+      "actionable_output": "1-page trigger-transform-action specification + sample JSON payload",
+      "next_action": "Validate your sample payload JSON in /freebies/lab/template-validator/",
+      "phone_no_gpu_alternative": "Draft and validate the JSON schema in /freebies/lab/template-validator/ and test a 2-step Zapier flow in a mobile browser."
+    },
+    {
+      "step_number": 2,
+      "title": "Build the workflow in Activepieces or self-hosted n8n",
+      "instruction": "Run Activepieces (MIT core) or n8n locally via Docker, wire the trigger to a Google Sheet/NocoDB row and notification channel, and test with synthetic data first.",
+      "resource_stable_ids": [
+        "github:activepieces/activepieces",
+        "github:n8n-io/n8n"
+      ],
+      "actionable_output": "Working, tested 3-node automation with an explicit error branch",
+      "next_action": "Add an optional AI classification prompt only after deterministic steps succeed",
+      "phone_no_gpu_alternative": "Use Zapier Free (2-step Zaps, 100 tasks/mo) or review n8n workflow blueprints on mobile before deploying on a cheap VPS."
+    },
+    {
+      "step_number": 3,
+      "title": "Document limits and connect with builder communities",
+      "instruction": "Record rate limits, retry behavior, and credentials rotation in your handoff notes, and check community forums if webhook signatures or pagination fail.",
+      "resource_stable_ids": [
+        "curated:n8n-community-forum",
+        "curated:nate-herk-ai-automation-society"
+      ],
+      "actionable_output": "Documented automation runbook + fallback alert",
+      "next_action": "Compare automation stack tradeoffs in /freebies/lab/stack-matcher/",
+      "phone_no_gpu_alternative": "Both n8n Community Forum and Nate Herk's public Skool group (Skool account required) are mobile-friendly."
+    }
+  ],
+  "free_limitations": [
+    "n8n uses the Sustainable Use License v1.0 (free for internal self-hosting; selling hosted n8n or white-label SaaS is restricted).",
+    "Activepieces core is MIT, while Enterprise Edition packages under packages/ee require a paid license.",
+    "Zapier Free caps usage at 100 tasks/month and two-step Zaps only."
+  ],
+  "alternatives": [
+    {
+      "name": "Windmill",
+      "stable_id": "github:windmill-labs/windmill",
+      "when_to_use": "When you prefer writing clean Python or TypeScript scripts over drag-and-drop nodes.",
+      "limitations": "Developer-centric setup; AGPL-3.0 open-source core + paid EE."
+    },
+    {
+      "name": "NocoDB",
+      "stable_id": "github:nocodb/nocodb",
+      "when_to_use": "When automations need a free self-hosted spreadsheet database backend.",
+      "limitations": "Requires self-hosting or hosted free plan limits."
+    }
+  ],
+  "phone_no_gpu_options": [
+    {
+      "title": "Browser Zapier + Lab JSON Validator",
+      "stable_id": "curated:zapier-free",
+      "notes": "No GPU or local server needed: validate webhook schemas in /freebies/lab/template-validator/ and deploy 2-step Zaps in Zapier Free."
+    }
+  ],
+  "prompts": [
+    {
+      "id": "automation-intake-classifier",
+      "title": "Deterministic Intake Triage JSON Prompt",
+      "prompt_text": "Classify the incoming inquiry below into strictly valid JSON matching this schema: {\"category\": \"billing|support|sales|other\", \"urgency\": \"low|normal|high\", \"summary\": \"max 20 words\", \"needs_human\": true}.\nInquiry:\n{{inquiry_text}}\n\nReturn JSON only. Do not invent order numbers or customer details.",
+      "placeholders": [
+        {
+          "name": "inquiry_text",
+          "description": "Sanitized customer message",
+          "example": "Hi, my invoice #402 shows double tax. Can someone check before Friday?"
+        }
+      ],
+      "example_input": "inquiry_text=Hi, my invoice #402 shows double tax. Can someone check before Friday?",
+      "example_output": "{\"category\":\"billing\",\"urgency\":\"high\",\"summary\":\"Customer reports double tax on invoice #402 and requests review before Friday.\",\"needs_human\":true}",
+      "iteration_guidance": "Always validate the returned JSON with /freebies/lab/template-validator/ or an n8n JSON schema check before routing.",
+      "origin": "original_river"
+    },
+    {
+      "id": "no-code-automation-starter-practice",
+      "title": "Clean three customer enquiries",
+      "prompt_text": "Review {{brief}} as an intake list. Trim spaces, compare emails without case, and label each row ready, needs email, or duplicate in input order.",
+      "placeholders": [
+        {
+          "name": "brief",
+          "description": "Practice facts or your own anonymized brief",
+          "example": " ANA@example.invalid | blank | ana@example.invalid"
+        }
+      ],
+      "example_input": " ANA@example.invalid | blank | ana@example.invalid",
+      "example_output": "ready | needs email | duplicate",
+      "iteration_guidance": "Change the third email to jo@example.invalid. The last status should become ready.",
+      "origin": "original_river"
+    }
+  ],
+  "related_lab_tools": [
+    "template-validator",
+    "stack-matcher",
+    "prompt-builder"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "stable_id": "github:anomalyco/opencode",
+  "slug": "opencode",
+  "title": "OpenCode",
+  "summary": "MIT-licensed open-source terminal coding agent supporting multiple providers and local models.",
+  "canonical_url": "https://github.com/anomalyco/opencode",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "anomalyco",
+    "url": "https://github.com/anomalyco"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build"
+  ],
+  "categories": [
+    "coding-assistants",
+    "ai-agents"
+  ],
+  "tags": [
+    "opencode",
+    "terminal-agent",
+    "coding",
+    "mit"
+  ],
+  "use_cases": [
+    "Navigate and edit codebases from a TUI terminal",
+    "Connect bring-your-own or local model endpoints"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/anomalyco/opencode/blob/dev/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/anomalyco/opencode/blob/dev/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "local_cli"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:37.737Z",
+    "evidence_urls": [
+      "https://github.com/anomalyco/opencode",
+      "https://github.com/anomalyco/opencode/blob/dev/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:37.737Z",
+  "upstream_updated_at": "2026-11-28T03:16:33Z",
+  "first_published_at": "2026-11-28T03:16:37.737Z",
+  "updated_at": "2026-11-28T03:16:37.737Z",
+  "metrics": {
+    "github_stars": 229640,
+    "forks": 31275,
+    "archived": false,
+    "last_push_at": "2026-11-28T03:16:33Z"
+  },
+  "rank": {
+    "score": 91,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

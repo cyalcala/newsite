@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "slug": "cinematic-video-prompt-toolkit",
+  "title": "Cinematic Video Prompt Toolkit",
+  "summary": "Repeatable camera, lighting, motion, and negative-prompt structure for free-tier cloud video generators and open-weight models—100% usable on a phone without a GPU.",
+  "goal": "Draft consistent, camera-aware video and keyframe prompts before spending scarce free credits or GPU time.",
+  "audience": [
+    "Phone-only creators",
+    "Directors and storyboarders",
+    "Social media editors",
+    "Students experimenting with AI video"
+  ],
+  "journeys": [
+    "create",
+    "learn"
+  ],
+  "prerequisites": [
+    "No GPU required; works from any mobile or desktop browser",
+    "Clear subject and 1 physical action per 4-second clip"
+  ],
+  "editorial_origin": "editorial",
+  "authored_by": "Cyrus Alcala (AI Freebies River Editorial)",
+  "update_policy": {
+    "cadence": "monthly",
+    "last_reviewed_at": "2026-11-28T03:25:00Z",
+    "notes": "Review Runway and Luma credit, watermark and commercial conditions monthly."
+  },
+  "resource_choices": [
+    {
+      "stable_id": "curated:google-ai-studio",
+      "role_in_kit": "Free-tier multimodal prompt refinement",
+      "why_chosen": "Allows testing storyboard descriptions and JSON shot breakdowns in browser with zero local GPU.",
+      "fallback_alternative": "github:dair-ai/Prompt-Engineering-Guide"
+    },
+    {
+      "stable_id": "curated:runway",
+      "role_in_kit": "Cloud camera-control testing (125 one-time credits)",
+      "why_chosen": "One-time free credits allow testing camera motion prompts without hardware; clearly non-renewing.",
+      "fallback_alternative": "curated:huggingface-spaces"
+    },
+    {
+      "stable_id": "curated:luma-dream-machine",
+      "role_in_kit": "Keyframe-to-keyframe motion prototyping",
+      "why_chosen": "Free monthly tier usable on mobile browsers for non-commercial camera motion tests.",
+      "fallback_alternative": "github:KDE/kdenlive"
+    },
+    {
+      "stable_id": "github:dair-ai/Prompt-Engineering-Guide",
+      "role_in_kit": "MIT-licensed structured prompting reference",
+      "why_chosen": "Grounded explanation of few-shot formatting and constraint discipline.",
+      "fallback_alternative": null
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Separate Shot, Motion, Light, and Avoid rules",
+      "instruction": "Structure every video prompt into 4 distinct slots: (1) Framing + Subject, (2) Single Camera Movement, (3) Natural Lighting + Lens feel, (4) Negative constraints.",
+      "resource_stable_ids": [
+        "github:dair-ai/Prompt-Engineering-Guide"
+      ],
+      "actionable_output": "A reusable 4-slot prompt template saved locally",
+      "next_action": "Open /freebies/lab/shot-list/ to compose your shot line by line",
+      "phone_no_gpu_alternative": "Fully phone-friendly in any mobile browser."
+    },
+    {
+      "step_number": 2,
+      "title": "Test consistency on still keyframes first",
+      "instruction": "Generate or source a sharp start frame before animating video. Image-to-video anchors composition far better than text-only video generation.",
+      "resource_stable_ids": [
+        "curated:huggingface-spaces",
+        "curated:google-ai-studio"
+      ],
+      "actionable_output": "Validated start keyframe + refined motion prompt",
+      "next_action": "Run a single 4-second motion pass",
+      "phone_no_gpu_alternative": "Use Google AI Studio or Hugging Face Spaces from mobile browser."
+    },
+    {
+      "step_number": 3,
+      "title": "Spend free cloud credits deliberately with budget tracking",
+      "instruction": "Check remaining credits before generating a test clip. If the free allowance runs out, film a short motion test on your phone and edit it in Kdenlive on desktop.",
+      "resource_stable_ids": [
+        "curated:runway",
+        "curated:luma-dream-machine",
+        "github:KDE/kdenlive"
+      ],
+      "actionable_output": "3–4 rendered preview clips ready for sequence assembly",
+      "next_action": "Estimate free vs. paid clip costs in /freebies/lab/budget-planner/",
+      "phone_no_gpu_alternative": "Capture a practice camera move with your phone or use a verified free balance in Runway or Luma."
+    }
+  ],
+  "free_limitations": [
+    "Runway grants a one-time 125-credit allocation (does not renew monthly).",
+    "Luma Free and Lite outputs are watermarked and for personal use.",
+    "Google AI Studio free-tier prompts may be used for model improvement under Google terms—avoid confidential client assets."
+  ],
+  "alternatives": [
+    {
+      "name": "Fooocus (Local Desktop)",
+      "stable_id": "github:lllyasviel/Fooocus",
+      "when_to_use": "When you have a desktop GPU and want unlimited offline keyframe rendering before video.",
+      "limitations": "Requires NVIDIA GPU and local disk space; not phone-compatible."
+    }
+  ],
+  "phone_no_gpu_options": [
+    {
+      "title": "100% Phone-First Prompting + Cloud Preview",
+      "stable_id": "curated:google-ai-studio",
+      "notes": "Compose shots in /freebies/lab/shot-list/, refine descriptions in Google AI Studio, and preview motion in Hugging Face Spaces or Luma mobile web."
+    }
+  ],
+  "prompts": [
+    {
+      "id": "cinema-keyframe-motion",
+      "title": "Camera-Locked Image-to-Video Motion Prompt",
+      "prompt_text": "{{shot_size}} of {{subject}}, {{camera_movement}}, {{lighting}}, subtle natural motion in {{motion_detail}}, steady horizon, realistic physics, no sudden cuts. Avoid: {{negative_terms}}.",
+      "placeholders": [
+        {
+          "name": "shot_size",
+          "description": "Camera framing distance",
+          "example": "Medium close-up"
+        },
+        {
+          "name": "subject",
+          "description": "Primary visible subject and setting",
+          "example": "a glass bottle of cold-pressed calamansi juice on wet slate stone"
+        },
+        {
+          "name": "camera_movement",
+          "description": "Single smooth camera move",
+          "example": "slow 10-degree orbital arc to the right"
+        },
+        {
+          "name": "lighting",
+          "description": "Light source and mood",
+          "example": "crisp morning sunlight casting soft leaf shadows"
+        },
+        {
+          "name": "motion_detail",
+          "description": "Secondary micro-motion",
+          "example": "condensation droplets and shifting dappled light"
+        },
+        {
+          "name": "negative_terms",
+          "description": "Artifacts to avoid",
+          "example": "warped label text, liquid flicker, abrupt zoom"
+        }
+      ],
+      "example_input": "shot_size=Medium close-up, subject=a glass bottle of cold-pressed calamansi juice on wet slate stone, camera_movement=slow 10-degree orbital arc to the right, lighting=crisp morning sunlight casting soft leaf shadows, motion_detail=condensation droplets and shifting dappled light, negative_terms=warped label text, liquid flicker, abrupt zoom",
+      "example_output": "Medium close-up of a glass bottle of cold-pressed calamansi juice on wet slate stone, slow 10-degree orbital arc to the right, crisp morning sunlight casting soft leaf shadows, subtle natural motion in condensation droplets and shifting dappled light, steady horizon, realistic physics, no sudden cuts. Avoid: warped label text, liquid flicker, abrupt zoom.",
+      "iteration_guidance": "If the label warps, replace the orbital arc with a locked tripod frame and keep motion solely in shadows and condensation.",
+      "origin": "original_river"
+    },
+    {
+      "id": "cinematic-video-prompt-toolkit-practice",
+      "title": "Plan a 15-second product reel",
+      "prompt_text": "Turn {{brief}} into three filmable shots. List start, end, framing, action and sound. Use the real object and existing light.",
+      "placeholders": [
+        {
+          "name": "brief",
+          "description": "Practice facts or your own anonymized brief",
+          "example": "15-second woven bag demo. Show shape, texture, then pickup details."
+        }
+      ],
+      "example_input": "15-second woven bag demo. Show shape, texture, then pickup details.",
+      "example_output": "0–4s wide, bag on table, room tone. 4–10s close, rotate to show weave, fabric sound. 10–15s title card, approved pickup details, silence.",
+      "iteration_guidance": "Read the text card aloud during the last five seconds. Shorten the wording if needed.",
+      "origin": "original_river"
+    }
+  ],
+  "related_lab_tools": [
+    "shot-list",
+    "prompt-builder",
+    "budget-planner"
+  ]
+}

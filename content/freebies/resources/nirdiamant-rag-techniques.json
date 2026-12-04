@@ -1,0 +1,102 @@
+{
+  "stable_id": "github:NirDiamant/RAG_Techniques",
+  "slug": "nirdiamant-rag-techniques",
+  "title": "RAG Techniques (NirDiamant)",
+  "summary": "Comprehensive collection of advanced retrieval-augmented generation implementations for personal and academic study.",
+  "canonical_url": "https://github.com/NirDiamant/RAG_Techniques",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "NirDiamant",
+    "url": "https://github.com/NirDiamant"
+  },
+  "resource_type": "tutorial",
+  "journeys": [
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "rag",
+    "curricula"
+  ],
+  "tags": [
+    "rag",
+    "retrieval",
+    "notebooks",
+    "noncommercial"
+  ],
+  "use_cases": [
+    "Compare chunking, reranking, and query expansion patterns",
+    "Study RAG evaluation designs"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "students",
+    "engineers"
+  ],
+  "access": {
+    "class": "personal_noncommercial",
+    "limits": "Personal, academic, and non-commercial use only per repository LICENSE.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Custom Non-Commercial License license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/NirDiamant/RAG_Techniques/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": null,
+    "code": "Custom Non-Commercial License",
+    "weights": null,
+    "content": null,
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://github.com/NirDiamant/RAG_Techniques/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "colab_or_local"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:47.645Z",
+    "evidence_urls": [
+      "https://github.com/NirDiamant/RAG_Techniques",
+      "https://github.com/NirDiamant/RAG_Techniques/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:47.645Z",
+  "upstream_updated_at": "2026-11-02T00:36:15Z",
+  "first_published_at": "2026-11-28T03:16:47.645Z",
+  "updated_at": "2026-11-28T03:16:47.645Z",
+  "metrics": {
+    "github_stars": 30556,
+    "forks": 3729,
+    "archived": false,
+    "last_push_at": "2026-11-02T00:36:15Z"
+  },
+  "rank": {
+    "score": 85,
+    "reasons": [
+      "Verified upstream license file",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

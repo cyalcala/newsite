@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-11-29T07:00:00Z",
+  "method_note": "Every collection is generated at build time from recorded catalog fields. A resource qualifies only when the field positively says so; null or unknown never qualifies.",
+  "collections": [
+    {
+      "slug": "under-5-minutes",
+      "title": "Under 5 minutes",
+      "summary": "Resources in the Instant or 5-minute effort bands: browser-based, nothing to install.",
+      "caveat": "Time is an estimate from setup type, not a timed test.",
+      "rule": { "field": "effort", "op": "includes_any", "value": ["instant", "five-minute"] }
+    },
+    {
+      "slug": "no-signup",
+      "title": "No sign-up (open in browser or app)",
+      "summary": "Browser-based tools, docs, and apps where both registration and account are recorded as not required and no install or API key is needed.",
+      "caveat": "Recorded at last verification. Downloadable open-source repos and CLI tools without accounts are listed separately in Project / agent mode and the full catalog.",
+      "rule": {
+        "all": [
+          { "field": "access.registration_required", "op": "is_false" },
+          { "field": "access.account_required", "op": "is_false" },
+          { "field": "requirements.setup", "op": "in", "value": ["web_browser", "web browser", "web_docs", "desktop_or_mobile_app"] }
+        ]
+      }
+    },
+    {
+      "slug": "no-credit-card",
+      "title": "No credit card stated",
+      "summary": "Only resources whose recorded cost notes explicitly state that no credit card is required.",
+      "caveat": "Deliberately narrow: the catalog does not record card requirements as a field, so absence of a statement is not treated as proof.",
+      "rule": {
+        "all": [
+          { "field": "access.cost_notes", "op": "contains", "value": "no credit card" },
+          { "field": "access.cost_notes", "op": "not_contains", "value": "not offer no credit card" },
+          { "field": "access.cost_notes", "op": "not_contains", "value": "not no credit card" }
+        ]
+      }
+    },
+    {
+      "slug": "works-on-a-phone",
+      "title": "Works on a phone",
+      "summary": "Phone friendliness is recorded as yes AND supported OS includes web, Android, iOS, browser, or cross-platform.",
+      "caveat": "Desktop/laptop-only records and resources with unknown phone support are excluded, not guessed.",
+      "rule": {
+        "all": [
+          { "field": "requirements.phone_friendly", "op": "is_true" },
+          { "field": "requirements.os", "op": "includes_any", "value": ["android", "ios", "web", "browser", "cross_platform"] }
+        ]
+      }
+    },
+    {
+      "slug": "phone-no-signup",
+      "title": "Phone, no sign-up",
+      "summary": "Phone-compatible browser/app resources recorded as needing no registration or account.",
+      "caveat": "OS support, phone friendliness, and no-account facts must all be recorded; unknowns and desktop-only installs are excluded.",
+      "rule": {
+        "all": [
+          { "field": "requirements.phone_friendly", "op": "is_true" },
+          { "field": "requirements.os", "op": "includes_any", "value": ["android", "ios", "web", "browser", "cross_platform"] },
+          { "field": "access.registration_required", "op": "is_false" },
+          { "field": "access.account_required", "op": "is_false" },
+          { "field": "requirements.setup", "op": "in", "value": ["web_browser", "web browser", "web_docs", "desktop_or_mobile_app"] }
+        ]
+      }
+    },
+    {
+      "slug": "free-no-expiry",
+      "title": "Free, no expiry",
+      "summary": "Classified as open source, free hosted with no expiry, or a genuinely free public community.",
+      "caveat": "This is the catalog's access classification at last verification. It is not a promise that terms never change.",
+      "rule": { "field": "access.class", "op": "in", "value": ["osi_open_source", "free_hosted_no_expiry", "genuinely_free_membership"] }
+    },
+    {
+      "slug": "commercial-use-allowed",
+      "title": "Commercial use allowed",
+      "summary": "Licence evidence records commercial use as allowed.",
+      "caveat": "Unknown, restricted and non-commercial resources are excluded. This is not legal advice; read the linked licence.",
+      "rule": { "field": "license.commercial_use", "op": "eq", "value": "allowed" }
+    },
+    {
+      "slug": "learn-ai-from-zero",
+      "title": "Learn AI from zero",
+      "summary": "Beginner and all-level public courses, guides, pathways, and free certification routes.",
+      "caveat": "Free courses do not guarantee free hosted compute if optional lab exercises use external APIs.",
+      "rule": {
+        "all": [
+          { "field": "resource_type", "op": "in", "value": ["public_course", "free_guide", "free_certification_opportunity", "professional_pathway"] },
+          { "field": "skill_level", "op": "in", "value": ["beginner", "all_levels"] }
+        ]
+      }
+    },
+    {
+      "slug": "run-ai-locally",
+      "title": "Run AI locally without subscriptions",
+      "summary": "Open-source or self-hosted software and local inference tools you install on your own machine.",
+      "caveat": "Free software still relies on your own CPU, RAM, or GPU hardware; check each resource's hardware notes.",
+      "rule": {
+        "all": [
+          { "field": "access.class", "op": "in", "value": ["osi_open_source", "self_hosted_compute_cost"] },
+          { "field": "requirements.setup", "op": "in", "value": ["local_cli", "local_python_pkg", "local_python_ui", "local_python_weights", "local_node", "docker_self_hosted", "desktop_installer", "desktop installer"] }
+        ]
+      }
+    },
+    {
+      "slug": "subtitles-and-audio",
+      "title": "Create subtitles & clean audio",
+      "summary": "Free tools, models, and workflows tagged for transcription, SRT captions, speech cleanup, and audio.",
+      "caveat": "Quality and language accuracy vary by recording noise and model size; verify exported captions before client delivery.",
+      "rule": {
+        "any": [
+          { "field": "tags", "op": "includes_any", "value": ["subtitles", "transcription", "srt", "whisper", "noise-removal", "voice-cleanup", "audio", "ai-audio"] },
+          { "field": "categories", "op": "includes_any", "value": ["audio", "transcription", "voice"] }
+        ]
+      }
+    },
+    {
+      "slug": "ai-video-filmmaking",
+      "title": "Make AI videos & filmmaking",
+      "summary": "Open-weight video models, editors, storyboarding tools, and tutorials for video creation.",
+      "caveat": "Local video generation often needs a dedicated GPU; use Kdenlive, Shotcut, or free web tiers on standard laptops or phones.",
+      "rule": {
+        "any": [
+          { "field": "tags", "op": "includes_any", "value": ["ai-video", "video-generation", "text-to-video", "image-to-video", "video-editing", "filmmaking"] },
+          { "field": "categories", "op": "includes_any", "value": ["video-generation", "ai-video", "filmmaking", "video-editing"] }
+        ]
+      }
+    },
+    {
+      "slug": "build-first-ai-agent",
+      "title": "Build your first AI agent & automation",
+      "summary": "Agent frameworks, MCP servers, workflow engines, and automation starter kits.",
+      "caveat": "Hosted LLM calls used inside agents may require your own API key or local Ollama runtime.",
+      "rule": {
+        "any": [
+          { "field": "tags", "op": "includes_any", "value": ["ai-agents", "mcp", "model-context-protocol", "workflow-automation", "no-code", "n8n", "automation"] },
+          { "field": "categories", "op": "includes_any", "value": ["ai-agents", "automation", "mcp"] }
+        ]
+      }
+    }
+  ]
+}

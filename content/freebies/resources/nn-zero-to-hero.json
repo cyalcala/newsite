@@ -1,0 +1,102 @@
+{
+  "stable_id": "github:karpathy/nn-zero-to-hero",
+  "slug": "nn-zero-to-hero",
+  "title": "Neural Networks: Zero to Hero",
+  "summary": "MIT-licensed lecture code and notebooks by Andrej Karpathy building neural networks and GPT from micrograd upward.",
+  "canonical_url": "https://github.com/karpathy/nn-zero-to-hero",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "karpathy",
+    "url": "https://github.com/karpathy"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn"
+  ],
+  "categories": [
+    "deep-learning",
+    "ai-fundamentals"
+  ],
+  "tags": [
+    "karpathy",
+    "backpropagation",
+    "gpt",
+    "mit"
+  ],
+  "use_cases": [
+    "Learn backpropagation and transformers from first principles",
+    "Follow free companion video lectures"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "students",
+    "engineers",
+    "researchers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/karpathy/nn-zero-to-hero/blob/master/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": "MIT",
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/karpathy/nn-zero-to-hero/blob/master/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_or_notebooks"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:46.773Z",
+    "evidence_urls": [
+      "https://github.com/karpathy/nn-zero-to-hero",
+      "https://github.com/karpathy/nn-zero-to-hero/blob/master/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:46.773Z",
+  "upstream_updated_at": "2024-08-18T12:16:26Z",
+  "first_published_at": "2026-11-28T03:16:46.773Z",
+  "updated_at": "2026-11-28T03:16:46.773Z",
+  "metrics": {
+    "github_stars": 26055,
+    "forks": 3780,
+    "archived": false,
+    "last_push_at": "2024-08-18T12:16:26Z"
+  },
+  "rank": {
+    "score": 95,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

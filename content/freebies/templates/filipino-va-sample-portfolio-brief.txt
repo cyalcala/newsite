@@ -1,0 +1,49 @@
+AI Freebies River — Sample Portfolio Project Brief (Original River Template)
+Version: 1.0.0
+Date: 2026-11-28
+License Notice: owner-approved (CC-BY-4.0, 2026-11-29)
+Author: Cyrus Alcala (AI Freebies River Editorial)
+
+========================================================================
+PURPOSE
+========================================================================
+Use this brief to create an honest, self-directed sample deliverable for
+your VA or operations portfolio WITHOUT inventing fake clients, fake
+income claims, or exposing real employer/client data.
+
+Label every portfolio piece clearly as:
+"Self-directed sample project (built for demonstration)"
+
+========================================================================
+TEMPLATE (FILL IN {{PLACEHOLDERS}})
+========================================================================
+Project Title: {{project_title}}
+Role Demonstrated: {{target_role}} (e.g., Executive VA / Operations Assistant / Content Ops)
+Date Completed: {{completion_date}}
+Tools Used (All Free / Open Tier): {{tools_used}}
+
+1. Problem Statement
+   - Scenario: {{realistic_business_bottleneck}}
+   - Example: "A small online shop receives 25 repetitive customer inquiries
+     per week and has no documented FAQ or inbox triage SOP."
+
+2. Process & Workflow Built
+   - Step 1 (Intake): {{intake_method}}
+   - Step 2 (Deterministic Check / Template): {{template_or_checklist}}
+   - Step 3 (Human Review & Output): {{final_deliverable}}
+
+3. Sample Output Included
+   - Attach 1 anonymized SOP document (Markdown or PDF)
+   - Attach 1 clean tracking sheet or Notion/Airtable template screenshot
+   - Attach 1 before/after workflow diagram (plain text or free canvas)
+
+4. Honest Limitations & Scope
+   - Explicitly note what was tested locally vs. what would require
+     client-specific credentials or live inbox integration.
+
+========================================================================
+NEXT STEP
+========================================================================
+Once you have 2-3 clear sample deliverables, browse verified remote
+opportunities directly on VA Freelance Hub:
+https://remotejobs-ph.pages.dev/

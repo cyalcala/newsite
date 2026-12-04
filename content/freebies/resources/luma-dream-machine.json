@@ -1,0 +1,100 @@
+{
+  "stable_id": "curated:luma-dream-machine",
+  "slug": "luma-dream-machine",
+  "title": "Luma Dream Machine",
+  "summary": "Cloud AI video and keyframe generator with a limited non-commercial free tier usable from a phone browser.",
+  "canonical_url": "https://lumalabs.ai/app",
+  "source_id": "curated_creative_web",
+  "contributor": {
+    "name": "Luma AI",
+    "url": "https://lumalabs.ai/app"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "ai-video"
+  ],
+  "tags": [
+    "luma",
+    "dream-machine",
+    "ai-video",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Generate keyframe-to-keyframe camera motion shots in browser",
+    "Test lighting and lens prompts on mobile"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "filmmakers"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "Account required; free tier limits monthly generations, resolution, and commercial usage.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free tier available for non-commercial testing; paid tiers add priority and commercial rights.",
+    "region": null,
+    "free_portion": "Monthly free-tier generations at standard priority with watermark.",
+    "upsell": "Lite, Plus, and Unlimited subscriptions.",
+    "evidence_url": "https://lumalabs.ai/app"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Free and Lite plan generations are for personal use and carry a watermark. Upgrading does not remove this watermark or grant rights retroactively.",
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://lumalabs.ai/learning-hub/licensing"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-29T09:33:31.404Z",
+    "evidence_urls": [
+      "https://lumalabs.ai/app",
+      "https://lumalabs.ai/learning-hub/licensing"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:23.846Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:23.846Z",
+  "updated_at": "2026-11-28T03:16:23.846Z",
+  "metrics": null,
+  "rank": {
+    "score": 85,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "cinematic-video-prompt-toolkit"
+    ],
+    "tracks": [
+      "ai-filmmaking"
+    ],
+    "lab": [
+      "budget-planner"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

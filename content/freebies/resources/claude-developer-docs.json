@@ -1,0 +1,96 @@
+{
+  "stable_id": "curated:claude-developer-docs",
+  "slug": "claude-developer-docs",
+  "title": "Claude Developer Documentation & Prompt Library",
+  "summary": "Open public reference guides for structured prompting, XML context framing, tool use, and evaluation.",
+  "canonical_url": "https://platform.claude.com/docs/en/home",
+  "source_id": "anthropic_learn",
+  "contributor": {
+    "name": "Anthropic",
+    "url": "https://platform.claude.com/docs/en/home"
+  },
+  "resource_type": "free_guide",
+  "journeys": [
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "prompts",
+    "mcp",
+    "developer-tools"
+  ],
+  "tags": [
+    "claude-docs",
+    "prompt-engineering",
+    "structured-outputs",
+    "mcp"
+  ],
+  "use_cases": [
+    "Reference clear system prompt, tool-use, and evaluation best practices",
+    "Browse structured output patterns"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "founders"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Documentation is completely open without an account; API calls require paid API credits.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Documentation and guides are free; API execution is billed separately.",
+    "region": null,
+    "free_portion": "Full documentation, prompt engineering guides, and architecture patterns.",
+    "upsell": null,
+    "evidence_url": "https://platform.claude.com/docs/en/home"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://platform.claude.com/docs/en/home"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:26.348Z",
+    "evidence_urls": [
+      "https://platform.claude.com/docs/en/home"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:26.348Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:26.348Z",
+  "updated_at": "2026-11-28T03:16:26.348Z",
+  "metrics": null,
+  "rank": {
+    "score": 91,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

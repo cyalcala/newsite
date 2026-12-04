@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "slug": "synthetic-starter-kit",
+  "title": "Synthetic Starter Kit",
+  "summary": "Step-by-step synthetic kit fixture testing active, withdrawn, and missing resource parity.",
+  "goal": "Validate kit rendering, eligibility parity, and copyable prompt panels.",
+  "audience": ["beginners", "virtual-assistants"],
+  "journeys": ["learn", "earn"],
+  "prerequisites": ["Browser access"],
+  "editorial_origin": "editorial",
+  "authored_by": "Cyrus Alcala",
+  "update_policy": {
+    "cadence": "monthly",
+    "last_reviewed_at": "2026-11-28T00:00:00Z"
+  },
+  "resource_choices": [
+    {
+      "stable_id": "curated:ph-va-guide",
+      "role_in_kit": "Core VA fundamentals guide",
+      "why_chosen": "Phone-friendly and zero account required",
+      "fallback_alternative": null
+    },
+    {
+      "stable_id": "curated:old-clip-tool",
+      "role_in_kit": "Withdrawn reference parity test",
+      "why_chosen": "Demonstrates honest degradation when withdrawn",
+      "fallback_alternative": "Use Synthetic Video Toolkit instead"
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Start with free VA foundations",
+      "instruction": "Read the Practical AI Guide and inspect access terms.",
+      "resource_stable_ids": ["curated:ph-va-guide"],
+      "actionable_output": "Verified workflow checklist",
+      "next_action": "Move to step 2",
+      "phone_no_gpu_alternative": "Works directly in mobile browsers."
+    },
+    {
+      "step_number": 2,
+      "title": "Check unavailable reference handling",
+      "instruction": "Verify withdrawn or missing references degrade gracefully.",
+      "resource_stable_ids": ["curated:old-clip-tool", "curated:missing-ref"],
+      "actionable_output": "Fallback check complete",
+      "next_action": "Open AI Lab",
+      "phone_no_gpu_alternative": null
+    }
+  ],
+  "free_limitations": ["Self-hosted tools require local storage and CPU"],
+  "alternatives": [
+    {
+      "name": "Browser Prompt Sheet",
+      "stable_id": null,
+      "when_to_use": "When working solely from a phone",
+      "limitations": "Manual copy-paste workflow"
+    }
+  ],
+  "phone_no_gpu_options": [
+    {
+      "title": "Mobile browser workflow",
+      "stable_id": "curated:ph-va-guide",
+      "notes": "Runs in any phone browser without installation"
+    }
+  ],
+  "prompts": [
+    {
+      "id": "brief-check",
+      "title": "Project Scope Brief",
+      "prompt_text": "Summarize {{goal}} for {{audience}} in 3 bullets.",
+      "placeholders": [
+        {
+          "name": "goal",
+          "description": "Outcome to achieve",
+          "example": "produce a 30s product clip"
+        },
+        {
+          "name": "audience",
+          "description": "Target viewer",
+          "example": "small cafe owners"
+        }
+      ],
+      "example_input": "goal=produce a 30s product clip, audience=small cafe owners",
+      "example_output": "- Hook: morning pour\n- Demo: espresso shot\n- CTA: visit today",
+      "origin": "original_river"
+    }
+  ]
+}

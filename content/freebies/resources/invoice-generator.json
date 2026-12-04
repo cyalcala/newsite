@@ -1,0 +1,91 @@
+{
+  "stable_id": "curated:invoice-generator",
+  "slug": "invoice-generator",
+  "title": "Invoice Generator",
+  "summary": "A browser invoice maker that creates and downloads invoice PDFs with no signup required.",
+  "canonical_url": "https://invoice-generator.com/",
+  "source_id": "invoice_generator",
+  "contributor": {
+    "name": "Invoice Generator",
+    "url": "https://invoice-generator.com/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "earn"
+  ],
+  "categories": [
+    "freelancing",
+    "invoicing"
+  ],
+  "tags": [
+    "invoice",
+    "pdf",
+    "freelance",
+    "billing"
+  ],
+  "use_cases": [
+    "Send a first invoice to a client today",
+    "Make a receipt after payment"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "freelancers",
+    "virtual_assistants"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Optional sign-in for invoice history.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "FAQ: create and download invoice PDFs for free with no signup required.",
+    "region": null,
+    "free_portion": "Unlimited invoice PDFs without signup.",
+    "upsell": "Optional account features and online payments.",
+    "evidence_url": "https://invoice-generator.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://invoice-generator.com/"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": null,
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-12-04T08:04:08.000Z",
+    "evidence_urls": [
+      "https://invoice-generator.com/"
+    ]
+  },
+  "first_discovered_at": "2026-12-04T08:04:08.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-12-04T08:04:08.000Z",
+  "updated_at": "2026-12-04T08:04:08.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 0,
+    "reasons": [
+      "Publisher and free access checked; refinery computes the publication score."
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,98 @@
+{
+  "stable_id": "github:vllm-project/vllm",
+  "slug": "vllm",
+  "title": "vLLM",
+  "summary": "Apache-2.0 high-throughput, memory-efficient LLM inference and serving engine with PagedAttention.",
+  "canonical_url": "https://github.com/vllm-project/vllm",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "vllm-project",
+    "url": "https://github.com/vllm-project"
+  },
+  "resource_type": "repo",
+  "journeys": [
+    "build"
+  ],
+  "categories": [
+    "local-llm",
+    "serving"
+  ],
+  "tags": [
+    "vllm",
+    "inference-server",
+    "gpu",
+    "apache-2.0"
+  ],
+  "use_cases": [
+    "Serve open-weight models at high concurrency",
+    "Expose OpenAI-compatible GPU endpoints"
+  ],
+  "skill_level": "advanced",
+  "audience": [
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Apache-2.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/vllm-project/vllm/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "code": "Apache-2.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/vllm-project/vllm/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux"
+    ],
+    "hardware": "NVIDIA/AMD GPU server",
+    "gpu_required": true,
+    "phone_friendly": false,
+    "setup": "local_python_pkg"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:35.888Z",
+    "evidence_urls": [
+      "https://github.com/vllm-project/vllm",
+      "https://github.com/vllm-project/vllm/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:35.888Z",
+  "upstream_updated_at": "2026-11-28T03:15:52Z",
+  "first_published_at": "2026-11-28T03:16:35.888Z",
+  "updated_at": "2026-11-28T03:16:35.888Z",
+  "metrics": {
+    "github_stars": 97716,
+    "forks": 25391,
+    "archived": false,
+    "last_push_at": "2026-11-28T03:15:52Z"
+  },
+  "rank": {
+    "score": 93,
+    "reasons": [
+      "Verified Apache-2.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

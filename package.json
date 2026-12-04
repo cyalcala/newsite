@@ -5,11 +5,21 @@
   "private": true,
   "scripts": {
     "build": "node scripts/build-site.cjs",
-    "validate": "node scripts/validate-site.cjs",
+    "validate": "node scripts/validate-site.cjs && node scripts/validate-freebies.cjs",
+    "lint:css": "stylelint \"src/freebies/**/*.css\" --allow-empty-input",
+    "test": "node scripts/run-tests.cjs",
+    "test:e2e": "playwright test",
+    "lighthouse": "lhci autorun",
+    "river:ingest": "node river/cli.ts ingest",
+    "river:refine": "node river/cli.ts refine",
+    "river:publish": "node river/cli.ts publish",
+    "river:state": "node river/cli.ts state",
+    "river:export": "node river/cli.ts export-snapshot",
     "judge": "node scripts/judge.cjs",
     "test:jev": "node scripts/test-jev.cjs",
     "test:jev:offline": "node --test scripts/test-jev-offline.cjs",
-    "install:jev:codex": "node scripts/install-jev-codex.cjs"
+    "install:jev:codex": "node scripts/install-jev-codex.cjs",
+    "river:public-intake": "node river/public-intake.ts"
   },
   "dependencies": {
     "@typesafe-ai/sdk": "0.6.0"
@@ -18,6 +28,16 @@
     "node": ">=20"
   },
   "devDependencies": {
-    "wrangler": "^4.136.3"
+    "@axe-core/playwright": "4.14.1",
+    "@lhci/cli": "0.16.1",
+    "@libsql/client": "0.18.0",
+    "@playwright/test": "1.65.1",
+    "impeccable": "4.11.1",
+    "jsqr": "1.4.0",
+    "qrcode": "1.5.4",
+    "sharp": "0.35.5",
+    "stylelint": "18.1.0",
+    "stylelint-config-standard": "41.1.0",
+    "wrangler": "4.169.0"
   }
 }

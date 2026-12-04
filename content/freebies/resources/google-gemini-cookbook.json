@@ -1,0 +1,104 @@
+{
+  "stable_id": "github:google-gemini/cookbook",
+  "slug": "google-gemini-cookbook",
+  "title": "Google Gemini Cookbook",
+  "summary": "Apache-2.0 official notebooks and code examples for multimodal prompting, structured outputs, and tool calling.",
+  "canonical_url": "https://github.com/google-gemini/cookbook",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "google-gemini",
+    "url": "https://github.com/google-gemini"
+  },
+  "resource_type": "tutorial",
+  "journeys": [
+    "learn",
+    "build",
+    "create"
+  ],
+  "categories": [
+    "multimodal",
+    "prompts"
+  ],
+  "tags": [
+    "gemini",
+    "cookbook",
+    "multimodal",
+    "apache-2.0"
+  ],
+  "use_cases": [
+    "Learn multimodal video/audio prompting with Google AI Studio",
+    "Copy structured JSON output examples"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "engineers",
+    "creators",
+    "students"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Apache-2.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/google-gemini/cookbook/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "code": "Apache-2.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/google-gemini/cookbook/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "colab_or_local"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:48.439Z",
+    "evidence_urls": [
+      "https://github.com/google-gemini/cookbook",
+      "https://github.com/google-gemini/cookbook/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:48.439Z",
+  "upstream_updated_at": "2026-11-27T12:11:19Z",
+  "first_published_at": "2026-11-28T03:16:48.439Z",
+  "updated_at": "2026-11-28T03:16:48.439Z",
+  "metrics": {
+    "github_stars": 18015,
+    "forks": 2835,
+    "archived": false,
+    "last_push_at": "2026-11-27T12:11:19Z"
+  },
+  "rank": {
+    "score": 90,
+    "reasons": [
+      "Verified Apache-2.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

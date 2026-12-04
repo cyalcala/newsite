@@ -1,0 +1,93 @@
+{
+  "stable_id": "curated:freesound",
+  "slug": "freesound",
+  "title": "Freesound — collaborative database of CC-licensed sounds",
+  "summary": "Collaborative sound library run since 2005 from Universitat Pompeu Fabra. Each sound carries CC0, CC BY or CC BY-NC; BY requires credit and BY-NC excludes commercial use. Downloads require a registered, logged-in account.",
+  "canonical_url": "https://freesound.org/",
+  "source_id": "freesound",
+  "contributor": {
+    "name": "Freesound (Music Technology Group, UPF)",
+    "url": "https://freesound.org/"
+  },
+  "resource_type": "public_creator_resource",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "ai-audio"
+  ],
+  "tags": [
+    "sound-effects",
+    "creative-commons",
+    "cc0",
+    "audio-samples"
+  ],
+  "use_cases": [
+    "Find sounds for video, games and music",
+    "Check each sound licence before reuse"
+  ],
+  "skill_level": "all_levels",
+  "audience": [
+    "creators",
+    "musicians",
+    "video_editors"
+  ],
+  "access": {
+    "class": "genuinely_free_membership",
+    "limits": "Free account needed to download. Licence varies per sound (CC0 / CC BY 4.0 / CC BY-NC 4.0); credit is needed for BY and NC sounds cannot be used commercially. AI-training use is allowed only if each sound's licence is respected.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "No fee stated; some donations requested.",
+    "region": null,
+    "free_portion": "Sounds under CC0, CC BY and CC BY-NC licences.",
+    "upsell": null,
+    "evidence_url": "https://freesound.org/help/faq/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Per-sound CC0 / CC BY 4.0 / CC BY-NC 4.0 — commercial use depends on each sound's licence (the schema has no 'mixed' value)",
+    "commercial_use": "unknown",
+    "evidence_url": "https://freesound.org/help/faq/"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": "Web browser to search and download",
+    "gpu_required": false,
+    "phone_friendly": null,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-29T06:30:00.000Z",
+    "evidence_urls": [
+      "https://freesound.org/help/faq/"
+    ]
+  },
+  "first_discovered_at": "2026-11-29T06:30:00.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-29T06:30:00.000Z",
+  "updated_at": "2026-11-29T06:30:00.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 80,
+    "reasons": [
+      "FAQ states the three licences and the logged-in download rule",
+      "Mixed commercial terms disclosed (NC sounds excluded)",
+      "Link-only: no sounds mirrored"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

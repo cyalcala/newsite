@@ -1,0 +1,94 @@
+{
+  "stable_id": "curated:bens-bites",
+  "slug": "bens-bites",
+  "title": "Ben's Bites — AI newsletter archive",
+  "summary": "Substack newsletter on AI products and founders (publication states 119,000+ subscribers). In a 25-post archive sample on 2026-11-29 every post was marked audience 'everyone' (publicly readable).",
+  "canonical_url": "https://www.bensbites.com/",
+  "source_id": "bens_bites",
+  "contributor": {
+    "name": "Ben's Bites",
+    "url": "https://www.bensbites.com/"
+  },
+  "resource_type": "public_creator_resource",
+  "journeys": [
+    "learn",
+    "connect"
+  ],
+  "categories": [
+    "generative-ai",
+    "communities"
+  ],
+  "tags": [
+    "newsletter",
+    "ai-news",
+    "substack"
+  ],
+  "use_cases": [
+    "Follow AI product launches and commentary"
+  ],
+  "skill_level": "all_levels",
+  "audience": [
+    "beginners",
+    "builders",
+    "creators"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Newest 25 archive posts were all public (audience 'everyone') on 2026-11-29; whether a paid tier exists was not verified. Email subscription is optional for reading.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Reading public posts costs nothing; Substack subscribe form is by email.",
+    "region": null,
+    "free_portion": "Public newsletter posts on bensbites.com.",
+    "upsell": null,
+    "evidence_url": "https://www.bensbites.com/api/v1/archive?sort=new&limit=25"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "unknown",
+    "evidence_url": "https://substack.com/tos"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": "Web browser to read",
+    "gpu_required": false,
+    "phone_friendly": null,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-29T06:30:00.000Z",
+    "evidence_urls": [
+      "https://www.bensbites.com/",
+      "https://www.bensbites.com/api/v1/archive?sort=new&limit=25"
+    ]
+  },
+  "first_discovered_at": "2026-11-29T06:30:00.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-29T06:30:00.000Z",
+  "updated_at": "2026-11-29T06:30:00.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 78,
+    "reasons": [
+      "Archive endpoint returned HTTP 200 with 25/25 public posts",
+      "Link-only: article text is not copied",
+      "Commercial terms for content not stated on the publication page"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

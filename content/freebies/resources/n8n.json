@@ -1,0 +1,109 @@
+{
+  "stable_id": "github:n8n-io/n8n",
+  "slug": "n8n",
+  "title": "n8n",
+  "summary": "Source-available fair-code workflow automation platform with 400+ integrations and native AI agent nodes.",
+  "canonical_url": "https://github.com/n8n-io/n8n",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "n8n-io",
+    "url": "https://github.com/n8n-io"
+  },
+  "resource_type": "workflow",
+  "journeys": [
+    "build",
+    "earn"
+  ],
+  "categories": [
+    "automation",
+    "no-code",
+    "ai-agents"
+  ],
+  "tags": [
+    "n8n",
+    "workflow-automation",
+    "fair-code",
+    "ai-nodes"
+  ],
+  "use_cases": [
+    "Connect webhooks, sheets, email, and LLMs visually",
+    "Self-host internal business automations"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "founders",
+    "virtual_assistants",
+    "engineers"
+  ],
+  "access": {
+    "class": "source_available",
+    "limits": "Free to self-host for internal business use; selling hosted n8n or white-labeling is restricted.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Sustainable Use License v1.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/n8n-io/n8n/blob/master/LICENSE.md"
+  },
+  "license": {
+    "spdx": null,
+    "code": "Sustainable Use License v1.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "restricted",
+    "evidence_url": "https://github.com/n8n-io/n8n/blob/master/LICENSE.md"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "docker_self_hosted"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:40.191Z",
+    "evidence_urls": [
+      "https://github.com/n8n-io/n8n",
+      "https://github.com/n8n-io/n8n/blob/master/LICENSE.md"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:40.191Z",
+  "upstream_updated_at": "2026-11-28T02:43:28Z",
+  "first_published_at": "2026-11-28T03:16:40.191Z",
+  "updated_at": "2026-11-28T03:16:40.191Z",
+  "metrics": {
+    "github_stars": 212343,
+    "forks": 61690,
+    "archived": false,
+    "last_push_at": "2026-11-28T02:43:28Z"
+  },
+  "rank": {
+    "score": 94,
+    "reasons": [
+      "Verified upstream license file",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "no-code-automation-starter",
+      "filipino-starter-path"
+    ],
+    "tracks": [],
+    "lab": [
+      "stack-matcher"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

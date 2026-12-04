@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cyrusalcala.com/freebies/schemas/track.schema.json",
+  "title": "AI Freebies River Learning Track",
+  "description": "Frozen Contract C-2 schema for content/freebies/tracks/*.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "slug",
+    "title",
+    "summary",
+    "topic",
+    "journeys",
+    "skill_level",
+    "prerequisites",
+    "lessons",
+    "project",
+    "checklists",
+    "official_sources",
+    "limitations",
+    "next_actions",
+    "editorial_origin",
+    "last_reviewed_at"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 400
+    },
+    "topic": {
+      "type": "string",
+      "enum": [
+        "ai_filmmaking",
+        "automation",
+        "practical_ai_for_va",
+        "ai_agents_mcp",
+        "open_source_local_models",
+        "ai_for_small_business"
+      ]
+    },
+    "journeys": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": ["learn", "create", "build", "earn", "connect"]
+      }
+    },
+    "skill_level": {
+      "type": "string",
+      "enum": ["beginner", "intermediate", "advanced", "all_levels"]
+    },
+    "prerequisites": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "lessons": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "lesson_number",
+          "title",
+          "objective",
+          "duration_estimate",
+          "resource_stable_ids",
+          "official_sources",
+          "checklist"
+        ],
+        "properties": {
+          "lesson_number": { "type": "integer", "minimum": 1 },
+          "title": { "type": "string", "minLength": 1 },
+          "objective": { "type": "string", "minLength": 1 },
+          "duration_estimate": { "type": ["string", "null"] },
+          "resource_stable_ids": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 3 }
+          },
+          "official_sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["label", "url"],
+              "properties": {
+                "label": { "type": "string", "minLength": 1 },
+                "url": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                }
+              }
+            }
+          },
+          "checklist": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "phone_no_gpu_note": {
+            "type": ["string", "null"]
+          }
+        }
+      }
+    },
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "brief", "deliverables", "verification_checklist"],
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "brief": { "type": "string", "minLength": 1 },
+        "deliverables": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "verification_checklist": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "checklists": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "official_sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "url", "attribution"],
+        "properties": {
+          "label": { "type": "string", "minLength": 1 },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "attribution": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "next_actions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "href", "kind"],
+        "properties": {
+          "label": { "type": "string", "minLength": 1 },
+          "href": { "type": "string", "minLength": 1 },
+          "kind": {
+            "type": "string",
+            "enum": ["kit", "lab", "catalog", "external"]
+          }
+        }
+      }
+    },
+    "editorial_origin": {
+      "type": "string",
+      "enum": ["editorial", "automated_assisted"]
+    },
+    "last_reviewed_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

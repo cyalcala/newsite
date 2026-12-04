@@ -1,0 +1,63 @@
+{
+  "description": "Synthetic adversarial and edge-case vectors for M4 unit tests (never shipped).",
+  "xss_payloads": [
+    "<script>alert(1)</script>",
+    "\"><img src=x onerror=alert(1)>",
+    "</script><script>alert(2)</script>",
+    "' onmouseover='alert(1)"
+  ],
+  "unsafe_urls": [
+    "javascript:alert(1)",
+    "JAVASCRIPT:alert(1)",
+    "data:text/html,<script>alert(1)</script>",
+    "http://github.com/synthetic-org/repo",
+    "https://169.254.169.254/latest/meta-data/",
+    "https://127.0.0.1/admin",
+    "https://localhost/secret",
+    "https://user:pass@github.com/org/repo",
+    "//evil.invalid/path",
+    "/\\evil.invalid/path"
+  ],
+  "control_char_strings": [
+    "\u001b[31mRed ANSI\u001b[0m Tool",
+    "Null\u0000Byte\u0007Bell\u001fUnit"
+  ],
+  "traversal_slugs": [
+    "../../escape-dir",
+    "../outside",
+    "bad/slash",
+    "Upper_Case",
+    "a&b<c>\"d"
+  ],
+  "prototype_pollution_keys": [
+    "__proto__",
+    "constructor",
+    "prototype",
+    "toString",
+    "valueOf"
+  ],
+  "degraded_snapshot_meta": {
+    "schema_version": "1.0.0",
+    "catalog_version": 4,
+    "generated_at": "2026-11-28T03:00:00Z",
+    "last_success_at": null,
+    "last_attempt_at": "2026-11-28T03:00:00Z",
+    "pipeline_status": "stale",
+    "counts": {
+      "active": 0,
+      "fetched": null,
+      "observed": null,
+      "qualified": null,
+      "held": null,
+      "quarantined": null,
+      "withdrawn": 0,
+      "expired": 0,
+      "first_published": null,
+      "updated": null,
+      "replayed": null
+    },
+    "resources": [],
+    "unavailable": [],
+    "changes": []
+  }
+}

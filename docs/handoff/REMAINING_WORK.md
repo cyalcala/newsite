@@ -1,0 +1,64 @@
+# Remaining work
+
+## Review branch
+
+The local delivery and verification are recorded in [final review](../freebies/final-review.md). [Draft PR #1](https://github.com/cyalcala/newsite/pull/1) carries the build and evidence for review. Use its Checks tab for the hosted rerun.
+
+The owner-approved static launch is live on its own routes. [The deployment record](DEPLOYMENT_STATUS.md) preserves the Cloudflare version, checks and reason for keeping FRAME / FORM on Pages.
+
+## Owner release gate
+
+- Independently review visual quality, accessibility, source evidence and public portfolio claims. Approve template redistribution rights and check the QR code on physical phones.
+- With authorized credentials and confirmed allowance, run the [isolated rehearsal](../freebies/setup.md). Measure real account headroom and provider cost before deciding on a refresh cadence.
+- Consider merging the review branch or releasing a later update after the separate approval in [next steps](../freebies/NEXT_STEPS.md).
+
+## AI Pocket Guide · November 28, 2026
+
+The owner approved the guide for release and the public downloads passed verification. First-time visitor usefulness and willingness to share require real feedback.
+
+## River Field Kit · November 28, 2026
+
+Native install and launch were verified using a clean Chromium desktop profile. Physical iPhone/Android home-screen installation and observation of real visitors remain open.
+
+## Public resource library
+
+Observe the first scheduled editorial review and check retention of local intake state across environments. Verify corrections against the original public source before the next edition. Per-device and per-file testing of 77 third-party utilities is incomplete. The public PAKS profile identifies its community; a public price and syllabus could not be established. No paid teaching or hands-on coaching equivalence has been established. Production D1/Turso capacity, physical-device use and independent human sign-off remain open.
+
+## M1 follow-ups · 29 November 2026
+
+- Pexels (license and API terms) could not be fetched by any automated route (HTTP 403); verify manually before adding.
+- OpenRouter and Gemini free-tier limits change often; re-verify on a schedule. The OpenRouter list of `:free` models was 10 IDs on 29 November, while its pricing page said "25+"; no static model list is published.
+- Per-course cost on OpenAI Academy, the contents of Curious Refuge "Try Free", and whether Rundown guides need a login were not established.
+- `commercial_use: unknown` now applies to 94 records (83 existing: 77 utilities with no stated terms, five repositories with no declared licence, Hugging Face Spaces; plus eight new records whose publishers state no reuse terms on the pages read). It fell for none of the existing records; Mixkit, Freesound and Langflow docs were moved to `unknown` after review (per-item or unstated licences); ComfyUI docs states GPL-3.0 per the GitHub API. Owners need to confirm those terms with the publishers.
+- `zotero` upsell filled from zotero.org/storage (300 MB free; paid 2 GB/6 GB/unlimited). `drawio` (its page says "No Paywalls", Apache 2.0) and `datatalks-*` (READMEs say the courses are free; only ~$1-5 API credits mentioned) show no paid upsell on their pages, so no upsell was invented. Their unsupported `free_public_with_optional_paid` class was changed to `free_hosted_no_expiry` in M1 review round 3.
+- Schema has no `mixed` commercial_use value: Freesound, Mixkit and Langflow docs are `unknown` with explanatory licence text. Consider adding `mixed` to the schema in a later milestone.
+- The local lake was rebuilt, so the snapshot was merged with the prior one to keep original `first_published_at`, ranks and change history. A persistent lake would remove that step. The merge is committed as `scripts/regenerate-snapshot.cjs` + `scripts/merge-snapshot-history.cjs` and documented in `docs/freebies/snapshot-regeneration.md`.
+
+## M1 review round 3 · 29 November 2026
+
+- Fixed: `river/refine/classify.ts` capped `license.code/weights/content` at 80 characters (16 records lost text such as "Reuse rights not granted; link only."). Cap is now 400, the schema declares matching `maxLength` (spdx 80), and the snapshot was regenerated; a test compares content licence text to the snapshot.
+- 30 records with placeholder terms "Proprietary / Upstream Terms" and `commercial_use: allowed` were moved to `unknown` with text saying terms were not verified. No vendor terms pages were read, so none was upgraded. Owners should verify real terms (e.g. Notion, Loom, DaVinci Resolve, Google AI Studio, forum ToS) and restore `allowed` only with a cited clause. 33 further placeholder records remain (noncommercial_only/restricted/unknown) and also need real licence text.
+- 85 records had summary = use_cases[0] = free_portion verbatim. Summaries are now neutral descriptions (title-derived for the 77 McStumble tools; one-line product descriptions for 8 classics) and free_portion states the listing fact. Remaining gap: the 77 McStumble records still share identical `limits`/`cost_notes` text, `use_cases` are editorial example tasks not publisher claims, and per-tool descriptions from the publisher pages were not collected.
+- Not addressed (from challenger F2/F4): templated hardware strings ("Standard laptop/desktop (8 GB RAM)" x70, "Any modern phone or desktop browser" x55), identical content-level `rank.reasons`, and `canonical_url` trailing-slash normalisation in the snapshot.
+
+## After M2–M5 (current state)
+- Owner-approved open reuse (`CC0-1.0` original prompts, `CC-BY-4.0` original guides, `MIT` original templates) is now active (`authorization_status: "approved"`) across `content/freebies/templates/*`, `/freebies/data/licensing.json`, and `/freebies/about/`.
+- Effort bands remain estimates derived from setup/type/GPU fields rather than per-resource timed measurements (`effort.json` records 31 `unclassified_ids` rather than guessing).
+- `no-credit-card` collection remains deliberately narrow (1 verified match) because the catalog schema has no structured credit-card-required boolean; enrich via verified upstream evidence in future intake runs.
+- `alternatives.json` currently covers 21 editorial paid-tool comparisons; expand as new verified free catalog resources land.
+- Pexels remains excluded until manually verified. The cloud proxy denied access to Pexels and McStumble. The 77 McStumble records still share generic `limits`/`cost_notes`. Catalog v13 replaced two placeholder licences with GitHub Pages and MIT 6.S191 source evidence. The other 31 still await upstream clause verification.
+- E2E coverage: All 15 Chromium Playwright specs (`283/283` cases across `chromium-desktop` and `chromium-mobile` using system Google Chrome) passed on the final build; Firefox & WebKit browsers are not installed in this VM (`~/.cache/ms-playwright` absent) and await CI.
+- Deployment: `feat/freebies-river` pushed for Draft PR #1; Cloudflare Wrangler has no interactive auth token in this VM, so live Worker deployment (`ai-freebies-river-static`) requires running `docs/freebies/setup.md#publish-the-static-river` with owner Cloudflare credentials.
+
+## After the v15 source review
+
+The earlier Pexels exclusion, generic McStumble notes and missing licences for eight named services were addressed. Twenty-two records still carry a generic upstream licence label. Exact usage caps and hands-on coverage of every McStumble utility remain open. Physical-device testing, the first scheduled editorial run and provider headroom are separate verification items. See [the follow-up review](../freebies/antigravity-continuation.md).
+
+
+## After the mathematics-first hardening
+
+- Owner release actions are listed in the [MATH_HANDOFF release checklist](../freebies/MATH_HANDOFF.md#release-checklist-owner-approval-required).
+- The GitHub fetcher now enforces registry rate budgets. A cross-run hourly request ledger is still open.
+- Retention pruning is not scheduled.
+- Pexels terms refuse automated fetches and need a manual re-check.
+- Catalog v17 added records for technical writing, hosting and APIs, marketing, freelancing, agents and AI filmmaking. Workflows and templates is still thin, because no template gallery stated its free status clearly enough.

@@ -1,0 +1,99 @@
+{
+  "stable_id": "curated:ai-automation-agency-hub",
+  "slug": "ai-automation-agency-hub",
+  "title": "AI Automation Agency Hub (Morningside / Liam Ottley on Skool)",
+  "summary": "Approval-gated free private Skool community by Morningside Education / Liam Ottley (external Skool account required; AAA Accelerator upsell).",
+  "canonical_url": "https://www.skool.com/learn-ai/about",
+  "source_id": "skool_morningside",
+  "contributor": {
+    "name": "Morningside Education / Liam Ottley",
+    "url": "https://www.skool.com/learn-ai/about"
+  },
+  "resource_type": "free_community",
+  "journeys": [
+    "connect",
+    "earn"
+  ],
+  "categories": [
+    "communities",
+    "automation",
+    "agency-ops"
+  ],
+  "tags": [
+    "liam-ottley",
+    "skool",
+    "approval-gated",
+    "automation"
+  ],
+  "use_cases": [
+    "Connect with AI automation builders and freelance service operators",
+    "Access free introductory resources if approved"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "founders",
+    "freelancers",
+    "virtual_assistants"
+  ],
+  "access": {
+    "class": "application_gated_free",
+    "limits": "Free private approval-gated Skool group; external Skool account and join application required; acceptance is not guaranteed.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free upon application approval; paid AAA Accelerator program is a separate upsell.",
+    "region": null,
+    "free_portion": "Free community discussions and starter classroom items after approval.",
+    "upsell": "AAA Accelerator paid mentorship/program.",
+    "evidence_url": "https://www.skool.com/learn-ai/about"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://www.skool.com/learn-ai/about"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:30.678Z",
+    "evidence_urls": [
+      "https://www.skool.com/learn-ai/about"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:30.678Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:30.678Z",
+  "updated_at": "2026-11-28T03:16:30.678Z",
+  "metrics": null,
+  "rank": {
+    "score": 84,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "filipino-starter-path"
+    ],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

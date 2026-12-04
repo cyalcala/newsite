@@ -1,0 +1,95 @@
+{
+  "stable_id": "curated:kling-ai",
+  "slug": "kling-ai",
+  "title": "Kling AI",
+  "summary": "Cloud AI image-to-video and text-to-video platform offering limited renewing free credits in browser.",
+  "canonical_url": "https://kling.ai/",
+  "source_id": "curated_creative_web",
+  "contributor": {
+    "name": "Kling AI",
+    "url": "https://kling.ai/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create"
+  ],
+  "categories": [
+    "ai-video"
+  ],
+  "tags": [
+    "kling",
+    "ai-video",
+    "image-to-video",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Generate short motion clips from still product photography",
+    "Experiment with camera motion presets on mobile"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "filmmakers"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "Account required; free tier grants capped daily/monthly credits with watermarked output and queue waits.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free credits renew under account rules; paid memberships remove watermarks and speed queues.",
+    "region": null,
+    "free_portion": "Limited free generation credits in browser/mobile web.",
+    "upsell": "Standard, Pro, and Premier credit memberships.",
+    "evidence_url": "https://kling.ai/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "restricted",
+    "evidence_url": "https://kling.ai/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:24.050Z",
+    "evidence_urls": [
+      "https://kling.ai/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:24.050Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:24.050Z",
+  "updated_at": "2026-11-28T03:16:24.050Z",
+  "metrics": null,
+  "rank": {
+    "score": 84,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": [
+      "budget-planner"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

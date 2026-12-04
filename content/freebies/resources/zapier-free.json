@@ -1,0 +1,100 @@
+{
+  "stable_id": "curated:zapier-free",
+  "slug": "zapier-free",
+  "title": "Zapier (Free Plan)",
+  "summary": "Hosted no-code automation connector offering 100 tasks/month and two-step Zaps on its free tier.",
+  "canonical_url": "https://zapier.com/",
+  "source_id": "curated_earn_web",
+  "contributor": {
+    "name": "Zapier",
+    "url": "https://zapier.com/"
+  },
+  "resource_type": "workflow",
+  "journeys": [
+    "earn",
+    "build"
+  ],
+  "categories": [
+    "automation",
+    "no-code"
+  ],
+  "tags": [
+    "zapier",
+    "no-code",
+    "webhooks",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Connect Gmail, Slack, Google Sheets, and Forms in simple 2-step Zaps",
+    "Prototype client automations before self-hosting"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "virtual_assistants",
+    "founders",
+    "freelancers"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "Free plan caps at 100 tasks/month and two-step Zaps; multi-step Zaps and webhooks require paid plans.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free plan available; paid plans start when multi-step logic or higher volume is needed.",
+    "region": null,
+    "free_portion": "100 tasks/month and unlimited two-step Zaps.",
+    "upsell": "Professional and Team paid subscriptions.",
+    "evidence_url": "https://zapier.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://zapier.com/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:27.160Z",
+    "evidence_urls": [
+      "https://zapier.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:27.160Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:27.160Z",
+  "updated_at": "2026-11-28T03:16:27.160Z",
+  "metrics": null,
+  "rank": {
+    "score": 88,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [
+      "no-code-automation-starter"
+    ],
+    "tracks": [],
+    "lab": [
+      "stack-matcher"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,0 +1,49 @@
+# AI Freebies River continuation
+
+Resume `cyalcala/newsite` on `feat/freebies-river`. The incoming checkpoint was `b90ca43eec629474bad70b8ae03feb104de3f4a2`. The earlier continuation sections instructing a redo of M5 and M2b are superseded by the commits at `2196aa5` and `277bea0`.
+
+1. Read [project status](PROJECT_STATE.md), [remaining work](REMAINING_WORK.md), [verification](VERIFICATION_STATUS.md), [architecture](ARCHITECTURE_DECISIONS.md) and [deployment](DEPLOYMENT_STATUS.md). The [Master Prompt v8 and amendments](ORIGINAL_REQUIREMENTS.md) preserve the original brief.
+2. Use the Node 22 line. `npm ci`, `npm run build`, `npm run validate`, `npm run lint:css`, `npm test`, and `npm run test:jev:offline` are the checkpoint commands. Run Playwright’s installed browser versions from its default cache or the environment’s configured path. [Test setup](../../TEST_READY.md) records the full matrix.
+3. [Local and production setup](../freebies/setup.md) describes the tested local D1 binding and the separate credentialed rehearsal. Keep proof from local tests separate from provider measurements. [The next steps](../freebies/NEXT_STEPS.md) record the owner’s review gate.
+4. Keep an ordinary fast-forward feature branch checkpoint and a draft PR. Treat preview, merge, production deployment, DNS, billing and third-party changes as separate owner decisions.
+5. The static River is live. Use the [scoped static release](../freebies/setup.md#publish-the-static-river) for an approved update. The current studio Pages build comes from `6bbf335` and is unavailable in this checkout.
+
+## AI Pocket Guide · November 28, 2026
+
+The AI Pocket Guide is live from the reviewed branch. See DEPLOYMENT_STATUS.md for the verified release and rollback versions. Review the downloadable PDF or open the HTML inside the ZIP. For editorial updates, edit src/freebies/pocket/cards.json and run node scripts/export-pocket-guide.cjs with Playwright Chromium and zip available, then rebuild and validate.
+
+## River Field Kit · November 28, 2026
+
+Field Kit source lives in src/freebies/toolkit. The ordinary site build generates the manifests, worker and self-contained HTML files. The .txt download URLs serve an HTML filename via Content-Disposition. Run tests/e2e/field-kit.spec.mjs for editable inputs, exports, manifests and offline behavior.
+
+## Public resource library
+
+See [the market review](../freebies/public-offer-research.md) and [library verification](../freebies/library-verification.md). For recurring review use Node 22 and run `npm run river:public-intake` from the repository root with outbound HTTPS available. Retain .river-local/public-intake/history.sqlite between runs. The command prints review candidates and reserves at most one attempt per seven days. On failure inspect the recorded reason. Re-review changed source terms before editing their fingerprint. For approved new candidates add editorial records, use the documented ingest/refine/publish/export sequence and compare the last known good snapshot before proposing publication. A weekly editorial task was registered separately. The database-backed production scheduler needs the existing provider rehearsal.
+
+Continue from catalog version 3 and the live deployment in DEPLOYMENT_STATUS.md. The public evidence export is at /freebies/data/usefulness.json. Use the 28 November library evidence as the baseline for future source and accessibility reviews.
+
+## Dedicated environment handoff
+
+Use the [dedicated environment guide](DEDICATED_ENVIRONMENT.md) for the GitHub checkout, offline backup restore, verification baseline and restart commands.
+
+## Continuation checkpoint · November 29, 2026 (Snapshot v11)
+
+- **Branch & PR:** `feat/freebies-river` on `cyalcala/newsite` ([Draft PR #1](https://github.com/cyalcala/newsite/pull/1)), backup tag `river-handoff-2026-11-29`.
+- **Completed since Snapshot v3:**
+  - M1 primary-source ingestion + Snapshot `v11` (`262` active resources across `357` static pages, including `fullstack-deep-learning`, `openai-developers`, and `n8n-self-hosted-ai-starter-kit`).
+  - M2 effort modes, `12` declarative quick-win collections (`content/freebies/quick-wins.json`), `21` free-alternative comparisons (`alternatives.json`), transparent ranking (`ranking.config.json` with strict `validateRankingConfig` bounds), and all M2 challenger fixes.
+  - M3 `/freebies/filipino/` bilingual guide, Tagalog/Taglish search synonyms, Data-saver / Lite mode (`Save-Data` / `2g` auto-detect + persistent toggle), `no_account` / `no_code` / `commercial` / `local` catalog filters, and `Copy upstream address` detail action.
+  - M4 `/llms.txt`, `/freebies/llms.txt`, `/freebies/data/agent-index.json`, `/freebies/data/licensing.json` (`authorization_status: "approved"` for `CC0-1.0` prompts, `CC-BY-4.0` guides, `MIT` templates; `relicensing_permitted: false` on third-party entries), and `docs/freebies/agent-access.md`.
+  - M5 [`docs/freebies/competitive-intelligence.md`](../freebies/competitive-intelligence.md), updated [`docs/freebies/budget.md`](../freebies/budget.md), and `283/283` Chromium Playwright + Axe verification across all 15 `tests/e2e/*.spec.mjs` files.
+- **Remaining work for Codex:**
+  1. Run full 6-browser Playwright (`chromium`, `firefox`, `webkit`) + `tsc --noEmit` + Lighthouse CI in an environment with Playwright browsers and `typescript` installed.
+  2. Manually verify Pexels (`pexels.com`, returned HTTP 403 to automated fetches), upgrade the 33 placeholder-license records with cited upstream license clauses, and enrich per-tool `limits`/`cost_notes` across the 77 McStumble entries.
+  3. After owner review of PR #1, run the authenticated Cloudflare release (`docs/freebies/setup.md#publish-the-static-river`) for `ai-freebies-river-static` and run the isolated D1/Turso rehearsal before enabling scheduled automation.
+
+## Follow-up checkpoint · catalog v13
+
+Use the v13 snapshot for the next release review. GitHub Pages and MIT 6.S191 have source-backed licence notes. Snapshot regeneration preserves the weekly intake reservation database. See [verification status](VERIFICATION_STATUS.md) for the local release rehearsal and [remaining work](REMAINING_WORK.md) for source and provider checks.
+
+## Follow-up checkpoint · catalog v15
+
+Pexels is a link-only resource, Pika’s listing was withdrawn after a free-access correction, and all 77 McStumble utilities now have individual format, usage or output notes. For source decisions and the release evidence, see [the follow-up review](../freebies/antigravity-continuation.md). Root `/llms.txt` remains part of the separate studio deployment.

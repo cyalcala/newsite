@@ -1,0 +1,96 @@
+{
+  "stable_id": "curated:learn-prompting",
+  "slug": "learn-prompting",
+  "title": "Learn Prompting",
+  "summary": "Open-access prompt engineering written guide for beginners and practitioners, paired with optional paid courses.",
+  "canonical_url": "https://learnprompting.org/",
+  "source_id": "learn_prompting",
+  "contributor": {
+    "name": "Learn Prompting",
+    "url": "https://learnprompting.org/"
+  },
+  "resource_type": "free_guide",
+  "journeys": [
+    "learn",
+    "create"
+  ],
+  "categories": [
+    "prompts",
+    "curricula"
+  ],
+  "tags": [
+    "prompt-engineering",
+    "beginner-friendly",
+    "guide"
+  ],
+  "use_cases": [
+    "Learn structured prompting fundamentals and defensive prompt design",
+    "Read mobile-friendly lessons"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "beginners",
+    "students",
+    "virtual_assistants",
+    "creators"
+  ],
+  "access": {
+    "class": "free_public_with_optional_paid",
+    "limits": "Core written curriculum is free; certified courses and tracks on the platform are paid.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Open guide sections are free; paid membership unlocks full courses and certs.",
+    "region": null,
+    "free_portion": "Public prompt engineering guide articles and examples.",
+    "upsell": "Learn Prompting Plus / paid certification courses.",
+    "evidence_url": "https://learnprompting.org/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://learnprompting.org/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:25.701Z",
+    "evidence_urls": [
+      "https://learnprompting.org/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:25.701Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:25.701Z",
+  "updated_at": "2026-11-28T03:16:25.701Z",
+  "metrics": null,
+  "rank": {
+    "score": 86,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

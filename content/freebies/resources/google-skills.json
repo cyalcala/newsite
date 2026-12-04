@@ -1,0 +1,96 @@
+{
+  "stable_id": "curated:google-skills",
+  "slug": "google-skills",
+  "title": "Google Skills (Cloud & AI Learning Paths)",
+  "summary": "Google Cloud training portal with free introductory generative AI modules and optional paid hands-on lab tiers.",
+  "canonical_url": "https://www.skills.google/",
+  "source_id": "google_ai",
+  "contributor": {
+    "name": "Google Cloud",
+    "url": "https://www.skills.google/"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "generative-ai",
+    "cloud"
+  ],
+  "tags": [
+    "google-skills",
+    "vertex-ai",
+    "gemini",
+    "learning-paths"
+  ],
+  "use_cases": [
+    "Study Introduction to Generative AI and Responsible AI modules",
+    "Follow structured cloud AI learning paths"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "students",
+    "engineers",
+    "beginners"
+  ],
+  "access": {
+    "class": "free_public_with_optional_paid",
+    "limits": "Free Google account required; introductory reading/video modules are free while hands-on Qwiklabs sandboxes may require lab credits.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Video/quiz modules on intro AI paths are free; hands-on cloud labs can require paid credits or developer program allowances.",
+    "region": null,
+    "free_portion": "Foundational Generative AI video courses and skill badges.",
+    "upsell": "Paid Google Cloud Skills Boost monthly subscription or lab credits.",
+    "evidence_url": "https://www.skills.google/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "noncommercial_only",
+    "evidence_url": "https://www.skills.google/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or desktop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:25.900Z",
+    "evidence_urls": [
+      "https://www.skills.google/"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:25.900Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-28T03:16:25.900Z",
+  "updated_at": "2026-11-28T03:16:25.900Z",
+  "metrics": null,
+  "rank": {
+    "score": 87,
+    "reasons": [
+      "Verified live HTTP 200 public access",
+      "Clear disclosure of free tier and account requirements"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

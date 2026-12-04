@@ -1,0 +1,15 @@
+body.river-case .brand small,
+body.river-case .page-intro .label {
+  color: var(--ink-secondary);
+}
+
+body.river-case .footer-name {
+  display: none;
+}
+
+body.river-case .reading-grid aside > .text-link {
+  display: flex;
+  width: fit-content;
+  min-height: 28px;
+  align-items: center;
+}

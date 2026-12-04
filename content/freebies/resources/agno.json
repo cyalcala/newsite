@@ -1,0 +1,100 @@
+{
+  "stable_id": "github:agno-agi/agno",
+  "slug": "agno",
+  "title": "Agno",
+  "summary": "Apache-2.0 lightweight Python framework for building multi-modal agents with memory, knowledge, and tools.",
+  "canonical_url": "https://github.com/agno-agi/agno",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "agno-agi",
+    "url": "https://github.com/agno-agi"
+  },
+  "resource_type": "repo",
+  "journeys": [
+    "build"
+  ],
+  "categories": [
+    "ai-agents",
+    "mcp"
+  ],
+  "tags": [
+    "agno",
+    "python-agents",
+    "mcp",
+    "apache-2.0"
+  ],
+  "use_cases": [
+    "Create fast low-overhead Python agents",
+    "Connect MCP servers and local Ollama models"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Apache-2.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/agno-agi/agno/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "code": "Apache-2.0",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/agno-agi/agno/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "local_python_pkg"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:44.189Z",
+    "evidence_urls": [
+      "https://github.com/agno-agi/agno",
+      "https://github.com/agno-agi/agno/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:44.189Z",
+  "upstream_updated_at": "2026-11-28T03:15:21Z",
+  "first_published_at": "2026-11-28T03:16:44.189Z",
+  "updated_at": "2026-11-28T03:16:44.189Z",
+  "metrics": {
+    "github_stars": 43325,
+    "forks": 6353,
+    "archived": false,
+    "last_push_at": "2026-11-28T03:15:21Z"
+  },
+  "rank": {
+    "score": 88,
+    "reasons": [
+      "Verified Apache-2.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

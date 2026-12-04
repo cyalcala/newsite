@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "version": "1.0.0",
+  "updated_at": "2026-11-28",
+  "license_notice": "owner-approved (MIT, 2026-11-29)",
+  "author": "Cyrus Alcala (AI Freebies River Editorial)",
+  "project_title": "15-Second Silent Product Story (3-Shot Template)",
+  "aspect_ratio": "9:16",
+  "notes": "Compatible with /freebies/lab/shot-list/ and /freebies/lab/template-validator/.",
+  "shots": [
+    {
+      "shot_number": 1,
+      "purpose": "Hook / Environment",
+      "shot_size": "Wide",
+      "camera_movement": "Slow horizontal pan left-to-right",
+      "duration_seconds": 4,
+      "subject": "{{location_and_atmosphere}}",
+      "lighting": "Natural morning window daylight",
+      "audio_cue": "Clean ambient room tone or soft acoustic bed",
+      "negative_prompt": "flicker, text overlay, abrupt cut, lens flare washout"
+    },
+    {
+      "shot_number": 2,
+      "purpose": "Hero Action / Product Detail",
+      "shot_size": "Macro close-up",
+      "camera_movement": "Gentle push-in",
+      "duration_seconds": 6,
+      "subject": "{{primary_product_or_craft_action}}",
+      "lighting": "Soft diffused side light with natural shadow falloff",
+      "audio_cue": "Tactile Foley sound (pour, click, rustle)",
+      "negative_prompt": "morphed geometry, warped fingers, synthetic gloss"
+    },
+    {
+      "shot_number": 3,
+      "purpose": "Resolution / Quiet Closing Frame",
+      "shot_size": "Medium",
+      "camera_movement": "Locked tripod static frame",
+      "duration_seconds": 5,
+      "subject": "{{finished_result_in_real_context}}",
+      "lighting": "Warm balanced fill light",
+      "audio_cue": "Room tone fade-out",
+      "negative_prompt": "hallucinated logos, illegible labels, sudden zoom"
+    }
+  ]
+}

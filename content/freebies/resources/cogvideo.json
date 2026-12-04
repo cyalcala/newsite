@@ -1,0 +1,105 @@
+{
+  "stable_id": "github:zai-org/CogVideo",
+  "slug": "cogvideo",
+  "title": "CogVideo & CogVideoX",
+  "summary": "Apache-2.0 text-to-video and image-to-video models with LoRA fine-tuning scripts.",
+  "canonical_url": "https://github.com/zai-org/CogVideo",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "zai-org",
+    "url": "https://github.com/zai-org"
+  },
+  "resource_type": "model",
+  "journeys": [
+    "create",
+    "build"
+  ],
+  "categories": [
+    "ai-video",
+    "open-weights"
+  ],
+  "tags": [
+    "cogvideox",
+    "text-to-video",
+    "lora",
+    "apache-2.0"
+  ],
+  "use_cases": [
+    "Fine-tune custom video styles",
+    "Generate 6-second experimental clips"
+  ],
+  "skill_level": "advanced",
+  "audience": [
+    "engineers",
+    "researchers",
+    "creators"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Apache-2.0 license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/zai-org/CogVideo/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0 (see model card)",
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/zai-org/CogVideo/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Dedicated GPU (8 GB+ VRAM recommended)",
+    "gpu_required": true,
+    "phone_friendly": false,
+    "setup": "local_python_weights"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:25.771Z",
+    "evidence_urls": [
+      "https://github.com/zai-org/CogVideo",
+      "https://github.com/zai-org/CogVideo/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:25.771Z",
+  "upstream_updated_at": "2025-11-04T11:19:04Z",
+  "first_published_at": "2026-11-28T03:16:25.771Z",
+  "updated_at": "2026-11-28T03:16:25.771Z",
+  "metrics": {
+    "github_stars": 13235,
+    "forks": 1403,
+    "archived": false,
+    "last_push_at": "2025-11-04T11:19:04Z"
+  },
+  "rank": {
+    "score": 86,
+    "reasons": [
+      "Verified Apache-2.0 license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [
+      "ai-filmmaking"
+    ],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

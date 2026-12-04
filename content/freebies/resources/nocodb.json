@@ -1,0 +1,106 @@
+{
+  "stable_id": "github:nocodb/nocodb",
+  "slug": "nocodb",
+  "title": "NocoDB",
+  "summary": "Source-available open-source Airtable alternative that turns any SQL database into a collaborative smart spreadsheet.",
+  "canonical_url": "https://github.com/nocodb/nocodb",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "nocodb",
+    "url": "https://github.com/nocodb"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "earn",
+    "build"
+  ],
+  "categories": [
+    "no-code",
+    "databases",
+    "va-tools"
+  ],
+  "tags": [
+    "nocodb",
+    "spreadsheet-db",
+    "no-code",
+    "sustainable-use"
+  ],
+  "use_cases": [
+    "Build client trackers and content calendars over Postgres/SQLite",
+    "Automate intake views without per-seat lock-in"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "virtual_assistants",
+    "founders",
+    "engineers"
+  ],
+  "access": {
+    "class": "source_available",
+    "limits": "Free for internal self-hosting and hosted free plan; commercial resale restricted.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under Functional Source / Sustainable Use License license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/nocodb/nocodb/blob/develop/LICENSE.md"
+  },
+  "license": {
+    "spdx": null,
+    "code": "Functional Source / Sustainable Use License",
+    "weights": null,
+    "content": null,
+    "commercial_use": "restricted",
+    "evidence_url": "https://github.com/nocodb/nocodb/blob/develop/LICENSE.md"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "docker_self_hosted"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-28T03:16:48.837Z",
+    "evidence_urls": [
+      "https://github.com/nocodb/nocodb",
+      "https://github.com/nocodb/nocodb/blob/develop/LICENSE.md"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:48.837Z",
+  "upstream_updated_at": "2026-11-28T02:56:05Z",
+  "first_published_at": "2026-11-28T03:16:48.837Z",
+  "updated_at": "2026-11-28T03:16:48.837Z",
+  "metrics": {
+    "github_stars": 65627,
+    "forks": 5144,
+    "archived": false,
+    "last_push_at": "2026-11-28T02:56:05Z"
+  },
+  "rank": {
+    "score": 88,
+    "reasons": [
+      "Verified upstream license file",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "no-code-automation-starter"
+    ],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

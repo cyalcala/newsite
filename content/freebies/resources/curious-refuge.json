@@ -1,0 +1,93 @@
+{
+  "stable_id": "curated:curious-refuge",
+  "slug": "curious-refuge",
+  "title": "Curious Refuge — AI filmmaking school (free newsletter, paid courses)",
+  "summary": "AI storytelling school describing itself as based in a working Hollywood studio. Courses are sold as a paid membership; the site offers a free weekly newsletter and a 'Try Free' entry whose terms were not detailed on the page.",
+  "canonical_url": "https://curiousrefuge.com/",
+  "source_id": "curious_refuge",
+  "contributor": {
+    "name": "Curious Refuge",
+    "url": "https://curiousrefuge.com/"
+  },
+  "resource_type": "public_creator_resource",
+  "journeys": [
+    "learn",
+    "create"
+  ],
+  "categories": [
+    "ai-video",
+    "generative-ai"
+  ],
+  "tags": [
+    "filmmaking",
+    "newsletter",
+    "paid-courses"
+  ],
+  "use_cases": [
+    "Follow a free weekly AI film news newsletter",
+    "Compare with paid course options before committing"
+  ],
+  "skill_level": "all_levels",
+  "audience": [
+    "creators",
+    "filmmakers"
+  ],
+  "access": {
+    "class": "freemium",
+    "limits": "Free: weekly newsletter sign-up ('Sign up for free'). Courses and coaching are in a paid membership with a 7-day happiness guarantee. What 'Try Free' includes was not stated on the home page, so it is not described here.",
+    "registration_required": true,
+    "account_required": null,
+    "cost_notes": "Membership pricing not captured; do not assume courses are free.",
+    "region": null,
+    "free_portion": "Weekly AI film news newsletter (email sign-up).",
+    "upsell": "Membership: courses, coaching, workshops, community.",
+    "evidence_url": "https://curiousrefuge.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Proprietary / Upstream Terms",
+    "commercial_use": "unknown",
+    "evidence_url": "https://curiousrefuge.com/"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": "Web browser to read",
+    "gpu_required": false,
+    "phone_friendly": null,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-29T06:30:00.000Z",
+    "evidence_urls": [
+      "https://curiousrefuge.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-29T06:30:00.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-29T06:30:00.000Z",
+  "updated_at": "2026-11-29T06:30:00.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 62,
+    "reasons": [
+      "Free portion limited to what the page names (newsletter)",
+      "Paid membership disclosed",
+      "Link-only; robots.txt blocks several AI crawlers so nothing is harvested"
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

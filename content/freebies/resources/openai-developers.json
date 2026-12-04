@@ -1,0 +1,99 @@
+{
+  "stable_id": "curated:openai-developers",
+  "slug": "openai-developers",
+  "title": "OpenAI Developers — Official Docs & llms.txt",
+  "summary": "Official OpenAI developer documentation covering APIs, Agents, tool calling, audio/voice, and machine-readable Markdown/llms.txt docs.",
+  "canonical_url": "https://developers.openai.com/",
+  "source_id": "openai_developers",
+  "contributor": {
+    "name": "OpenAI",
+    "url": "https://developers.openai.com/"
+  },
+  "resource_type": "free_guide",
+  "journeys": [
+    "build",
+    "learn"
+  ],
+  "categories": [
+    "documentation",
+    "ai-agents",
+    "apis"
+  ],
+  "tags": [
+    "openai",
+    "api-docs",
+    "ai-agents",
+    "llms-txt",
+    "tool-calling"
+  ],
+  "use_cases": [
+    "Read official guides for tool calling, structured outputs, and agent SDKs",
+    "Fetch Markdown or llms.txt documentation directly for coding agents"
+  ],
+  "skill_level": "all_levels",
+  "audience": [
+    "builders",
+    "engineers",
+    "students"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Documentation is free to read with no sign-in; calling OpenAI hosted API endpoints requires an API account and paid usage.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Reading documentation is free; API calls to OpenAI models are billed separately.",
+    "region": null,
+    "free_portion": "Public API overview, agent guides, Markdown doc exports, and llms.txt.",
+    "upsell": "OpenAI API token usage is billed per provider pricing.",
+    "evidence_url": "https://developers.openai.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Reuse terms not stated on landing page; link-only.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://developers.openai.com/"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": "Any modern web browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_docs"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-11-29T08:00:00.000Z",
+    "evidence_urls": [
+      "https://developers.openai.com/"
+    ]
+  },
+  "first_discovered_at": "2026-11-29T08:00:00.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-11-29T08:00:00.000Z",
+  "updated_at": "2026-11-29T08:00:00.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 81,
+    "reasons": [
+      "Official OpenAI developer portal verified HTTP 200",
+      "Free public docs with llms.txt support and no login",
+      "API calls require separate paid usage"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-agent-and-mcp-starter"
+    ],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

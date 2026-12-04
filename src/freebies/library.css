@@ -1,0 +1,80 @@
+.library-cover {
+  background: #edf6f5;
+}
+
+.library-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(18rem, 1fr);
+  gap: clamp(1.5rem, 6vw, 6rem);
+  align-items: center;
+}
+
+.library-intro h1 {
+  max-width: 16ch;
+  font-size: clamp(2.4rem, 4.8vw, 4.6rem);
+  line-height: 1.03;
+}
+
+.library-quote {
+  overflow: hidden;
+  color: #163e45;
+  background: #fff;
+  border: 1px solid #abcbca;
+  border-radius: 12px;
+}
+
+.library-quote img {
+  display: block;
+  width: 100%;
+  height: clamp(4.5rem, 9vw, 7.5rem);
+  object-fit: cover;
+}
+
+.library-quote > div {
+  padding: 1rem 1.3rem;
+}
+
+.library-quote h2 {
+  margin: 0.3rem 0 0.6rem;
+  font-size: 1.45rem;
+}
+
+.library-quote dl {
+  margin: 0;
+}
+
+.library-quote dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid #d1e2de;
+}
+
+.library-quote dd {
+  margin: 0;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.library-quote a,
+.library-download {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #145b6c;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.library-note {
+  margin: 0.4rem 0 1.3rem;
+}
+
+@media (width <= 680px) {
+  .library-intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.4rem;
+  }
+}

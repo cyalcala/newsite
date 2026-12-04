@@ -1,0 +1,110 @@
+{
+  "stable_id": "github:dair-ai/Prompt-Engineering-Guide",
+  "slug": "prompt-engineering-guide",
+  "title": "DAIR.AI Prompt Engineering Guide",
+  "summary": "MIT-licensed open-source reference guide covering zero-shot, few-shot, chain-of-thought, and RAG prompting.",
+  "canonical_url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "dair-ai",
+    "url": "https://github.com/dair-ai"
+  },
+  "resource_type": "free_guide",
+  "journeys": [
+    "learn",
+    "create"
+  ],
+  "categories": [
+    "prompts",
+    "curricula"
+  ],
+  "tags": [
+    "prompt-engineering",
+    "dair-ai",
+    "guide",
+    "mit"
+  ],
+  "use_cases": [
+    "Learn structured prompting patterns cleanly",
+    "Reference prompting research papers and examples"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "beginners",
+    "students",
+    "creators",
+    "educators"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/LICENSE.md"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": "MIT",
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/LICENSE.md"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_docs"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:46.381Z",
+    "evidence_urls": [
+      "https://github.com/dair-ai/Prompt-Engineering-Guide",
+      "https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/LICENSE.md"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:46.381Z",
+  "upstream_updated_at": "2026-03-11T20:09:13Z",
+  "first_published_at": "2026-11-28T03:16:46.381Z",
+  "updated_at": "2026-11-28T03:16:46.381Z",
+  "metrics": {
+    "github_stars": 80409,
+    "forks": 8795,
+    "archived": false,
+    "last_push_at": "2026-03-11T20:09:13Z"
+  },
+  "rank": {
+    "score": 93,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "cinematic-video-prompt-toolkit"
+    ],
+    "tracks": [
+      "ai-filmmaking"
+    ],
+    "lab": [
+      "prompt-builder"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

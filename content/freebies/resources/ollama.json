@@ -1,0 +1,110 @@
+{
+  "stable_id": "github:ollama/ollama",
+  "slug": "ollama",
+  "title": "Ollama",
+  "summary": "MIT-licensed local model runner to pull, quantize, and serve open-weight LLMs with an OpenAI-compatible API.",
+  "canonical_url": "https://github.com/ollama/ollama",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "ollama",
+    "url": "https://github.com/ollama"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build",
+    "create"
+  ],
+  "categories": [
+    "local-llm",
+    "offline-ai"
+  ],
+  "tags": [
+    "ollama",
+    "local-llm",
+    "offline",
+    "mit"
+  ],
+  "use_cases": [
+    "Run private open-weight models on laptop/desktop",
+    "Power local agents and coding tools offline"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "engineers",
+    "creators",
+    "beginners",
+    "founders"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free source code; local or cloud compute costs apply.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
+    "region": null,
+    "free_portion": "Public repository under MIT license.",
+    "upsell": null,
+    "evidence_url": "https://github.com/ollama/ollama/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/ollama/ollama/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "8–16 GB RAM (GPU optional)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "desktop_installer"
+  },
+  "event": null,
+  "verification": {
+    "level": "editorially_curated",
+    "last_verified_at": "2026-11-28T03:16:35.711Z",
+    "evidence_urls": [
+      "https://github.com/ollama/ollama",
+      "https://github.com/ollama/ollama/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-11-28T03:16:35.711Z",
+  "upstream_updated_at": "2026-11-27T21:07:02Z",
+  "first_published_at": "2026-11-28T03:16:35.711Z",
+  "updated_at": "2026-11-28T03:16:35.711Z",
+  "metrics": {
+    "github_stars": 188332,
+    "forks": 19246,
+    "archived": false,
+    "last_push_at": "2026-11-27T21:07:02Z"
+  },
+  "rank": {
+    "score": 96,
+    "reasons": [
+      "Verified MIT license",
+      "Active non-archived GitHub repository",
+      "Clear documentation and setup guidance"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-agent-and-mcp-starter"
+    ],
+    "tracks": [
+      "ai-agents-and-mcp"
+    ],
+    "lab": [
+      "stack-matcher"
+    ]
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}
