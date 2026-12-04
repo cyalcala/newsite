@@ -6,6 +6,7 @@ import { DatabaseSync } from 'node:sqlite';
 import { setTimeout as delay } from 'node:timers/promises';
 import { safeFetch } from './adapters/ssrf.ts';
 import { evaluateSourcePolicy } from './adapters/types.ts';
+import { loadReviewHistory, openReviewHistory, planDiscovery } from './discovery/plan.ts';
 import type { SourceEntry } from './shared/types.ts';
 
 const indexUrl = 'https://mcstumble.com/tools';
@@ -85,7 +86,23 @@ async function run() {
     const snapshot = JSON.parse(readFileSync('data/freebies/catalog.snapshot.json','utf8'));
     const known = snapshot.resources.filter((r: {source_id:string}) => r.source_id === source.source_id)
       .map((r: {canonical_url:string}) => r.canonical_url);
-    const report = {status:'review', observed_at:new Date(now).toISOString(), source:indexUrl, ...compareIndex(html, known)};
+    const report: Record<string, unknown> = {status:'review', observed_at:new Date(now).toISOString(), source:indexUrl, ...compareIndex(html, known)};
+    try {
+      const activeCounts = new Map<string, number>();
+      for (const resource of snapshot.resources as Array<{source_id:string}>) {
+        activeCounts.set(resource.source_id, (activeCounts.get(resource.source_id) ?? 0) + 1);
+      }
+      const historyDb = openReviewHistory('.river-local/discovery/history.sqlite');
+      try {
+        report.discovery_plan = planDiscovery(registry.sources, activeCounts, loadReviewHistory(historyDb), {
+          now: new Date(now), slots: 5, requestBudget: 40
+        });
+      } finally {
+        historyDb.close();
+      }
+    } catch (error) {
+      report.discovery_plan = {status:'review_required', reason:String(error)};
+    }
     db.prepare('UPDATE intake SET report=? WHERE attempt=?').run(JSON.stringify(report),now);
     console.log(JSON.stringify(report,null,2));
   } catch (error) {
