@@ -178,6 +178,11 @@ test.describe('Tier 3 — Pairwise Cross-Feature Integration', () => {
     const search = page.locator('main input[type="search"], main input[name="q"]').first();
     await search.focus();
     await search.fill('prompt');
+    // The search input is debounced (150 ms) and the clock is fake, so the filtered
+    // re-render would otherwise land during the poll fast-forward below and move the
+    // scroll position for reasons unrelated to version polling. Settle it first.
+    await page.clock.fastForward(200);
+    await expect(page).toHaveURL(/[?&]q=prompt(?:&|$)/);
     await page.evaluate(() => window.scrollTo(0, 320));
     const canScroll = await page.evaluate(() => document.documentElement.scrollHeight > window.innerHeight);
     const scrollY = await page.evaluate(() => window.scrollY);
