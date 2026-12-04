@@ -19,6 +19,7 @@ import type {
   SourceEntry,
   VerificationLevel
 } from '../shared/types.ts';
+import { createRequestSpacer, validateRateBudget } from './rate-budget.ts';
 import { safeFetch } from './ssrf.ts';
 import { evaluateSourcePolicy } from './types.ts';
 import type {
@@ -419,6 +420,22 @@ export class GitHubAdapter implements Adapter {
       };
     }
 
+    const budget = validateRateBudget(source.rate_budget);
+    if (!budget.ok) {
+      return {
+        adapterId: this.id,
+        sourceId: source.source_id,
+        status: 'blocked',
+        reason: budget.reason,
+        coverageNote: 'partitioned_sample_non_exhaustive',
+        fetched: 0,
+        observed: 0,
+        candidates: [],
+        errors: []
+      };
+    }
+    const beforeRequest = createRequestSpacer(budget.minIntervalMs, ctx.sleepFn);
+
     if (ctx.db) {
       await upsertSource(ctx.db, {
         sourceId: source.source_id,
@@ -439,7 +456,7 @@ export class GitHubAdapter implements Adapter {
     const perPage = Math.min(100, Math.max(1, ctx.perPage ?? 30));
     const maxPages = Math.max(
       1,
-      Math.min(ctx.maxPages ?? source.rate_budget.requests_per_run, source.rate_budget.requests_per_run)
+      Math.min(ctx.maxPages ?? budget.requestsPerRun, budget.requestsPerRun)
     );
 
     const cursorKey = `github:${source.source_id}:cursor`;
@@ -515,6 +532,7 @@ export class GitHubAdapter implements Adapter {
 
         let response: Response;
         try {
+          await beforeRequest();
           requestsMade += 1;
           response = await safeFetch(searchUrl, {
             method: 'GET',

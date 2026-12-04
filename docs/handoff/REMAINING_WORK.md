@@ -58,7 +58,7 @@ The earlier Pexels exclusion, generic McStumble notes and missing licences for e
 ## After the mathematics-first hardening
 
 - Owner release actions are listed in the [MATH_HANDOFF release checklist](../freebies/MATH_HANDOFF.md#release-checklist-owner-approval-required).
-- Per-adapter enforcement of `requests_per_hour` and `min_interval_seconds` is still open. Today only `public-intake.ts` and the discovery planner use the registry budgets.
+- The GitHub fetcher now enforces registry rate budgets. A cross-run hourly request ledger is still open.
 - Retention pruning is not scheduled.
 - Pexels terms refuse automated fetches and need a manual re-check.
-- The thinnest skill areas are freelancing and client ops, marketing, workflows and templates, and hosting and APIs.
+- Catalog v17 added records for technical writing, hosting and APIs, marketing, freelancing, agents and AI filmmaking. Workflows and templates is still thin, because no template gallery stated its free status clearly enough.

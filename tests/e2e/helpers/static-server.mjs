@@ -3,6 +3,7 @@ import fs from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import zlib from 'node:zlib';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -222,8 +223,23 @@ async function resolveFilePath(buildDir, decodedPathname) {
   return { status: 404, filePath: null, isDirectoryIndex: false };
 }
 
-export function createStaticServer({ buildDir = DEFAULT_BUILD_DIR } = {}) {
+// Production (Cloudflare) serves text assets with brotli/gzip. Lab runs such as Lighthouse opt in
+// with STATIC_COMPRESS=1 so measured transfer sizes match production; e2e runs stay uncompressed.
+const COMPRESSIBLE = /^(text\/|application\/(json|xml|javascript)|image\/svg\+xml)/;
+
+function pickEncoding(acceptEncoding) {
+  const value = String(acceptEncoding || '').toLowerCase();
+  if (/\bbr\b/.test(value)) return 'br';
+  if (/\bgzip\b/.test(value)) return 'gzip';
+  return null;
+}
+
+export function createStaticServer({
+  buildDir = DEFAULT_BUILD_DIR,
+  compress = process.env.STATIC_COMPRESS === '1'
+} = {}) {
   const resolvedBuildDir = path.resolve(buildDir);
+  const compressedCache = new Map();
   let headerRules = [];
   const headersFilePath = path.join(resolvedBuildDir, '_headers');
 
@@ -339,13 +355,27 @@ export function createStaticServer({ buildDir = DEFAULT_BUILD_DIR } = {}) {
         return;
       }
 
-      const body = await fs.readFile(filePath);
+      let body = await fs.readFile(filePath);
+      const extra = {};
+      const encoding = compress && COMPRESSIBLE.test(contentType) ? pickEncoding(req.headers['accept-encoding']) : null;
+      if (compress && COMPRESSIBLE.test(contentType)) extra.Vary = 'Accept-Encoding';
+      if (encoding) {
+        const key = `${encoding}:${filePath}:${etag}`;
+        let encoded = compressedCache.get(key);
+        if (!encoded) {
+          encoded = encoding === 'br' ? zlib.brotliCompressSync(body) : zlib.gzipSync(body, { level: 9 });
+          compressedCache.set(key, encoded);
+        }
+        body = encoded;
+        extra['Content-Encoding'] = encoding;
+      }
       res.writeHead(
         200,
         mergeHeaders({ 'Content-Type': contentType }, customHeaders, {
           'Content-Length': String(body.length),
           ETag: etag,
           'Last-Modified': stat.mtime.toUTCString(),
+          ...extra,
         })
       );
       res.end(method === 'HEAD' ? undefined : body);

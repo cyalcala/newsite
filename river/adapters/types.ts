@@ -51,6 +51,8 @@ export interface AdapterContext {
   queries?: string[];
   fetchMaxBytes?: number;
   fetchTtlDays?: number;
+  /** Injected wait used for request spacing (tests pass a no-op or recorder). */
+  sleepFn?: (ms: number) => Promise<void>;
 }
 
 export interface Adapter {
