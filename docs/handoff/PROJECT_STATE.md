@@ -57,3 +57,8 @@ Catalog v15 retains 262 active resources and one unavailable page. Pexels joined
 ## Direct resource access · 29 November
 
 The homepage, catalog and active resource pages offer an explicit publisher link. The catalog puts results before the expanded filter inventory and carries the homepage scene into discovery and details. Shareable River detail URLs still carry the full access and licence evidence.
+
+
+## 2026-12-04: mathematics-first hardening
+
+The branch adds fail-closed temporal, ranking, budget and suppression invariants with property and mutation tests. It also adds Lean proofs (`formal/lean`), a TLA+ model (`formal/tla`) and a non-fetching weekly discovery planner (`river/discovery/plan.ts`). The cron worker template now ships with publishing disabled. Nothing has been deployed. See [MATH_HANDOFF](../freebies/MATH_HANDOFF.md).

@@ -101,3 +101,8 @@ The [annotated follow-up](https://github.com/cyalcala/newsite/actions/runs/47240
 ## Public discovery connectivity
 
 The [manual discovery check](../freebies/setup.md#check-discovery-connectivity-on-github-actions) exercises River's HTTPS client from the hosted runner against GitHub public metadata and the McStumble robots endpoint. It checks source policy and response status and type, without opening local or remote databases. Save the run link when reviewing provider readiness. A passing result does not verify the scheduled index fetch or the isolated database rehearsal.
+
+
+## Mathematics-first hardening (2026-12-04)
+
+The RIVER-MATH-01..10 register, traceability matrix, Lean and TLA+ commands, LCP evidence and zero-cost audit are in [MATH_HANDOFF](../freebies/MATH_HANDOFF.md). The Lean suite has 37 machine-checked theorems. TLC checks the publication model, and its no-trigger model is a deliberate counterexample. `npm test` runs 220 tests. Production LCP in simulated mobile is 1.55–1.87 s.

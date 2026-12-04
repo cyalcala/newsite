@@ -9,7 +9,9 @@ workers_dev = false
 crons = ["0 */6 * * *"]
 
 [vars]
-RIVER_PUBLISH_ENABLED = "true"
+# Fail closed: unattended remote refresh stays OFF until the owner confirms shared
+# account headroom and cadence (see docs/freebies/MATH_HANDOFF.md, release checklist).
+RIVER_PUBLISH_ENABLED = "false"
 
 # Replace database_id with your provisioned Cloudflare D1 database UUID before deploying.
 [[d1_databases]]

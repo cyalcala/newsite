@@ -53,3 +53,12 @@ Observe the first scheduled editorial review and check retention of local intake
 ## After the v15 source review
 
 The earlier Pexels exclusion, generic McStumble notes and missing licences for eight named services were addressed. Twenty-two records still carry a generic upstream licence label. Exact usage caps and hands-on coverage of every McStumble utility remain open. Physical-device testing, the first scheduled editorial run and provider headroom are separate verification items. See [the follow-up review](../freebies/antigravity-continuation.md).
+
+
+## After the mathematics-first hardening
+
+- Owner release actions are listed in the [MATH_HANDOFF release checklist](../freebies/MATH_HANDOFF.md#release-checklist-owner-approval-required).
+- Per-adapter enforcement of `requests_per_hour` and `min_interval_seconds` is still open. Today only `public-intake.ts` and the discovery planner use the registry budgets.
+- Retention pruning is not scheduled.
+- Pexels terms refuse automated fetches and need a manual re-check.
+- The thinnest skill areas are freelancing and client ops, marketing, workflows and templates, and hosting and APIs.
