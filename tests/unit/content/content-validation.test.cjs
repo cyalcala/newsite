@@ -98,7 +98,7 @@ test('resources/*.json: >=100 schema-valid, eligible, default-visible, unique, h
 
   const resEntry = schemaIndex.byFile.get('resource.schema.json');
   const sourceMap = new Map(registry.sources.map((s) => [s.source_id, s]));
-  const evalNow = new Date('2026-11-28T04:00:00Z');
+  const evalNow = new Date('2026-11-30T00:00:00Z');
 
   const seenIds = new Set();
   const seenSlugs = new Set();

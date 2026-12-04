@@ -37,6 +37,24 @@ const ELIGIBLE_ACCESS_CLASSES = new Set(
   VALID_ACCESS_CLASSES.filter((c) => !EXCLUDED_ACCESS_CLASSES.has(c))
 );
 
+const REVIEW_TTL_DAYS = Object.freeze({
+  free_tier_limited: 30,
+  freemium: 30,
+  free_credits_expiring: 30,
+  free_trial: 30,
+  application_gated_free: 30,
+  time_limited_event: 30,
+  free_public_with_optional_paid: 30,
+  osi_open_source: 90,
+  source_available: 90,
+  personal_noncommercial: 90,
+  free_hosted_no_expiry: 90,
+  genuinely_free_membership: 90,
+  self_hosted_compute_cost: 90
+});
+
+const REVIEW_TTL_MS_PER_DAY = 86_400_000;
+
 const VALID_VERIFICATION_LEVELS = Object.freeze([
   'discovered',
   'source_verified',
@@ -407,6 +425,14 @@ function explainEligibility(resource, now = new Date()) {
     ) {
       reasons.push('unsafe_verification_evidence_urls');
     }
+    if (Number.isFinite(nowMs)) {
+      const lastVerifiedAt = resource.verification.last_verified_at;
+      if (typeof lastVerifiedAt !== 'string' || Number.isNaN(Date.parse(lastVerifiedAt))) {
+        reasons.push('missing_or_invalid_last_verified_at');
+      } else if (Date.parse(lastVerifiedAt) > nowMs + REVIEW_TTL_MS_PER_DAY) {
+        reasons.push('future_last_verified_at');
+      }
+    }
   }
 
   if (Array.isArray(resource.safety_flags) && resource.safety_flags.length > 0) {
@@ -427,13 +453,40 @@ function isDefaultCatalogVisible(resource, now = new Date()) {
   return explainEligibility(resource, now).defaultVisible;
 }
 
+function reviewDueAt(resource) {
+  if (!resource || typeof resource !== 'object' || Array.isArray(resource)) return null;
+  const accessClass = resource.access && resource.access.class;
+  if (typeof accessClass !== 'string' || !Object.prototype.hasOwnProperty.call(REVIEW_TTL_DAYS, accessClass)) {
+    return null;
+  }
+  const verification = resource.verification;
+  if (!verification || typeof verification !== 'object' || Array.isArray(verification)) return null;
+  const lastVerifiedAt = verification.last_verified_at;
+  if (typeof lastVerifiedAt !== 'string') return null;
+  const verifiedMs = Date.parse(lastVerifiedAt);
+  if (Number.isNaN(verifiedMs)) return null;
+  const ttlMs = REVIEW_TTL_DAYS[accessClass] * REVIEW_TTL_MS_PER_DAY;
+  return new Date(verifiedMs + ttlMs).toISOString();
+}
+
+function isReviewOverdue(resource, now = new Date()) {
+  const dueAt = reviewDueAt(resource);
+  if (dueAt === null) return true;
+  const nowMs = parseNowMs(now);
+  if (!Number.isFinite(nowMs)) return true;
+  return nowMs > Date.parse(dueAt);
+}
+
 module.exports = {
   VALID_ACCESS_CLASSES,
   ELIGIBLE_ACCESS_CLASSES,
   EXCLUDED_ACCESS_CLASSES,
   VALID_VERIFICATION_LEVELS,
+  REVIEW_TTL_DAYS,
   isSafePublicHttpsUrl,
   explainEligibility,
   isPublicEligible,
-  isDefaultCatalogVisible
+  isDefaultCatalogVisible,
+  reviewDueAt,
+  isReviewOverdue
 };

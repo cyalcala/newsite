@@ -230,7 +230,7 @@ export async function replayRefinery(
         expectedState: currentState,
         expectedPolicyVersion: currentPolicyVersion,
         expectedObservationSha256: observationHash,
-        lastVerifiedAt: classified.resource.verification.last_verified_at,
+        lastVerifiedAt: classified.resource.verification.last_verified_at || undefined,
         policyVersion: options.policyVersion,
         contentVersion,
         reason: nextReason,

@@ -189,21 +189,26 @@ export function scoreQualityRubric(
 
   // 5. Maintenance evidence (0..10)
   let maintenance = 0;
+  const maintenanceTimestamp = candidate.metrics?.last_push_at ?? candidate.upstream_updated_at ?? null;
   if (candidate.metrics?.archived === true) {
     maintenance = 0;
-  } else if (candidate.upstream_updated_at || candidate.metrics?.last_push_at) {
-    const ts = Date.parse(candidate.metrics?.last_push_at ?? candidate.upstream_updated_at ?? '');
-    if (Number.isFinite(ts) && Number.isFinite(nowMs)) {
+  } else if (maintenanceTimestamp) {
+    const ts = Date.parse(maintenanceTimestamp);
+    if (
+      Number.isFinite(ts) &&
+      Number.isFinite(nowMs) &&
+      ts <= nowMs + 86_400_000
+    ) {
       const ageDays = Math.max(0, (nowMs - ts) / 86_400_000);
       if (ageDays <= 30) maintenance = 10;
       else if (ageDays <= 90) maintenance = 8;
       else if (ageDays <= 180) maintenance = 5;
       else maintenance = 2;
     } else {
-      maintenance = 3;
+      maintenance = 2;
     }
   } else {
-    maintenance = 4;
+    maintenance = 2;
   }
 
   // 6. Ease of adoption (0..10)
@@ -379,7 +384,7 @@ export function classifyCandidate(
     license,
     verification: {
       level: verificationLevel,
-      last_verified_at: rawCandidate.verification?.last_verified_at ?? nowIso,
+      last_verified_at: rawCandidate.verification?.last_verified_at ?? '',
       evidence_urls: evidenceUrls
     }
   };
@@ -471,7 +476,7 @@ export function classifyCandidate(
     event: rawCandidate.event ?? null,
     verification: {
       level: verificationLevel,
-      last_verified_at: rawCandidate.verification?.last_verified_at ?? nowIso,
+      last_verified_at: rawCandidate.verification?.last_verified_at ?? '',
       evidence_urls: evidenceUrls
     },
     first_discovered_at: rawCandidate.first_discovered_at ?? nowIso,

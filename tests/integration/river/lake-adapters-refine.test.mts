@@ -207,6 +207,7 @@ test('Q1 & replay idempotency: concurrent sightings increment atomically; keyset
           summary: c1.summary,
           resourceType: c1.resource_type,
           accessClass: c1.access.class!,
+          seenAt: '2026-11-28T00:00:00Z',
           metadataJson: JSON.stringify(c1)
         }),
         recordSightingAndCandidate(db, {
@@ -218,6 +219,7 @@ test('Q1 & replay idempotency: concurrent sightings increment atomically; keyset
           summary: c1.summary,
           resourceType: c1.resource_type,
           accessClass: c1.access.class!,
+          seenAt: '2026-11-28T00:00:00Z',
           metadataJson: JSON.stringify(c1)
         }),
         recordSightingAndCandidate(db, {
@@ -229,6 +231,7 @@ test('Q1 & replay idempotency: concurrent sightings increment atomically; keyset
           summary: c1.summary,
           resourceType: c1.resource_type,
           accessClass: c1.access.class!,
+          seenAt: '2026-11-28T00:00:00Z',
           metadataJson: JSON.stringify(c1)
         })
       ]);
@@ -250,6 +253,7 @@ test('Q1 & replay idempotency: concurrent sightings increment atomically; keyset
           summary: ci.summary,
           resourceType: ci.resource_type,
           accessClass: ci.access.class!,
+          seenAt: '2026-11-28T00:00:00Z',
           metadataJson: JSON.stringify(ci)
         });
       }
@@ -332,6 +336,7 @@ test('Q2 & revalidation: expires ended events, withdraws free->paid_only, quaran
         accessClass: c.access.class!,
         discoveredAt: '2026-11-01T00:00:00Z',
         initialState: 'published',
+        seenAt: '2026-11-28T00:00:00Z',
         metadataJson: JSON.stringify(c)
       });
       await db.execute(
@@ -461,6 +466,7 @@ test('replayRefinery advancing now idempotency (published & unpublished) and rec
         accessClass: c.access.class!,
         discoveredAt: '2026-11-20T00:00:00Z',
         initialState: 'observed',
+        seenAt: '2026-11-28T00:00:00Z',
         metadataJson: JSON.stringify(c)
       });
     }
@@ -558,6 +564,7 @@ test('revalidateCandidates regressions: multi-batch keyset pagination, rejected 
         resourceType: cand.resource_type,
         accessClass: cand.access.class!,
         initialState: state,
+        seenAt: '2026-11-28T00:00:00Z',
         metadataJson: JSON.stringify(cand)
       });
       if (pubAt) {

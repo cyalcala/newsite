@@ -2,7 +2,7 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
-const { isPublicEligible, isSafePublicHttpsUrl } = require('../river/shared/eligibility.cjs');
+const { isPublicEligible, isSafePublicHttpsUrl, isReviewOverdue } = require('../river/shared/eligibility.cjs');
 
 const SCHEMA_FILES = [
   'catalog.snapshot.schema.json',
@@ -407,6 +407,7 @@ function validateFreebies(rootDir = path.resolve(__dirname, '..')) {
   const eligibleIds = new Set();
   const seenIds = new Set();
   const seenSlugs = new Set();
+  const reviewOverdue = [];
 
   if (snapshot && Array.isArray(snapshot.resources)) {
     if (snapshot.counts && snapshot.counts.active !== snapshot.resources.length) {
@@ -434,6 +435,9 @@ function validateFreebies(rootDir = path.resolve(__dirname, '..')) {
 
         if (!isPublicEligible(res, evalNow)) {
           issues.push(`${loc} (${res.stable_id || 'unknown'}): failed isPublicEligible()`);
+        }
+        if (res.status === 'active' && isReviewOverdue(res, evalNow)) {
+          reviewOverdue.push(res.slug);
         }
         if (!isSafePublicHttpsUrl(res.canonical_url)) {
           issues.push(`${loc}: canonical_url is not a safe https:// URL`);
@@ -575,6 +579,7 @@ function validateFreebies(rootDir = path.resolve(__dirname, '..')) {
     ok: issues.length === 0,
     schemasChecked: SCHEMA_FILES.length,
     activeResources: snapshot && Array.isArray(snapshot.resources) ? snapshot.resources.length : 0,
+    reviewOverdue,
     issues
   };
 }

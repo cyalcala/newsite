@@ -36,8 +36,9 @@ export function evaluateQuarantine(
     rejectTriggers.push('expired_access_class');
   }
 
+  const nowMs = typeof now === 'string' ? Date.parse(now) : now.getTime();
+
   if (candidate.event && candidate.event.ends_at != null) {
-    const nowMs = typeof now === 'string' ? Date.parse(now) : now.getTime();
     const endsMs = Date.parse(candidate.event.ends_at);
     if (!Number.isFinite(endsMs) || !Number.isFinite(nowMs) || endsMs <= nowMs) {
       rejectTriggers.push('event_expired');
@@ -74,6 +75,13 @@ export function evaluateQuarantine(
 
   if (candidate.metrics?.archived === true) {
     quarantineTriggers.push('upstream_archived');
+  }
+
+  const lastVerifiedAt = candidate.verification?.last_verified_at;
+  if (typeof lastVerifiedAt !== 'string' || Number.isNaN(Date.parse(lastVerifiedAt))) {
+    quarantineTriggers.push('missing_or_invalid_verification_timestamp');
+  } else if (Number.isFinite(nowMs) && Date.parse(lastVerifiedAt) > nowMs + 86_400_000) {
+    quarantineTriggers.push('future_verification_timestamp');
   }
 
   if (
