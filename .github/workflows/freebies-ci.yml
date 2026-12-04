@@ -9,9 +9,17 @@ on:
     branches:
       - main
   workflow_dispatch:
+    inputs:
+      mode:
+        description: Workflow to run
+        type: choice
+        options:
+          - verify
+          - discovery
+        default: verify
 
 concurrency:
-  group: freebies-ci-${{ github.ref }}
+  group: freebies-ci-${{ github.ref }}${{ inputs.mode == 'discovery' && '-discovery' || '' }}
   cancel-in-progress: true
 
 permissions:
@@ -20,6 +28,7 @@ permissions:
 jobs:
   verify:
     name: Audit, Lint, Test, Build & Validate
+    if: inputs.mode != 'discovery'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -55,7 +64,7 @@ jobs:
 
   browser:
     name: Playwright (${{ matrix.browser }})
-    if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.mode != 'discovery')
     runs-on: ubuntu-latest
     timeout-minutes: 25
     strategy:
@@ -83,3 +92,22 @@ jobs:
 
       - name: Verify browser behavior and accessibility
         run: npm run test:e2e -- --project=${{ matrix.browser }}-desktop --project=${{ matrix.browser }}-mobile --workers=2 --retries=0
+
+  discovery:
+    name: Public discovery connectivity
+    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'discovery'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Check approved source endpoints
+        run: node scripts/check-river-discovery.mjs

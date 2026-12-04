@@ -97,3 +97,7 @@ The [full browser run at `732fdb5`](https://github.com/cyalcala/newsite/actions/
 The [first follow-up run](https://github.com/cyalcala/newsite/actions/runs/47237459704) failed with a generic job exit code. Its failing test was unavailable from the accessible check metadata. Playwright now emits GitHub annotations alongside the console and HTML reports so test failures can be read directly on the check.
 
 The [annotated follow-up](https://github.com/cyalcala/newsite/actions/runs/47240209012) exceeded the 25-minute job limit. Pull requests and manual runs now verify Chromium, Firefox and WebKit in separate parallel jobs, with both desktop and mobile projects in each job. The build and repository verification job remains a separate check.
+
+## Public discovery connectivity
+
+The [manual discovery check](../freebies/setup.md#check-discovery-connectivity-on-github-actions) exercises River's HTTPS client from the hosted runner against GitHub public metadata and the McStumble robots endpoint. It checks source policy and response status and type, without opening local or remote databases. Save the run link when reviewing provider readiness. A passing result does not verify the scheduled index fetch or the isolated database rehearsal.

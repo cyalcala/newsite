@@ -18,6 +18,10 @@ npm run test:e2e
 
 To exercise D1 locally, add `--d1-config river/worker/wrangler.toml` to the publish, export and state commands. The catalog adapter then uses the Wrangler D1 emulator under `.river-local/d1-proxy`. Use a common lake/catalog pair for a run. The setup also works with the checked-in snapshot and zero database calls via `npm run build`.
 
+## Check discovery connectivity on GitHub Actions
+
+Open **AI Freebies River CI → Run workflow**, select the River branch, and choose **discovery**. The runner uses River's HTTP client to check GitHub public metadata and the McStumble robots endpoint. It reports one result per source. The check needs no provider credentials or package installation. It leaves the weekly intake history untouched. The scheduled index fetch and remote database rehearsal are separate checks.
+
 ## Owner-approved isolated production rehearsal
 
 1. Review the PR, actual desktop/mobile captures, QR slide, public case-study claims and permissions for redistribution. Confirm shared free-tier headroom for Pages, Workers, D1, Turso and any Actions schedule. Budget values in this repo are limits or estimates until measured in an isolated account or project.
