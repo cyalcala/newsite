@@ -37,6 +37,7 @@ export default defineConfig({
   },
   reporter: [
     ['list'],
+    ...(process.env.GITHUB_ACTIONS === 'true' ? [['github']] : []),
     ['html', { open: 'never', outputFolder: 'playwright-report' }],
   ],
   use: {
