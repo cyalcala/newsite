@@ -241,6 +241,7 @@ export async function runRiverCli(argv: readonly string[]): Promise<{ ok: boolea
         dryRun: args.dryRun,
         sourceRegistry: loadSourceRegistryMap(cfg.contentDir),
         validateResource: createResourceSchemaCheck(cfg.schemasDir),
+        leaseTtlSeconds: cfg.leaseTtlSeconds,
         now: nowIso
       });
       return { ok: result.status !== 'skipped_not_configured', data: result };

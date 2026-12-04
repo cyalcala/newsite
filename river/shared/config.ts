@@ -34,10 +34,85 @@ export interface RiverConfigOverrides {
   replayBatchSize?: number;
 }
 
-function parsePositiveInt(raw: string | undefined, fallback: number): number {
-  if (!raw) return fallback;
-  const n = Number.parseInt(raw, 10);
-  return Number.isInteger(n) && n > 0 ? n : fallback;
+interface RiverConfigBound {
+  readonly env: string;
+  readonly min: number;
+  readonly max: number;
+  readonly default: number;
+}
+
+const RIVER_CONFIG_BOUNDS_BASE: Record<string, RiverConfigBound> = {
+  fetchMaxBytes: {
+    env: 'RIVER_FETCH_MAX_BYTES',
+    min: 1024,
+    max: 1048576,
+    default: 65536
+  },
+  fetchTtlDays: {
+    env: 'RIVER_FETCH_TTL_DAYS',
+    min: 1,
+    max: 365,
+    default: 30
+  },
+  leaseTtlSeconds: {
+    env: 'RIVER_LEASE_TTL_SECONDS',
+    min: 30,
+    max: 3600,
+    default: 300
+  },
+  replayBatchSize: {
+    env: 'RIVER_REPLAY_BATCH_SIZE',
+    min: 1,
+    max: 1000,
+    default: 100
+  }
+};
+
+for (const bound of Object.values(RIVER_CONFIG_BOUNDS_BASE)) {
+  Object.freeze(bound);
+}
+
+export const RIVER_CONFIG_BOUNDS: Readonly<Record<string, RiverConfigBound>> = Object.freeze(
+  Object.assign({}, RIVER_CONFIG_BOUNDS_BASE, {
+    RIVER_FETCH_MAX_BYTES: RIVER_CONFIG_BOUNDS_BASE.fetchMaxBytes,
+    RIVER_FETCH_TTL_DAYS: RIVER_CONFIG_BOUNDS_BASE.fetchTtlDays,
+    RIVER_LEASE_TTL_SECONDS: RIVER_CONFIG_BOUNDS_BASE.leaseTtlSeconds,
+    RIVER_REPLAY_BATCH_SIZE: RIVER_CONFIG_BOUNDS_BASE.replayBatchSize
+  })
+);
+
+function invalidConfig(name: string, bound: RiverConfigBound): Error {
+  return new Error(
+    `Invalid River config: ${name} must be an integer in ${bound.min}..${bound.max}`
+  );
+}
+
+function parseBoundedInt(
+  name: string,
+  raw: string | undefined,
+  bound: RiverConfigBound
+): number {
+  if (raw === undefined || raw === '') return bound.default;
+  if (!/^[0-9]+$/.test(raw)) throw invalidConfig(name, bound);
+  const n = Number(raw);
+  if (!Number.isInteger(n) || n < bound.min || n > bound.max) {
+    throw invalidConfig(name, bound);
+  }
+  return n;
+}
+
+function resolveBoundedInt(
+  field: string,
+  override: number | undefined
+): number {
+  const bound = RIVER_CONFIG_BOUNDS_BASE[field];
+  if (override !== undefined) {
+    if (!Number.isInteger(override) || override < bound.min || override > bound.max) {
+      throw invalidConfig(field, bound);
+    }
+    return override;
+  }
+  return parseBoundedInt(bound.env, process.env[bound.env], bound);
 }
 
 export function getRiverConfig(overrides: RiverConfigOverrides = {}): RiverConfig {
@@ -78,13 +153,9 @@ export function getRiverConfig(overrides: RiverConfigOverrides = {}): RiverConfi
       process.env.RIVER_GITHUB_API_URL ??
       'https://api.github.com',
     policyVersion: overrides.policyVersion ?? process.env.RIVER_POLICY_VERSION ?? 'policy_v1',
-    fetchMaxBytes:
-      overrides.fetchMaxBytes ?? parsePositiveInt(process.env.RIVER_FETCH_MAX_BYTES, 65536),
-    fetchTtlDays:
-      overrides.fetchTtlDays ?? parsePositiveInt(process.env.RIVER_FETCH_TTL_DAYS, 30),
-    leaseTtlSeconds:
-      overrides.leaseTtlSeconds ?? parsePositiveInt(process.env.RIVER_LEASE_TTL_SECONDS, 300),
-    replayBatchSize:
-      overrides.replayBatchSize ?? parsePositiveInt(process.env.RIVER_REPLAY_BATCH_SIZE, 100)
+    fetchMaxBytes: resolveBoundedInt('fetchMaxBytes', overrides.fetchMaxBytes),
+    fetchTtlDays: resolveBoundedInt('fetchTtlDays', overrides.fetchTtlDays),
+    leaseTtlSeconds: resolveBoundedInt('leaseTtlSeconds', overrides.leaseTtlSeconds),
+    replayBatchSize: resolveBoundedInt('replayBatchSize', overrides.replayBatchSize)
   };
 }

@@ -30,6 +30,7 @@ export interface PublishGatewayOptions {
   now?: Date | string;
   maxIntents?: number;
   maxDailyWrites?: number;
+  leaseTtlSeconds?: number;
   pipelineStatusOverride?: PipelineStatus;
   extraSecrets?: readonly string[];
   sourceRegistry?: ReadonlyMap<string, SourceEntry>;
@@ -71,6 +72,26 @@ function chunkArray<T>(items: readonly T[], size: number): T[][] {
     out.push(items.slice(i, i + size));
   }
   return out;
+}
+
+function assertBudgetInteger(
+  value: number | undefined,
+  name: string,
+  min: number,
+  max: number
+): void {
+  if (value === undefined) return;
+  if (!Number.isInteger(value) || value < min || value > max) {
+    throw new Error(
+      `Invalid publication budget: ${name} must be an integer in ${min}..${max}`
+    );
+  }
+}
+
+function validatePublicationBudget(options: PublishGatewayOptions): void {
+  assertBudgetInteger(options.maxIntents, 'maxIntents', 1, 500);
+  assertBudgetInteger(options.maxDailyWrites, 'maxDailyWrites', 1, 100000);
+  assertBudgetInteger(options.leaseTtlSeconds, 'leaseTtlSeconds', 30, 3600);
 }
 
 async function ensureValidCatalogVersion(catalogDb: CatalogDb): Promise<{
@@ -211,12 +232,19 @@ export async function publishResources(
     throw new Error('Unauthorized publication attempt: missing GATEWAY_AUTHORITY');
   }
 
+  validatePublicationBudget(options);
+
   if (!lakeDb || !catalogDb || options.dryRun || options.publishEnabled === false || process.env.RIVER_PUBLISH_ENABLED === 'false') {
     return publishUnderLease(lakeDb, catalogDb, options);
   }
 
   const holder = crypto.randomUUID();
-  const lease = await acquireLease(lakeDb, 'catalog-publication', holder, 300);
+  const lease = await acquireLease(
+    lakeDb,
+    'catalog-publication',
+    holder,
+    options.leaseTtlSeconds ?? 300
+  );
   if (!lease.acquired || lease.fencingToken === null) {
     return {
       status: 'lock_held', catalogVersion: (await ensureValidCatalogVersion(catalogDb)).catalogVersion,
@@ -238,8 +266,8 @@ async function publishUnderLease(
 ): Promise<PublishGatewayResult> {
   const nowIso = toIso(options.now);
   const dryRun = options.dryRun === true;
-  const maxIntents = Math.max(1, Math.min(options.maxIntents ?? DEFAULT_MAX_BATCH_INTENTS, 500));
-  const maxDailyWrites = Math.max(1, options.maxDailyWrites ?? DEFAULT_MAX_DAILY_WRITES);
+  const maxIntents = options.maxIntents ?? DEFAULT_MAX_BATCH_INTENTS;
+  const maxDailyWrites = options.maxDailyWrites ?? DEFAULT_MAX_DAILY_WRITES;
 
   if (options.publishEnabled === false || process.env.RIVER_PUBLISH_ENABLED === 'false') {
     const meta = catalogDb
