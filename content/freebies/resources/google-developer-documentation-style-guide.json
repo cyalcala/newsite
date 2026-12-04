@@ -1,0 +1,92 @@
+{
+  "stable_id": "curated:google-developer-documentation-style-guide",
+  "slug": "google-developer-documentation-style-guide",
+  "title": "Google Developer Documentation Style Guide",
+  "summary": "A public style guide for writing clear, consistent technical documentation for developers.",
+  "canonical_url": "https://developers.google.com/style",
+  "source_id": "google_developers",
+  "contributor": {
+    "name": "Google for Developers",
+    "url": "https://developers.google.com/"
+  },
+  "resource_type": "free_guide",
+  "journeys": [
+    "learn",
+    "earn"
+  ],
+  "categories": [
+    "writing",
+    "documentation"
+  ],
+  "tags": [
+    "technical-writing",
+    "style-guide",
+    "documentation"
+  ],
+  "use_cases": [
+    "Check terminology and formatting in a draft doc",
+    "Pick a house style for client documentation"
+  ],
+  "skill_level": "all_levels",
+  "audience": [
+    "professionals",
+    "engineers",
+    "freelancers"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": null,
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Publicly readable; no price is listed.",
+    "region": null,
+    "free_portion": "The full guide is publicly readable.",
+    "upsell": null,
+    "evidence_url": "https://developers.google.com/style"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "code": null,
+    "weights": null,
+    "content": "Page footer: content licensed under Creative Commons Attribution 4.0 and code samples under Apache 2.0, except as otherwise noted.",
+    "commercial_use": "allowed",
+    "evidence_url": "https://developers.google.com/style"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": null,
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-12-04T08:03:43.000Z",
+    "evidence_urls": [
+      "https://developers.google.com/style"
+    ]
+  },
+  "first_discovered_at": "2026-12-04T08:03:43.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-12-04T08:03:43.000Z",
+  "updated_at": "2026-12-04T08:03:43.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 0,
+    "reasons": [
+      "Publisher and free access checked; refinery computes the publication score."
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

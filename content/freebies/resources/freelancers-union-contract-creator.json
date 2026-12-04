@@ -1,0 +1,91 @@
+{
+  "stable_id": "curated:freelancers-union-contract-creator",
+  "slug": "freelancers-union-contract-creator",
+  "title": "Freelancers Union Contract Creator",
+  "summary": "A step-by-step form that builds a freelance work agreement covering scope, rates, deposits and payment timing.",
+  "canonical_url": "https://freelancersunion.org/contract/",
+  "source_id": "freelancers_union",
+  "contributor": {
+    "name": "Freelancers Union",
+    "url": "https://freelancersunion.org/"
+  },
+  "resource_type": "template",
+  "journeys": [
+    "earn"
+  ],
+  "categories": [
+    "freelancing",
+    "client-ops"
+  ],
+  "tags": [
+    "contract",
+    "freelance",
+    "scope-of-work",
+    "payments"
+  ],
+  "use_cases": [
+    "Draft a scope-of-work agreement before starting a gig",
+    "Set deposit and payment terms with a new client"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "freelancers",
+    "virtual_assistants"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "The form uses US states and USD fields; it is not legal advice.",
+    "registration_required": null,
+    "account_required": null,
+    "cost_notes": "Freelancers Union states membership is free; no price is shown for the contract creator.",
+    "region": "United States (form fields)",
+    "free_portion": "Web contract creator form.",
+    "upsell": null,
+    "evidence_url": "https://freelancersunion.org/contract/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://freelancersunion.org/contract/"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": null,
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-12-04T08:05:57.000Z",
+    "evidence_urls": [
+      "https://freelancersunion.org/contract/"
+    ]
+  },
+  "first_discovered_at": "2026-12-04T08:05:57.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-12-04T08:05:57.000Z",
+  "updated_at": "2026-12-04T08:05:57.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 0,
+    "reasons": [
+      "Publisher and free access checked; refinery computes the publication score."
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

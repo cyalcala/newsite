@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-11-29T06:30:00.000Z",
+  "updated_at": "2026-12-04T08:06:47.000Z",
   "sources": [
     {
       "source_id": "github_api",
@@ -321,7 +321,8 @@
       "kind": "official_docs",
       "allowed_hosts": [
         "anthropic.skilljar.com",
-        "platform.claude.com"
+        "platform.claude.com",
+        "www.anthropic.com"
       ],
       "terms_evidence": {
         "url": "https://anthropic.skilljar.com/",
@@ -702,7 +703,8 @@
         "elevenlabs.io",
         "www.krea.ai",
         "www.gimp.org",
-        "lmstudio.ai"
+        "lmstudio.ai",
+        "academy.runwayml.com"
       ],
       "terms_evidence": {
         "url": "https://www.blackmagicdesign.com/products/davinciresolve",
@@ -1462,6 +1464,230 @@
         "requests_per_hour": 10,
         "requests_per_run": 5,
         "min_interval_seconds": 1
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "google_developers",
+      "name": "Google for Developers · official docs",
+      "kind": "official_docs",
+      "allowed_hosts": [
+        "developers.google.com"
+      ],
+      "terms_evidence": {
+        "url": "https://developers.google.com/style",
+        "sha256": "ba10d59a25a232a24752afc2b3a2d9b089237f3309eae73d743b1d3eb5900eeb",
+        "captured_at": "2026-12-04T08:03:43.000Z",
+        "robots_checked": true,
+        "notes": "Public publisher page fetched and robots.txt allowed the page on 2026-12-04. Descriptions are original River editorial text. Footer states CC BY 4.0 content and Apache 2.0 code samples except as noted."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 12,
+        "requests_per_run": 4,
+        "min_interval_seconds": 3
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "writethedocs",
+      "name": "Write the Docs · community guide",
+      "kind": "community",
+      "allowed_hosts": [
+        "www.writethedocs.org"
+      ],
+      "terms_evidence": {
+        "url": "https://www.writethedocs.org/guide/",
+        "sha256": "4d7babaff1de30baf53cedef446f366220a7f29431e3ece14a9a999b4dc237c4",
+        "captured_at": "2026-12-04T08:03:49.000Z",
+        "robots_checked": true,
+        "notes": "Public publisher page fetched and robots.txt allowed the page on 2026-12-04. Descriptions are original River editorial text."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 12,
+        "requests_per_run": 4,
+        "min_interval_seconds": 3
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "diataxis",
+      "name": "Diátaxis · documentation framework",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "diataxis.fr"
+      ],
+      "terms_evidence": {
+        "url": "https://diataxis.fr/",
+        "sha256": "41be933acddc4c59981ec80a0e5bc2ca8b8e2436ada66cbeb324d369ef93603b",
+        "captured_at": "2026-12-04T08:03:50.000Z",
+        "robots_checked": true,
+        "notes": "Public publisher page fetched and robots.txt allowed the page on 2026-12-04. Descriptions are original River editorial text."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 12,
+        "requests_per_run": 4,
+        "min_interval_seconds": 3
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "netlify",
+      "name": "Netlify · official pricing",
+      "kind": "official_docs",
+      "allowed_hosts": [
+        "www.netlify.com"
+      ],
+      "terms_evidence": {
+        "url": "https://www.netlify.com/pricing/",
+        "sha256": "9324f3c7d8a7a59b651e3753045eab496ace0288110953a77518cb4ba4847ed6",
+        "captured_at": "2026-12-04T08:03:54.000Z",
+        "robots_checked": true,
+        "notes": "Public publisher page fetched and robots.txt allowed the page on 2026-12-04. Descriptions are original River editorial text."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 12,
+        "requests_per_run": 4,
+        "min_interval_seconds": 3
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "vercel",
+      "name": "Vercel · official pricing and docs",
+      "kind": "official_docs",
+      "allowed_hosts": [
+        "vercel.com"
+      ],
+      "terms_evidence": {
+        "url": "https://vercel.com/pricing",
+        "sha256": "eba83fde69f32a3e2e451eab41e158d877c01d6ba38a5cefe893ba47d55f1cf1",
+        "captured_at": "2026-12-04T08:03:56.000Z",
+        "robots_checked": true,
+        "notes": "Public publisher page fetched and robots.txt allowed the page on 2026-12-04. Descriptions are original River editorial text."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 12,
+        "requests_per_run": 4,
+        "min_interval_seconds": 3
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "buffer",
+      "name": "Buffer · official pricing",
+      "kind": "official_docs",
+      "allowed_hosts": [
+        "buffer.com"
+      ],
+      "terms_evidence": {
+        "url": "https://buffer.com/pricing",
+        "sha256": "48013d4de1c859a104d0cce06b22116b94fb7f598098706889866aab01968820",
+        "captured_at": "2026-12-04T08:04:05.000Z",
+        "robots_checked": true,
+        "notes": "Public publisher page fetched and robots.txt allowed the page on 2026-12-04. Descriptions are original River editorial text."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 12,
+        "requests_per_run": 4,
+        "min_interval_seconds": 3
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "freelancers_union",
+      "name": "Freelancers Union · official resources",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "freelancersunion.org"
+      ],
+      "terms_evidence": {
+        "url": "https://freelancersunion.org/contract/",
+        "sha256": "223e5af8729a7dda820984a0a061ef3836a26a75000ba84a6f5cf22155e1fdf6",
+        "captured_at": "2026-12-04T08:05:57.000Z",
+        "robots_checked": true,
+        "notes": "Public publisher page fetched and robots.txt allowed the page on 2026-12-04. Descriptions are original River editorial text."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 12,
+        "requests_per_run": 4,
+        "min_interval_seconds": 3
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "invoice_generator",
+      "name": "Invoice Generator · official tool",
+      "kind": "curated_allowlist",
+      "allowed_hosts": [
+        "invoice-generator.com"
+      ],
+      "terms_evidence": {
+        "url": "https://invoice-generator.com/",
+        "sha256": "905cf75bb2836c79224d463e33a8421081375847c334402059a1bde3be6a0402",
+        "captured_at": "2026-12-04T08:04:08.000Z",
+        "robots_checked": true,
+        "notes": "Public publisher page fetched and robots.txt allowed the page on 2026-12-04. Descriptions are original River editorial text."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 12,
+        "requests_per_run": 4,
+        "min_interval_seconds": 3
       },
       "cadence": "weekly",
       "kill_switch": false,

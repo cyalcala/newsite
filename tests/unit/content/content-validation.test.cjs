@@ -98,7 +98,8 @@ test('resources/*.json: >=100 schema-valid, eligible, default-visible, unique, h
 
   const resEntry = schemaIndex.byFile.get('resource.schema.json');
   const sourceMap = new Map(registry.sources.map((s) => [s.source_id, s]));
-  const evalNow = new Date('2026-11-30T00:00:00Z');
+  // Evaluate at the snapshot's own generation time so newly verified records are judged against their evidence.
+  const evalNow = new Date(JSON.parse(fs.readFileSync(path.join(__dirname, '../../../data/freebies/catalog.snapshot.json'), 'utf8')).generated_at);
 
   const seenIds = new Set();
   const seenSlugs = new Set();

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29T09:35:25.307Z",
+  "as_of": "2026-12-04T08:09:26.672Z",
   "maximum": 20,
   "method": "Documented evidence in ten dimensions; ties ordered by slug.",
   "resources": [
@@ -2541,6 +2541,65 @@
       ]
     },
     {
+      "title": "Google Developer Documentation Style Guide",
+      "slug": "google-developer-documentation-style-guide",
+      "source": "https://developers.google.com/style",
+      "access": "free_hosted_no_expiry",
+      "score": 12,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Check terminology and formatting in a draft doc"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Publicly readable; no price is listed."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 2,
+          "evidence": "allowed"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-04T08:03:43.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Google Gemini Cookbook",
       "slug": "google-gemini-cookbook",
       "source": "https://github.com/google-gemini/cookbook",
@@ -2586,6 +2645,65 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:48.439Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Google Search Central SEO Starter Guide",
+      "slug": "google-seo-starter-guide",
+      "source": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "access": "free_hosted_no_expiry",
+      "score": 12,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Improve a client or portfolio site's search basics"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Publicly readable; no price is listed."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 2,
+          "evidence": "allowed"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-04T08:03:48.000Z"
         },
         {
           "label": "Reproducibility",
@@ -3190,6 +3308,65 @@
       ]
     },
     {
+      "title": "Anthropic: Building Effective Agents",
+      "slug": "anthropic-building-effective-agents",
+      "source": "https://www.anthropic.com/research/building-effective-agents",
+      "access": "free_hosted_no_expiry",
+      "score": 10,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Choose between a workflow and an agent for a task"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Publicly readable article."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-04T08:03:53.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Anthropic Academy Courses",
       "slug": "anthropic-courses",
       "source": "https://anthropic.skilljar.com/",
@@ -3544,6 +3721,65 @@
       ]
     },
     {
+      "title": "Diátaxis Documentation Framework",
+      "slug": "diataxis",
+      "source": "https://diataxis.fr/",
+      "access": "free_hosted_no_expiry",
+      "score": 10,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Restructure a messy docs site into four clear types"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Publicly readable; no price is listed."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-04T08:03:50.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Practical Deep Learning for Coders (fast.ai)",
       "slug": "fast-ai-course",
       "source": "https://course.fast.ai/",
@@ -3662,6 +3898,124 @@
       ]
     },
     {
+      "title": "Google Machine Learning Crash Course",
+      "slug": "google-machine-learning-crash-course",
+      "source": "https://developers.google.com/machine-learning/crash-course",
+      "access": "free_hosted_no_expiry",
+      "score": 10,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Learn core ML concepts in self-contained modules"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Publicly readable; no price is listed."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-04T08:03:45.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Google Technical Writing Courses",
+      "slug": "google-technical-writing-courses",
+      "source": "https://developers.google.com/tech-writing",
+      "access": "free_hosted_no_expiry",
+      "score": 10,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Learn to plan and write clear technical documents"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "No price is listed for the public lessons."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-04T08:03:42.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Kaggle Learn",
       "slug": "kaggle-learn",
       "source": "https://www.kaggle.com/learn",
@@ -3766,6 +4120,65 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-29T09:33:31.404Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Microsoft Writing Style Guide",
+      "slug": "microsoft-writing-style-guide",
+      "source": "https://learn.microsoft.com/en-us/style-guide/welcome",
+      "access": "free_hosted_no_expiry",
+      "score": 10,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Check product and UI terminology in a draft"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Publicly readable; no price is listed."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-04T08:03:51.000Z"
         },
         {
           "label": "Reproducibility",
@@ -4002,6 +4415,65 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:24.945Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Write the Docs Documentation Guide",
+      "slug": "write-the-docs-guide",
+      "source": "https://www.writethedocs.org/guide",
+      "access": "free_hosted_no_expiry",
+      "score": 10,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Learn documentation practices from working writers"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Publicly readable; conference tickets are separate."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-04T08:03:49.000Z"
         },
         {
           "label": "Reproducibility",
@@ -6907,6 +7379,65 @@
       ]
     },
     {
+      "title": "Runway Academy",
+      "slug": "runway-academy",
+      "source": "https://academy.runwayml.com/",
+      "access": "free_public_with_optional_paid",
+      "score": 9,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Learn an AI video workflow for an ad or short film"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Courses are listed with \"Enroll for free\"."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-04T08:04:10.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Shotcut",
       "slug": "shotcut",
       "source": "https://github.com/mltframework/shotcut",
@@ -7556,6 +8087,65 @@
       ]
     },
     {
+      "title": "Freelancers Union Contract Creator",
+      "slug": "freelancers-union-contract-creator",
+      "source": "https://freelancersunion.org/contract",
+      "access": "free_hosted_no_expiry",
+      "score": 8,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Draft a scope-of-work agreement before starting a gig"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Freelancers Union states membership is free; no price is shown for the contract creator."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-04T08:05:57.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Hugging Face Diffusers",
       "slug": "huggingface-diffusers",
       "source": "https://github.com/huggingface/diffusers",
@@ -7601,6 +8191,65 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:36.850Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Invoice Generator",
+      "slug": "invoice-generator",
+      "source": "https://invoice-generator.com/",
+      "access": "free_hosted_no_expiry",
+      "score": 8,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Send a first invoice to a client today"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "FAQ: create and download invoice PDFs for free with no signup required."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-04T08:04:08.000Z"
         },
         {
           "label": "Reproducibility",
@@ -8899,6 +9548,65 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:27.921Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Buffer (Free Plan)",
+      "slug": "buffer-free-plan",
+      "source": "https://buffer.com/pricing",
+      "access": "free_tier_limited",
+      "score": 7,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Schedule a week of client social posts"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Free forever; paid plans are priced per channel."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-04T08:04:05.000Z"
         },
         {
           "label": "Reproducibility",
@@ -15108,6 +15816,65 @@
       ]
     },
     {
+      "title": "Cloudflare Workers (Free Plan)",
+      "slug": "cloudflare-workers-free-plan",
+      "source": "https://developers.cloudflare.com/workers/platform/pricing",
+      "access": "free_tier_limited",
+      "score": 6,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Run a small API or webhook handler"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Users get the Workers Free plan by default; the Paid plan starts at $5/month."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "account and CLI or dashboard"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-04T08:03:57.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Curious Refuge — AI filmmaking school (free newsletter, paid courses)",
       "slug": "curious-refuge",
       "source": "https://curiousrefuge.com/",
@@ -15344,6 +16111,65 @@
       ]
     },
     {
+      "title": "Netlify (Free Plan)",
+      "slug": "netlify-free-plan",
+      "source": "https://www.netlify.com/pricing",
+      "access": "free_tier_limited",
+      "score": 6,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Host a portfolio or client landing page"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Pricing FAQ: the free plan is always free, with hard monthly limits that cannot be exceeded or incur any costs."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "web browser"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-04T08:03:54.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "OpenRouter — free model variants (:free)",
       "slug": "openrouter-free-models",
       "source": "https://openrouter.ai/docs/api-reference/limits",
@@ -15389,6 +16215,65 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-29T06:30:00.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Vercel (Hobby Plan)",
+      "slug": "vercel-hobby-plan",
+      "source": "https://vercel.com/pricing",
+      "access": "free_tier_limited",
+      "score": 6,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Deploy a side project from a Git repository"
+        },
+        {
+          "label": "Actual cost",
+          "value": 1,
+          "evidence": "Hobby is $0/month. Commercial-use terms are not asserted here; check Vercel's terms."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "web browser"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-04T08:03:56.000Z"
         },
         {
           "label": "Reproducibility",

@@ -1,0 +1,92 @@
+{
+  "stable_id": "curated:anthropic-building-effective-agents",
+  "slug": "anthropic-building-effective-agents",
+  "title": "Anthropic: Building Effective Agents",
+  "summary": "Anthropic's engineering guide to agentic systems, distinguishing predefined workflows from agents and describing practical patterns.",
+  "canonical_url": "https://www.anthropic.com/research/building-effective-agents",
+  "source_id": "anthropic_learn",
+  "contributor": {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/"
+  },
+  "resource_type": "free_guide",
+  "journeys": [
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "ai-agents",
+    "llm-engineering"
+  ],
+  "tags": [
+    "agents",
+    "workflows",
+    "tool-use",
+    "patterns"
+  ],
+  "use_cases": [
+    "Choose between a workflow and an agent for a task",
+    "Learn common agent patterns before building"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "engineers",
+    "builders"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": null,
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Publicly readable article.",
+    "region": null,
+    "free_portion": "The full article is publicly readable.",
+    "upsell": null,
+    "evidence_url": "https://www.anthropic.com/research/building-effective-agents"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://www.anthropic.com/research/building-effective-agents"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": null,
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-12-04T08:03:53.000Z",
+    "evidence_urls": [
+      "https://www.anthropic.com/research/building-effective-agents"
+    ]
+  },
+  "first_discovered_at": "2026-12-04T08:03:53.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-12-04T08:03:53.000Z",
+  "updated_at": "2026-12-04T08:03:53.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 0,
+    "reasons": [
+      "Publisher and free access checked; refinery computes the publication score."
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

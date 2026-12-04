@@ -1,22 +1,22 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": 15,
-  "generated_at": "2026-11-29T09:35:25.307Z",
-  "last_success_at": "2026-11-29T09:35:23.507Z",
-  "last_attempt_at": "2026-11-29T09:35:24.660Z",
+  "catalog_version": 17,
+  "generated_at": "2026-12-04T08:09:26.672Z",
+  "last_success_at": "2026-12-04T08:09:26.094Z",
+  "last_attempt_at": "2026-12-04T08:09:26.407Z",
   "pipeline_status": "ok",
   "counts": {
-    "active": 262,
-    "fetched": 263,
-    "observed": 263,
-    "qualified": 262,
+    "active": 277,
+    "fetched": 278,
+    "observed": 278,
+    "qualified": 277,
     "held": 0,
     "quarantined": 0,
     "withdrawn": 1,
     "expired": 0,
-    "first_published": 263,
-    "updated": 86,
-    "replayed": 263
+    "first_published": 278,
+    "updated": 0,
+    "replayed": 278
   },
   "resources": [
     {
@@ -26025,6 +26025,1418 @@
       "suppressed": false,
       "content_version": 1,
       "safety_flags": []
+    },
+    {
+      "stable_id": "curated:anthropic-building-effective-agents",
+      "slug": "anthropic-building-effective-agents",
+      "title": "Anthropic: Building Effective Agents",
+      "summary": "Anthropic's engineering guide to agentic systems, distinguishing predefined workflows from agents and describing practical patterns.",
+      "canonical_url": "https://www.anthropic.com/research/building-effective-agents",
+      "source_id": "anthropic_learn",
+      "contributor": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/"
+      },
+      "resource_type": "free_guide",
+      "journeys": [
+        "learn",
+        "build"
+      ],
+      "categories": [
+        "ai-agents",
+        "llm-engineering"
+      ],
+      "tags": [
+        "agents",
+        "workflows",
+        "tool-use",
+        "patterns"
+      ],
+      "use_cases": [
+        "Choose between a workflow and an agent for a task",
+        "Learn common agent patterns before building"
+      ],
+      "skill_level": "intermediate",
+      "audience": [
+        "engineers",
+        "builders"
+      ],
+      "access": {
+        "class": "free_hosted_no_expiry",
+        "limits": null,
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "Publicly readable article.",
+        "region": null,
+        "free_portion": "The full article is publicly readable.",
+        "upsell": null,
+        "evidence_url": "https://www.anthropic.com/research/building-effective-agents"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
+        "evidence_url": "https://www.anthropic.com/research/building-effective-agents"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": null,
+        "gpu_required": false,
+        "phone_friendly": true,
+        "setup": "web browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-04T08:03:53.000Z",
+        "evidence_urls": [
+          "https://www.anthropic.com/research/building-effective-agents"
+        ]
+      },
+      "first_discovered_at": "2026-12-04T08:03:53.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "metrics": null,
+      "rank": {
+        "score": 63.8,
+        "reasons": [
+          "Quality rubric 74/100",
+          "Verification level: source_verified",
+          "Permanent/open access (free_hosted_no_expiry)"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:buffer-free-plan",
+      "slug": "buffer-free-plan",
+      "title": "Buffer (Free Plan)",
+      "summary": "Social media scheduling with a free-forever plan for up to three channels.",
+      "canonical_url": "https://buffer.com/pricing",
+      "source_id": "buffer",
+      "contributor": {
+        "name": "Buffer",
+        "url": "https://buffer.com/"
+      },
+      "resource_type": "tool",
+      "journeys": [
+        "earn",
+        "create"
+      ],
+      "categories": [
+        "marketing",
+        "scheduling",
+        "va-tools"
+      ],
+      "tags": [
+        "social-media",
+        "scheduling",
+        "content-calendar",
+        "marketing"
+      ],
+      "use_cases": [
+        "Schedule a week of client social posts",
+        "Keep a small content idea backlog"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "virtual_assistants",
+        "creators",
+        "freelancers"
+      ],
+      "access": {
+        "class": "free_tier_limited",
+        "limits": "Free plan: up to 3 channels, 10 scheduled posts per channel, 100 ideas and 1 user.",
+        "registration_required": true,
+        "account_required": true,
+        "cost_notes": "Free forever; paid plans are priced per channel.",
+        "region": null,
+        "free_portion": "Free-forever plan for up to 3 channels.",
+        "upsell": "Paid per-channel plans; a 14-day trial is offered.",
+        "evidence_url": "https://buffer.com/pricing"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
+        "evidence_url": "https://buffer.com/pricing"
+      },
+      "requirements": {
+        "os": [
+          "web",
+          "android",
+          "ios"
+        ],
+        "hardware": null,
+        "gpu_required": false,
+        "phone_friendly": true,
+        "setup": "web browser or mobile app"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-04T08:04:05.000Z",
+        "evidence_urls": [
+          "https://buffer.com/pricing"
+        ]
+      },
+      "first_discovered_at": "2026-12-04T08:04:05.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "metrics": null,
+      "rank": {
+        "score": 57.1,
+        "reasons": [
+          "Quality rubric 73/100",
+          "Verification level: source_verified"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:cloudflare-workers-free-plan",
+      "slug": "cloudflare-workers-free-plan",
+      "title": "Cloudflare Workers (Free Plan)",
+      "summary": "Serverless functions on Cloudflare's network; the default Workers Free plan includes 100,000 requests per day.",
+      "canonical_url": "https://developers.cloudflare.com/workers/platform/pricing",
+      "source_id": "cloudflare_workers_ai",
+      "contributor": {
+        "name": "Cloudflare",
+        "url": "https://developers.cloudflare.com/"
+      },
+      "resource_type": "tool",
+      "journeys": [
+        "build"
+      ],
+      "categories": [
+        "hosting",
+        "apis",
+        "backend"
+      ],
+      "tags": [
+        "serverless",
+        "api",
+        "edge",
+        "hosting"
+      ],
+      "use_cases": [
+        "Run a small API or webhook handler",
+        "Add a backend to a static site"
+      ],
+      "skill_level": "intermediate",
+      "audience": [
+        "engineers",
+        "builders"
+      ],
+      "access": {
+        "class": "free_tier_limited",
+        "limits": "Workers Free: 100,000 requests per day and 10 ms CPU time per invocation; limited Workers KV usage that resets daily at 00:00 UTC.",
+        "registration_required": true,
+        "account_required": true,
+        "cost_notes": "Users get the Workers Free plan by default; the Paid plan starts at $5/month.",
+        "region": null,
+        "free_portion": "Workers Free plan.",
+        "upsell": "Workers Paid plan with usage-based pricing.",
+        "evidence_url": "https://developers.cloudflare.com/workers/platform/pricing"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
+        "evidence_url": "https://developers.cloudflare.com/workers/platform/pricing"
+      },
+      "requirements": {
+        "os": [
+          "web",
+          "cross_platform"
+        ],
+        "hardware": null,
+        "gpu_required": false,
+        "phone_friendly": false,
+        "setup": "account and CLI or dashboard"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-04T08:03:57.000Z",
+        "evidence_urls": [
+          "https://developers.cloudflare.com/workers/platform/pricing"
+        ]
+      },
+      "first_discovered_at": "2026-12-04T08:03:57.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "metrics": null,
+      "rank": {
+        "score": 55,
+        "reasons": [
+          "Quality rubric 70/100",
+          "Verification level: source_verified"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:diataxis",
+      "slug": "diataxis",
+      "title": "Diátaxis Documentation Framework",
+      "summary": "A systematic approach to technical documentation that separates tutorials, how-to guides, reference and explanation.",
+      "canonical_url": "https://diataxis.fr/",
+      "source_id": "diataxis",
+      "contributor": {
+        "name": "Diátaxis",
+        "url": "https://diataxis.fr/"
+      },
+      "resource_type": "free_guide",
+      "journeys": [
+        "learn",
+        "build"
+      ],
+      "categories": [
+        "writing",
+        "documentation"
+      ],
+      "tags": [
+        "technical-writing",
+        "documentation",
+        "information-architecture"
+      ],
+      "use_cases": [
+        "Restructure a messy docs site into four clear types",
+        "Decide whether a page should be a tutorial or a how-to"
+      ],
+      "skill_level": "all_levels",
+      "audience": [
+        "professionals",
+        "engineers"
+      ],
+      "access": {
+        "class": "free_hosted_no_expiry",
+        "limits": null,
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "Publicly readable; no price is listed.",
+        "region": null,
+        "free_portion": "The full framework is publicly readable.",
+        "upsell": null,
+        "evidence_url": "https://diataxis.fr/"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
+        "evidence_url": "https://diataxis.fr/"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": null,
+        "gpu_required": false,
+        "phone_friendly": true,
+        "setup": "web browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-04T08:03:50.000Z",
+        "evidence_urls": [
+          "https://diataxis.fr/"
+        ]
+      },
+      "first_discovered_at": "2026-12-04T08:03:50.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "metrics": null,
+      "rank": {
+        "score": 63.8,
+        "reasons": [
+          "Quality rubric 74/100",
+          "Verification level: source_verified",
+          "Permanent/open access (free_hosted_no_expiry)"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:freelancers-union-contract-creator",
+      "slug": "freelancers-union-contract-creator",
+      "title": "Freelancers Union Contract Creator",
+      "summary": "A step-by-step form that builds a freelance work agreement covering scope, rates, deposits and payment timing.",
+      "canonical_url": "https://freelancersunion.org/contract",
+      "source_id": "freelancers_union",
+      "contributor": {
+        "name": "Freelancers Union",
+        "url": "https://freelancersunion.org/"
+      },
+      "resource_type": "template",
+      "journeys": [
+        "earn"
+      ],
+      "categories": [
+        "freelancing",
+        "client-ops"
+      ],
+      "tags": [
+        "contract",
+        "freelance",
+        "scope-of-work",
+        "payments"
+      ],
+      "use_cases": [
+        "Draft a scope-of-work agreement before starting a gig",
+        "Set deposit and payment terms with a new client"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "freelancers",
+        "virtual_assistants"
+      ],
+      "access": {
+        "class": "free_hosted_no_expiry",
+        "limits": "The form uses US states and USD fields; it is not legal advice.",
+        "registration_required": null,
+        "account_required": null,
+        "cost_notes": "Freelancers Union states membership is free; no price is shown for the contract creator.",
+        "region": "United States (form fields)",
+        "free_portion": "Web contract creator form.",
+        "upsell": null,
+        "evidence_url": "https://freelancersunion.org/contract"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
+        "evidence_url": "https://freelancersunion.org/contract"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": null,
+        "gpu_required": false,
+        "phone_friendly": true,
+        "setup": "web browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-04T08:05:57.000Z",
+        "evidence_urls": [
+          "https://freelancersunion.org/contract"
+        ]
+      },
+      "first_discovered_at": "2026-12-04T08:05:57.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "metrics": null,
+      "rank": {
+        "score": 65.2,
+        "reasons": [
+          "Quality rubric 76/100",
+          "Verification level: source_verified",
+          "Permanent/open access (free_hosted_no_expiry)"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:google-developer-documentation-style-guide",
+      "slug": "google-developer-documentation-style-guide",
+      "title": "Google Developer Documentation Style Guide",
+      "summary": "A public style guide for writing clear, consistent technical documentation for developers.",
+      "canonical_url": "https://developers.google.com/style",
+      "source_id": "google_developers",
+      "contributor": {
+        "name": "Google for Developers",
+        "url": "https://developers.google.com/"
+      },
+      "resource_type": "free_guide",
+      "journeys": [
+        "learn",
+        "earn"
+      ],
+      "categories": [
+        "writing",
+        "documentation"
+      ],
+      "tags": [
+        "technical-writing",
+        "style-guide",
+        "documentation"
+      ],
+      "use_cases": [
+        "Check terminology and formatting in a draft doc",
+        "Pick a house style for client documentation"
+      ],
+      "skill_level": "all_levels",
+      "audience": [
+        "professionals",
+        "engineers",
+        "freelancers"
+      ],
+      "access": {
+        "class": "free_hosted_no_expiry",
+        "limits": null,
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "Publicly readable; no price is listed.",
+        "region": null,
+        "free_portion": "The full guide is publicly readable.",
+        "upsell": null,
+        "evidence_url": "https://developers.google.com/style"
+      },
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "code": "CC-BY-4.0",
+        "weights": null,
+        "content": "Page footer: content licensed under Creative Commons Attribution 4.0 and code samples under Apache 2.0, except as otherwise noted.",
+        "commercial_use": "allowed",
+        "evidence_url": "https://developers.google.com/style"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": null,
+        "gpu_required": false,
+        "phone_friendly": true,
+        "setup": "web browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-04T08:03:43.000Z",
+        "evidence_urls": [
+          "https://developers.google.com/style"
+        ]
+      },
+      "first_discovered_at": "2026-12-04T08:03:43.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "metrics": null,
+      "rank": {
+        "score": 64.5,
+        "reasons": [
+          "Quality rubric 75/100",
+          "Verification level: source_verified",
+          "Permanent/open access (free_hosted_no_expiry)"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:google-machine-learning-crash-course",
+      "slug": "google-machine-learning-crash-course",
+      "title": "Google Machine Learning Crash Course",
+      "summary": "Google's practical introduction to machine learning with animated videos, interactive visualisations and hands-on exercises, including an intro to large language models.",
+      "canonical_url": "https://developers.google.com/machine-learning/crash-course",
+      "source_id": "google_developers",
+      "contributor": {
+        "name": "Google for Developers",
+        "url": "https://developers.google.com/"
+      },
+      "resource_type": "public_course",
+      "journeys": [
+        "learn",
+        "build"
+      ],
+      "categories": [
+        "machine-learning",
+        "ai-fundamentals"
+      ],
+      "tags": [
+        "machine-learning",
+        "llm",
+        "self-paced",
+        "interactive"
+      ],
+      "use_cases": [
+        "Learn core ML concepts in self-contained modules",
+        "Get an introduction to large language models"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "students",
+        "engineers",
+        "beginners"
+      ],
+      "access": {
+        "class": "free_hosted_no_expiry",
+        "limits": "The course lists prerequisites; modules are self-contained.",
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "Publicly readable; no price is listed.",
+        "region": null,
+        "free_portion": "All course modules are publicly readable.",
+        "upsell": null,
+        "evidence_url": "https://developers.google.com/machine-learning/crash-course"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
+        "evidence_url": "https://developers.google.com/machine-learning/crash-course"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": null,
+        "gpu_required": false,
+        "phone_friendly": true,
+        "setup": "web browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-04T08:03:45.000Z",
+        "evidence_urls": [
+          "https://developers.google.com/machine-learning/crash-course"
+        ]
+      },
+      "first_discovered_at": "2026-12-04T08:03:45.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "metrics": null,
+      "rank": {
+        "score": 65.2,
+        "reasons": [
+          "Quality rubric 76/100",
+          "Verification level: source_verified",
+          "Permanent/open access (free_hosted_no_expiry)"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:google-seo-starter-guide",
+      "slug": "google-seo-starter-guide",
+      "title": "Google Search Central SEO Starter Guide",
+      "summary": "Google Search's own guide to the basics of helping people and search engines find and understand a website.",
+      "canonical_url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "source_id": "google_developers",
+      "contributor": {
+        "name": "Google Search Central",
+        "url": "https://developers.google.com/search"
+      },
+      "resource_type": "free_guide",
+      "journeys": [
+        "learn",
+        "earn"
+      ],
+      "categories": [
+        "marketing",
+        "web-ai"
+      ],
+      "tags": [
+        "seo",
+        "marketing",
+        "website",
+        "small-business"
+      ],
+      "use_cases": [
+        "Improve a client or portfolio site's search basics",
+        "Audit a small business site before launch"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "freelancers",
+        "creators",
+        "founders"
+      ],
+      "access": {
+        "class": "free_hosted_no_expiry",
+        "limits": null,
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "Publicly readable; no price is listed.",
+        "region": null,
+        "free_portion": "The full guide is publicly readable.",
+        "upsell": null,
+        "evidence_url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "code": "CC-BY-4.0",
+        "weights": null,
+        "content": "Page footer: content licensed under Creative Commons Attribution 4.0 and code samples under Apache 2.0, except as otherwise noted.",
+        "commercial_use": "allowed",
+        "evidence_url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": null,
+        "gpu_required": false,
+        "phone_friendly": true,
+        "setup": "web browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-04T08:03:48.000Z",
+        "evidence_urls": [
+          "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+        ]
+      },
+      "first_discovered_at": "2026-12-04T08:03:48.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "metrics": null,
+      "rank": {
+        "score": 64.5,
+        "reasons": [
+          "Quality rubric 75/100",
+          "Verification level: source_verified",
+          "Permanent/open access (free_hosted_no_expiry)"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:google-technical-writing-courses",
+      "slug": "google-technical-writing-courses",
+      "title": "Google Technical Writing Courses",
+      "summary": "The technical writing courses Google engineers take, with self-study pre-class lessons on planning and writing clear documentation.",
+      "canonical_url": "https://developers.google.com/tech-writing",
+      "source_id": "google_developers",
+      "contributor": {
+        "name": "Google for Developers",
+        "url": "https://developers.google.com/"
+      },
+      "resource_type": "public_course",
+      "journeys": [
+        "learn",
+        "earn"
+      ],
+      "categories": [
+        "writing",
+        "documentation",
+        "career-prep"
+      ],
+      "tags": [
+        "technical-writing",
+        "documentation",
+        "style",
+        "self-paced"
+      ],
+      "use_cases": [
+        "Learn to plan and write clear technical documents",
+        "Practise editing for clarity before a writing test"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "professionals",
+        "engineers",
+        "students"
+      ],
+      "access": {
+        "class": "free_hosted_no_expiry",
+        "limits": "Pre-class lessons are self-study; in-class lessons need a facilitator.",
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "No price is listed for the public lessons.",
+        "region": null,
+        "free_portion": "Public pre-class lessons for Technical Writing One and Two.",
+        "upsell": null,
+        "evidence_url": "https://developers.google.com/tech-writing"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
+        "evidence_url": "https://developers.google.com/tech-writing"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": null,
+        "gpu_required": false,
+        "phone_friendly": true,
+        "setup": "web browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-04T08:03:42.000Z",
+        "evidence_urls": [
+          "https://developers.google.com/tech-writing"
+        ]
+      },
+      "first_discovered_at": "2026-12-04T08:03:42.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "metrics": null,
+      "rank": {
+        "score": 65.2,
+        "reasons": [
+          "Quality rubric 76/100",
+          "Verification level: source_verified",
+          "Permanent/open access (free_hosted_no_expiry)"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:invoice-generator",
+      "slug": "invoice-generator",
+      "title": "Invoice Generator",
+      "summary": "A browser invoice maker that creates and downloads invoice PDFs with no signup required.",
+      "canonical_url": "https://invoice-generator.com/",
+      "source_id": "invoice_generator",
+      "contributor": {
+        "name": "Invoice Generator",
+        "url": "https://invoice-generator.com/"
+      },
+      "resource_type": "tool",
+      "journeys": [
+        "earn"
+      ],
+      "categories": [
+        "freelancing",
+        "invoicing"
+      ],
+      "tags": [
+        "invoice",
+        "pdf",
+        "freelance",
+        "billing"
+      ],
+      "use_cases": [
+        "Send a first invoice to a client today",
+        "Make a receipt after payment"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "freelancers",
+        "virtual_assistants"
+      ],
+      "access": {
+        "class": "free_hosted_no_expiry",
+        "limits": "Optional sign-in for invoice history.",
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "FAQ: create and download invoice PDFs for free with no signup required.",
+        "region": null,
+        "free_portion": "Unlimited invoice PDFs without signup.",
+        "upsell": "Optional account features and online payments.",
+        "evidence_url": "https://invoice-generator.com/"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
+        "evidence_url": "https://invoice-generator.com/"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": null,
+        "gpu_required": false,
+        "phone_friendly": true,
+        "setup": "web browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-04T08:04:08.000Z",
+        "evidence_urls": [
+          "https://invoice-generator.com/"
+        ]
+      },
+      "first_discovered_at": "2026-12-04T08:04:08.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-12-04T08:09:26.094Z",
+      "updated_at": "2026-12-04T08:09:26.094Z",
+      "metrics": null,
+      "rank": {
+        "score": 65.2,
+        "reasons": [
+          "Quality rubric 76/100",
+          "Verification level: source_verified",
+          "Permanent/open access (free_hosted_no_expiry)"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:microsoft-writing-style-guide",
+      "slug": "microsoft-writing-style-guide",
+      "title": "Microsoft Writing Style Guide",
+      "summary": "Microsoft's public guide to writing style and terminology for apps, websites and technical content.",
+      "canonical_url": "https://learn.microsoft.com/en-us/style-guide/welcome",
+      "source_id": "microsoft_learn",
+      "contributor": {
+        "name": "Microsoft Learn",
+        "url": "https://learn.microsoft.com/"
+      },
+      "resource_type": "free_guide",
+      "journeys": [
+        "learn",
+        "earn"
+      ],
+      "categories": [
+        "writing",
+        "documentation"
+      ],
+      "tags": [
+        "technical-writing",
+        "style-guide",
+        "terminology"
+      ],
+      "use_cases": [
+        "Check product and UI terminology in a draft",
+        "Adopt a plain, friendly voice for help content"
+      ],
+      "skill_level": "all_levels",
+      "audience": [
+        "professionals",
+        "virtual_assistants",
+        "engineers"
+      ],
+      "access": {
+        "class": "free_hosted_no_expiry",
+        "limits": null,
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "Publicly readable; no price is listed.",
+        "region": null,
+        "free_portion": "The full guide is publicly readable.",
+        "upsell": null,
+        "evidence_url": "https://learn.microsoft.com/en-us/style-guide/welcome"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
+        "evidence_url": "https://learn.microsoft.com/en-us/style-guide/welcome"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": null,
+        "gpu_required": false,
+        "phone_friendly": true,
+        "setup": "web browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-04T08:03:51.000Z",
+        "evidence_urls": [
+          "https://learn.microsoft.com/en-us/style-guide/welcome"
+        ]
+      },
+      "first_discovered_at": "2026-12-04T08:03:51.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "metrics": null,
+      "rank": {
+        "score": 63.8,
+        "reasons": [
+          "Quality rubric 74/100",
+          "Verification level: source_verified",
+          "Permanent/open access (free_hosted_no_expiry)"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:netlify-free-plan",
+      "slug": "netlify-free-plan",
+      "title": "Netlify (Free Plan)",
+      "summary": "Web hosting and deploys with a free plan that has hard monthly limits and cannot incur charges.",
+      "canonical_url": "https://www.netlify.com/pricing",
+      "source_id": "netlify",
+      "contributor": {
+        "name": "Netlify",
+        "url": "https://www.netlify.com/"
+      },
+      "resource_type": "tool",
+      "journeys": [
+        "build",
+        "earn"
+      ],
+      "categories": [
+        "hosting",
+        "static-sites"
+      ],
+      "tags": [
+        "hosting",
+        "static-site",
+        "deploy-previews",
+        "portfolio"
+      ],
+      "use_cases": [
+        "Host a portfolio or client landing page",
+        "Preview site changes before publishing"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "engineers",
+        "freelancers",
+        "creators"
+      ],
+      "access": {
+        "class": "free_tier_limited",
+        "limits": "Free plan: 300 usage credits per month covering deploys, compute, form submissions, bandwidth and requests; hard limits.",
+        "registration_required": true,
+        "account_required": true,
+        "cost_notes": "Pricing FAQ: the free plan is always free, with hard monthly limits that cannot be exceeded or incur any costs.",
+        "region": null,
+        "free_portion": "Free plan with 300 monthly credits, deploy previews and a custom domain.",
+        "upsell": "Personal ($9/month) and Pro plans with more credits.",
+        "evidence_url": "https://www.netlify.com/pricing"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
+        "evidence_url": "https://www.netlify.com/pricing"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": null,
+        "gpu_required": false,
+        "phone_friendly": false,
+        "setup": "web browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-04T08:03:54.000Z",
+        "evidence_urls": [
+          "https://www.netlify.com/pricing"
+        ]
+      },
+      "first_discovered_at": "2026-12-04T08:03:54.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "metrics": null,
+      "rank": {
+        "score": 55,
+        "reasons": [
+          "Quality rubric 70/100",
+          "Verification level: source_verified"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:runway-academy",
+      "slug": "runway-academy",
+      "title": "Runway Academy",
+      "summary": "Runway's free courses on using AI for film, games and advertising production.",
+      "canonical_url": "https://academy.runwayml.com/",
+      "source_id": "curated_creative_web",
+      "contributor": {
+        "name": "Runway",
+        "url": "https://runway.com/"
+      },
+      "resource_type": "public_course",
+      "journeys": [
+        "learn",
+        "create"
+      ],
+      "categories": [
+        "ai-video",
+        "video-editing"
+      ],
+      "tags": [
+        "ai-filmmaking",
+        "video",
+        "courses",
+        "runway"
+      ],
+      "use_cases": [
+        "Learn an AI video workflow for an ad or short film",
+        "Follow a beginner module before spending credits"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "creators",
+        "filmmakers"
+      ],
+      "access": {
+        "class": "free_public_with_optional_paid",
+        "limits": "Course enrolment is free; using Runway's generation tools may need a paid plan or credits.",
+        "registration_required": true,
+        "account_required": null,
+        "cost_notes": "Courses are listed with \"Enroll for free\".",
+        "region": null,
+        "free_portion": "Free course enrolment.",
+        "upsell": "Runway paid plans for generation.",
+        "evidence_url": "https://academy.runwayml.com/"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
+        "evidence_url": "https://academy.runwayml.com/"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": null,
+        "gpu_required": false,
+        "phone_friendly": true,
+        "setup": "web browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-04T08:04:10.000Z",
+        "evidence_urls": [
+          "https://academy.runwayml.com/"
+        ]
+      },
+      "first_discovered_at": "2026-12-04T08:04:10.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "metrics": null,
+      "rank": {
+        "score": 55.7,
+        "reasons": [
+          "Quality rubric 71/100",
+          "Verification level: source_verified"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:vercel-hobby-plan",
+      "slug": "vercel-hobby-plan",
+      "title": "Vercel (Hobby Plan)",
+      "summary": "A $0 Hobby plan for deploying web apps from a Git repository, with included usage limits.",
+      "canonical_url": "https://vercel.com/pricing",
+      "source_id": "vercel",
+      "contributor": {
+        "name": "Vercel",
+        "url": "https://vercel.com/"
+      },
+      "resource_type": "tool",
+      "journeys": [
+        "build"
+      ],
+      "categories": [
+        "hosting",
+        "developer-tools"
+      ],
+      "tags": [
+        "hosting",
+        "deploy",
+        "serverless",
+        "ci-cd"
+      ],
+      "use_cases": [
+        "Deploy a side project from a Git repository",
+        "Prototype a web app before choosing paid hosting"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "engineers",
+        "builders"
+      ],
+      "access": {
+        "class": "free_tier_limited",
+        "limits": "Hobby includes the first 100 GB Fast Data Transfer, 1,000,000 function invocations and 10 GB Fast Origin Transfer (fair-use guidelines); some features pause when limits are reached.",
+        "registration_required": true,
+        "account_required": true,
+        "cost_notes": "Hobby is $0/month. Commercial-use terms are not asserted here; check Vercel's terms.",
+        "region": null,
+        "free_portion": "Hobby plan at $0/month with included usage.",
+        "upsell": "Pro and Enterprise plans.",
+        "evidence_url": "https://vercel.com/pricing"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
+        "evidence_url": "https://vercel.com/pricing"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": null,
+        "gpu_required": false,
+        "phone_friendly": false,
+        "setup": "web browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-04T08:03:56.000Z",
+        "evidence_urls": [
+          "https://vercel.com/pricing",
+          "https://vercel.com/docs/limits/fair-use-guidelines",
+          "https://vercel.com/docs/plans/hobby"
+        ]
+      },
+      "first_discovered_at": "2026-12-04T08:03:56.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "metrics": null,
+      "rank": {
+        "score": 55,
+        "reasons": [
+          "Quality rubric 70/100",
+          "Verification level: source_verified"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:write-the-docs-guide",
+      "slug": "write-the-docs-guide",
+      "title": "Write the Docs Documentation Guide",
+      "summary": "A community-written guide to software documentation from the Write the Docs community.",
+      "canonical_url": "https://www.writethedocs.org/guide",
+      "source_id": "writethedocs",
+      "contributor": {
+        "name": "Write the Docs",
+        "url": "https://www.writethedocs.org/"
+      },
+      "resource_type": "free_guide",
+      "journeys": [
+        "learn",
+        "connect"
+      ],
+      "categories": [
+        "writing",
+        "documentation"
+      ],
+      "tags": [
+        "technical-writing",
+        "documentation",
+        "community"
+      ],
+      "use_cases": [
+        "Learn documentation practices from working writers",
+        "Find topic guides before starting a docs project"
+      ],
+      "skill_level": "all_levels",
+      "audience": [
+        "professionals",
+        "engineers"
+      ],
+      "access": {
+        "class": "free_hosted_no_expiry",
+        "limits": null,
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "Publicly readable; conference tickets are separate.",
+        "region": null,
+        "free_portion": "The documentation guide is publicly readable.",
+        "upsell": "Paid conference tickets are advertised separately.",
+        "evidence_url": "https://www.writethedocs.org/guide"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+        "commercial_use": "unknown",
+        "evidence_url": "https://www.writethedocs.org/guide"
+      },
+      "requirements": {
+        "os": [
+          "web"
+        ],
+        "hardware": null,
+        "gpu_required": false,
+        "phone_friendly": true,
+        "setup": "web browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-04T08:03:49.000Z",
+        "evidence_urls": [
+          "https://www.writethedocs.org/guide"
+        ]
+      },
+      "first_discovered_at": "2026-12-04T08:03:49.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "metrics": null,
+      "rank": {
+        "score": 63.8,
+        "reasons": [
+          "Quality rubric 74/100",
+          "Verification level: source_verified",
+          "Permanent/open access (free_hosted_no_expiry)"
+        ]
+      },
+      "related": {
+        "kits": [],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
     }
   ],
   "unavailable": [
@@ -26038,6 +27450,96 @@
     }
   ],
   "changes": [
+    {
+      "stable_id": "curated:invoice-generator",
+      "action": "published",
+      "at": "2026-12-04T08:09:26.094Z",
+      "catalog_version": 17
+    },
+    {
+      "stable_id": "curated:freelancers-union-contract-creator",
+      "action": "published",
+      "at": "2026-12-04T08:09:26.094Z",
+      "catalog_version": 17
+    },
+    {
+      "stable_id": "curated:google-machine-learning-crash-course",
+      "action": "published",
+      "at": "2026-12-04T08:09:26.094Z",
+      "catalog_version": 17
+    },
+    {
+      "stable_id": "curated:google-technical-writing-courses",
+      "action": "published",
+      "at": "2026-12-04T08:09:26.094Z",
+      "catalog_version": 17
+    },
+    {
+      "stable_id": "curated:google-developer-documentation-style-guide",
+      "action": "published",
+      "at": "2026-12-04T08:09:26.094Z",
+      "catalog_version": 17
+    },
+    {
+      "stable_id": "curated:google-seo-starter-guide",
+      "action": "published",
+      "at": "2026-12-04T08:09:26.094Z",
+      "catalog_version": 17
+    },
+    {
+      "stable_id": "curated:anthropic-building-effective-agents",
+      "action": "published",
+      "at": "2026-12-04T08:09:26.094Z",
+      "catalog_version": 17
+    },
+    {
+      "stable_id": "curated:diataxis",
+      "action": "published",
+      "at": "2026-12-04T08:09:26.094Z",
+      "catalog_version": 17
+    },
+    {
+      "stable_id": "curated:microsoft-writing-style-guide",
+      "action": "published",
+      "at": "2026-12-04T08:09:26.094Z",
+      "catalog_version": 17
+    },
+    {
+      "stable_id": "curated:write-the-docs-guide",
+      "action": "published",
+      "at": "2026-12-04T08:09:26.094Z",
+      "catalog_version": 17
+    },
+    {
+      "stable_id": "curated:buffer-free-plan",
+      "action": "published",
+      "at": "2026-12-04T08:09:26.094Z",
+      "catalog_version": 17
+    },
+    {
+      "stable_id": "curated:runway-academy",
+      "action": "published",
+      "at": "2026-12-04T08:09:26.094Z",
+      "catalog_version": 17
+    },
+    {
+      "stable_id": "curated:cloudflare-workers-free-plan",
+      "action": "published",
+      "at": "2026-12-04T08:09:26.094Z",
+      "catalog_version": 17
+    },
+    {
+      "stable_id": "curated:netlify-free-plan",
+      "action": "published",
+      "at": "2026-12-04T08:09:26.094Z",
+      "catalog_version": 17
+    },
+    {
+      "stable_id": "curated:vercel-hobby-plan",
+      "action": "published",
+      "at": "2026-12-04T08:09:26.094Z",
+      "catalog_version": 17
+    },
     {
       "stable_id": "curated:pexels",
       "action": "published",

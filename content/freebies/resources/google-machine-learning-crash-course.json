@@ -1,0 +1,93 @@
+{
+  "stable_id": "curated:google-machine-learning-crash-course",
+  "slug": "google-machine-learning-crash-course",
+  "title": "Google Machine Learning Crash Course",
+  "summary": "Google's practical introduction to machine learning with animated videos, interactive visualisations and hands-on exercises, including an intro to large language models.",
+  "canonical_url": "https://developers.google.com/machine-learning/crash-course",
+  "source_id": "google_developers",
+  "contributor": {
+    "name": "Google for Developers",
+    "url": "https://developers.google.com/"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "machine-learning",
+    "ai-fundamentals"
+  ],
+  "tags": [
+    "machine-learning",
+    "llm",
+    "self-paced",
+    "interactive"
+  ],
+  "use_cases": [
+    "Learn core ML concepts in self-contained modules",
+    "Get an introduction to large language models"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "students",
+    "engineers",
+    "beginners"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "The course lists prerequisites; modules are self-contained.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Publicly readable; no price is listed.",
+    "region": null,
+    "free_portion": "All course modules are publicly readable.",
+    "upsell": null,
+    "evidence_url": "https://developers.google.com/machine-learning/crash-course"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://developers.google.com/machine-learning/crash-course"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": null,
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-12-04T08:03:45.000Z",
+    "evidence_urls": [
+      "https://developers.google.com/machine-learning/crash-course"
+    ]
+  },
+  "first_discovered_at": "2026-12-04T08:03:45.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-12-04T08:03:45.000Z",
+  "updated_at": "2026-12-04T08:03:45.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 0,
+    "reasons": [
+      "Publisher and free access checked; refinery computes the publication score."
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

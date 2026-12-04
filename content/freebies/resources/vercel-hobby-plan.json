@@ -1,0 +1,93 @@
+{
+  "stable_id": "curated:vercel-hobby-plan",
+  "slug": "vercel-hobby-plan",
+  "title": "Vercel (Hobby Plan)",
+  "summary": "A $0 Hobby plan for deploying web apps from a Git repository, with included usage limits.",
+  "canonical_url": "https://vercel.com/pricing",
+  "source_id": "vercel",
+  "contributor": {
+    "name": "Vercel",
+    "url": "https://vercel.com/"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build"
+  ],
+  "categories": [
+    "hosting",
+    "developer-tools"
+  ],
+  "tags": [
+    "hosting",
+    "deploy",
+    "serverless",
+    "ci-cd"
+  ],
+  "use_cases": [
+    "Deploy a side project from a Git repository",
+    "Prototype a web app before choosing paid hosting"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "engineers",
+    "builders"
+  ],
+  "access": {
+    "class": "free_tier_limited",
+    "limits": "Hobby includes the first 100 GB Fast Data Transfer, 1,000,000 function invocations and 10 GB Fast Origin Transfer (fair-use guidelines); some features pause when limits are reached.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Hobby is $0/month. Commercial-use terms are not asserted here; check Vercel's terms.",
+    "region": null,
+    "free_portion": "Hobby plan at $0/month with included usage.",
+    "upsell": "Pro and Enterprise plans.",
+    "evidence_url": "https://vercel.com/pricing"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://vercel.com/pricing"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": null,
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "web browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-12-04T08:03:56.000Z",
+    "evidence_urls": [
+      "https://vercel.com/pricing",
+      "https://vercel.com/docs/limits/fair-use-guidelines",
+      "https://vercel.com/docs/plans/hobby"
+    ]
+  },
+  "first_discovered_at": "2026-12-04T08:03:56.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-12-04T08:03:56.000Z",
+  "updated_at": "2026-12-04T08:03:56.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 0,
+    "reasons": [
+      "Publisher and free access checked; refinery computes the publication score."
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

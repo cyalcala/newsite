@@ -16,7 +16,7 @@
           "five-minute"
         ]
       },
-      "count": 111,
+      "count": 120,
       "stable_ids": [
         "github:modelcontextprotocol/modelcontextprotocol",
         "github:rohitg00/ai-engineering-from-scratch",
@@ -33,6 +33,13 @@
         "curated:zapier-free",
         "curated:huggingface-spaces",
         "curated:comfyui-docs",
+        "curated:invoice-generator",
+        "curated:google-developer-documentation-style-guide",
+        "curated:google-seo-starter-guide",
+        "curated:anthropic-building-effective-agents",
+        "curated:diataxis",
+        "curated:microsoft-writing-style-guide",
+        "curated:write-the-docs-guide",
         "curated:capcut-web",
         "curated:notion-free",
         "curated:photopea",
@@ -128,6 +135,8 @@
         "curated:github-pages",
         "curated:grammarly-free",
         "curated:microsoft-clipchamp",
+        "curated:netlify-free-plan",
+        "curated:vercel-hobby-plan",
         "curated:drawio"
       ]
     },
@@ -159,7 +168,7 @@
           }
         ]
       },
-      "count": 110,
+      "count": 119,
       "stable_ids": [
         "github:modelcontextprotocol/modelcontextprotocol",
         "github:rohitg00/ai-engineering-from-scratch",
@@ -178,11 +187,20 @@
         "curated:n8n-community-forum",
         "curated:huggingface-spaces",
         "curated:comfyui-docs",
+        "curated:google-machine-learning-crash-course",
+        "curated:google-technical-writing-courses",
+        "curated:invoice-generator",
         "curated:cs50-ai",
         "curated:dan-koe-letters",
         "curated:grow-with-google-ai",
         "curated:sifu-yik-substack",
         "curated:bens-bites",
+        "curated:google-developer-documentation-style-guide",
+        "curated:google-seo-starter-guide",
+        "curated:anthropic-building-effective-agents",
+        "curated:diataxis",
+        "curated:microsoft-writing-style-guide",
+        "curated:write-the-docs-guide",
         "curated:photopea",
         "curated:mit-ocw",
         "curated:mcstumble-ascii-art",
@@ -328,7 +346,7 @@
           }
         ]
       },
-      "count": 55,
+      "count": 67,
       "stable_ids": [
         "curated:anthropic-courses",
         "curated:clockify-free",
@@ -353,6 +371,10 @@
         "curated:n8n-community-forum",
         "curated:zapier-free",
         "curated:huggingface-spaces",
+        "curated:freelancers-union-contract-creator",
+        "curated:google-machine-learning-crash-course",
+        "curated:google-technical-writing-courses",
+        "curated:invoice-generator",
         "curated:boboto-va-community",
         "curated:cs50-ai",
         "curated:dan-koe-letters",
@@ -361,6 +383,12 @@
         "curated:grow-with-google-ai",
         "curated:nate-herk-ai-automation-society",
         "curated:sifu-yik-substack",
+        "curated:google-developer-documentation-style-guide",
+        "curated:google-seo-starter-guide",
+        "curated:anthropic-building-effective-agents",
+        "curated:diataxis",
+        "curated:microsoft-writing-style-guide",
+        "curated:write-the-docs-guide",
         "curated:ai-automation-agency-hub",
         "curated:capcut-web",
         "curated:notion-free",
@@ -383,8 +411,10 @@
         "curated:google-skills",
         "curated:learn-prompting",
         "curated:microsoft-learn-ai",
+        "curated:buffer-free-plan",
         "curated:grammarly-free",
-        "curated:microsoft-clipchamp"
+        "curated:microsoft-clipchamp",
+        "curated:runway-academy"
       ]
     },
     {
@@ -430,7 +460,7 @@
           }
         ]
       },
-      "count": 25,
+      "count": 34,
       "stable_ids": [
         "curated:fast-ai-course",
         "curated:huggingface-learn",
@@ -444,10 +474,19 @@
         "curated:comfyui-official-forum",
         "curated:n8n-community-forum",
         "curated:huggingface-spaces",
+        "curated:google-machine-learning-crash-course",
+        "curated:google-technical-writing-courses",
+        "curated:invoice-generator",
         "curated:cs50-ai",
         "curated:dan-koe-letters",
         "curated:grow-with-google-ai",
         "curated:sifu-yik-substack",
+        "curated:google-developer-documentation-style-guide",
+        "curated:google-seo-starter-guide",
+        "curated:anthropic-building-effective-agents",
+        "curated:diataxis",
+        "curated:microsoft-writing-style-guide",
+        "curated:write-the-docs-guide",
         "curated:photopea",
         "curated:ai-stack-exchange",
         "curated:eleutherai-community",
@@ -474,7 +513,7 @@
           "genuinely_free_membership"
         ]
       },
-      "count": 205,
+      "count": 215,
       "stable_ids": [
         "github:calcom/cal.diy",
         "github:languagetool-org/languagetool",
@@ -574,7 +613,11 @@
         "curated:comfyui-official-forum",
         "curated:n8n-community-forum",
         "curated:comfyui-docs",
+        "curated:freelancers-union-contract-creator",
         "curated:gimp",
+        "curated:google-machine-learning-crash-course",
+        "curated:google-technical-writing-courses",
+        "curated:invoice-generator",
         "curated:lm-studio",
         "curated:mixkit",
         "curated:pexels",
@@ -583,11 +626,17 @@
         "github:coqui-ai/TTS",
         "github:black-forest-labs/flux",
         "github:lllyasviel/Fooocus",
+        "curated:google-developer-documentation-style-guide",
+        "curated:google-seo-starter-guide",
         "curated:openai-academy",
         "github:xinntao/Real-ESRGAN",
         "github:OpenTalker/SadTalker",
         "github:AUTOMATIC1111/stable-diffusion-webui",
         "github:lllyasviel/stable-diffusion-webui-forge",
+        "curated:anthropic-building-effective-agents",
+        "curated:diataxis",
+        "curated:microsoft-writing-style-guide",
+        "curated:write-the-docs-guide",
         "curated:handbrake",
         "curated:inkscape",
         "curated:krita",
@@ -694,7 +743,7 @@
         "op": "eq",
         "value": "allowed"
       },
-      "count": 95,
+      "count": 97,
       "stable_ids": [
         "github:calcom/cal.diy",
         "github:languagetool-org/languagetool",
@@ -779,6 +828,8 @@
         "curated:gimp",
         "github:zai-org/CogVideo",
         "github:lllyasviel/Fooocus",
+        "curated:google-developer-documentation-style-guide",
+        "curated:google-seo-starter-guide",
         "github:xinntao/Real-ESRGAN",
         "github:OpenTalker/SadTalker",
         "github:AUTOMATIC1111/stable-diffusion-webui",
@@ -821,7 +872,7 @@
           }
         ]
       },
-      "count": 20,
+      "count": 28,
       "stable_ids": [
         "github:microsoft/ai-agents-for-beginners",
         "github:microsoft/AI-For-Beginners",
@@ -834,14 +885,22 @@
         "curated:va-freelance-hub",
         "github:dair-ai/Prompt-Engineering-Guide",
         "curated:openai-developers",
+        "curated:google-machine-learning-crash-course",
+        "curated:google-technical-writing-courses",
         "curated:elements-of-ai",
         "curated:grow-with-google-ai",
+        "curated:google-developer-documentation-style-guide",
+        "curated:google-seo-starter-guide",
         "curated:openai-academy",
+        "curated:diataxis",
+        "curated:microsoft-writing-style-guide",
+        "curated:write-the-docs-guide",
         "curated:mit-ocw",
         "curated:ibm-skillsbuild",
         "curated:google-skills",
         "curated:learn-prompting",
         "curated:microsoft-learn-ai",
+        "curated:runway-academy",
         "curated:the-rundown-ai-guides"
       ]
     },
@@ -1027,7 +1086,7 @@
           }
         ]
       },
-      "count": 29,
+      "count": 30,
       "stable_ids": [
         "github:FFmpeg/FFmpeg",
         "github:KDE/kdenlive",
@@ -1057,6 +1116,7 @@
         "curated:davinci-resolve-free",
         "curated:descript",
         "curated:microsoft-clipchamp",
+        "curated:runway-academy",
         "curated:curious-refuge"
       ]
     },
@@ -1092,7 +1152,7 @@
           }
         ]
       },
-      "count": 41,
+      "count": 42,
       "stable_ids": [
         "github:modelcontextprotocol/modelcontextprotocol",
         "github:microsoft/ai-agents-for-beginners",
@@ -1130,6 +1190,7 @@
         "curated:zapier-free",
         "curated:deeplearning-ai-courses",
         "curated:nate-herk-ai-automation-society",
+        "curated:anthropic-building-effective-agents",
         "curated:ai-automation-agency-hub",
         "curated:langflow",
         "curated:airtable-free",

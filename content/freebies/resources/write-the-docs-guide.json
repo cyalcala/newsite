@@ -1,0 +1,91 @@
+{
+  "stable_id": "curated:write-the-docs-guide",
+  "slug": "write-the-docs-guide",
+  "title": "Write the Docs Documentation Guide",
+  "summary": "A community-written guide to software documentation from the Write the Docs community.",
+  "canonical_url": "https://www.writethedocs.org/guide/",
+  "source_id": "writethedocs",
+  "contributor": {
+    "name": "Write the Docs",
+    "url": "https://www.writethedocs.org/"
+  },
+  "resource_type": "free_guide",
+  "journeys": [
+    "learn",
+    "connect"
+  ],
+  "categories": [
+    "writing",
+    "documentation"
+  ],
+  "tags": [
+    "technical-writing",
+    "documentation",
+    "community"
+  ],
+  "use_cases": [
+    "Learn documentation practices from working writers",
+    "Find topic guides before starting a docs project"
+  ],
+  "skill_level": "all_levels",
+  "audience": [
+    "professionals",
+    "engineers"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": null,
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Publicly readable; conference tickets are separate.",
+    "region": null,
+    "free_portion": "The documentation guide is publicly readable.",
+    "upsell": "Paid conference tickets are advertised separately.",
+    "evidence_url": "https://www.writethedocs.org/guide/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://www.writethedocs.org/guide/"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": null,
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-12-04T08:03:49.000Z",
+    "evidence_urls": [
+      "https://www.writethedocs.org/guide/"
+    ]
+  },
+  "first_discovered_at": "2026-12-04T08:03:49.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-12-04T08:03:49.000Z",
+  "updated_at": "2026-12-04T08:03:49.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 0,
+    "reasons": [
+      "Publisher and free access checked; refinery computes the publication score."
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

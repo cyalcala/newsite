@@ -1,12 +1,13 @@
 {
   "schema_version": "1.0.0",
   "method_note": "Effort is estimated from recorded setup type, account requirements and resource type. The catalog stores no per-resource timing, so these are honest bands, not timed tests.",
-  "unclassified_count": 32,
+  "unclassified_count": 35,
   "unclassified_ids": [
     "github:upscayl/upscayl",
     "github:invoke-ai/InvokeAI",
     "curated:comfyui-official-forum",
     "curated:n8n-community-forum",
+    "curated:freelancers-union-contract-creator",
     "curated:mixkit",
     "curated:pexels",
     "curated:boboto-va-community",
@@ -30,7 +31,9 @@
     "curated:openai-developer-community",
     "curated:pytorch-discuss",
     "curated:davinci-resolve-free",
+    "curated:buffer-free-plan",
     "curated:freesound",
+    "curated:cloudflare-workers-free-plan",
     "curated:the-rundown-ai-guides",
     "curated:vibe-coders-ph",
     "curated:curious-refuge",
@@ -77,7 +80,7 @@
           }
         ]
       },
-      "count": 89,
+      "count": 96,
       "stable_ids": [
         "github:modelcontextprotocol/modelcontextprotocol",
         "github:rohitg00/ai-engineering-from-scratch",
@@ -87,6 +90,13 @@
         "curated:openai-developers",
         "curated:huggingface-spaces",
         "curated:comfyui-docs",
+        "curated:invoice-generator",
+        "curated:google-developer-documentation-style-guide",
+        "curated:google-seo-starter-guide",
+        "curated:anthropic-building-effective-agents",
+        "curated:diataxis",
+        "curated:microsoft-writing-style-guide",
+        "curated:write-the-docs-guide",
         "curated:photopea",
         "curated:mit-ocw",
         "curated:mcstumble-ascii-art",
@@ -216,7 +226,7 @@
           }
         ]
       },
-      "count": 22,
+      "count": 24,
       "stable_ids": [
         "curated:clockify-free",
         "curated:adobe-podcast-enhance",
@@ -239,7 +249,9 @@
         "curated:descript",
         "curated:github-pages",
         "curated:grammarly-free",
-        "curated:microsoft-clipchamp"
+        "curated:microsoft-clipchamp",
+        "curated:netlify-free-plan",
+        "curated:vercel-hobby-plan"
       ]
     },
     {
@@ -326,7 +338,7 @@
           }
         ]
       },
-      "count": 35,
+      "count": 38,
       "stable_ids": [
         "github:microsoft/ai-agents-for-beginners",
         "github:microsoft/AI-For-Beginners",
@@ -355,6 +367,8 @@
         "curated:stanford-cs229",
         "curated:fullstack-deep-learning",
         "curated:comfyui-docs",
+        "curated:google-machine-learning-crash-course",
+        "curated:google-technical-writing-courses",
         "curated:cs50-ai",
         "curated:deeplearning-ai-courses",
         "curated:elements-of-ai",
@@ -362,7 +376,8 @@
         "curated:openai-academy",
         "curated:ibm-skillsbuild",
         "curated:google-skills",
-        "curated:microsoft-learn-ai"
+        "curated:microsoft-learn-ai",
+        "curated:runway-academy"
       ]
     },
     {

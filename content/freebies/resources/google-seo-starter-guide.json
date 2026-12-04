@@ -1,0 +1,93 @@
+{
+  "stable_id": "curated:google-seo-starter-guide",
+  "slug": "google-seo-starter-guide",
+  "title": "Google Search Central SEO Starter Guide",
+  "summary": "Google Search's own guide to the basics of helping people and search engines find and understand a website.",
+  "canonical_url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+  "source_id": "google_developers",
+  "contributor": {
+    "name": "Google Search Central",
+    "url": "https://developers.google.com/search"
+  },
+  "resource_type": "free_guide",
+  "journeys": [
+    "learn",
+    "earn"
+  ],
+  "categories": [
+    "marketing",
+    "web-ai"
+  ],
+  "tags": [
+    "seo",
+    "marketing",
+    "website",
+    "small-business"
+  ],
+  "use_cases": [
+    "Improve a client or portfolio site's search basics",
+    "Audit a small business site before launch"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "freelancers",
+    "creators",
+    "founders"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": null,
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Publicly readable; no price is listed.",
+    "region": null,
+    "free_portion": "The full guide is publicly readable.",
+    "upsell": null,
+    "evidence_url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "code": null,
+    "weights": null,
+    "content": "Page footer: content licensed under Creative Commons Attribution 4.0 and code samples under Apache 2.0, except as otherwise noted.",
+    "commercial_use": "allowed",
+    "evidence_url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": null,
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-12-04T08:03:48.000Z",
+    "evidence_urls": [
+      "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+    ]
+  },
+  "first_discovered_at": "2026-12-04T08:03:48.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-12-04T08:03:48.000Z",
+  "updated_at": "2026-12-04T08:03:48.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 0,
+    "reasons": [
+      "Publisher and free access checked; refinery computes the publication score."
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -1,9 +1,9 @@
 {
-  "catalog_version": 15,
-  "generated_at": "2026-11-29T09:35:25.307Z",
-  "last_success_at": "2026-11-29T09:35:23.507Z",
+  "catalog_version": 17,
+  "generated_at": "2026-12-04T08:09:26.672Z",
+  "last_success_at": "2026-12-04T08:09:26.094Z",
   "pipeline_status": "ok",
-  "count": 262,
+  "count": 277,
   "resources": [
     {
       "stable_id": "github:calcom/cal.diy",
@@ -16858,6 +16858,965 @@
       "effort": [],
       "default_visible": true,
       "search_text": "pexels · free stock photos and video find free photos and clips for an edited project. review the depicted people, brands and other third-party rights before publishing. pexels public_creator_resource create video-editing image-generation stock-video stock-photography media choose a wide b-roll clip for your own product demo and check the scene for recognisable brands. creators video_editors free_hosted_no_expiry"
+    },
+    {
+      "stable_id": "curated:anthropic-building-effective-agents",
+      "slug": "anthropic-building-effective-agents",
+      "title": "Anthropic: Building Effective Agents",
+      "summary": "Anthropic's engineering guide to agentic systems, distinguishing predefined workflows from agents and describing practical patterns.",
+      "canonical_url": "https://www.anthropic.com/research/building-effective-agents",
+      "contributor": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/"
+      },
+      "resource_type": "free_guide",
+      "journeys": [
+        "learn",
+        "build"
+      ],
+      "categories": [
+        "ai-agents",
+        "llm-engineering"
+      ],
+      "tags": [
+        "agents",
+        "workflows",
+        "tool-use",
+        "patterns"
+      ],
+      "use_cases": [
+        "Choose between a workflow and an agent for a task",
+        "Learn common agent patterns before building"
+      ],
+      "skill_level": "intermediate",
+      "audience": [
+        "engineers",
+        "builders"
+      ],
+      "access_class": "free_hosted_no_expiry",
+      "access_limits": null,
+      "registration_required": false,
+      "account_required": false,
+      "cost_notes": "Publicly readable article.",
+      "region": null,
+      "free_portion": "The full article is publicly readable.",
+      "upsell": null,
+      "license_spdx": null,
+      "commercial_use": "unknown",
+      "os": [
+        "web"
+      ],
+      "hardware": null,
+      "gpu_required": false,
+      "phone_friendly": true,
+      "setup": "web browser",
+      "verification_level": "source_verified",
+      "last_verified_at": "2026-12-04T08:03:53.000Z",
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "github_stars": null,
+      "momentum_score": null,
+      "rank_score": 63.8,
+      "effort": [
+        "instant"
+      ],
+      "default_visible": true,
+      "search_text": "anthropic: building effective agents anthropic's engineering guide to agentic systems, distinguishing predefined workflows from agents and describing practical patterns. anthropic free_guide learn build ai-agents llm-engineering agents workflows tool-use patterns choose between a workflow and an agent for a task learn common agent patterns before building engineers builders free_hosted_no_expiry"
+    },
+    {
+      "stable_id": "curated:buffer-free-plan",
+      "slug": "buffer-free-plan",
+      "title": "Buffer (Free Plan)",
+      "summary": "Social media scheduling with a free-forever plan for up to three channels.",
+      "canonical_url": "https://buffer.com/pricing",
+      "contributor": {
+        "name": "Buffer",
+        "url": "https://buffer.com/"
+      },
+      "resource_type": "tool",
+      "journeys": [
+        "earn",
+        "create"
+      ],
+      "categories": [
+        "marketing",
+        "scheduling",
+        "va-tools"
+      ],
+      "tags": [
+        "social-media",
+        "scheduling",
+        "content-calendar",
+        "marketing"
+      ],
+      "use_cases": [
+        "Schedule a week of client social posts",
+        "Keep a small content idea backlog"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "virtual_assistants",
+        "creators",
+        "freelancers"
+      ],
+      "access_class": "free_tier_limited",
+      "access_limits": "Free plan: up to 3 channels, 10 scheduled posts per channel, 100 ideas and 1 user.",
+      "registration_required": true,
+      "account_required": true,
+      "cost_notes": "Free forever; paid plans are priced per channel.",
+      "region": null,
+      "free_portion": "Free-forever plan for up to 3 channels.",
+      "upsell": "Paid per-channel plans; a 14-day trial is offered.",
+      "license_spdx": null,
+      "commercial_use": "unknown",
+      "os": [
+        "web",
+        "android",
+        "ios"
+      ],
+      "hardware": null,
+      "gpu_required": false,
+      "phone_friendly": true,
+      "setup": "web browser or mobile app",
+      "verification_level": "source_verified",
+      "last_verified_at": "2026-12-04T08:04:05.000Z",
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "github_stars": null,
+      "momentum_score": null,
+      "rank_score": 57.1,
+      "effort": [],
+      "default_visible": true,
+      "search_text": "buffer (free plan) social media scheduling with a free-forever plan for up to three channels. buffer tool earn create marketing scheduling va-tools social-media scheduling content-calendar marketing schedule a week of client social posts keep a small content idea backlog virtual_assistants creators freelancers free_tier_limited"
+    },
+    {
+      "stable_id": "curated:cloudflare-workers-free-plan",
+      "slug": "cloudflare-workers-free-plan",
+      "title": "Cloudflare Workers (Free Plan)",
+      "summary": "Serverless functions on Cloudflare's network; the default Workers Free plan includes 100,000 requests per day.",
+      "canonical_url": "https://developers.cloudflare.com/workers/platform/pricing",
+      "contributor": {
+        "name": "Cloudflare",
+        "url": "https://developers.cloudflare.com/"
+      },
+      "resource_type": "tool",
+      "journeys": [
+        "build"
+      ],
+      "categories": [
+        "hosting",
+        "apis",
+        "backend"
+      ],
+      "tags": [
+        "serverless",
+        "api",
+        "edge",
+        "hosting"
+      ],
+      "use_cases": [
+        "Run a small API or webhook handler",
+        "Add a backend to a static site"
+      ],
+      "skill_level": "intermediate",
+      "audience": [
+        "engineers",
+        "builders"
+      ],
+      "access_class": "free_tier_limited",
+      "access_limits": "Workers Free: 100,000 requests per day and 10 ms CPU time per invocation; limited Workers KV usage that resets daily at 00:00 UTC.",
+      "registration_required": true,
+      "account_required": true,
+      "cost_notes": "Users get the Workers Free plan by default; the Paid plan starts at $5/month.",
+      "region": null,
+      "free_portion": "Workers Free plan.",
+      "upsell": "Workers Paid plan with usage-based pricing.",
+      "license_spdx": null,
+      "commercial_use": "unknown",
+      "os": [
+        "web",
+        "cross_platform"
+      ],
+      "hardware": null,
+      "gpu_required": false,
+      "phone_friendly": false,
+      "setup": "account and CLI or dashboard",
+      "verification_level": "source_verified",
+      "last_verified_at": "2026-12-04T08:03:57.000Z",
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "github_stars": null,
+      "momentum_score": null,
+      "rank_score": 55,
+      "effort": [],
+      "default_visible": true,
+      "search_text": "cloudflare workers (free plan) serverless functions on cloudflare's network; the default workers free plan includes 100,000 requests per day. cloudflare tool build hosting apis backend serverless api edge hosting run a small api or webhook handler add a backend to a static site engineers builders free_tier_limited"
+    },
+    {
+      "stable_id": "curated:diataxis",
+      "slug": "diataxis",
+      "title": "Diátaxis Documentation Framework",
+      "summary": "A systematic approach to technical documentation that separates tutorials, how-to guides, reference and explanation.",
+      "canonical_url": "https://diataxis.fr/",
+      "contributor": {
+        "name": "Diátaxis",
+        "url": "https://diataxis.fr/"
+      },
+      "resource_type": "free_guide",
+      "journeys": [
+        "learn",
+        "build"
+      ],
+      "categories": [
+        "writing",
+        "documentation"
+      ],
+      "tags": [
+        "technical-writing",
+        "documentation",
+        "information-architecture"
+      ],
+      "use_cases": [
+        "Restructure a messy docs site into four clear types",
+        "Decide whether a page should be a tutorial or a how-to"
+      ],
+      "skill_level": "all_levels",
+      "audience": [
+        "professionals",
+        "engineers"
+      ],
+      "access_class": "free_hosted_no_expiry",
+      "access_limits": null,
+      "registration_required": false,
+      "account_required": false,
+      "cost_notes": "Publicly readable; no price is listed.",
+      "region": null,
+      "free_portion": "The full framework is publicly readable.",
+      "upsell": null,
+      "license_spdx": null,
+      "commercial_use": "unknown",
+      "os": [
+        "web"
+      ],
+      "hardware": null,
+      "gpu_required": false,
+      "phone_friendly": true,
+      "setup": "web browser",
+      "verification_level": "source_verified",
+      "last_verified_at": "2026-12-04T08:03:50.000Z",
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "github_stars": null,
+      "momentum_score": null,
+      "rank_score": 63.8,
+      "effort": [
+        "instant"
+      ],
+      "default_visible": true,
+      "search_text": "diátaxis documentation framework a systematic approach to technical documentation that separates tutorials, how-to guides, reference and explanation. diátaxis free_guide learn build writing documentation technical-writing documentation information-architecture restructure a messy docs site into four clear types decide whether a page should be a tutorial or a how-to professionals engineers free_hosted_no_expiry"
+    },
+    {
+      "stable_id": "curated:freelancers-union-contract-creator",
+      "slug": "freelancers-union-contract-creator",
+      "title": "Freelancers Union Contract Creator",
+      "summary": "A step-by-step form that builds a freelance work agreement covering scope, rates, deposits and payment timing.",
+      "canonical_url": "https://freelancersunion.org/contract",
+      "contributor": {
+        "name": "Freelancers Union",
+        "url": "https://freelancersunion.org/"
+      },
+      "resource_type": "template",
+      "journeys": [
+        "earn"
+      ],
+      "categories": [
+        "freelancing",
+        "client-ops"
+      ],
+      "tags": [
+        "contract",
+        "freelance",
+        "scope-of-work",
+        "payments"
+      ],
+      "use_cases": [
+        "Draft a scope-of-work agreement before starting a gig",
+        "Set deposit and payment terms with a new client"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "freelancers",
+        "virtual_assistants"
+      ],
+      "access_class": "free_hosted_no_expiry",
+      "access_limits": "The form uses US states and USD fields; it is not legal advice.",
+      "registration_required": null,
+      "account_required": null,
+      "cost_notes": "Freelancers Union states membership is free; no price is shown for the contract creator.",
+      "region": "United States (form fields)",
+      "free_portion": "Web contract creator form.",
+      "upsell": null,
+      "license_spdx": null,
+      "commercial_use": "unknown",
+      "os": [
+        "web"
+      ],
+      "hardware": null,
+      "gpu_required": false,
+      "phone_friendly": true,
+      "setup": "web browser",
+      "verification_level": "source_verified",
+      "last_verified_at": "2026-12-04T08:05:57.000Z",
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "github_stars": null,
+      "momentum_score": null,
+      "rank_score": 65.2,
+      "effort": [],
+      "default_visible": true,
+      "search_text": "freelancers union contract creator a step-by-step form that builds a freelance work agreement covering scope, rates, deposits and payment timing. freelancers union template earn freelancing client-ops contract freelance scope-of-work payments draft a scope-of-work agreement before starting a gig set deposit and payment terms with a new client freelancers virtual_assistants free_hosted_no_expiry"
+    },
+    {
+      "stable_id": "curated:google-developer-documentation-style-guide",
+      "slug": "google-developer-documentation-style-guide",
+      "title": "Google Developer Documentation Style Guide",
+      "summary": "A public style guide for writing clear, consistent technical documentation for developers.",
+      "canonical_url": "https://developers.google.com/style",
+      "contributor": {
+        "name": "Google for Developers",
+        "url": "https://developers.google.com/"
+      },
+      "resource_type": "free_guide",
+      "journeys": [
+        "learn",
+        "earn"
+      ],
+      "categories": [
+        "writing",
+        "documentation"
+      ],
+      "tags": [
+        "technical-writing",
+        "style-guide",
+        "documentation"
+      ],
+      "use_cases": [
+        "Check terminology and formatting in a draft doc",
+        "Pick a house style for client documentation"
+      ],
+      "skill_level": "all_levels",
+      "audience": [
+        "professionals",
+        "engineers",
+        "freelancers"
+      ],
+      "access_class": "free_hosted_no_expiry",
+      "access_limits": null,
+      "registration_required": false,
+      "account_required": false,
+      "cost_notes": "Publicly readable; no price is listed.",
+      "region": null,
+      "free_portion": "The full guide is publicly readable.",
+      "upsell": null,
+      "license_spdx": "CC-BY-4.0",
+      "commercial_use": "allowed",
+      "os": [
+        "web"
+      ],
+      "hardware": null,
+      "gpu_required": false,
+      "phone_friendly": true,
+      "setup": "web browser",
+      "verification_level": "source_verified",
+      "last_verified_at": "2026-12-04T08:03:43.000Z",
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "github_stars": null,
+      "momentum_score": null,
+      "rank_score": 64.5,
+      "effort": [
+        "instant"
+      ],
+      "default_visible": true,
+      "search_text": "google developer documentation style guide a public style guide for writing clear, consistent technical documentation for developers. google for developers free_guide learn earn writing documentation technical-writing style-guide documentation check terminology and formatting in a draft doc pick a house style for client documentation professionals engineers freelancers cc-by-4.0 free_hosted_no_expiry"
+    },
+    {
+      "stable_id": "curated:google-machine-learning-crash-course",
+      "slug": "google-machine-learning-crash-course",
+      "title": "Google Machine Learning Crash Course",
+      "summary": "Google's practical introduction to machine learning with animated videos, interactive visualisations and hands-on exercises, including an intro to large language models.",
+      "canonical_url": "https://developers.google.com/machine-learning/crash-course",
+      "contributor": {
+        "name": "Google for Developers",
+        "url": "https://developers.google.com/"
+      },
+      "resource_type": "public_course",
+      "journeys": [
+        "learn",
+        "build"
+      ],
+      "categories": [
+        "machine-learning",
+        "ai-fundamentals"
+      ],
+      "tags": [
+        "machine-learning",
+        "llm",
+        "self-paced",
+        "interactive"
+      ],
+      "use_cases": [
+        "Learn core ML concepts in self-contained modules",
+        "Get an introduction to large language models"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "students",
+        "engineers",
+        "beginners"
+      ],
+      "access_class": "free_hosted_no_expiry",
+      "access_limits": "The course lists prerequisites; modules are self-contained.",
+      "registration_required": false,
+      "account_required": false,
+      "cost_notes": "Publicly readable; no price is listed.",
+      "region": null,
+      "free_portion": "All course modules are publicly readable.",
+      "upsell": null,
+      "license_spdx": null,
+      "commercial_use": "unknown",
+      "os": [
+        "web"
+      ],
+      "hardware": null,
+      "gpu_required": false,
+      "phone_friendly": true,
+      "setup": "web browser",
+      "verification_level": "source_verified",
+      "last_verified_at": "2026-12-04T08:03:45.000Z",
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "github_stars": null,
+      "momentum_score": null,
+      "rank_score": 65.2,
+      "effort": [
+        "weekend"
+      ],
+      "default_visible": true,
+      "search_text": "google machine learning crash course google's practical introduction to machine learning with animated videos, interactive visualisations and hands-on exercises, including an intro to large language models. google for developers public_course learn build machine-learning ai-fundamentals machine-learning llm self-paced interactive learn core ml concepts in self-contained modules get an introduction to large language models students engineers beginners free_hosted_no_expiry"
+    },
+    {
+      "stable_id": "curated:google-seo-starter-guide",
+      "slug": "google-seo-starter-guide",
+      "title": "Google Search Central SEO Starter Guide",
+      "summary": "Google Search's own guide to the basics of helping people and search engines find and understand a website.",
+      "canonical_url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "contributor": {
+        "name": "Google Search Central",
+        "url": "https://developers.google.com/search"
+      },
+      "resource_type": "free_guide",
+      "journeys": [
+        "learn",
+        "earn"
+      ],
+      "categories": [
+        "marketing",
+        "web-ai"
+      ],
+      "tags": [
+        "seo",
+        "marketing",
+        "website",
+        "small-business"
+      ],
+      "use_cases": [
+        "Improve a client or portfolio site's search basics",
+        "Audit a small business site before launch"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "freelancers",
+        "creators",
+        "founders"
+      ],
+      "access_class": "free_hosted_no_expiry",
+      "access_limits": null,
+      "registration_required": false,
+      "account_required": false,
+      "cost_notes": "Publicly readable; no price is listed.",
+      "region": null,
+      "free_portion": "The full guide is publicly readable.",
+      "upsell": null,
+      "license_spdx": "CC-BY-4.0",
+      "commercial_use": "allowed",
+      "os": [
+        "web"
+      ],
+      "hardware": null,
+      "gpu_required": false,
+      "phone_friendly": true,
+      "setup": "web browser",
+      "verification_level": "source_verified",
+      "last_verified_at": "2026-12-04T08:03:48.000Z",
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "github_stars": null,
+      "momentum_score": null,
+      "rank_score": 64.5,
+      "effort": [
+        "instant"
+      ],
+      "default_visible": true,
+      "search_text": "google search central seo starter guide google search's own guide to the basics of helping people and search engines find and understand a website. google search central free_guide learn earn marketing web-ai seo marketing website small-business improve a client or portfolio site's search basics audit a small business site before launch freelancers creators founders cc-by-4.0 free_hosted_no_expiry"
+    },
+    {
+      "stable_id": "curated:google-technical-writing-courses",
+      "slug": "google-technical-writing-courses",
+      "title": "Google Technical Writing Courses",
+      "summary": "The technical writing courses Google engineers take, with self-study pre-class lessons on planning and writing clear documentation.",
+      "canonical_url": "https://developers.google.com/tech-writing",
+      "contributor": {
+        "name": "Google for Developers",
+        "url": "https://developers.google.com/"
+      },
+      "resource_type": "public_course",
+      "journeys": [
+        "learn",
+        "earn"
+      ],
+      "categories": [
+        "writing",
+        "documentation",
+        "career-prep"
+      ],
+      "tags": [
+        "technical-writing",
+        "documentation",
+        "style",
+        "self-paced"
+      ],
+      "use_cases": [
+        "Learn to plan and write clear technical documents",
+        "Practise editing for clarity before a writing test"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "professionals",
+        "engineers",
+        "students"
+      ],
+      "access_class": "free_hosted_no_expiry",
+      "access_limits": "Pre-class lessons are self-study; in-class lessons need a facilitator.",
+      "registration_required": false,
+      "account_required": false,
+      "cost_notes": "No price is listed for the public lessons.",
+      "region": null,
+      "free_portion": "Public pre-class lessons for Technical Writing One and Two.",
+      "upsell": null,
+      "license_spdx": null,
+      "commercial_use": "unknown",
+      "os": [
+        "web"
+      ],
+      "hardware": null,
+      "gpu_required": false,
+      "phone_friendly": true,
+      "setup": "web browser",
+      "verification_level": "source_verified",
+      "last_verified_at": "2026-12-04T08:03:42.000Z",
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "github_stars": null,
+      "momentum_score": null,
+      "rank_score": 65.2,
+      "effort": [
+        "weekend"
+      ],
+      "default_visible": true,
+      "search_text": "google technical writing courses the technical writing courses google engineers take, with self-study pre-class lessons on planning and writing clear documentation. google for developers public_course learn earn writing documentation career-prep technical-writing documentation style self-paced learn to plan and write clear technical documents practise editing for clarity before a writing test professionals engineers students free_hosted_no_expiry"
+    },
+    {
+      "stable_id": "curated:invoice-generator",
+      "slug": "invoice-generator",
+      "title": "Invoice Generator",
+      "summary": "A browser invoice maker that creates and downloads invoice PDFs with no signup required.",
+      "canonical_url": "https://invoice-generator.com/",
+      "contributor": {
+        "name": "Invoice Generator",
+        "url": "https://invoice-generator.com/"
+      },
+      "resource_type": "tool",
+      "journeys": [
+        "earn"
+      ],
+      "categories": [
+        "freelancing",
+        "invoicing"
+      ],
+      "tags": [
+        "invoice",
+        "pdf",
+        "freelance",
+        "billing"
+      ],
+      "use_cases": [
+        "Send a first invoice to a client today",
+        "Make a receipt after payment"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "freelancers",
+        "virtual_assistants"
+      ],
+      "access_class": "free_hosted_no_expiry",
+      "access_limits": "Optional sign-in for invoice history.",
+      "registration_required": false,
+      "account_required": false,
+      "cost_notes": "FAQ: create and download invoice PDFs for free with no signup required.",
+      "region": null,
+      "free_portion": "Unlimited invoice PDFs without signup.",
+      "upsell": "Optional account features and online payments.",
+      "license_spdx": null,
+      "commercial_use": "unknown",
+      "os": [
+        "web"
+      ],
+      "hardware": null,
+      "gpu_required": false,
+      "phone_friendly": true,
+      "setup": "web browser",
+      "verification_level": "source_verified",
+      "last_verified_at": "2026-12-04T08:04:08.000Z",
+      "first_published_at": "2026-12-04T08:09:26.094Z",
+      "updated_at": "2026-12-04T08:09:26.094Z",
+      "github_stars": null,
+      "momentum_score": null,
+      "rank_score": 65.2,
+      "effort": [
+        "instant"
+      ],
+      "default_visible": true,
+      "search_text": "invoice generator a browser invoice maker that creates and downloads invoice pdfs with no signup required. invoice generator tool earn freelancing invoicing invoice pdf freelance billing send a first invoice to a client today make a receipt after payment freelancers virtual_assistants free_hosted_no_expiry"
+    },
+    {
+      "stable_id": "curated:microsoft-writing-style-guide",
+      "slug": "microsoft-writing-style-guide",
+      "title": "Microsoft Writing Style Guide",
+      "summary": "Microsoft's public guide to writing style and terminology for apps, websites and technical content.",
+      "canonical_url": "https://learn.microsoft.com/en-us/style-guide/welcome",
+      "contributor": {
+        "name": "Microsoft Learn",
+        "url": "https://learn.microsoft.com/"
+      },
+      "resource_type": "free_guide",
+      "journeys": [
+        "learn",
+        "earn"
+      ],
+      "categories": [
+        "writing",
+        "documentation"
+      ],
+      "tags": [
+        "technical-writing",
+        "style-guide",
+        "terminology"
+      ],
+      "use_cases": [
+        "Check product and UI terminology in a draft",
+        "Adopt a plain, friendly voice for help content"
+      ],
+      "skill_level": "all_levels",
+      "audience": [
+        "professionals",
+        "virtual_assistants",
+        "engineers"
+      ],
+      "access_class": "free_hosted_no_expiry",
+      "access_limits": null,
+      "registration_required": false,
+      "account_required": false,
+      "cost_notes": "Publicly readable; no price is listed.",
+      "region": null,
+      "free_portion": "The full guide is publicly readable.",
+      "upsell": null,
+      "license_spdx": null,
+      "commercial_use": "unknown",
+      "os": [
+        "web"
+      ],
+      "hardware": null,
+      "gpu_required": false,
+      "phone_friendly": true,
+      "setup": "web browser",
+      "verification_level": "source_verified",
+      "last_verified_at": "2026-12-04T08:03:51.000Z",
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "github_stars": null,
+      "momentum_score": null,
+      "rank_score": 63.8,
+      "effort": [
+        "instant"
+      ],
+      "default_visible": true,
+      "search_text": "microsoft writing style guide microsoft's public guide to writing style and terminology for apps, websites and technical content. microsoft learn free_guide learn earn writing documentation technical-writing style-guide terminology check product and ui terminology in a draft adopt a plain, friendly voice for help content professionals virtual_assistants engineers free_hosted_no_expiry"
+    },
+    {
+      "stable_id": "curated:netlify-free-plan",
+      "slug": "netlify-free-plan",
+      "title": "Netlify (Free Plan)",
+      "summary": "Web hosting and deploys with a free plan that has hard monthly limits and cannot incur charges.",
+      "canonical_url": "https://www.netlify.com/pricing",
+      "contributor": {
+        "name": "Netlify",
+        "url": "https://www.netlify.com/"
+      },
+      "resource_type": "tool",
+      "journeys": [
+        "build",
+        "earn"
+      ],
+      "categories": [
+        "hosting",
+        "static-sites"
+      ],
+      "tags": [
+        "hosting",
+        "static-site",
+        "deploy-previews",
+        "portfolio"
+      ],
+      "use_cases": [
+        "Host a portfolio or client landing page",
+        "Preview site changes before publishing"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "engineers",
+        "freelancers",
+        "creators"
+      ],
+      "access_class": "free_tier_limited",
+      "access_limits": "Free plan: 300 usage credits per month covering deploys, compute, form submissions, bandwidth and requests; hard limits.",
+      "registration_required": true,
+      "account_required": true,
+      "cost_notes": "Pricing FAQ: the free plan is always free, with hard monthly limits that cannot be exceeded or incur any costs.",
+      "region": null,
+      "free_portion": "Free plan with 300 monthly credits, deploy previews and a custom domain.",
+      "upsell": "Personal ($9/month) and Pro plans with more credits.",
+      "license_spdx": null,
+      "commercial_use": "unknown",
+      "os": [
+        "web"
+      ],
+      "hardware": null,
+      "gpu_required": false,
+      "phone_friendly": false,
+      "setup": "web browser",
+      "verification_level": "source_verified",
+      "last_verified_at": "2026-12-04T08:03:54.000Z",
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "github_stars": null,
+      "momentum_score": null,
+      "rank_score": 55,
+      "effort": [
+        "five-minute"
+      ],
+      "default_visible": true,
+      "search_text": "netlify (free plan) web hosting and deploys with a free plan that has hard monthly limits and cannot incur charges. netlify tool build earn hosting static-sites hosting static-site deploy-previews portfolio host a portfolio or client landing page preview site changes before publishing engineers freelancers creators free_tier_limited"
+    },
+    {
+      "stable_id": "curated:runway-academy",
+      "slug": "runway-academy",
+      "title": "Runway Academy",
+      "summary": "Runway's free courses on using AI for film, games and advertising production.",
+      "canonical_url": "https://academy.runwayml.com/",
+      "contributor": {
+        "name": "Runway",
+        "url": "https://runway.com/"
+      },
+      "resource_type": "public_course",
+      "journeys": [
+        "learn",
+        "create"
+      ],
+      "categories": [
+        "ai-video",
+        "video-editing"
+      ],
+      "tags": [
+        "ai-filmmaking",
+        "video",
+        "courses",
+        "runway"
+      ],
+      "use_cases": [
+        "Learn an AI video workflow for an ad or short film",
+        "Follow a beginner module before spending credits"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "creators",
+        "filmmakers"
+      ],
+      "access_class": "free_public_with_optional_paid",
+      "access_limits": "Course enrolment is free; using Runway's generation tools may need a paid plan or credits.",
+      "registration_required": true,
+      "account_required": null,
+      "cost_notes": "Courses are listed with \"Enroll for free\".",
+      "region": null,
+      "free_portion": "Free course enrolment.",
+      "upsell": "Runway paid plans for generation.",
+      "license_spdx": null,
+      "commercial_use": "unknown",
+      "os": [
+        "web"
+      ],
+      "hardware": null,
+      "gpu_required": false,
+      "phone_friendly": true,
+      "setup": "web browser",
+      "verification_level": "source_verified",
+      "last_verified_at": "2026-12-04T08:04:10.000Z",
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "github_stars": null,
+      "momentum_score": null,
+      "rank_score": 55.7,
+      "effort": [
+        "weekend"
+      ],
+      "default_visible": true,
+      "search_text": "runway academy runway's free courses on using ai for film, games and advertising production. runway public_course learn create ai-video video-editing ai-filmmaking video courses runway learn an ai video workflow for an ad or short film follow a beginner module before spending credits creators filmmakers free_public_with_optional_paid"
+    },
+    {
+      "stable_id": "curated:vercel-hobby-plan",
+      "slug": "vercel-hobby-plan",
+      "title": "Vercel (Hobby Plan)",
+      "summary": "A $0 Hobby plan for deploying web apps from a Git repository, with included usage limits.",
+      "canonical_url": "https://vercel.com/pricing",
+      "contributor": {
+        "name": "Vercel",
+        "url": "https://vercel.com/"
+      },
+      "resource_type": "tool",
+      "journeys": [
+        "build"
+      ],
+      "categories": [
+        "hosting",
+        "developer-tools"
+      ],
+      "tags": [
+        "hosting",
+        "deploy",
+        "serverless",
+        "ci-cd"
+      ],
+      "use_cases": [
+        "Deploy a side project from a Git repository",
+        "Prototype a web app before choosing paid hosting"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "engineers",
+        "builders"
+      ],
+      "access_class": "free_tier_limited",
+      "access_limits": "Hobby includes the first 100 GB Fast Data Transfer, 1,000,000 function invocations and 10 GB Fast Origin Transfer (fair-use guidelines); some features pause when limits are reached.",
+      "registration_required": true,
+      "account_required": true,
+      "cost_notes": "Hobby is $0/month. Commercial-use terms are not asserted here; check Vercel's terms.",
+      "region": null,
+      "free_portion": "Hobby plan at $0/month with included usage.",
+      "upsell": "Pro and Enterprise plans.",
+      "license_spdx": null,
+      "commercial_use": "unknown",
+      "os": [
+        "web"
+      ],
+      "hardware": null,
+      "gpu_required": false,
+      "phone_friendly": false,
+      "setup": "web browser",
+      "verification_level": "source_verified",
+      "last_verified_at": "2026-12-04T08:03:56.000Z",
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "github_stars": null,
+      "momentum_score": null,
+      "rank_score": 55,
+      "effort": [
+        "five-minute"
+      ],
+      "default_visible": true,
+      "search_text": "vercel (hobby plan) a $0 hobby plan for deploying web apps from a git repository, with included usage limits. vercel tool build hosting developer-tools hosting deploy serverless ci-cd deploy a side project from a git repository prototype a web app before choosing paid hosting engineers builders free_tier_limited"
+    },
+    {
+      "stable_id": "curated:write-the-docs-guide",
+      "slug": "write-the-docs-guide",
+      "title": "Write the Docs Documentation Guide",
+      "summary": "A community-written guide to software documentation from the Write the Docs community.",
+      "canonical_url": "https://www.writethedocs.org/guide",
+      "contributor": {
+        "name": "Write the Docs",
+        "url": "https://www.writethedocs.org/"
+      },
+      "resource_type": "free_guide",
+      "journeys": [
+        "learn",
+        "connect"
+      ],
+      "categories": [
+        "writing",
+        "documentation"
+      ],
+      "tags": [
+        "technical-writing",
+        "documentation",
+        "community"
+      ],
+      "use_cases": [
+        "Learn documentation practices from working writers",
+        "Find topic guides before starting a docs project"
+      ],
+      "skill_level": "all_levels",
+      "audience": [
+        "professionals",
+        "engineers"
+      ],
+      "access_class": "free_hosted_no_expiry",
+      "access_limits": null,
+      "registration_required": false,
+      "account_required": false,
+      "cost_notes": "Publicly readable; conference tickets are separate.",
+      "region": null,
+      "free_portion": "The documentation guide is publicly readable.",
+      "upsell": "Paid conference tickets are advertised separately.",
+      "license_spdx": null,
+      "commercial_use": "unknown",
+      "os": [
+        "web"
+      ],
+      "hardware": null,
+      "gpu_required": false,
+      "phone_friendly": true,
+      "setup": "web browser",
+      "verification_level": "source_verified",
+      "last_verified_at": "2026-12-04T08:03:49.000Z",
+      "first_published_at": "2026-12-04T08:09:25.625Z",
+      "updated_at": "2026-12-04T08:09:25.625Z",
+      "github_stars": null,
+      "momentum_score": null,
+      "rank_score": 63.8,
+      "effort": [
+        "instant"
+      ],
+      "default_visible": true,
+      "search_text": "write the docs documentation guide a community-written guide to software documentation from the write the docs community. write the docs free_guide learn connect writing documentation technical-writing documentation community learn documentation practices from working writers find topic guides before starting a docs project professionals engineers free_hosted_no_expiry"
     }
   ]
 }

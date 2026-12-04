@@ -1,0 +1,91 @@
+{
+  "stable_id": "curated:diataxis",
+  "slug": "diataxis",
+  "title": "Diátaxis Documentation Framework",
+  "summary": "A systematic approach to technical documentation that separates tutorials, how-to guides, reference and explanation.",
+  "canonical_url": "https://diataxis.fr/",
+  "source_id": "diataxis",
+  "contributor": {
+    "name": "Diátaxis",
+    "url": "https://diataxis.fr/"
+  },
+  "resource_type": "free_guide",
+  "journeys": [
+    "learn",
+    "build"
+  ],
+  "categories": [
+    "writing",
+    "documentation"
+  ],
+  "tags": [
+    "technical-writing",
+    "documentation",
+    "information-architecture"
+  ],
+  "use_cases": [
+    "Restructure a messy docs site into four clear types",
+    "Decide whether a page should be a tutorial or a how-to"
+  ],
+  "skill_level": "all_levels",
+  "audience": [
+    "professionals",
+    "engineers"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": null,
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Publicly readable; no price is listed.",
+    "region": null,
+    "free_portion": "The full framework is publicly readable.",
+    "upsell": null,
+    "evidence_url": "https://diataxis.fr/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://diataxis.fr/"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": null,
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-12-04T08:03:50.000Z",
+    "evidence_urls": [
+      "https://diataxis.fr/"
+    ]
+  },
+  "first_discovered_at": "2026-12-04T08:03:50.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-12-04T08:03:50.000Z",
+  "updated_at": "2026-12-04T08:03:50.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 0,
+    "reasons": [
+      "Publisher and free access checked; refinery computes the publication score."
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

@@ -2,12 +2,12 @@
   "schema_version": "1.0.0",
   "platform": "AI Freebies River",
   "base_url": "https://cyrusalcala.com/freebies/",
-  "catalog_version": 15,
-  "generated_at": "2026-11-29T09:35:25.307Z",
-  "last_success_at": "2026-11-29T09:35:23.507Z",
+  "catalog_version": 17,
+  "generated_at": "2026-12-04T08:09:26.672Z",
+  "last_success_at": "2026-12-04T08:09:26.094Z",
   "pipeline_status": "ok",
-  "active_count": 262,
-  "default_visible_count": 262,
+  "active_count": 277,
+  "default_visible_count": 277,
   "endpoints": [
     {
       "path": "/freebies/llms.txt",

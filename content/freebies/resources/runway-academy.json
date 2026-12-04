@@ -1,0 +1,92 @@
+{
+  "stable_id": "curated:runway-academy",
+  "slug": "runway-academy",
+  "title": "Runway Academy",
+  "summary": "Runway's free courses on using AI for film, games and advertising production.",
+  "canonical_url": "https://academy.runwayml.com/",
+  "source_id": "curated_creative_web",
+  "contributor": {
+    "name": "Runway",
+    "url": "https://runway.com/"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn",
+    "create"
+  ],
+  "categories": [
+    "ai-video",
+    "video-editing"
+  ],
+  "tags": [
+    "ai-filmmaking",
+    "video",
+    "courses",
+    "runway"
+  ],
+  "use_cases": [
+    "Learn an AI video workflow for an ad or short film",
+    "Follow a beginner module before spending credits"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "filmmakers"
+  ],
+  "access": {
+    "class": "free_public_with_optional_paid",
+    "limits": "Course enrolment is free; using Runway's generation tools may need a paid plan or credits.",
+    "registration_required": true,
+    "account_required": null,
+    "cost_notes": "Courses are listed with \"Enroll for free\".",
+    "region": null,
+    "free_portion": "Free course enrolment.",
+    "upsell": "Runway paid plans for generation.",
+    "evidence_url": "https://academy.runwayml.com/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "Upstream terms not verified for this record; see the linked page. Commercial use is not asserted.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://academy.runwayml.com/"
+  },
+  "requirements": {
+    "os": [
+      "web"
+    ],
+    "hardware": null,
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-12-04T08:04:10.000Z",
+    "evidence_urls": [
+      "https://academy.runwayml.com/"
+    ]
+  },
+  "first_discovered_at": "2026-12-04T08:04:10.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-12-04T08:04:10.000Z",
+  "updated_at": "2026-12-04T08:04:10.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 0,
+    "reasons": [
+      "Publisher and free access checked; refinery computes the publication score."
+    ]
+  },
+  "related": {
+    "kits": [],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}
