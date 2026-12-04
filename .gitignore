@@ -14,3 +14,4 @@ playwright-report/
 playwright/.cache/
 .lighthouseci/
 river/worker/wrangler.owner.toml
+formal/lean/.lake/
