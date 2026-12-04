@@ -15,3 +15,5 @@ playwright/.cache/
 .lighthouseci/
 river/worker/wrangler.owner.toml
 formal/lean/.lake/
+formal/tla/states/
+formal/tla/*.bin
