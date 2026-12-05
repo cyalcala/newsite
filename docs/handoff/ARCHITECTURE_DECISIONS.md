@@ -79,3 +79,7 @@ The weekly monitor in river/public-intake.ts reads one approved public index wit
 ## Snapshot regeneration
 
 Catalog regeneration uses temporary lake and catalog paths passed to the local River CLI. The weekly intake reservation database stays in the persistent `.river-local/public-intake/` directory.
+
+## River Next · 2026-12-05
+
+The workspace uses the existing static page builder, verified catalog and River styles. A dedicated worker processes selected photos locally. The build can reuse approved social-preview images when the SHA-256 of their complete source SVG matches. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)

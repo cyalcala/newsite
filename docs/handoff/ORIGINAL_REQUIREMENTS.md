@@ -245,3 +245,7 @@ The owner requested the five ranked freebies in an installable, downloadable for
 ## Supplemental mandate · democratize AI knowledge
 
 Keep v8 and its publication gates. Research public offers in the Philippines and abroad to identify practical outcomes and independently author free alternatives. Cover film, image generation, prompts, automation, coding, freelancing, marketing, audio, learning and credentials, open repositories, workflows, and free infrastructure. Make the first task achievable on a modest device, with setup, original input, expected output and a way to check it. Disclose true cost, quota, eligibility, licence, commercial rights, regional and hardware limits. Evaluate usefulness, cost, accessibility, reliability, commercial application, learning, documentation, recency, reproducibility and demonstrated advantage. Unknown comparisons earn no credit. Use positive public positioning and source attribution. Review a bounded supply at sustainable intervals and keep the last approved static snapshot.
+
+## River Next · 2026-12-05
+
+Issue #2 adds an outcome-first local workspace, seven public development-time design references, typed operations and protected visual comparisons. All prior v8 protections and publication gates continue to apply. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)

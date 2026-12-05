@@ -106,3 +106,7 @@ The [manual discovery check](../freebies/setup.md#check-discovery-connectivity-o
 ## Mathematics-first hardening (2026-12-04)
 
 The RIVER-MATH-01..10 register, traceability matrix, Lean and TLA+ commands, LCP evidence and zero-cost audit are in [MATH_HANDOFF](../freebies/MATH_HANDOFF.md). The Lean suite has 37 machine-checked theorems. TLC checks the publication model, and its no-trigger model is a deliberate counterexample. `npm test` runs 220 tests. Production LCP in simulated mobile is 1.55–1.87 s.
+
+## River Next · 2026-12-05
+
+The River Next review records its baseline, original artwork hashes, comparative browser tasks and current gate outcomes in the linked evidence. Prior audits describe their own checkpoints. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)

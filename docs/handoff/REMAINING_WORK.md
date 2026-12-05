@@ -62,3 +62,7 @@ The earlier Pexels exclusion, generic McStumble notes and missing licences for e
 - Retention pruning is not scheduled.
 - Pexels terms refuse automated fetches and need a manual re-check.
 - Catalog v17 added records for technical writing, hosting and APIs, marketing, freelancing, agents and AI filmmaking. Workflows and templates is still thin, because no template gallery stated its free status clearly enough.
+
+## River Next · 2026-12-05
+
+Release requires owner review of the screenshots and final verification ledger. Subsequent work includes versioned project import/export and additional independently verified workflows. The expansion counts remain targets. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)

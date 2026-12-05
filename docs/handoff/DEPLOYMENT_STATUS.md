@@ -54,3 +54,7 @@ The approved scoped Worker release from `30abc98` is live as `d884c0d3-69d0-4e71
 ## Direct resource access redesign · 29 November
 
 Worker version `f9ae1cce-7c07-43a6-9590-bd1b4a52d7df` serves the approved redesign from code checkpoint `d0efad4`. Rollback is `d884c0d3-69d0-4e71-9158-713ce9bd8d77`. The existing River scope serves catalog version 15. [Browser, performance and production evidence](../freebies/direct-access-review.md).
+
+## River Next · 2026-12-05
+
+River Next is a draft-branch change. The public home reported catalog v15 and 262 resources on December 5. The merged main baseline uses v17 and 277. Production changes require separate approval. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)

@@ -10,6 +10,7 @@ module.exports = {
       numberOfRuns: 3,
       url: [
         '/freebies/',
+        '/freebies/flow/',
         '/freebies/catalog/',
         '/freebies/library/',
         '/freebies/r/elements-of-ai/',
