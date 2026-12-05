@@ -2,6 +2,7 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
+const { createHash } = require('node:crypto');
 const sharp = require('sharp');
 const { escapeXml } = require('../escape.cjs');
 const { SLUG_RE } = require('../data.cjs');
@@ -86,6 +87,13 @@ function buildOgSvg({ kicker, title, subtitle, badge }) {
 
 async function writeOgPng(outFile, spec) {
   const svg = buildOgSvg(spec);
+  // Keep the approved artwork when every byte of its SVG input matches.
+  const fingerprint = createHash('sha256').update(svg).digest('hex');
+  const original = path.join(__dirname, 'originals', fingerprint + '.png');
+  if (fs.existsSync(original)) {
+    await fs.promises.copyFile(original, outFile);
+    return;
+  }
   await sharp(Buffer.from(svg, 'utf8')).resize(1200, 630).png({ compressionLevel: 9 }).toFile(outFile);
 }
 
