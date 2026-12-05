@@ -55,7 +55,25 @@
         const caption = document.createElement('figcaption');
         caption.textContent = (i + 1) + '. ' + files[i].name;
         const figure = document.createElement('figure');
-        figure.append(image, caption);
+        const viewport = document.createElement('div');
+        viewport.id = 'flow-page-' + (i + 1);
+        viewport.className = 'flow-photo-view';
+        viewport.setAttribute('role', 'region');
+        viewport.setAttribute('aria-label', 'Page ' + (i + 1) + ' image');
+        viewport.append(image);
+        const inspect = document.createElement('button');
+        inspect.type = 'button';
+        inspect.textContent = 'Inspect page ' + (i + 1);
+        inspect.setAttribute('aria-controls', viewport.id);
+        inspect.setAttribute('aria-expanded', 'false');
+        inspect.onclick = () => {
+          const expanded = figure.classList.toggle('flow-expanded');
+          inspect.setAttribute('aria-expanded', String(expanded));
+          inspect.textContent = (expanded ? 'Fit page ' : 'Inspect page ') + (i + 1);
+          viewport.tabIndex = expanded ? 0 : -1;
+          if (expanded) viewport.focus();
+        };
+        figure.append(caption, inspect, viewport);
         previews.append(figure);
       }
       if (current !== job) return;

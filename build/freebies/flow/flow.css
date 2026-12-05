@@ -80,6 +80,9 @@
 #flow-preview { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem; }
 #flow-preview figure { margin: 0; max-width: 9rem; }
 #flow-preview img { display: block; width: 8rem; max-width: 100%; height: 9rem; object-fit: contain; background: #f5f3ed; }
+#flow-preview figure.flow-expanded { flex: 1 0 100%; max-width: 100%; }
+#flow-preview .flow-photo-view { overflow: auto; max-height: 65vh; }
+#flow-preview .flow-expanded img { width: auto; max-width: none; height: auto; }
 #flow-preview figcaption { overflow-wrap: anywhere; }
 .river-flow dialog { width: min(90vw, 32rem); max-height: 75vh; padding: 1.5rem; border: 1px solid var(--river-rule); border-radius: 1rem; }
 .river-flow dialog::backdrop { background: rgb(10 35 55 / 55%); }

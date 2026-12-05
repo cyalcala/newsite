@@ -93,6 +93,36 @@ jobs:
       - name: Verify browser behavior and accessibility
         run: npm run test:e2e -- --project=${{ matrix.browser }}-desktop --project=${{ matrix.browser }}-mobile --workers=2 --retries=0
 
+  lighthouse:
+    name: Mobile Lighthouse budgets
+    if: github.event_name == 'pull_request' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Install the browser pinned by Playwright
+        run: |
+          npx --no-install playwright install --with-deps chromium
+          node -e "console.log('CHROME_PATH=' + require('playwright').chromium.executablePath())" >> "$GITHUB_ENV"
+      - run: npm run lighthouse
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: river-mobile-lighthouse
+          path: .lighthouseci/reports/*.json
+          if-no-files-found: warn
+          retention-days: 7
+
   lean:
     name: Lean theorem and axiom checks
     if: github.event_name == 'pull_request' && github.event.repository.private == false

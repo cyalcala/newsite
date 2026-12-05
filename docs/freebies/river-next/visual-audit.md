@@ -42,3 +42,13 @@ node scripts/river-visual-baseline.mjs compare /tmp/river-next-reference/build b
 Capture records use viewport snapshots on both sizes for each HTML page except the résumé redirect. The inventory covers that redirect's bytes and the destination PDF. Twelve anchor routes receive full-page captures. Fixture responses exercise catalog health states without contacting a provider. The clock, device scale, loaded fonts, motion preference and browser engine are controlled. Full-page screenshots and raw RGBA SHA-256 digests are indexed by route and device in the generated gallery. Compressed WebP copies support human review. Pixel comparisons run against the immutable reference in the same browser process. They compare raw pixels before WebP encoding, with zero tolerance.
 
 The home menu comparison checks every original link and its order and permits the single Flow entry appended to each device's menu. The closed homepage and both About pages retain strict pixel checks. The byte guard covers all pre-existing HTML and the recorded assets. The asset guard includes the 56 emitted Open Graph PNGs.
+
+## Capture evidence, December 5
+
+Chromium 159.0.8154.6 produced 384 captures per device. That includes 374 page entries, nine named state fixtures and one open home menu. The anchored full pages include both About pages and the River case study. The 768 route/state receipts include dimensions, device and raw pixel hash. The large review gallery is reproducible with the command above. Its first pass used natural lazy-image loading. For the zero-tolerance full-page comparisons, the harness subsequently waits for all images, including below-the-fold images, to decode before comparison. A comparison of the immutable baseline with itself then passed every visual and menu check.
+
+[Capture receipts](baseline-captures.json)
+
+The separate home and Flow screenshots show two contexts for the same characters. On desktop the original homepage places them beside the search and category links. On the new workspace the artwork sits in its own frame, leaving the photo chooser unobstructed. On the 390 px workspace the frame, heading and chooser fit within one viewport. The existing phone home retains its original responsive artwork and navigational hierarchy.
+
+[Flow at 390 px](flow-390.webp) · [Flow at 1280 px](flow-1280.webp)

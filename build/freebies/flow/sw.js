@@ -1,7 +1,7 @@
 'use strict';
 const scope = new URL(self.registration.scope);
 const prefix = 'river-flow-offline-v1-';
-const buildVersion = 'bf63b360fff4ff2c7d1e34910f73c99d5c605ab2de08c659a4ed4283a6036a0f';
+const buildVersion = '9923adb1aac7ef14b854e85ddcd830bbffc4fd4579b87825e03d254c10963c9e';
 const cacheName = prefix + buildVersion;
 const fileManifest = new URL('offline-cache.json', scope).href;
 self.addEventListener('install', (event) => event.waitUntil((async () => {
