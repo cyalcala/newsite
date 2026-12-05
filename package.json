@@ -34,6 +34,7 @@
     "@playwright/test": "1.65.1",
     "impeccable": "4.11.1",
     "jsqr": "1.4.0",
+    "pdf-lib": "1.17.1",
     "qrcode": "1.5.4",
     "sharp": "0.35.5",
     "stylelint": "18.1.0",
