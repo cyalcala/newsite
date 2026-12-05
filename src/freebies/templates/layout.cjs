@@ -114,13 +114,14 @@ function renderRiverHeader(currentPath, activeNav, scene = false) {
   const homeNavItems = [...PRIMARY_NAV_ITEMS.slice(0, 4), UTILITY_NAV_ITEMS[0]];
   const homeNavIcons = ['compass', 'book', 'wand', 'layers', 'bookmark'];
   const homeLinks = homeNavItems.map((item, index) => `<a class="river-nav-link" href="${escapeAttr(item.href)}"${isCurrent(item) ? ' aria-current="page"' : ''}>${renderIcon(homeNavIcons[index])}${escapeHtml(item.label)}</a>`).join('');
+  const flowLink = '<a class="river-mobile-link" href="/freebies/flow/">River Flow</a>';
   const homeTools = `<div class="river-home-tools">
       <a class="river-home-icon-link" href="#river-hero-search" aria-label="Search River">${renderIcon('search')}</a>
       <a class="river-home-icon-link" href="/freebies/latest/" aria-label="Recent catalog updates">${renderIcon('rss')}</a>
       <details class="river-home-more">
         <summary class="river-home-icon-link" aria-label="More River pages">${renderIcon('wave')}</summary>
         <nav class="river-mobile-drawer" aria-label="More River pages">
-          ${[...PRIMARY_NAV_ITEMS.slice(4), ...UTILITY_NAV_ITEMS.slice(1)].map((item) => `<a class="river-mobile-link" href="${escapeAttr(item.href)}">${escapeHtml(item.label)}</a>`).join('')}
+          ${[...PRIMARY_NAV_ITEMS.slice(4), ...UTILITY_NAV_ITEMS.slice(1)].map((item) => `<a class="river-mobile-link" href="${escapeAttr(item.href)}">${escapeHtml(item.label)}</a>`).join('')}${flowLink}
         </nav>
       </details>
     </div>`;
@@ -144,7 +145,7 @@ function renderRiverHeader(currentPath, activeNav, scene = false) {
     <details class="river-mobile-nav">
       <summary class="river-mobile-summary">Menu</summary>
       <nav class="river-mobile-drawer" aria-label="Mobile River navigation">
-        ${mobileLinks}
+        ${mobileLinks}${isHome ? flowLink : ''}
       </nav>
     </details>${isHome ? `\n    ${homeTools}` : ''}
   </div>
