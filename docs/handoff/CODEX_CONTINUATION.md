@@ -47,3 +47,7 @@ Use the v13 snapshot for the next release review. GitHub Pages and MIT 6.S191 ha
 ## Follow-up checkpoint · catalog v15
 
 Pexels is a link-only resource, Pika’s listing was withdrawn after a free-access correction, and all 77 McStumble utilities now have individual format, usage or output notes. For source decisions and the release evidence, see [the follow-up review](../freebies/antigravity-continuation.md). Root `/llms.txt` remains part of the separate studio deployment.
+
+## River Next · 2026-12-05
+
+Resume from feat/river-next-workspace and read the review ledger before editing. Visual reference commit 34af74d is immutable. Use the linked reproduction commands to compare subsequent builds. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)

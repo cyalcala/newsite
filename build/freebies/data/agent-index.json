@@ -21,6 +21,11 @@
       "purpose": "Lightweight freshness & pipeline status check (ETag supported)"
     },
     {
+      "path": "/freebies/flow/engine/capabilities.json",
+      "format": "application/json",
+      "purpose": "Local photo preparation operations, input limits and permissions"
+    },
+    {
       "path": "/freebies/data/catalog.json",
       "format": "application/json",
       "schema": "docs/freebies/schemas/catalog.snapshot.schema.json",

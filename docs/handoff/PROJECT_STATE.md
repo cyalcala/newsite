@@ -62,3 +62,7 @@ The homepage, catalog and active resource pages offer an explicit publisher link
 ## 2026-12-04: mathematics-first hardening
 
 The branch adds fail-closed temporal, ranking, budget and suppression invariants with property and mutation tests. It also adds Lean proofs (`formal/lean`), a TLA+ model (`formal/tla`) and a non-fetching weekly discovery planner (`river/discovery/plan.ts`). The cron worker template now ships with publishing disabled. Nothing has been deployed. See [MATH_HANDOFF](../freebies/MATH_HANDOFF.md).
+
+## River Next · 2026-12-05
+
+Issue #2 starts from merged main at 34af74d. The first review adds a photo submission workflow and searchable workspace at /freebies/flow/. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)

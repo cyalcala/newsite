@@ -93,6 +93,77 @@ jobs:
       - name: Verify browser behavior and accessibility
         run: npm run test:e2e -- --project=${{ matrix.browser }}-desktop --project=${{ matrix.browser }}-mobile --workers=2 --retries=0
 
+  lighthouse:
+    name: Mobile Lighthouse budgets
+    if: github.event_name == 'pull_request' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Install the browser pinned by Playwright
+        run: |
+          npx --no-install playwright install --with-deps chromium
+          node -e "console.log('CHROME_PATH=' + require('playwright').chromium.executablePath())" >> "$GITHUB_ENV"
+      - run: npm run lighthouse
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: river-mobile-lighthouse
+          path: .lighthouseci/reports/*.json
+          if-no-files-found: warn
+          retention-days: 7
+
+  lean:
+    name: Lean theorem and axiom checks
+    if: github.event_name == 'pull_request' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up pinned Lean and Mathlib
+        shell: bash
+        run: |
+          set -euo pipefail
+          release=4.36.0
+          test "$(cat formal/lean/lean-toolchain)" = "leanprover/lean4:v${release}"
+          archive="$RUNNER_TEMP/lean.tar.zst"
+          curl --fail --location --retry 2 --max-time 240 \
+            "https://github.com/leanprover/lean4/releases/download/v${release}/lean-${release}-linux.tar.zst" -o "$archive"
+          echo "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  $archive" | sha256sum --check
+          mkdir "$RUNNER_TEMP/river-lean"
+          tar --zstd -xf "$archive" --strip-components=1 -C "$RUNNER_TEMP/river-lean"
+          rm "$archive"
+          echo "$RUNNER_TEMP/river-lean/bin" >> "$GITHUB_PATH"
+          mathlib="$RUNNER_TEMP/river-mathlib"
+          revision=$(jq -er '.packages[] | select(.name=="mathlib") | .rev' formal/lean/lake-manifest.json)
+          git init -q "$mathlib"
+          git -C "$mathlib" remote add origin https://github.com/leanprover-community/mathlib4.git
+          git -C "$mathlib" fetch --depth=1 origin "$revision"
+          git -C "$mathlib" checkout --quiet --detach FETCH_HEAD
+          test "$(git -C "$mathlib" rev-parse HEAD)" = "$revision"
+          cmp formal/lean/lean-toolchain "$mathlib/lean-toolchain"
+          echo "RIVER_MATHLIB_PROJECT=$mathlib" >> "$GITHUB_ENV"
+
+      - name: Load the official Mathlib cache and verify River
+        run: |
+          (cd "$RIVER_MATHLIB_PROJECT" && lake exe cache get)
+          bash formal/check-lean.sh
+
   discovery:
     name: Public discovery connectivity
     if: github.event_name == 'workflow_dispatch' && inputs.mode == 'discovery'

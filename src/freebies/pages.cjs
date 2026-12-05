@@ -50,6 +50,7 @@ function buildFreebiesPages(options = {}) {
   const data = options.data || loadFreebiesData(options);
   const pages = [
     renderHomePage(data),
+    require('./flow/page.cjs').renderFlow(data),
     require('./pocket/page.cjs').page,
     ...require('./toolkit/pages.cjs').pages,
     require('./library/page.cjs').renderLibrary(data),

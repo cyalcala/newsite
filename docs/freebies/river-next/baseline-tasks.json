@@ -1,0 +1,104 @@
+{
+  "browser": "159.0.8154.6",
+  "capturedAt": "2026-12-05T07:35:05.128Z",
+  "methodology": "Three serial fresh Chromium contexts per viewport and task on localhost. Wall times are automated lab observations with no CPU or network throttling. First action is DOM availability. Interactions count text entry, submission, file selection and download from stated entry route. No human think time or OS chooser interaction is measured.",
+  "hasFlow": false,
+  "samples": [
+    {
+      "device": "desktop",
+      "task": "Export a square poster",
+      "trial": 1,
+      "firstActionMs": 221,
+      "finishMs": 1423,
+      "interactions": 2
+    },
+    {
+      "device": "desktop",
+      "task": "Export a square poster",
+      "trial": 2,
+      "firstActionMs": 178,
+      "finishMs": 7041,
+      "interactions": 2
+    },
+    {
+      "device": "desktop",
+      "task": "Export a square poster",
+      "trial": 3,
+      "firstActionMs": 151,
+      "finishMs": 1306,
+      "interactions": 2
+    },
+    {
+      "device": "desktop",
+      "task": "Find ComfyUI license evidence",
+      "trial": 1,
+      "firstActionMs": 811,
+      "finishMs": 1761,
+      "interactions": 3
+    },
+    {
+      "device": "desktop",
+      "task": "Find ComfyUI license evidence",
+      "trial": 2,
+      "firstActionMs": 469,
+      "finishMs": 1475,
+      "interactions": 3
+    },
+    {
+      "device": "desktop",
+      "task": "Find ComfyUI license evidence",
+      "trial": 3,
+      "firstActionMs": 521,
+      "finishMs": 1624,
+      "interactions": 3
+    },
+    {
+      "device": "mobile",
+      "task": "Export a square poster",
+      "trial": 1,
+      "firstActionMs": 198,
+      "finishMs": 1380,
+      "interactions": 2
+    },
+    {
+      "device": "mobile",
+      "task": "Export a square poster",
+      "trial": 2,
+      "firstActionMs": 201,
+      "finishMs": 7160,
+      "interactions": 2
+    },
+    {
+      "device": "mobile",
+      "task": "Export a square poster",
+      "trial": 3,
+      "firstActionMs": 140,
+      "finishMs": 312,
+      "interactions": 2
+    },
+    {
+      "device": "mobile",
+      "task": "Find ComfyUI license evidence",
+      "trial": 1,
+      "firstActionMs": 349,
+      "finishMs": 826,
+      "interactions": 3
+    },
+    {
+      "device": "mobile",
+      "task": "Find ComfyUI license evidence",
+      "trial": 2,
+      "firstActionMs": 317,
+      "finishMs": 807,
+      "interactions": 3
+    },
+    {
+      "device": "mobile",
+      "task": "Find ComfyUI license evidence",
+      "trial": 3,
+      "firstActionMs": 274,
+      "finishMs": 900,
+      "interactions": 3
+    }
+  ]
+}

@@ -143,6 +143,7 @@ function buildAgentIndexPayload(data) {
     endpoints: [
       { path: '/freebies/llms.txt', format: 'text/plain', purpose: 'Concise machine-readable entry guide for LLMs and agents' },
       { path: '/freebies/data/version.json', format: 'application/json', schema: 'docs/freebies/schemas/version.schema.json', purpose: 'Lightweight freshness & pipeline status check (ETag supported)' },
+      { path: '/freebies/flow/engine/capabilities.json', format: 'application/json', purpose: 'Local photo preparation operations, input limits and permissions' },
       { path: '/freebies/data/catalog.json', format: 'application/json', schema: 'docs/freebies/schemas/catalog.snapshot.schema.json', purpose: 'Full active resource index with stable_ids, access, limits, license, effort bands, and rank' },
       { path: '/freebies/data/effort.json', format: 'application/json', schema: 'docs/freebies/schemas/effort-modes.schema.json', purpose: 'Effort band rules, counts, unclassified IDs, and matching stable_ids' },
       { path: '/freebies/data/quick-wins.json', format: 'application/json', schema: 'docs/freebies/schemas/quick-wins.schema.json', purpose: 'Quick-win collection rules, caveats, counts, and matching stable_ids' },
@@ -198,6 +199,8 @@ function buildLlmsTxt(data) {
 
 ## Key human routes
 - Home: https://cyrusalcala.com/freebies/
+- River Flow local workspace: https://cyrusalcala.com/freebies/flow/
+- Photo preparation contracts: https://cyrusalcala.com/freebies/flow/engine/capabilities.json
 - Search & filter catalog: https://cyrusalcala.com/freebies/catalog/
 - Filipino / Taglish starter guide: https://cyrusalcala.com/freebies/filipino/
 - Effort modes: https://cyrusalcala.com/freebies/effort/
@@ -220,6 +223,11 @@ function emitStaticArtifacts(rootDir = process.cwd(), options = {}) {
   const ogDir = path.join(outFreebiesDir, 'og');
 
   fs.mkdirSync(dataDir, { recursive: true });
+
+  const flowDirectory = path.join(outFreebiesDir, 'flow');
+  const flowPage = require('./flow/page.cjs');
+  fs.mkdirSync(flowDirectory, { recursive: true });
+  fs.writeFileSync(path.join(flowDirectory, 'directory.json'), JSON.stringify(flowPage.buildIndex(data)) + '\n');
 
   const versionPayload = buildVersionPayload(data);
   const catalogPayload = buildCatalogPayload(data);

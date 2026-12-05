@@ -34,6 +34,8 @@ for (const file of fs.readdirSync(assets, { recursive: true })) {
   fs.writeFileSync(destination, markup);
 }
 
+require('../src/freebies/flow/page.cjs').emitOfflineManifest(assets, { sharedBase: sharedPath });
+
 const headers = fs.readFileSync(path.join(build, '_headers'), 'utf8').trimEnd().split(/\n(?=\/)/);
 const scopedHeaders = headers.filter((rule) => rule.startsWith('/*\n') || rule.startsWith('/freebies/'));
 scopedHeaders.push(`${sharedPath}/fonts/*\n  Cache-Control: public, max-age=86400`);

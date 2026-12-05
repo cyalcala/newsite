@@ -1,0 +1,152 @@
+{
+  "browser": "159.0.8154.6",
+  "capturedAt": "2026-12-05T07:37:40.027Z",
+  "methodology": "Three serial fresh Chromium contexts per viewport and task on localhost. Wall times are automated lab observations with no CPU or network throttling. First action is DOM availability. Interactions count text entry, submission, file selection and download from stated entry route. No human think time or OS chooser interaction is measured.",
+  "hasFlow": true,
+  "samples": [
+    {
+      "device": "desktop",
+      "task": "Export a square poster",
+      "trial": 1,
+      "firstActionMs": 533,
+      "finishMs": 1945,
+      "interactions": 2
+    },
+    {
+      "device": "desktop",
+      "task": "Export a square poster",
+      "trial": 2,
+      "firstActionMs": 286,
+      "finishMs": 1670,
+      "interactions": 2
+    },
+    {
+      "device": "desktop",
+      "task": "Export a square poster",
+      "trial": 3,
+      "firstActionMs": 389,
+      "finishMs": 2007,
+      "interactions": 2
+    },
+    {
+      "device": "desktop",
+      "task": "Find ComfyUI license evidence",
+      "trial": 1,
+      "firstActionMs": 1813,
+      "finishMs": 3399,
+      "interactions": 3
+    },
+    {
+      "device": "desktop",
+      "task": "Find ComfyUI license evidence",
+      "trial": 2,
+      "firstActionMs": 1296,
+      "finishMs": 2511,
+      "interactions": 3
+    },
+    {
+      "device": "desktop",
+      "task": "Find ComfyUI license evidence",
+      "trial": 3,
+      "firstActionMs": 1462,
+      "finishMs": 4324,
+      "interactions": 3
+    },
+    {
+      "device": "desktop",
+      "task": "Prepare two photos for submission",
+      "trial": 1,
+      "firstActionMs": 1082,
+      "finishMs": 2386,
+      "interactions": 2
+    },
+    {
+      "device": "desktop",
+      "task": "Prepare two photos for submission",
+      "trial": 2,
+      "firstActionMs": 1485,
+      "finishMs": 2893,
+      "interactions": 2
+    },
+    {
+      "device": "desktop",
+      "task": "Prepare two photos for submission",
+      "trial": 3,
+      "firstActionMs": 917,
+      "finishMs": 1817,
+      "interactions": 2
+    },
+    {
+      "device": "mobile",
+      "task": "Export a square poster",
+      "trial": 1,
+      "firstActionMs": 741,
+      "finishMs": 2403,
+      "interactions": 2
+    },
+    {
+      "device": "mobile",
+      "task": "Export a square poster",
+      "trial": 2,
+      "firstActionMs": 596,
+      "finishMs": 1990,
+      "interactions": 2
+    },
+    {
+      "device": "mobile",
+      "task": "Export a square poster",
+      "trial": 3,
+      "firstActionMs": 606,
+      "finishMs": 2318,
+      "interactions": 2
+    },
+    {
+      "device": "mobile",
+      "task": "Find ComfyUI license evidence",
+      "trial": 1,
+      "firstActionMs": 1760,
+      "finishMs": 3507,
+      "interactions": 3
+    },
+    {
+      "device": "mobile",
+      "task": "Find ComfyUI license evidence",
+      "trial": 2,
+      "firstActionMs": 1868,
+      "finishMs": 3591,
+      "interactions": 3
+    },
+    {
+      "device": "mobile",
+      "task": "Find ComfyUI license evidence",
+      "trial": 3,
+      "firstActionMs": 1099,
+      "finishMs": 2885,
+      "interactions": 3
+    },
+    {
+      "device": "mobile",
+      "task": "Prepare two photos for submission",
+      "trial": 1,
+      "firstActionMs": 603,
+      "finishMs": 2019,
+      "interactions": 2
+    },
+    {
+      "device": "mobile",
+      "task": "Prepare two photos for submission",
+      "trial": 2,
+      "firstActionMs": 709,
+      "finishMs": 2225,
+      "interactions": 2
+    },
+    {
+      "device": "mobile",
+      "task": "Prepare two photos for submission",
+      "trial": 3,
+      "firstActionMs": 649,
+      "finishMs": 1577,
+      "interactions": 2
+    }
+  ]
+}
