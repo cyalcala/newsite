@@ -1,0 +1,375 @@
+[
+  {
+    "id": "clean-pasted-list",
+    "title": "Clean up a pasted list",
+    "outcome": "Turn a messy pasted list into a tidy, de-duplicated, alphabetised list.",
+    "category": "productivity",
+    "input": "text",
+    "pipeline": {
+      "seq": [
+        {
+          "tool": "text.trim-lines"
+        },
+        {
+          "tool": "text.remove-empty-lines"
+        },
+        {
+          "tool": "text.dedupe-lines",
+          "params": {
+            "ignoreCase": true
+          }
+        },
+        {
+          "tool": "text.sort-lines",
+          "params": {
+            "order": "natural"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "share-safely",
+    "title": "Share text without personal data",
+    "outcome": "Mask emails, phone numbers and long ID numbers, then normalise invisible characters before posting a log or message publicly.",
+    "category": "privacy",
+    "input": "text",
+    "pipeline": {
+      "seq": [
+        {
+          "tool": "text.normalize-unicode",
+          "params": {
+            "form": "NFC",
+            "zeroWidth": true
+          }
+        },
+        {
+          "tool": "text.redact",
+          "params": {
+            "emails": true,
+            "phones": true,
+            "cards": true,
+            "urls": false
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "pdf-copy-to-paragraphs",
+    "title": "Fix text copied from a PDF",
+    "outcome": "Join hard line breaks into paragraphs, straighten quotes and remove doubled spaces.",
+    "category": "writing",
+    "input": "text",
+    "pipeline": {
+      "seq": [
+        {
+          "tool": "text.unwrap",
+          "params": {
+            "keepParagraphs": true
+          }
+        },
+        {
+          "tool": "text.straight-quotes"
+        },
+        {
+          "tool": "text.collapse-spaces"
+        }
+      ]
+    }
+  },
+  {
+    "id": "headline-to-slug",
+    "title": "Headline to URL slug",
+    "outcome": "Clean a headline and produce both a Title Case version and a URL slug from the same text.",
+    "category": "marketing",
+    "input": "text",
+    "pipeline": {
+      "seq": [
+        {
+          "tool": "text.collapse-spaces"
+        },
+        {
+          "all": [
+            {
+              "tool": "text.title-case"
+            },
+            {
+              "tool": "text.slugify"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "photos-to-private-pdf",
+    "title": "Photos to a private, compact PDF",
+    "outcome": "Remove location and camera data from each photo, shrink it to a sensible size, then put every photo on its own A4 page.",
+    "category": "privacy",
+    "input": "image[]",
+    "pipeline": {
+      "seq": [
+        {
+          "each": {
+            "tool": "image.strip-metadata",
+            "params": {
+              "keepIcc": true
+            }
+          },
+          "concurrency": 2
+        },
+        {
+          "each": {
+            "tool": "image.resize",
+            "params": {
+              "mode": "max-edge",
+              "size": 2000,
+              "format": "jpeg",
+              "quality": 85
+            }
+          },
+          "concurrency": 2
+        },
+        {
+          "tool": "image.to-pdf",
+          "params": {
+            "page": "a4",
+            "orientation": "auto",
+            "margin": 10,
+            "quality": 85
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "photos-for-sharing",
+    "title": "Prepare photos for sharing",
+    "outcome": "Strip hidden metadata, resize to 1600 px on the long edge and compress, ready for chat apps or a website.",
+    "category": "images",
+    "input": "image[]",
+    "pipeline": {
+      "each": {
+        "seq": [
+          {
+            "tool": "image.strip-metadata",
+            "params": {
+              "keepIcc": true
+            }
+          },
+          {
+            "tool": "image.resize",
+            "params": {
+              "mode": "max-edge",
+              "size": 1600,
+              "format": "same"
+            }
+          },
+          {
+            "tool": "image.compress",
+            "params": {
+              "format": "jpeg",
+              "quality": 78
+            }
+          }
+        ]
+      },
+      "concurrency": 2
+    }
+  },
+  {
+    "id": "square-social-images",
+    "title": "Square images for social posts",
+    "outcome": "Pad each image to a 1:1 square on a white background without cropping, then resize to 1080 px.",
+    "category": "marketing",
+    "input": "image[]",
+    "pipeline": {
+      "each": {
+        "seq": [
+          {
+            "tool": "image.pad-aspect",
+            "params": {
+              "ratio": "1:1",
+              "background": "#ffffff"
+            }
+          },
+          {
+            "tool": "image.resize",
+            "params": {
+              "mode": "max-edge",
+              "size": 1080,
+              "format": "same"
+            }
+          }
+        ]
+      },
+      "concurrency": 2
+    }
+  },
+  {
+    "id": "combine-pdfs-numbered",
+    "title": "Combine PDFs into one numbered document",
+    "outcome": "Merge several PDFs in order, add page numbers and remove the original authoring metadata.",
+    "category": "pdf",
+    "input": "pdf[]",
+    "pipeline": {
+      "seq": [
+        {
+          "tool": "pdf.merge"
+        },
+        {
+          "tool": "pdf.page-numbers",
+          "params": {
+            "position": "bottom-center",
+            "format": "n"
+          }
+        },
+        {
+          "tool": "pdf.remove-metadata"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pdf-draft-for-review",
+    "title": "Mark a PDF as a draft for review",
+    "outcome": "Fit pages to A4, stamp a light DRAFT watermark and number the pages.",
+    "category": "pdf",
+    "input": "pdf",
+    "pipeline": {
+      "seq": [
+        {
+          "tool": "pdf.fit-paper",
+          "params": {
+            "paper": "a4"
+          }
+        },
+        {
+          "tool": "pdf.watermark",
+          "params": {
+            "text": "DRAFT",
+            "opacity": 15
+          }
+        },
+        {
+          "tool": "pdf.page-numbers"
+        }
+      ]
+    }
+  },
+  {
+    "id": "voice-note-cleanup",
+    "title": "Clean up a voice recording",
+    "outcome": "Decode any common audio format to WAV, cut silence at both ends, convert to mono and normalise loudness to -1 dBFS peak.",
+    "category": "audio",
+    "input": "audio",
+    "pipeline": {
+      "seq": [
+        {
+          "tool": "audio.to-wav",
+          "params": {
+            "depth": "16"
+          }
+        },
+        {
+          "tool": "audio.wav-trim-silence",
+          "params": {
+            "threshold": -50
+          }
+        },
+        {
+          "tool": "audio.wav-mono"
+        },
+        {
+          "tool": "audio.wav-normalize",
+          "params": {
+            "peak": -1
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "subtitles-delay-to-vtt",
+    "title": "Fix subtitle timing and convert to WebVTT",
+    "outcome": "Shift SRT subtitles by a second, fix overlaps, renumber and convert to WebVTT for the web.",
+    "category": "video",
+    "input": "text",
+    "pipeline": {
+      "seq": [
+        {
+          "tool": "subtitle.shift",
+          "params": {
+            "offset": 1000
+          }
+        },
+        {
+          "tool": "subtitle.fix-overlaps"
+        },
+        {
+          "tool": "subtitle.renumber"
+        },
+        {
+          "tool": "subtitle.srt-to-vtt"
+        }
+      ]
+    }
+  },
+  {
+    "id": "spreadsheet-safe-csv",
+    "title": "Make a CSV safe and tidy",
+    "outcome": "Trim cells, remove empty rows and columns, drop duplicate rows and neutralise spreadsheet formulas before sharing.",
+    "category": "spreadsheet",
+    "input": "text",
+    "pipeline": {
+      "seq": [
+        {
+          "tool": "data.csv-trim"
+        },
+        {
+          "tool": "data.csv-remove-empty"
+        },
+        {
+          "tool": "data.csv-dedupe"
+        },
+        {
+          "tool": "data.csv-formula-sanitize"
+        }
+      ]
+    }
+  },
+  {
+    "id": "csv-to-markdown-report",
+    "title": "CSV to a sorted Markdown table",
+    "outcome": "Sort a CSV by its first column and turn it into a Markdown table for notes, issues or docs.",
+    "category": "spreadsheet",
+    "input": "text",
+    "pipeline": {
+      "seq": [
+        {
+          "tool": "data.csv-trim"
+        },
+        {
+          "tool": "data.csv-sort",
+          "params": {
+            "column": "1"
+          }
+        },
+        {
+          "tool": "data.csv-to-markdown"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bundle-files-zip",
+    "title": "Bundle files into one ZIP",
+    "outcome": "Pack any set of files into a single ZIP archive on your device.",
+    "category": "files",
+    "input": "file[]",
+    "pipeline": {
+      "tool": "archive.create-zip"
+    }
+  }
+]

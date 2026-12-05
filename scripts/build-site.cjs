@@ -353,6 +353,9 @@ if (hasFlow) {
   copyDirRecursive('src/freebies/flow/public', 'build/freebies/flow');
   copyDirRecursive('src/freebies/flow/engine', 'build/freebies/flow/engine');
 }
+if (fs.existsSync('src/freebies/tools/page.cjs')) {
+  require('../src/freebies/tools/build.cjs').emitTools(path.resolve('build'));
+}
 const toolkitHeaders = [];
 if (fs.existsSync('src/freebies/toolkit/build.cjs')) {
   require('../src/freebies/toolkit/build.cjs')(root);
@@ -394,6 +397,10 @@ const freebiesHeaders = [
   '  Permissions-Policy: camera=(), microphone=(), geolocation=()',
   '/freebies/toolkit/sw.js',
   '  Cache-Control: no-cache',
+  '/freebies/tools/sw.js',
+  '  Cache-Control: no-cache',
+  '/freebies/tools/manifest.json',
+  '  Cache-Control: public, max-age=300, must-revalidate',
   '/freebies/toolkit/*.webmanifest',
   '  Content-Type: application/manifest+json',
   ...toolkitHeaders,
@@ -421,5 +428,6 @@ fs.writeFileSync('build/resume/index.html', `<!doctype html><html lang="en"><hea
 fs.copyFileSync('build/404/index.html', 'build/404.html');
 
 if (hasFlow) require('../src/freebies/flow/page.cjs').emitOfflineManifest(path.resolve('build'));
+if (fs.existsSync('src/freebies/tools/build.cjs')) require('../src/freebies/tools/build.cjs').emitOfflineManifest(path.resolve('build'));
 
 console.log(`Built ${pages.length} static pages with shared assets.`);
