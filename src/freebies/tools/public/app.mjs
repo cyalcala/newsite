@@ -533,7 +533,7 @@ async function initPassport(refreshCanvas) {
         const { verifyFiles } = await import('./passport.mjs');
         const damaged = new Set(await verifyFiles(b.files));
         for (const file of b.files.filter((x) => !damaged.has(x.name))) { try { await canvas.put(file.kind === 'text' ? file.text : { name: file.name, mime: file.mime, bytes: file.bytes }, { origin: 'passport', name: file.name }); n++; } catch (e) { status.textContent = e.message; break; } }
-        status.textContent = `Imported ${b.favorites.length} favourites, ${b.workflows.length} workflows and ${n} files.`;
+        status.textContent = `Imported ${b.favorites.length} favourites, ${b.workflows.length} workflows and ${n} files.${damaged.size ? ` Skipped ${damaged.size} file(s) that failed the integrity check: ${[...damaged].join(', ')}.` : ''}`;
         preview.hidden = true; refreshCanvas?.();
       } }, 'Import into this browser'), h('button', { type: 'button', onclick: () => { preview.hidden = true; status.textContent = 'Import cancelled.'; } }, 'Cancel'));
   });

@@ -141,6 +141,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: .4rem;
+  margin: .6rem 0 1rem;
   padding: 0;
 }
 
@@ -538,6 +539,9 @@
 .river-tools button:hover:not(:disabled) { background: var(--river-turquoise-soft); }
 .river-tools button:active:not(:disabled) { transform: translateY(1px); }
 .river-tools a:hover { color: var(--river-ocean-hover); }
+
+/* Links inside running text are underlined so they are distinguishable without colour (WCAG 1.4.1) */
+.river-tools :is(p, li, dd) > a:not([class]) { text-decoration: underline; text-decoration-thickness: 1px; }
 
 @media (width <= 760px) {
   .rt-intro { grid-template-columns: 1fr; gap: 1rem; padding-top: 1rem; }

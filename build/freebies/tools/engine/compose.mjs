@@ -21,6 +21,7 @@ import { RiverError, fail, isSubtype, isType, conforms, byteSize, execute, toFai
 export const LIMITS = Object.freeze({ maxDepth: 8, maxNodes: 64, maxRepeat: 16, maxConcurrency: 4 });
 export const DEFAULT_BUDGET = Object.freeze({ steps: 400, bytes: 512 * 1024 * 1024, ms: 300000 });
 
+const own = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
 const list = (t) => t + '[]';
 const elem = (t) => (t.endsWith('[]') ? t.slice(0, -2) : null);
 
@@ -35,7 +36,7 @@ export function typecheck(node, inType, lookup) {
     if (depth > LIMITS.maxDepth) throw new RiverError('PIPELINE', 'Pipeline is nested too deeply.', path);
     if (!n || typeof n !== 'object' || Array.isArray(n)) throw new RiverError('PIPELINE', 'Each step must be an object.', path);
     const keys = Object.keys(n);
-    if ('tool' in n) {
+    if (own(n, 'tool')) {
       const tool = lookup(n.tool);
       if (!tool) throw new RiverError('UNKNOWN_TOOL', `Unknown tool ${String(n.tool).slice(0, 80)}.`, path);
       if (n.params !== undefined && (typeof n.params !== 'object' || n.params === null || Array.isArray(n.params))) throw new RiverError('PIPELINE', 'params must be an object.', path);
@@ -46,11 +47,11 @@ export function typecheck(node, inType, lookup) {
       }
       return tool.output;
     }
-    if ('seq' in n) {
+    if (own(n, 'seq')) {
       if (!Array.isArray(n.seq) || n.seq.length === 0) throw new RiverError('PIPELINE', 'seq needs at least one step.', path);
       return n.seq.reduce((acc, step, i) => walk(step, acc, path + '.seq[' + i + ']', depth + 1), t);
     }
-    if ('each' in n) {
+    if (own(n, 'each')) {
       checkConcurrency(n.concurrency, path);
       const e = elem(t);
       if (!e) throw new RiverError('TYPE', `each needs a list but receives ${t}.`, path);
@@ -58,7 +59,7 @@ export function typecheck(node, inType, lookup) {
       if (out.endsWith('[]')) throw new RiverError('TYPE', 'each cannot produce nested lists.', path);
       return list(out);
     }
-    if ('all' in n) {
+    if (own(n, 'all')) {
       checkConcurrency(n.concurrency, path);
       if (!Array.isArray(n.all) || n.all.length < 1) throw new RiverError('PIPELINE', 'all needs at least one step.', path);
       const outs = n.all.map((s, i) => walk(s, t, path + '.all[' + i + ']', depth + 1));
@@ -66,7 +67,7 @@ export function typecheck(node, inType, lookup) {
       if (!joined || joined.endsWith('[]')) throw new RiverError('TYPE', 'all branches must produce compatible single values.', path);
       return list(joined);
     }
-    if ('branch' in n) {
+    if (own(n, 'branch')) {
       const b = n.branch;
       if (!b || typeof b !== 'object') throw new RiverError('PIPELINE', 'branch needs if/then/else.', path);
       checkPredicate(b.if, path + '.branch.if', 0);
@@ -76,14 +77,14 @@ export function typecheck(node, inType, lookup) {
       if (!j) throw new RiverError('TYPE', `branch arms produce ${a} and ${c}.`, path);
       return j;
     }
-    if ('repeat' in n) {
+    if (own(n, 'repeat')) {
       if (!Number.isInteger(n.max) || n.max < 1 || n.max > LIMITS.maxRepeat) throw new RiverError('PIPELINE', `repeat max must be 1-${LIMITS.maxRepeat}.`, path);
       if (n.until !== undefined) checkPredicate(n.until, path + '.until', 0);
       const out = walk(n.repeat, t, path + '.repeat', depth + 1);
       if (!isSubtype(out, t)) throw new RiverError('TYPE', `repeat body must return ${t}, not ${out}.`, path);
       return t;
     }
-    if ('verify' in n) { checkPredicate(n.verify, path + '.verify', 0); return t; }
+    if (own(n, 'verify')) { checkPredicate(n.verify, path + '.verify', 0); return t; }
     throw new RiverError('PIPELINE', `Unknown step kind ${keys.join(',').slice(0, 40)}.`, path);
   };
   try {
@@ -175,7 +176,7 @@ export async function run(node, input, { lookup, inType, signal, budget = DEFAUL
   };
   const exec = async (n, v, path) => {
     if (signal?.aborted) throw new RiverError('CANCELLED', 'Cancelled.', path);
-    if ('tool' in n) {
+    if (own(n, 'tool')) {
       const tool = lookup(n.tool);
       const t0 = now();
       onStep?.({ path, tool: tool.id, state: 'start' });
@@ -187,11 +188,11 @@ export async function run(node, input, { lookup, inType, signal, budget = DEFAUL
       onStep?.({ path, tool: tool.id, state: 'done' });
       return out;
     }
-    if ('seq' in n) { let acc = v; for (let i = 0; i < n.seq.length; i++) acc = await exec(n.seq[i], acc, path + '.seq[' + i + ']'); return acc; }
-    if ('each' in n) return mapBounded(v, n.concurrency ?? 1, (x, i) => exec(n.each, x, path + '.each[' + i + ']'), signal);
-    if ('all' in n) return mapBounded(n.all, n.concurrency ?? 1, (s, i) => exec(s, v, path + '.all[' + i + ']'), signal);
-    if ('branch' in n) return holds(n.branch.if, v) ? exec(n.branch.then, v, path + '.then') : exec(n.branch.else, v, path + '.else');
-    if ('repeat' in n) {
+    if (own(n, 'seq')) { let acc = v; for (let i = 0; i < n.seq.length; i++) acc = await exec(n.seq[i], acc, path + '.seq[' + i + ']'); return acc; }
+    if (own(n, 'each')) return mapBounded(v, n.concurrency ?? 1, (x, i) => exec(n.each, x, path + '.each[' + i + ']'), signal);
+    if (own(n, 'all')) return mapBounded(n.all, n.concurrency ?? 1, (s, i) => exec(s, v, path + '.all[' + i + ']'), signal);
+    if (own(n, 'branch')) return holds(n.branch.if, v) ? exec(n.branch.then, v, path + '.then') : exec(n.branch.else, v, path + '.else');
+    if (own(n, 'repeat')) {
       let acc = v;
       for (let i = 0; i < n.max; i++) {
         if (n.until && holds(n.until, acc)) break;
@@ -199,7 +200,7 @@ export async function run(node, input, { lookup, inType, signal, budget = DEFAUL
       }
       return acc;
     }
-    if ('verify' in n) { if (!holds(n.verify, v)) throw new RiverError('VERIFY', 'A verification step did not pass.', path); return v; }
+    if (own(n, 'verify')) { if (!holds(n.verify, v)) throw new RiverError('VERIFY', 'A verification step did not pass.', path); return v; }
     throw new RiverError('PIPELINE', 'Unknown step.', path);
   };
   try {

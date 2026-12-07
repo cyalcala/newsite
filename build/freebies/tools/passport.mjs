@@ -81,12 +81,13 @@ export function parsePassport(text, { knownTools } = {}) {
   return { ok: true, value: { version: raw.version, created: typeof raw.created === 'string' ? raw.created.slice(0, 30) : '', favorites: favorites.filter((f) => !unknown.includes(f)), workflows, files }, warnings };
 }
 
-/** Verify file hashes asynchronously (import UI calls this before accepting files). */
+/** Verify file hashes asynchronously (import UI calls this before accepting files).
+ *  Fail-closed: a file without a well-formed SHA-256 cannot be verified and is reported. */
 export async function verifyFiles(files) {
   const bad = [];
   for (const f of files) {
     const bytes = f.kind === 'text' ? new TextEncoder().encode(f.text) : f.bytes;
-    if (typeof f.sha256 === 'string' && f.sha256 !== await sha256(bytes)) bad.push(f.name);
+    if (typeof f.sha256 !== 'string' || !/^[0-9a-f]{64}$/.test(f.sha256) || f.sha256 !== await sha256(bytes)) bad.push(f.name);
   }
   return bad;
 }

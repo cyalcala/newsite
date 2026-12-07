@@ -47,7 +47,7 @@ export function factorsOf(r, asOf) {
 
 export function sanitizeWeights(w) {
   const out = {};
-  for (const f of FACTORS) { const n = Number(w?.[f.id]); out[f.id] = Number.isFinite(n) ? Math.max(0, Math.min(5, n)) : DEFAULT_WEIGHTS[f.id]; }
+  for (const f of FACTORS) { const n = w && Object.prototype.hasOwnProperty.call(w, f.id) ? Number(w[f.id]) : NaN; out[f.id] = Number.isFinite(n) ? Math.max(0, Math.min(5, n)) : DEFAULT_WEIGHTS[f.id]; }
   return out;
 }
 

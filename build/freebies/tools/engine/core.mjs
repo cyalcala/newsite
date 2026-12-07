@@ -204,7 +204,7 @@ export function validateContract(t) {
     need(typeof t.deterministic === 'boolean', `${t.id}: deterministic flag required`);
     need(RUNTIMES.includes(t.runtime || 'any'), `${t.id}: unknown runtime`);
     need(typeof t.run === 'function', `${t.id}: run() required`);
-    if (t.input !== 'none' && t.input !== 'text') need(t.permissions?.includes('read-selected-files'), `${t.id}: file input requires read-selected-files`);
+    if (!['none', 'text'].includes(String(t.input).replace(/\[\]$/, ''))) need(t.permissions?.includes('read-selected-files'), `${t.id}: file input requires read-selected-files`);
     if (t.permissions?.includes('crypto-random') || t.permissions?.includes('clock')) need(t.deterministic === false, `${t.id}: random/clock tools cannot be deterministic`);
     if (t.runtime === 'worker-canvas') need(t.permissions?.includes('canvas'), `${t.id}: canvas runtime requires canvas permission`);
     if (t.runtime === 'window-audio') need(t.permissions?.includes('audio-decode'), `${t.id}: audio runtime requires audio-decode permission`);
