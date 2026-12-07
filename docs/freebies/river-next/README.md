@@ -17,3 +17,15 @@ Use Node 22, run npm ci, npm run build, npm run validate, npm run lint:css, npm 
 ## Scope for subsequent reviews
 
 The first review delivers photo preparation and discovery. Portable project import/export, additional workflows, expanded verified resources and user testing on physical budget Android devices remain open. Field Core Web Vitals require real visitor data. Catalog expansion goes through the existing editorial gateway. Rollback before merge consists of closing the draft. A later approved release can revert the feature commits and rebuild from the previous reviewed snapshot.
+
+## River Tools · second review (branch feat/river-next, draft PR #5)
+
+Stacked on PR #3. Adds `/freebies/tools/` (233 local tools generated from typed contracts), `/freebies/tools/workflows/` (14 executable workflows), `/freebies/tools/canvas/` (local workspace + Passport import/export), `/freebies/compass/` (transparent ranking of the published catalog) and `/freebies/signal/` (verified change feed). The tools index can be saved for offline use.
+
+- [Platform contract](platform.md): types, capability contracts, composition algebra, effects, failures, Passport format, Compass scoring.
+- [Competitive audit](competitive-audit.md) and [design council review](design-council.md).
+- [Ops module brief](ops-module-brief.md) for contributors adding tools.
+- [Screenshots](screenshots/) of every new page at desktop (1280) and mobile (390) widths.
+- Agent-readable inventory: `/freebies/tools/manifest.json` (built from the same contracts the UI runs).
+- Proofs: `formal/lean/RiverMath/{Compose,Compass}.lean`, checked with `formal/check-lean-core.sh` (core Lean only, no Mathlib).
+- Astra handoff: [ASTRA_FINALIZATION](../../handoff/ASTRA_FINALIZATION.md).
