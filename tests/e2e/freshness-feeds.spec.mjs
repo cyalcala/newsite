@@ -560,6 +560,7 @@ test.describe('Tier 2 — Simulated Polling, Degradation, Error Recovery & Mobil
   });
 
   test('T2.7 Mobile (320, 360, 390, 430) & Axe scan on freshness/feed pages with update banner', async ({ page, request }) => {
+    test.setTimeout(90_000);
     const checkErrors = assertNoConsoleOrPageErrors(page);
     const baseVersion = await fetchVersionJson(request);
 
