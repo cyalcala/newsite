@@ -58,3 +58,8 @@ Worker version `f9ae1cce-7c07-43a6-9590-bd1b4a52d7df` serves the approved redesi
 ## River Next · 2026-12-05
 
 River Next is a draft-branch change. The public home reported catalog v15 and 262 resources on December 5. The merged main baseline uses v17 and 277. Production changes require separate approval. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)
+
+## River Tools · 2026-12-07
+
+`feat/river-next` (Draft [PR #5](https://github.com/cyalcala/newsite/pull/5), `Refs #2`) remains draft and unmerged; no production deployment has been performed. The branch builds against catalog v17 (277 active resources) with zero paid runtime dependencies. Production release requires owner review, PR #5 merge, and explicit deployment approval. See [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
+

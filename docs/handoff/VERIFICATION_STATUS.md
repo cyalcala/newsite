@@ -110,3 +110,23 @@ The RIVER-MATH-01..10 register, traceability matrix, Lean and TLA+ commands, LCP
 ## River Next · 2026-12-05
 
 The River Next review records its baseline, original artwork hashes, comparative browser tasks and current gate outcomes in the linked evidence. Prior audits describe their own checkpoints. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)
+
+## River Tools & Finalization Gate · 2026-12-07
+
+Verified on `feat/river-next` (PR #5, `Refs #2`) after `ai-lab.spec.mjs:494` and `freshness-feeds.spec.mjs:562` timeout fixes. Full ledger in [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
+
+| Check | Command | Status | Observed Result |
+| --- | --- | --- | --- |
+| Build & static validation | `npm run build && npm run validate && git checkout -- docs/overhaul/qa/static-validation.json` | `PASS` | `ok: true`, 10 schemas, 277 active resources, 0 issues |
+| CSS lint | `npm run lint:css` | `PASS` | 0 violations |
+| Unit, contract & integration | `npm test` | `PASS` | 519 passed, 0 failed, 1 skipped (`qpdf`/`pdfinfo` not on PATH) |
+| Jev offline | `npm run test:jev:offline` | `PASS` | 8/8 passed |
+| Protected baseline & visual preservation | `node --test tests/unit/freebies/visual-preservation.test.cjs` + `docs/freebies/river-next/protected-baseline.json` | `PASS` | 218/218 assets SHA-256 exact; 374/375 routes SHA-256 exact + `/freebies/` exact modulo 2 additive River Flow links (2/2 tests) |
+| Lean 4.36.0 core-only proofs | `LEAN=~/.local/lean/lean-4.36.0-linux/bin/lean formal/check-lean-core.sh` | `PASS` | 13 core-only theorems checked (`Compose.lean`, `Compass.lean`) |
+| Chromium E2E (desktop + mobile) | `npx playwright test --project=chromium-desktop --project=chromium-mobile --workers=2 --retries=0` | `PASS` | 311 passed, 1 skipped (`river-tools.spec.mjs:56` on mobile), 0 failed |
+| Worktree cleanup | `git worktree remove --force /tmp/pr3` | `PASS` | Removed; `git worktree list` shows only main workspace on `feat/river-next` |
+| Firefox/WebKit E2E | `firefox-desktop`, `firefox-mobile`, `webkit-desktop`, `webkit-mobile` | `NOT RUN` | Browsers installed under `/opt/ms-playwright`; not executed in this pass |
+| Mathlib/Lake Lean build | `Rank.lean`, `Eligibility.lean`, `Discovery.lean` (37 theorems) | `NOT RUN` | Lake/Mathlib build not executed in this pass |
+| Jev live API | `npm run test:jev` | `NOT RUN` | Prohibited by zero-paid-runtime / no-billable-calls constraint |
+| Independent PDF validation | `qpdf`/`pdfinfo` test inside `npm test` | `BLOCKED` / `SKIP` | `qpdf` and `pdfinfo` not installed on `PATH` |
+

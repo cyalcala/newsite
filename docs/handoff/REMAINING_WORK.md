@@ -66,3 +66,18 @@ The earlier Pexels exclusion, generic McStumble notes and missing licences for e
 ## River Next · 2026-12-05
 
 Release requires owner review of the screenshots and final verification ledger. Subsequent work includes versioned project import/export and additional independently verified workflows. The expansion counts remain targets. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)
+
+## River Tools & PR #5 Release Gate · 2026-12-07
+
+Completed on `feat/river-next` (Draft [PR #5](https://github.com/cyalcala/newsite/pull/5), `Refs #2`):
+- E2E timeout fixes in `tests/e2e/ai-lab.spec.mjs:494` and `tests/e2e/freshness-feeds.spec.mjs:562` (without weakening assertions).
+- Full verification gate passed (`build`, `validate`, `lint:css`, `npm test` 519/519 active, `test:jev:offline` 8/8, `visual-preservation.test.cjs` 2/2, `formal/check-lean-core.sh` 13/13 theorems, Chromium desktop/mobile Playwright 311/311 active), and `/tmp/pr3` worktree removed. See [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
+
+Remaining before PR #5 merge and deploy:
+1. **Owner review** of PR #5 (`feat/river-next`), `docs/freebies/river-next/screenshots/`, and [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
+2. **Optional Firefox/WebKit E2E runs** (`firefox-desktop`, `firefox-mobile`, `webkit-desktop`, `webkit-mobile` — browsers are installed under `/opt/ms-playwright`, not run locally).
+3. **Optional Mathlib/Lake Lean build** (`Rank.lean`, `Eligibility.lean`, `Discovery.lean` — 37 theorems) in CI if desired.
+4. **Optional `qpdf`/`pdfinfo` PDF validation** in an environment with `qpdf` and `pdfinfo` installed on `PATH` (currently skipped in `npm test`).
+5. **Gateway snapshot archiving (post-PR #5 enhancement):** archiving per-version resource snapshots in the publication gateway so `/freebies/signal/` can compute field-level historical diffs (currently states the v17 single-snapshot limitation honestly).
+6. **Merge & Cloudflare Pages / scoped Worker deploy** after explicit owner approval.
+

@@ -51,3 +51,17 @@ Pexels is a link-only resource, Pika’s listing was withdrawn after a free-acce
 ## River Next · 2026-12-05
 
 Resume from feat/river-next-workspace and read the review ledger before editing. Visual reference commit 34af74d is immutable. Use the linked reproduction commands to compare subsequent builds. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)
+
+## River Tools & Finalization Checkpoint · 2026-12-07
+
+- **Branch & PR:** Resume from `feat/river-next` (stacked on PR #3 `21e462a`, Draft [PR #5](https://github.com/cyalcala/newsite/pull/5), `Refs #2`). Leftover `/tmp/pr3` worktree has been removed (`git worktree list` shows only the main workspace).
+- **Verification commands:**
+  - `npm run build && npm run validate && git checkout -- docs/overhaul/qa/static-validation.json`
+  - `npm run lint:css`
+  - `npm test`
+  - `npm run test:jev:offline`
+  - `node --test tests/unit/freebies/visual-preservation.test.cjs`
+  - `LEAN=~/.local/lean/lean-4.36.0-linux/bin/lean formal/check-lean-core.sh`
+  - `npx playwright test --project=chromium-desktop --project=chromium-mobile --workers=2 --retries=0`
+- **Next steps:** See [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md) and [REMAINING_WORK.md](REMAINING_WORK.md) for owner review, optional Firefox/WebKit E2E and Mathlib/Lake CI runs, merge, and Cloudflare Pages / scoped Worker deployment.
+

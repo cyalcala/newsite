@@ -66,3 +66,16 @@ The branch adds fail-closed temporal, ranking, budget and suppression invariants
 ## River Next · 2026-12-05
 
 Issue #2 starts from merged main at 34af74d. The first review adds a photo submission workflow and searchable workspace at /freebies/flow/. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)
+
+## River Tools & Verification Checkpoint · 2026-12-07
+
+On branch `feat/river-next` (stacked on PR #3 `21e462a`, commits `bf675bd`..`6f04446` plus finalization fixes and tests; Draft [PR #5](https://github.com/cyalcala/newsite/pull/5), `Refs #2`), River Next adds the static, browser-local **River Tools** platform:
+
+- **233 local tools** generated from typed capability contracts (`src/freebies/tools/engine/`), with `/freebies/tools/`, per-tool `/freebies/tools/<slug>/` workbenches, and `/freebies/tools/manifest.json`.
+- **14 executable workflows** and a type-checked workflow builder at `/freebies/tools/workflows/`.
+- **Canvas & Passport** (`/freebies/tools/canvas/`): IndexedDB local tray (512 MiB cap, 1-hour cross-page handoff expiry) and fail-closed SHA-256 verified Passport bundle export/import (`src/freebies/tools/public/passport.mjs`, `app.mjs`).
+- **Compass** (`/freebies/compass/`, `/freebies/data/compass.json`): transparent weighted ranking of the 277-resource v17 catalog where `unknown = 0`.
+- **Signal** (`/freebies/signal/`, `/freebies/data/signal.json`): verified freshness, unknown commercial rights, free-terms tracking, and withdrawals (honestly noting the v17 single-snapshot limitation on field-level diffs).
+- **Pocket**: opt-in offline service worker (`sw.js`, `offline-cache.json`) versioned by build digest.
+- **Formal & verification gate**: 13 core-only Lean 4 theorems (`formal/lean/RiverMath/{Compose,Compass}.lean`) pass via `formal/check-lean-core.sh`, alongside full `build`, `validate` (10 schemas, 277 active resources), `lint:css`, `npm test` (519 passed, 1 skipped), `test:jev:offline` (8/8), `visual-preservation.test.cjs` (218/218 assets, 374/375 routes exact + `/freebies/` exact modulo 2 additive River Flow links), and Chromium desktop/mobile Playwright E2E (311 passed, 1 skipped). See [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
+

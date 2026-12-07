@@ -249,3 +249,8 @@ Keep v8 and its publication gates. Research public offers in the Philippines and
 ## River Next · 2026-12-05
 
 Issue #2 adds an outcome-first local workspace, seven public development-time design references, typed operations and protected visual comparisons. All prior v8 protections and publication gates continue to apply. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)
+
+## River Next — River Tools Finalization · 2026-12-07
+
+Draft [PR #5](https://github.com/cyalcala/newsite/pull/5) (`feat/river-next`, `Refs #2`) extends the Issue #2 River Next workspace with the browser-local River Tools platform (233 tools, 14 workflows, Canvas, Passport, Compass, Signal, and opt-in Pocket offline SW) while preserving all v8 protections, zero-paid-runtime constraints, and protected baseline hashes. Verification evidence is recorded in [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
+

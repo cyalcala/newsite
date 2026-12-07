@@ -83,3 +83,14 @@ Catalog regeneration uses temporary lake and catalog paths passed to the local R
 ## River Next · 2026-12-05
 
 The workspace uses the existing static page builder, verified catalog and River styles. A dedicated worker processes selected photos locally. The build can reuse approved social-preview images when the SHA-256 of their complete source SVG matches. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)
+
+## River Tools Platform · 2026-12-07 (PR #5, Refs #2)
+
+- **Client-only worker runtime + IndexedDB Canvas:** `src/freebies/tools/public/runtime.mjs` executes jobs in isolated Web Workers with explicit user triggers, timeouts, and cancellation. Canvas (`/freebies/tools/canvas/`) stores local tray items in IndexedDB capped at 512 MiB, with 1-hour expiry on cross-page handoff items. Tool contracts have zero network permission (`connect-src 'self'`).
+- **Typed capability contracts & JSON composition algebra:** `engine/core.mjs` validates tool contracts at import time; `engine/compose.mjs` typechecks and executes plain-JSON pipelines (`tool`, `seq`, `each`, `all`, `branch`, `repeat`, `verify`) under a default budget of 400 steps, 512 MiB, and 300 s without `eval`.
+- **Fail-closed Passport SHA-256 verification:** `public/passport.mjs` and `public/app.mjs` reject untrusted imports by dropping unknown keys, bounding payload sizes, rejecting prototype-pollution keys, re-verifying SHA-256 file hashes, and skipping unknown tools with a warning.
+- **Compass transparent ranking:** `public/compass-score.mjs` computes a weighted mean over `[0, 1]` catalog-evidence factors where `unknown = 0` (missing evidence never inflates score) and must-have filters only remove items.
+- **Signal ledger honesty:** `/freebies/signal/` reports freshness, unknown commercial rights, recorded free-terms changes, and withdrawals, and explicitly states the catalog v17 single-snapshot limitation rather than fabricating field-level historical diffs.
+- **Opt-in Pocket offline SW & vendored PDF library:** `sw.js` / `offline-cache.json` are opt-in, versioned by build digest, cache only River's own files, and can be removed from `/freebies/tools/`. Client-side PDF operations vendor `pdf-lib` 1.17.1 (MIT) with zero paid runtime dependencies.
+- **Core-only Lean 4 formal proofs:** `formal/lean/RiverMath/{Compose,Compass}.lean` prove 13 composition and Compass properties using core Lean 4 only (no Mathlib), verifiable via `formal/check-lean-core.sh`.
+
