@@ -36,16 +36,17 @@ River Next (PR #5, `Refs #2`) delivers a static, browser-local, zero-paid-runtim
 | --- | --- | --- | --- |
 | Build & static validation | `npm run build && npm run validate && git checkout -- docs/overhaul/qa/static-validation.json` | `PASS` | `ok: true`, `schemasChecked: 10`, `activeResources: 277`, `reviewOverdue: []`, `issues: []`; incidental QA file reverted |
 | CSS lint | `npm run lint:css` | `PASS` | 0 violations (`stylelint "src/freebies/**/*.css" --allow-empty-input`) |
-| Unit, contract & integration tests | `npm test` | `PASS` | 519 passed, 0 failed, 1 skipped (`qpdf` and `pdfinfo` not installed on `PATH`) |
+| Unit, contract & integration tests | `npm test` | `PASS` | 520 passed, 0 failed, 0 skipped (including `qpdf` + `pdfinfo` PDF validation after `apt-get install qpdf poppler-utils`) |
 | Jev offline tests | `npm run test:jev:offline` | `PASS` | 8/8 passed (zero live API calls) |
 | Protected baseline & visual preservation | `node --test tests/unit/freebies/visual-preservation.test.cjs` + `docs/freebies/river-next/protected-baseline.json` | `PASS` | 218/218 assets SHA-256 exact; 374/375 routes SHA-256 exact + `/freebies/` exact modulo 2 additive River Flow links (`2/2` tests passed) |
 | Lean 4.36.0 core-only proofs | `LEAN=~/.local/lean/lean-4.36.0-linux/bin/lean formal/check-lean-core.sh` | `PASS` | 13 core-only theorems checked (`Compose.lean` 9, `Compass.lean` 4) |
 | Chromium E2E (desktop + mobile) | `npx playwright test --project=chromium-desktop --project=chromium-mobile --workers=2 --retries=0` | `PASS` | 311 passed, 1 skipped (`river-tools.spec.mjs:56` desktop-only keyboard test on `chromium-mobile`), 0 failed |
 | Worktree cleanup | `git worktree remove --force /tmp/pr3` | `PASS` | Removed; `git worktree list` shows only `/home/antigravity/cyalcala/newsite` on `feat/river-next` |
-| Firefox & WebKit Playwright E2E | `npx playwright test --project=firefox-desktop --project=firefox-mobile --project=webkit-desktop --project=webkit-mobile` | `NOT RUN` | Browsers (`firefox-1572`, `webkit-2388`) are installed under `/opt/ms-playwright`, not executed in this pass |
+| WebKit River Tools E2E | `PLAYWRIGHT_BROWSERS_PATH=/opt/ms-playwright npx playwright test tests/e2e/river-tools.spec.mjs --project=webkit-desktop --project=webkit-mobile --workers=2 --retries=0` | `PASS` | All active `river-tools.spec.mjs` tests passed on `webkit-desktop` and `webkit-mobile` (0 failed) |
+| Firefox River Tools E2E | `PLAYWRIGHT_BROWSERS_PATH=/opt/ms-playwright npx playwright test tests/e2e/river-tools.spec.mjs --project=firefox-desktop --project=firefox-mobile --workers=2 --retries=0` | `FAIL` | 37 passed, 5 skipped across Firefox+WebKit run; 2 failed on Firefox (`firefox-desktop` & `firefox-mobile`): `Compass re-ranks...` hit `frame.evaluate: Page crashed` in `AxeBuilder.runPartialRecursive` on `/freebies/compass/` (also reproduced with `--workers=1`) |
 | Mathlib/Lake Lean build | `Rank.lean`, `Eligibility.lean`, `Discovery.lean` (37 theorems) | `NOT RUN` | Lake/Mathlib build not executed in this pass |
 | Jev live OpenRouter test | `npm run test:jev` | `NOT RUN` | Prohibited by zero-paid-runtime / no-billable-calls constraint |
-| Independent PDF validation | `qpdf`/`pdfinfo` check inside `npm test` | `BLOCKED` / `SKIP` | `qpdf` and `pdfinfo` not installed on `PATH` |
+| Independent PDF validation | `qpdf`/`pdfinfo` check inside `npm test` | `PASS` | Executed inside `npm test` after installing `qpdf` + `poppler-utils` (520/520 passed, 0 skipped) |
 
 ---
 
