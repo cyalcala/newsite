@@ -11,6 +11,8 @@ module.exports = {
       url: [
         '/freebies/',
         '/freebies/flow/',
+        '/freebies/tools/',
+        '/freebies/compass/',
         '/freebies/catalog/',
         '/freebies/library/',
         '/freebies/r/elements-of-ai/',

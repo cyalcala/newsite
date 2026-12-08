@@ -5,8 +5,21 @@ import AxeBuilder from '@axe-core/playwright';
 import sharp from 'sharp';
 import { PDFDocument } from 'pdf-lib';
 import { readFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 
 const secret = 'PrivateFixtureRiverTools';
+
+function wavBytes(seconds = 0.25, sampleRate = 16000) {
+  const samples = Math.floor(seconds * sampleRate);
+  const dataBytes = samples * 2;
+  const buf = Buffer.alloc(44 + dataBytes);
+  buf.write('RIFF', 0); buf.writeUInt32LE(36 + dataBytes, 4); buf.write('WAVE', 8);
+  buf.write('fmt ', 12); buf.writeUInt32LE(16, 16); buf.writeUInt16LE(1, 20); buf.writeUInt16LE(1, 22);
+  buf.writeUInt32LE(sampleRate, 24); buf.writeUInt32LE(sampleRate * 2, 28); buf.writeUInt16LE(2, 32); buf.writeUInt16LE(16, 34);
+  buf.write('data', 36); buf.writeUInt32LE(dataBytes, 40);
+  for (let i = 0; i < samples; i++) buf.writeInt16LE(Math.round(16000 * Math.sin(2 * Math.PI * 440 * i / sampleRate)), 44 + i * 2);
+  return buf;
+}
 
 // Every request must stay on our origin; record any request carrying a body.
 function watchNetwork(page, baseURL) {
@@ -189,5 +202,71 @@ test.describe('River Tools', () => {
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
       expect(overflow, path).toBeLessThanOrEqual(1);
     }
+  });
+
+  test('window-audio tool decodes audio in browser WebAudio with zero upload', async ({ page, baseURL }) => {
+    const net = watchNetwork(page, baseURL);
+    await page.goto('/freebies/tools/audio-file-info/');
+    await page.setInputFiles('#rt-input-file', { name: 'tone.wav', mimeType: 'audio/wav', buffer: wavBytes(0.25, 16000) });
+    await expect(page.locator('#rt-run')).toBeEnabled();
+    await page.locator('#rt-run').click();
+    await expect(page.locator('#rt-output')).toBeVisible({ timeout: 20_000 });
+    await expect(page.locator('.rt-out-text').first()).toHaveValue(/Channels:\s*1/i);
+    await expect(page.locator('.rt-out-text').first()).toHaveValue(/Duration:.*0\.250 s/i);
+    await expect(page.locator('.rt-out-text').first()).toHaveValue(/Sample rate:\s*16000 Hz/i);
+    expect(net.external).toEqual([]);
+    expect(net.bodies).toEqual([]);
+  });
+
+  test('worker-canvas crop-aspect crops to 1:1 square and strips EXIF (verified by sharp)', async ({ page, baseURL }) => {
+    const net = watchNetwork(page, baseURL);
+    await page.goto('/freebies/tools/crop-image-to-aspect-ratio/');
+    await page.setInputFiles('#rt-input-file', { name: secret + '.jpg', mimeType: 'image/jpeg', buffer: await jpegWithExif(1800, 900) });
+    await expect(page.locator('#rt-run')).toBeEnabled();
+    await page.locator('#rt-run').click();
+    await expect(page.locator('#rt-output')).toBeVisible({ timeout: 20_000 });
+    const [download] = await Promise.all([page.waitForEvent('download'), page.locator('#rt-output-body button', { hasText: 'Download' }).first().click()]);
+    const out = await readFile(await download.path());
+    const meta = await sharp(out).metadata();
+    expect(meta.width).toBe(900);
+    expect(meta.height).toBe(900);
+    expect(meta.exif).toBeUndefined();
+    expect(out.includes(Buffer.from(secret))).toBe(false);
+    expect(net.external).toEqual([]);
+    expect(net.bodies).toEqual([]);
+  });
+
+  test('malformed file fails cleanly and recovers; tampered Passport file is rejected fail-closed', async ({ page }) => {
+    await page.goto('/freebies/tools/resize-image/');
+    await page.setInputFiles('#rt-input-file', { name: 'broken.jpg', mimeType: 'image/jpeg', buffer: Buffer.from('not-an-image') });
+    await expect(page.locator('#rt-run')).toBeEnabled();
+    await page.locator('#rt-run').click();
+    await expect(page.locator('#rt-status')).toContainText(/image|PNG|JPEG|WebP|GIF|decode|file|choose/i, { timeout: 15_000 });
+    await expect(page.locator('#rt-output')).toBeHidden();
+    await page.setInputFiles('#rt-input-file', { name: 'ok.jpg', mimeType: 'image/jpeg', buffer: await jpegWithExif(400, 200) });
+    await page.locator('#rt-run').click();
+    await expect(page.locator('#rt-output')).toBeVisible({ timeout: 20_000 });
+
+    await page.goto('/freebies/tools/canvas/');
+    const goodText = 'verified-note';
+    const goodHash = createHash('sha256').update(goodText).digest('hex');
+    const passport = {
+      format: 'river-passport',
+      version: 1,
+      created: '2026-12-07T00:00:00.000Z',
+      favorites: ['text.dedupe-lines'],
+      workflows: [],
+      files: [
+        { name: 'good.txt', mime: 'text/plain', kind: 'text', text: goodText, sha256: goodHash },
+        { name: 'tampered.txt', mime: 'text/plain', kind: 'text', text: 'edited', sha256: '0'.repeat(64) },
+      ],
+    };
+    await page.setInputFiles('#rt-pass-import', { name: 'bundle.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(passport)) });
+    await expect(page.locator('#rt-pass-preview')).toBeVisible();
+    await page.getByRole('button', { name: 'Import into this browser' }).click();
+    await expect(page.locator('#rt-pass-status')).toContainText('Imported 1 favourites, 0 workflows and 1 files.');
+    await expect(page.locator('#rt-pass-status')).toContainText('Skipped 1 file(s) that failed the integrity check: tampered.txt');
+    await expect(page.locator('.rt-tray-item')).toHaveCount(1);
+    await expect(page.locator('.rt-tray-item').first()).toContainText('good.txt');
   });
 });

@@ -1,7 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import manifest from '../../../src/freebies/flow/engine/capabilities.mjs';
 import { fit, inspect, limits, validatePreset, validateSelection, submissionPreset } from '../../../src/freebies/flow/engine/contracts.mjs';
 import { assemblePdf, verifyPdf } from '../../../src/freebies/flow/engine/pdf.mjs';
+
+test('capabilities.mjs stays identical to published capabilities.json', () => {
+  const published = JSON.parse(readFileSync(new URL('../../../src/freebies/flow/engine/capabilities.json', import.meta.url), 'utf8'));
+  assert.deepEqual(manifest, published);
+});
 
 test('fit never enlarges, exceeds 1600 pixels, or changes an already fitted image', () => {
   for (let width = 1; width < 4840; width += 117) {
