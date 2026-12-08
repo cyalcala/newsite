@@ -63,3 +63,7 @@ River Next is a draft-branch change. The public home reported catalog v15 and 26
 
 `feat/river-next` (Draft [PR #5](https://github.com/cyalcala/newsite/pull/5), `Refs #2`) remains draft and unmerged; no production deployment has been performed. The branch builds against catalog v17 (277 active resources) with zero paid runtime dependencies. Production release requires owner review, PR #5 merge, and explicit deployment approval. See [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
 
+## Astra Finalization Candidate · 2026-12-08
+
+PR #5 now targets `main` directly (including PR #3) with all local formal, 6-browser Playwright, Lighthouse, and visual-preservation gates green. Still draft, unmerged, and undeployed pending explicit owner approval; unattended cron publication remains disabled.
+

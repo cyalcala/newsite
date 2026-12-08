@@ -131,3 +131,24 @@ Verified on `feat/river-next` (PR #5, `Refs #2`) after `ai-lab.spec.mjs:494` and
 | Jev live API | `npm run test:jev` | `NOT RUN` | Prohibited by zero-paid-runtime / no-billable-calls constraint |
 | Independent PDF validation | `qpdf`/`pdfinfo` test inside `npm test` | `PASS` | Passed inside `npm test` (520/520, 0 skipped) |
 
+## Astra Finalization Reconciliation · 2026-12-08
+
+Reconciled on `feat/river-next` (PR #5 → `main`, `Refs #2`) after resolving the Firefox Compass accessibility crash, Firefox `/freebies/flow/` module-worker JSON import failure, early file-pick hydration races, CLS/TBT budgets, and expanded WebAudio/canvas/Passport E2E tests. Full details in [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
+
+| Check | Command | Status | Observed Result |
+| --- | --- | --- | --- |
+| Build & static validation | `npm run build && npm run validate && git checkout -- docs/overhaul/qa/static-validation.json` | `PASS` | 612 static pages; `ok: true`, 10 schemas, 277 active resources, 0 issues |
+| Production dependency audit | `npm audit --omit=dev` | `PASS` | 0 vulnerabilities |
+| CSS lint | `npm run lint:css` | `PASS` | 0 violations |
+| Unit, contract & integration (incl. `qpdf`/`pdfinfo`) | `npm test` | `PASS` | 521 passed, 0 failed, 0 skipped |
+| Jev offline | `npm run test:jev:offline` | `PASS` | 8/8 passed |
+| Protected baseline & visual preservation | `node --test tests/unit/freebies/visual-preservation.test.cjs` | `PASS` | 2/2 passed (218/218 assets, 374/375 routes exact + `/freebies/` exact modulo 2 additive links) |
+| Lean 4.36.0 + Mathlib (all 50 theorems) | `RIVER_MATHLIB_PROJECT=/tmp/river-mathlib bash formal/check-lean.sh` | `PASS` | 50/50 theorems (`Compass` 4, `Compose` 9, `Discovery` 6, `Eligibility` 17, `Rank` 14), standard axioms only |
+| TLA+ / TLC model checking | `bash formal/check-tla.sh` | `PASS` | Safety 917 states, Liveness 438 states, `NoTrigger` expected `NoResurrection` counterexample |
+| Playwright — Chromium (desktop + mobile) | `npx playwright test --project=chromium-desktop --project=chromium-mobile --workers=2 --retries=0` | `PASS` | 317 passed, 1 skipped, 0 failed (18 specs) |
+| Playwright — Firefox (desktop + mobile) | `npx playwright test --project=firefox-desktop --project=firefox-mobile --workers=2 --retries=0` | `PASS` | 312 passed, 6 skipped, 0 failed (18 specs) |
+| Playwright — WebKit (desktop + mobile) | `webkit-desktop` + `webkit-mobile` (`--workers=2 --retries=0`) | `PASS` | 156 + 155 = 311 passed, 7 skipped, 0 failed (18 specs) |
+| Mobile Lighthouse CI budgets (10 routes × 3 runs) | `npm run lighthouse` (`lighthouserc.cjs`, incl. `/freebies/tools/` & `/freebies/compass/`) | `PASS` | 30/30 runs, 0 assertion failures (Perf 0.96–1.00, A11y/BP/SEO 1.00, LCP 914–2429 ms, CLS 0–0.0768) |
+| Jev live API | `npm run test:jev` | `NOT RUN` | Prohibited by zero-paid-runtime / no-billable-calls constraint |
+
+

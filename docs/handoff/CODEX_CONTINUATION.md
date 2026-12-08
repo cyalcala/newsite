@@ -65,3 +65,8 @@ Resume from feat/river-next-workspace and read the review ledger before editing.
   - `npx playwright test --project=chromium-desktop --project=chromium-mobile --workers=2 --retries=0`
 - **Next steps:** See [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md) and [REMAINING_WORK.md](REMAINING_WORK.md) for owner review, optional Firefox/WebKit E2E and Mathlib/Lake CI runs, merge, and Cloudflare Pages / scoped Worker deployment.
 
+## Astra Finalization Complete · 2026-12-08
+
+- **Status:** All reconciliations for Draft [PR #5](https://github.com/cyalcala/newsite/pull/5) (`feat/river-next` → `main`, `Refs #2`) are complete and locally verified: 521/521 `npm test` (with `qpdf`/`pdfinfo`), 50/50 Lean 4.36.0 + Mathlib theorems (`formal/check-lean.sh`), TLC TLA+ (`formal/check-tla.sh`), full 6-browser Playwright matrix (`940 passed, 14 intentional skips, 0 failed`), 10-route `npm run lighthouse` mobile budgets (30/30 runs), `npm audit --omit=dev` (0 vulnerabilities), and `visual-preservation.test.cjs` (2/2).
+- **Next steps:** Await owner review of PR #5 and GitHub Actions CI run before merge and separate production deployment approval. See [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
+

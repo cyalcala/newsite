@@ -94,3 +94,9 @@ The workspace uses the existing static page builder, verified catalog and River 
 - **Opt-in Pocket offline SW & vendored PDF library:** `sw.js` / `offline-cache.json` are opt-in, versioned by build digest, cache only River's own files, and can be removed from `/freebies/tools/`. Client-side PDF operations vendor `pdf-lib` 1.17.1 (MIT) with zero paid runtime dependencies.
 - **Core-only Lean 4 formal proofs:** `formal/lean/RiverMath/{Compose,Compass}.lean` prove 13 composition and Compass properties using core Lean 4 only (no Mathlib), verifiable via `formal/check-lean-core.sh`.
 
+## Astra Finalization Refinements · 2026-12-08
+
+- **Synchronous `capabilities.mjs` mirror for Firefox module workers:** `src/freebies/flow/engine/contracts.mjs` imports a synchronous ES module mirror (`capabilities.mjs`) rather than JSON import attributes (rejected by Firefox module workers with `NS_ERROR_CORRUPTED_CONTENT`) or top-level `await fetch` (which introduces a worker `onmessage` registration race). Parity with `/freebies/flow/engine/capabilities.json` is enforced by `tests/unit/flow/photo-engine.test.mjs`.
+- **Dynamic Compass landmark stability in Gecko:** `src/freebies/tools/compass.cjs` labels the live filter/results `<section>` with `aria-label="What do you need?"` instead of `aria-labelledby` to prevent a Firefox/Gecko accessibility-tree crash when `#rt-compass-list` re-renders under active assistive tech, preserving the identical `region` accessible name.
+- **Zero-CLS hydration & offscreen layout deferral:** Above-the-fold hydrated buttons (`[data-palette]`, `[data-fav]`) reserve layout space with `.rt-js-only { visibility: hidden; }` instead of toggling `hidden`, and `.rt-category` defers offscreen style/layout via `content-visibility: auto; contain-intrinsic-size: auto 420px;`. `/freebies/tools/` and `/freebies/compass/` are added to `lighthouserc.cjs` CI budgets.
+

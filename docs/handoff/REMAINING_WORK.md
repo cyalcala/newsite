@@ -81,3 +81,16 @@ Remaining before PR #5 merge and deploy:
 5. **Gateway snapshot archiving (post-PR #5 enhancement):** archiving per-version resource snapshots in the publication gateway so `/freebies/signal/` can compute field-level historical diffs (currently states the v17 single-snapshot limitation honestly).
 6. **Merge & Cloudflare Pages / scoped Worker deploy** after explicit owner approval.
 
+## After Astra Finalization Reconciliation · 2026-12-08
+
+Items 2, 3, and 4 above are now **complete and verified** on `feat/river-next` (PR #5 → `main`):
+- Full 6-browser Playwright matrix (`chromium`, `firefox`, `webkit` × desktop + mobile): **940 passed, 14 intentional skips, 0 failed**.
+- Full Lean 4.36.0 + Mathlib proof suite (`formal/check-lean.sh`): **50/50 theorems passed** (`Compass`, `Compose`, `Discovery`, `Eligibility`, `Rank`), plus TLA+ / TLC (`formal/check-tla.sh`) safety, liveness, and expected `NoTrigger` negative control.
+- Independent `qpdf`/`pdfinfo` PDF validation inside `npm test`: **521/521 passed, 0 skipped**.
+- Mobile Lighthouse CI budgets (`npm run lighthouse`, 10 routes incl. `/freebies/tools/` & `/freebies/compass/`): **30/30 runs passed**.
+
+Only owner-gated and post-PR #5 items remain:
+1. **Owner review & merge** of Draft PR #5 (and closing superseded Draft PR #3) after inspecting CI checks and screenshots.
+2. **Owner-approved production deployment** (Cloudflare Pages / scoped Worker) and physical budget-Android / field Core Web Vitals validation.
+3. **Post-PR #5 roadmap:** gateway per-version snapshot archiving for `/freebies/signal/` historical diffs, cross-run hourly rate ledger, and progressive expansion toward Issue #2 long-term inventory targets.
+
