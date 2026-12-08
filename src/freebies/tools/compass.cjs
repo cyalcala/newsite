@@ -51,7 +51,7 @@ function renderCompass({ compass }) {
   const body = `${intro({ byline: 'River Compass', title: 'Find the free tool that fits,<br> and see why.',
     lede: `Compass ranks ${compass.items.length} verified free resources by what you care about: real free access, account friction, your device, commercial rights, openness, source confidence and freshness. Every factor comes from published evidence; anything unknown is shown as Unknown and never guessed.`,
     extra: `<p class="rt-facts"><span>Catalog version ${escapeHtml(String(compass.catalogVersion ?? 'Unknown'))}</span><span>Built ${escapeHtml(date(compass.asOf))}</span><span>No tracking</span></p>` })}
-<section class="rt-paper" aria-labelledby="rt-compass-ask"><h2 id="rt-compass-ask">What do you need?</h2>
+<section class="rt-paper" aria-label="What do you need?"><h2 id="rt-compass-ask">What do you need?</h2>
 <form id="rt-compass" class="rt-compass-form" action="/freebies/compass/" data-compass>
 <div class="rt-filter-row"><label class="rt-visually-hidden" for="cq">Task or keyword</label><input id="cq" name="q" type="search" maxlength="120" placeholder="e.g. invoices, transcribe, logo, python" autocomplete="off">
 <label class="rt-visually-hidden" for="cj">Journey</label><select id="cj" name="journey"><option value="">Any journey</option>${compass.journeys.map((j) => `<option value="${escapeAttr(j.id)}">${escapeHtml(j.title)}</option>`).join('')}</select></div>

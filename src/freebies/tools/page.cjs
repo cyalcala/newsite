@@ -64,7 +64,7 @@ ${art ? `<picture><source media="(max-width: 640px)" srcset="/freebies/assets/re
 function subnav(current) {
   const items = [['tools', base, 'All tools'], ['workflows', base + 'workflows/', 'Workflows'], ['canvas', base + 'canvas/', 'Canvas'], ['compass', '/freebies/compass/', 'Compass'], ['signal', '/freebies/signal/', 'Signal'], ['flow', '/freebies/flow/', 'Photo packet']];
   return `<nav class="rt-subnav" aria-label="River workspace"><ul>${items.map(([id, href, label]) => `<li><a href="${href}"${id === current ? ' aria-current="page"' : ''}>${label}</a></li>`).join('')}</ul>
-<button type="button" class="rt-palette-open" data-palette hidden>Search <kbd>Ctrl K</kbd></button></nav>`;
+<button type="button" class="rt-palette-open rt-js-only" data-palette>Search <kbd>Ctrl K</kbd></button></nav>`;
 }
 
 const paletteHtml = `<dialog id="rt-palette" class="rt-palette" aria-labelledby="rt-palette-title"><form method="dialog">
@@ -157,7 +157,7 @@ function renderToolPage(tool, manifest) {
   const body = `<nav class="rt-crumbs" aria-label="Breadcrumb"><a href="${base}">River Tools</a> <span aria-hidden="true">/</span> <a href="${base}#cat-${escapeAttr(tool.category)}">${escapeHtml(categoryLabel(tool.category))}</a></nav>
 <header class="rt-tool-head"><p class="rt-byline">${escapeHtml(typeLabel(tool.input))} → ${escapeHtml(typeLabel(tool.output))}</p><h1>${escapeHtml(tool.title)}</h1><p class="rt-lede">${escapeHtml(tool.summary)}</p>
 <p class="rt-facts"><span>No upload</span><span>${tool.deterministic ? 'Same input, same result' : 'Result may vary between browsers or runs'}</span><span>Free, no account</span></p>
-<button type="button" class="rt-fav" data-fav="${escapeAttr(tool.id)}" aria-pressed="false" hidden>☆ Add to favourites</button></header>
+<button type="button" class="rt-fav rt-js-only" data-fav="${escapeAttr(tool.id)}" aria-pressed="false">☆ Add to favourites</button></header>
 <form class="rt-paper rt-workbench" id="rt-workbench" data-tool="${escapeAttr(tool.id)}" data-module="${escapeAttr(tool.module)}" data-input="${escapeAttr(tool.input)}" data-output="${escapeAttr(tool.output)}" data-runtime="${escapeAttr(tool.runtime)}"${live ? ' data-live' : ''} novalidate>
 <h2 class="rt-visually-hidden">Workbench</h2>
 <div class="rt-in">${inputField(tool)}</div>

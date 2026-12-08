@@ -47,7 +47,7 @@ function initPalette() {
     }
     input.value = ''; active = 0; render(); dialog.showModal(); input.focus();
   };
-  $$('[data-palette]').forEach((b) => { b.hidden = false; b.addEventListener('click', open); });
+  $$('[data-palette]').forEach((b) => { b.hidden = false; b.classList.remove('rt-js-only'); b.addEventListener('click', open); });
   document.addEventListener('keydown', (e) => {
     const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName) || document.activeElement?.isContentEditable;
     if ((e.key === 'k' && (e.ctrlKey || e.metaKey)) || (e.key === '/' && !typing && !dialog.open)) { e.preventDefault(); open(); }
@@ -262,7 +262,7 @@ async function initToolPage() {
   const fav = $('[data-fav]');
   if (fav) {
     const sync = () => { const on = prefs.read().favorites.includes(desc.id); fav.setAttribute('aria-pressed', String(on)); fav.textContent = on ? '★ In favourites' : '☆ Add to favourites'; };
-    fav.hidden = false; sync();
+    fav.hidden = false; fav.classList.remove('rt-js-only'); sync();
     fav.addEventListener('click', () => { prefs.update((p) => { p.favorites = p.favorites.includes(desc.id) ? p.favorites.filter((x) => x !== desc.id) : [desc.id, ...p.favorites]; }); sync(); });
   }
 
@@ -286,6 +286,7 @@ async function initToolPage() {
     status.textContent = `${files.length} file${files.length === 1 ? '' : 's'} ready.`;
   };
   fileInput?.addEventListener('change', () => { if (fileInput.files.length) addFiles(fileInput.files); fileInput.value = ''; });
+  if (fileInput?.files?.length) { addFiles(fileInput.files); fileInput.value = ''; }
   $$('[data-drop]', form).forEach((z) => wireDrop(z, addFiles));
   if (textInput) wireDrop(textInput, addFiles);
   const pasteBtn = $('[data-action="paste"]', form);
@@ -513,7 +514,7 @@ async function initPassport(refreshCanvas) {
       status.textContent = `Passport downloaded: ${bundle.favorites.length} favourites, ${bundle.workflows.length} workflows, ${bundle.files.length} files.`;
     } catch (e) { status.textContent = e.message || 'Could not create the Passport.'; }
   });
-  imp.addEventListener('change', async () => {
+  const handleImport = async () => {
     const f = imp.files[0]; imp.value = '';
     if (!f) return;
     if (f.size > PASSPORT_MAX) { status.textContent = 'That file is larger than a Passport can be (64 MiB).'; return; }
@@ -536,7 +537,9 @@ async function initPassport(refreshCanvas) {
         status.textContent = `Imported ${b.favorites.length} favourites, ${b.workflows.length} workflows and ${n} files.${damaged.size ? ` Skipped ${damaged.size} file(s) that failed the integrity check: ${[...damaged].join(', ')}.` : ''}`;
         preview.hidden = true; refreshCanvas?.();
       } }, 'Import into this browser'), h('button', { type: 'button', onclick: () => { preview.hidden = true; status.textContent = 'Import cancelled.'; } }, 'Cancel'));
-  });
+  };
+  imp.addEventListener('change', handleImport);
+  if (imp.files?.length) handleImport();
 }
 
 // ---------------------------------------------------------------- River Pocket offline (index)
