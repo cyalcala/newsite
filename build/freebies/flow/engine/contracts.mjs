@@ -1,4 +1,4 @@
-import manifest from './capabilities.json' with { type: 'json' };
+import manifest from './capabilities.mjs';
 
 export const submissionPreset = Object.freeze({
   each: Object.freeze([...manifest.preset.each]),

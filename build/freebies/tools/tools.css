@@ -104,6 +104,7 @@
 }
 
 .rt-palette-open { display: inline-flex; gap: .5rem; align-items: center; }
+.rt-js-only { visibility: hidden; }
 
 /* Intro — mirrors River Flow: words left, the original illustration right */
 .rt-intro {
@@ -263,7 +264,12 @@
   scroll-snap-align: start;
 }
 
-.rt-category { margin-top: 1.5rem; scroll-margin-top: 1rem; }
+.rt-category {
+  margin-top: 1.5rem;
+  scroll-margin-top: 1rem;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 420px;
+}
 .rt-category h3 { display: flex; gap: .5rem; align-items: baseline; margin: 0; color: var(--river-ocean); font-size: 1.35rem; }
 .rt-category > p { margin: .2rem 0 .8rem; }
 .rt-count { color: var(--river-turquoise-ink); font-family: var(--font-mono), monospace; font-size: .9rem; }
