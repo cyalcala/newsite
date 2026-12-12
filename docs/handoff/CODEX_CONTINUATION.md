@@ -47,3 +47,30 @@ Use the v13 snapshot for the next release review. GitHub Pages and MIT 6.S191 ha
 ## Follow-up checkpoint · catalog v15
 
 Pexels is a link-only resource, Pika’s listing was withdrawn after a free-access correction, and all 77 McStumble utilities now have individual format, usage or output notes. For source decisions and the release evidence, see [the follow-up review](../freebies/antigravity-continuation.md). Root `/llms.txt` remains part of the separate studio deployment.
+
+## River Next · 2026-12-05
+
+Resume from feat/river-next-workspace and read the review ledger before editing. Visual reference commit 34af74d is immutable. Use the linked reproduction commands to compare subsequent builds. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)
+
+## River Tools & Finalization Checkpoint · 2026-12-07
+
+- **Branch & PR:** Resume from `feat/river-next` (stacked on PR #3 `21e462a`, Draft [PR #5](https://github.com/cyalcala/newsite/pull/5), `Refs #2`). Leftover `/tmp/pr3` worktree has been removed (`git worktree list` shows only the main workspace).
+- **Verification commands:**
+  - `npm run build && npm run validate && git checkout -- docs/overhaul/qa/static-validation.json`
+  - `npm run lint:css`
+  - `npm test`
+  - `npm run test:jev:offline`
+  - `node --test tests/unit/freebies/visual-preservation.test.cjs`
+  - `LEAN=~/.local/lean/lean-4.36.0-linux/bin/lean formal/check-lean-core.sh`
+  - `npx playwright test --project=chromium-desktop --project=chromium-mobile --workers=2 --retries=0`
+- **Next steps:** See [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md) and [REMAINING_WORK.md](REMAINING_WORK.md) for owner review, optional Firefox/WebKit E2E and Mathlib/Lake CI runs, merge, and Cloudflare Pages / scoped Worker deployment.
+
+## Astra Finalization Complete · 2026-12-08
+
+- **Status:** All reconciliations for Draft [PR #5](https://github.com/cyalcala/newsite/pull/5) (`feat/river-next` → `main`, `Refs #2`) are complete and locally verified: 521/521 `npm test` (with `qpdf`/`pdfinfo`), 50/50 Lean 4.36.0 + Mathlib theorems (`formal/check-lean.sh`), TLC TLA+ (`formal/check-tla.sh`), full 6-browser Playwright matrix (`940 passed, 14 intentional skips, 0 failed`), 10-route `npm run lighthouse` mobile budgets (30/30 runs), `npm audit --omit=dev` (0 vulnerabilities), and `visual-preservation.test.cjs` (2/2).
+- **Next steps:** Await owner review of PR #5 and GitHub Actions CI run before merge and separate production deployment approval. See [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
+
+
+## Release candidate · December 12, 2026
+
+Use [PR #5](https://github.com/cyalcala/newsite/pull/5) and its final checks as the source of merge status. PR #3 is fully contained in #5. Its earlier verification findings are historical.

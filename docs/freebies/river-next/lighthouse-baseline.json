@@ -1,0 +1,39 @@
+{
+  "/freebies/": {
+    "runs": 3,
+    "median": {
+      "performance": 0.86,
+      "a11y": 1,
+      "LCP_ms": 2609,
+      "CLS": 0,
+      "TBT_ms": 503,
+      "transfer_bytes": 207484
+    },
+    "measurements": [
+      {
+        "performance": 0.86,
+        "a11y": 1,
+        "LCP_ms": 2609,
+        "CLS": 0,
+        "TBT_ms": 412,
+        "transfer_bytes": 207484
+      },
+      {
+        "performance": 0.86,
+        "a11y": 1,
+        "LCP_ms": 2192,
+        "CLS": 0,
+        "TBT_ms": 503,
+        "transfer_bytes": 207484
+      },
+      {
+        "performance": 0.67,
+        "a11y": 1,
+        "LCP_ms": 2931,
+        "CLS": 0,
+        "TBT_ms": 1803,
+        "transfer_bytes": 207484
+      }
+    ]
+  }
+}

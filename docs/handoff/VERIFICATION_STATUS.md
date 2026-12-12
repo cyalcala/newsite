@@ -106,3 +106,53 @@ The [manual discovery check](../freebies/setup.md#check-discovery-connectivity-o
 ## Mathematics-first hardening (2026-12-04)
 
 The RIVER-MATH-01..10 register, traceability matrix, Lean and TLA+ commands, LCP evidence and zero-cost audit are in [MATH_HANDOFF](../freebies/MATH_HANDOFF.md). The Lean suite has 37 machine-checked theorems. TLC checks the publication model, and its no-trigger model is a deliberate counterexample. `npm test` runs 220 tests. Production LCP in simulated mobile is 1.55–1.87 s.
+
+## River Next · 2026-12-05
+
+The River Next review records its baseline, original artwork hashes, comparative browser tasks and current gate outcomes in the linked evidence. Prior audits describe their own checkpoints. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)
+
+## River Tools & Finalization Gate · 2026-12-07
+
+Verified on `feat/river-next` (PR #5, `Refs #2`) after `ai-lab.spec.mjs:494` and `freshness-feeds.spec.mjs:562` timeout fixes. Full ledger in [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
+
+| Check | Command | Status | Observed Result |
+| --- | --- | --- | --- |
+| Build & static validation | `npm run build && npm run validate && git checkout -- docs/overhaul/qa/static-validation.json` | `PASS` | `ok: true`, 10 schemas, 277 active resources, 0 issues |
+| CSS lint | `npm run lint:css` | `PASS` | 0 violations |
+| Unit, contract & integration | `npm test` | `PASS` | 520 passed, 0 failed, 0 skipped (with `qpdf` + `pdfinfo` installed) |
+| Jev offline | `npm run test:jev:offline` | `PASS` | 8/8 passed |
+| Protected baseline & visual preservation | `node --test tests/unit/freebies/visual-preservation.test.cjs` + `docs/freebies/river-next/protected-baseline.json` | `PASS` | 218/218 assets SHA-256 exact; 374/375 routes SHA-256 exact + `/freebies/` exact modulo 2 additive River Flow links (2/2 tests) |
+| Lean 4.36.0 core-only proofs | `LEAN=~/.local/lean/lean-4.36.0-linux/bin/lean formal/check-lean-core.sh` | `PASS` | 13 core-only theorems checked (`Compose.lean`, `Compass.lean`) |
+| Chromium E2E (desktop + mobile) | `npx playwright test --project=chromium-desktop --project=chromium-mobile --workers=2 --retries=0` | `PASS` | 311 passed, 1 skipped (`river-tools.spec.mjs:56` on mobile), 0 failed |
+| Worktree cleanup | `git worktree remove --force /tmp/pr3` | `PASS` | Removed; `git worktree list` shows only main workspace on `feat/river-next` |
+| WebKit River Tools E2E | `PLAYWRIGHT_BROWSERS_PATH=/opt/ms-playwright npx playwright test tests/e2e/river-tools.spec.mjs --project=webkit-desktop --project=webkit-mobile --workers=2 --retries=0` | `PASS` | All active `river-tools.spec.mjs` tests passed on WebKit desktop + mobile |
+| Firefox River Tools E2E | `PLAYWRIGHT_BROWSERS_PATH=/opt/ms-playwright npx playwright test tests/e2e/river-tools.spec.mjs --project=firefox-desktop --project=firefox-mobile --workers=2 --retries=0` | `FAIL` | `Compass` test hit `frame.evaluate: Page crashed` in `AxeBuilder.runPartialRecursive` on `/freebies/compass/` (desktop + mobile); all other `river-tools.spec.mjs` tests passed |
+| Mathlib/Lake Lean build | `Rank.lean`, `Eligibility.lean`, `Discovery.lean` (37 theorems) | `NOT RUN` | Lake/Mathlib build not executed in this pass |
+| Jev live API | `npm run test:jev` | `NOT RUN` | Prohibited by zero-paid-runtime / no-billable-calls constraint |
+| Independent PDF validation | `qpdf`/`pdfinfo` test inside `npm test` | `PASS` | Passed inside `npm test` (520/520, 0 skipped) |
+
+## Astra Finalization Reconciliation · 2026-12-08
+
+Reconciled on `feat/river-next` (PR #5 → `main`, `Refs #2`) after resolving the Firefox Compass accessibility crash, Firefox `/freebies/flow/` module-worker JSON import failure, early file-pick hydration races, CLS/TBT budgets, and expanded WebAudio/canvas/Passport E2E tests. Full details in [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
+
+| Check | Command | Status | Observed Result |
+| --- | --- | --- | --- |
+| Build & static validation | `npm run build && npm run validate && git checkout -- docs/overhaul/qa/static-validation.json` | `PASS` | 612 static pages; `ok: true`, 10 schemas, 277 active resources, 0 issues |
+| Production dependency audit | `npm audit --omit=dev` | `PASS` | 0 vulnerabilities |
+| CSS lint | `npm run lint:css` | `PASS` | 0 violations |
+| Unit, contract & integration (incl. `qpdf`/`pdfinfo`) | `npm test` | `PASS` | 521 passed, 0 failed, 0 skipped |
+| Jev offline | `npm run test:jev:offline` | `PASS` | 8/8 passed |
+| Protected baseline & visual preservation | `node --test tests/unit/freebies/visual-preservation.test.cjs` | `PASS` | 2/2 passed (218/218 assets, 374/375 routes exact + `/freebies/` exact modulo 2 additive links) |
+| Lean 4.36.0 + Mathlib (all 50 theorems) | `RIVER_MATHLIB_PROJECT=/tmp/river-mathlib bash formal/check-lean.sh` | `PASS` | 50/50 theorems (`Compass` 4, `Compose` 9, `Discovery` 6, `Eligibility` 17, `Rank` 14), standard axioms only |
+| TLA+ / TLC model checking | `bash formal/check-tla.sh` | `PASS` | Safety 917 states, Liveness 438 states, `NoTrigger` expected `NoResurrection` counterexample |
+| Playwright — Chromium (desktop + mobile) | `npx playwright test --project=chromium-desktop --project=chromium-mobile --workers=2 --retries=0` | `PASS` | 317 passed, 1 skipped, 0 failed (18 specs) |
+| Playwright — Firefox (desktop + mobile) | `npx playwright test --project=firefox-desktop --project=firefox-mobile --workers=2 --retries=0` | `PASS` | 312 passed, 6 skipped, 0 failed (18 specs) |
+| Playwright — WebKit (desktop + mobile) | `webkit-desktop` + `webkit-mobile` (`--workers=2 --retries=0`) | `PASS` | 156 + 155 = 311 passed, 7 skipped, 0 failed (18 specs) |
+| Mobile Lighthouse CI budgets (10 routes × 3 runs) | `npm run lighthouse` (`lighthouserc.cjs`, incl. `/freebies/tools/` & `/freebies/compass/`) | `PASS` | 30/30 runs, 0 assertion failures (Perf 0.96–1.00, A11y/BP/SEO 1.00, LCP 914–2429 ms, CLS 0–0.0768) |
+| Jev live API | `npm run test:jev` | `NOT RUN` | Prohibited by zero-paid-runtime / no-billable-calls constraint |
+
+
+
+## Release candidate · December 12, 2026
+
+After integrating the Firefox fixes from 6ffda78, 522 repository tests passed locally with zero skips, including independent Poppler checks. Both Firefox projects passed the eight focused tests covering Compass and Passport. See [release verification](ASTRA_FINALIZATION.md#release-candidate-update) for the CI distinction.

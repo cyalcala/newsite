@@ -245,3 +245,16 @@ The owner requested the five ranked freebies in an installable, downloadable for
 ## Supplemental mandate · democratize AI knowledge
 
 Keep v8 and its publication gates. Research public offers in the Philippines and abroad to identify practical outcomes and independently author free alternatives. Cover film, image generation, prompts, automation, coding, freelancing, marketing, audio, learning and credentials, open repositories, workflows, and free infrastructure. Make the first task achievable on a modest device, with setup, original input, expected output and a way to check it. Disclose true cost, quota, eligibility, licence, commercial rights, regional and hardware limits. Evaluate usefulness, cost, accessibility, reliability, commercial application, learning, documentation, recency, reproducibility and demonstrated advantage. Unknown comparisons earn no credit. Use positive public positioning and source attribution. Review a bounded supply at sustainable intervals and keep the last approved static snapshot.
+
+## River Next · 2026-12-05
+
+Issue #2 adds an outcome-first local workspace, seven public development-time design references, typed operations and protected visual comparisons. All prior v8 protections and publication gates continue to apply. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)
+
+## River Next — River Tools Finalization · 2026-12-07
+
+Draft [PR #5](https://github.com/cyalcala/newsite/pull/5) (`feat/river-next`, `Refs #2`) extends the Issue #2 River Next workspace with the browser-local River Tools platform (233 tools, 14 workflows, Canvas, Passport, Compass, Signal, and opt-in Pocket offline SW) while preserving all v8 protections, zero-paid-runtime constraints, and protected baseline hashes. Verification evidence is recorded in [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
+
+
+## Release candidate · December 12, 2026
+
+The final directive freezes content and capabilities for PR #5, authorizes a single merge to main on successful verification, and keeps deployment and publication separately gated. The release criteria cover the browser matrix, accessibility, performance, output integrity, budgets, local processing, existing Lean and TLA+ checks and artwork preservation.

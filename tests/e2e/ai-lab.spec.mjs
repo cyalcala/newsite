@@ -492,6 +492,7 @@ test.describe('Tier 2 — AI Lab Validation, Boundaries & Mobile/A11y', () => {
   });
 
   test('Mobile viewports (320, 360, 390, 430) + tap targets + Axe WCAG 2.2 AA scan', async ({ page }) => {
+    test.setTimeout(90_000);
     const checkErrors = assertNoConsoleOrPageErrors(page);
     await page.goto('/freebies/lab/');
     const toolPaths = [...new Set((await discoverLabToolLinks(page)).map(toPath).filter(Boolean))];

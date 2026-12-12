@@ -62,3 +62,39 @@ The earlier Pexels exclusion, generic McStumble notes and missing licences for e
 - Retention pruning is not scheduled.
 - Pexels terms refuse automated fetches and need a manual re-check.
 - Catalog v17 added records for technical writing, hosting and APIs, marketing, freelancing, agents and AI filmmaking. Workflows and templates is still thin, because no template gallery stated its free status clearly enough.
+
+## River Next · 2026-12-05
+
+Release requires owner review of the screenshots and final verification ledger. Subsequent work includes versioned project import/export and additional independently verified workflows. The expansion counts remain targets. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)
+
+## River Tools & PR #5 Release Gate · 2026-12-07
+
+Completed on `feat/river-next` (Draft [PR #5](https://github.com/cyalcala/newsite/pull/5), `Refs #2`):
+- E2E timeout fixes in `tests/e2e/ai-lab.spec.mjs:494` and `tests/e2e/freshness-feeds.spec.mjs:562` (without weakening assertions).
+- Full verification gate passed (`build`, `validate`, `lint:css`, `npm test` 519/519 active, `test:jev:offline` 8/8, `visual-preservation.test.cjs` 2/2, `formal/check-lean-core.sh` 13/13 theorems, Chromium desktop/mobile Playwright 311/311 active), and `/tmp/pr3` worktree removed. See [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
+
+Remaining before PR #5 merge and deploy:
+1. **Owner review** of PR #5 (`feat/river-next`), `docs/freebies/river-next/screenshots/`, and [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
+2. **Optional Firefox/WebKit E2E runs** (`firefox-desktop`, `firefox-mobile`, `webkit-desktop`, `webkit-mobile` — browsers are installed under `/opt/ms-playwright`, not run locally).
+3. **Optional Mathlib/Lake Lean build** (`Rank.lean`, `Eligibility.lean`, `Discovery.lean` — 37 theorems) in CI if desired.
+4. **Optional `qpdf`/`pdfinfo` PDF validation** in an environment with `qpdf` and `pdfinfo` installed on `PATH` (currently skipped in `npm test`).
+5. **Gateway snapshot archiving (post-PR #5 enhancement):** archiving per-version resource snapshots in the publication gateway so `/freebies/signal/` can compute field-level historical diffs (currently states the v17 single-snapshot limitation honestly).
+6. **Merge & Cloudflare Pages / scoped Worker deploy** after explicit owner approval.
+
+## After Astra Finalization Reconciliation · 2026-12-08
+
+Items 2, 3, and 4 above are now **complete and verified** on `feat/river-next` (PR #5 → `main`):
+- Full 6-browser Playwright matrix (`chromium`, `firefox`, `webkit` × desktop + mobile): **940 passed, 14 intentional skips, 0 failed**.
+- Full Lean 4.36.0 + Mathlib proof suite (`formal/check-lean.sh`): **50/50 theorems passed** (`Compass`, `Compose`, `Discovery`, `Eligibility`, `Rank`), plus TLA+ / TLC (`formal/check-tla.sh`) safety, liveness, and expected `NoTrigger` negative control.
+- Independent `qpdf`/`pdfinfo` PDF validation inside `npm test`: **521/521 passed, 0 skipped**.
+- Mobile Lighthouse CI budgets (`npm run lighthouse`, 10 routes incl. `/freebies/tools/` & `/freebies/compass/`): **30/30 runs passed**.
+
+Only owner-gated and post-PR #5 items remain:
+1. **Owner review & merge** of Draft PR #5 (and closing superseded Draft PR #3) after inspecting CI checks and screenshots.
+2. **Owner-approved production deployment** (Cloudflare Pages / scoped Worker) and physical budget-Android / field Core Web Vitals validation.
+3. **Post-PR #5 roadmap:** gateway per-version snapshot archiving for `/freebies/signal/` historical diffs, cross-run hourly rate ledger, and progressive expansion toward Issue #2 long-term inventory targets.
+
+
+## Release candidate · December 12, 2026
+
+The [PR #5 checks](https://github.com/cyalcala/newsite/pull/5/checks) govern the merge. Retain physical low-cost handset coverage and historical Signal comparisons as future work. Production release and unattended publication require separate approval.

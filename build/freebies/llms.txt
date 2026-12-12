@@ -22,6 +22,8 @@
 
 ## Key human routes
 - Home: https://cyrusalcala.com/freebies/
+- River Flow local workspace: https://cyrusalcala.com/freebies/flow/
+- Photo preparation contracts: https://cyrusalcala.com/freebies/flow/engine/capabilities.json
 - Search & filter catalog: https://cyrusalcala.com/freebies/catalog/
 - Filipino / Taglish starter guide: https://cyrusalcala.com/freebies/filipino/
 - Effort modes: https://cyrusalcala.com/freebies/effort/

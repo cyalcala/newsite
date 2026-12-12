@@ -62,3 +62,31 @@ The homepage, catalog and active resource pages offer an explicit publisher link
 ## 2026-12-04: mathematics-first hardening
 
 The branch adds fail-closed temporal, ranking, budget and suppression invariants with property and mutation tests. It also adds Lean proofs (`formal/lean`), a TLA+ model (`formal/tla`) and a non-fetching weekly discovery planner (`river/discovery/plan.ts`). The cron worker template now ships with publishing disabled. Nothing has been deployed. See [MATH_HANDOFF](../freebies/MATH_HANDOFF.md).
+
+## River Next · 2026-12-05
+
+Issue #2 starts from merged main at 34af74d. The first review adds a photo submission workflow and searchable workspace at /freebies/flow/. [Review ledger](../freebies/river-next/README.md) · [Issue #2](https://github.com/cyalcala/newsite/issues/2)
+
+## River Tools & Verification Checkpoint · 2026-12-07
+
+On branch `feat/river-next` (stacked on PR #3 `21e462a`, commits `bf675bd`..`6f04446` plus finalization fixes and tests; Draft [PR #5](https://github.com/cyalcala/newsite/pull/5), `Refs #2`), River Next adds the static, browser-local **River Tools** platform:
+
+- **233 local tools** generated from typed capability contracts (`src/freebies/tools/engine/`), with `/freebies/tools/`, per-tool `/freebies/tools/<slug>/` workbenches, and `/freebies/tools/manifest.json`.
+- **14 executable workflows** and a type-checked workflow builder at `/freebies/tools/workflows/`.
+- **Canvas & Passport** (`/freebies/tools/canvas/`): IndexedDB local tray (512 MiB cap, 1-hour cross-page handoff expiry) and fail-closed SHA-256 verified Passport bundle export/import (`src/freebies/tools/public/passport.mjs`, `app.mjs`).
+- **Compass** (`/freebies/compass/`, `/freebies/data/compass.json`): transparent weighted ranking of the 277-resource v17 catalog where `unknown = 0`.
+- **Signal** (`/freebies/signal/`, `/freebies/data/signal.json`): verified freshness, unknown commercial rights, free-terms tracking, and withdrawals (honestly noting the v17 single-snapshot limitation on field-level diffs).
+- **Pocket**: opt-in offline service worker (`sw.js`, `offline-cache.json`) versioned by build digest.
+- **Formal & verification gate**: 13 core-only Lean 4 theorems (`formal/lean/RiverMath/{Compose,Compass}.lean`) pass via `formal/check-lean-core.sh`, alongside full `build`, `validate` (10 schemas, 277 active resources), `lint:css`, `npm test` (519 passed, 1 skipped), `test:jev:offline` (8/8), `visual-preservation.test.cjs` (218/218 assets, 374/375 routes exact + `/freebies/` exact modulo 2 additive River Flow links), and Chromium desktop/mobile Playwright E2E (311 passed, 1 skipped). See [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
+
+## Astra Finalization Reconciliation · 2026-12-08
+
+Draft [PR #5](https://github.com/cyalcala/newsite/pull/5) (`feat/river-next` → `main`, `Refs #2`, includes PR #3) has completed full Astra reconciliation:
+- Resolved Firefox `/freebies/compass/` Gecko accessibility crash (`aria-label` on dynamic section), Firefox `/freebies/flow/` module-worker JSON import failure (synchronous `capabilities.mjs` mirror + parity test), and early file-pick hydration races in `app.mjs`.
+- Expanded E2E coverage for `window-audio`, `worker-canvas` crop, malformed-file recovery, and fail-closed Passport tampered-file rejection; optimized mobile CLS (`0.0001` on `/freebies/tools/` and `/freebies/tools/resize-image/`) and TBT (`96 ms`, Perf `0.98` on `/freebies/tools/`), and added `/freebies/tools/` and `/freebies/compass/` to `lighthouserc.cjs`.
+- Verified **521/521** `npm test` (incl. `qpdf`/`pdfinfo`), **50/50** Lean 4.36.0 + Mathlib theorems, **TLA+ / TLC** safety/liveness/negative control, **940 passed / 0 failed** across all 6 Playwright browsers (Chromium, Firefox, WebKit × desktop + mobile, 18 specs), **10-route** `npm run lighthouse` mobile budgets, `npm audit --omit=dev` (0 vulnerabilities), and `visual-preservation.test.cjs` (2/2). Ready for owner review; unmerged and undeployed. See [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
+
+
+## Release candidate · December 12, 2026
+
+The [PR #5 candidate](https://github.com/cyalcala/newsite/pull/5) includes the full history of #3, the Firefox compatibility fixes, early Compass input preservation and Passport export limits. Scope is frozen at 233 native tools, 14 workflows and 277 catalog resources.

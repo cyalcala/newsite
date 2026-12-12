@@ -348,6 +348,14 @@ if (fs.existsSync('src/freebies/lab')) {
 if (fs.existsSync('assets/freebies')) {
   copyDirRecursive('assets/freebies', 'build/freebies/assets');
 }
+const hasFlow = fs.existsSync('src/freebies/flow/page.cjs');
+if (hasFlow) {
+  copyDirRecursive('src/freebies/flow/public', 'build/freebies/flow');
+  copyDirRecursive('src/freebies/flow/engine', 'build/freebies/flow/engine');
+}
+if (fs.existsSync('src/freebies/tools/page.cjs')) {
+  require('../src/freebies/tools/build.cjs').emitTools(path.resolve('build'));
+}
 const toolkitHeaders = [];
 if (fs.existsSync('src/freebies/toolkit/build.cjs')) {
   require('../src/freebies/toolkit/build.cjs')(root);
@@ -389,6 +397,10 @@ const freebiesHeaders = [
   '  Permissions-Policy: camera=(), microphone=(), geolocation=()',
   '/freebies/toolkit/sw.js',
   '  Cache-Control: no-cache',
+  '/freebies/tools/sw.js',
+  '  Cache-Control: no-cache',
+  '/freebies/tools/manifest.json',
+  '  Cache-Control: public, max-age=300, must-revalidate',
   '/freebies/toolkit/*.webmanifest',
   '  Content-Type: application/manifest+json',
   ...toolkitHeaders,
@@ -414,5 +426,8 @@ fs.writeFileSync('build/_redirects', `/resume ${contact.resumeUrl} 302\n/resume/
 fs.mkdirSync('build/resume', { recursive: true });
 fs.writeFileSync('build/resume/index.html', `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cyrus Alcala — Résumé</title><meta http-equiv="refresh" content="0; url=${contact.resumeUrl}"><link rel="canonical" href="https://cyrusalcala.com${contact.resumeUrl}"><script>window.location.replace("${contact.resumeUrl}");</script></head><body><p>Opening Cyrus Alcala's résumé... If it does not open automatically, <a href="${contact.resumeUrl}">click here to view and download the PDF</a>.</p></body></html>`);
 fs.copyFileSync('build/404/index.html', 'build/404.html');
+
+if (hasFlow) require('../src/freebies/flow/page.cjs').emitOfflineManifest(path.resolve('build'));
+if (fs.existsSync('src/freebies/tools/build.cjs')) require('../src/freebies/tools/build.cjs').emitOfflineManifest(path.resolve('build'));
 
 console.log(`Built ${pages.length} static pages with shared assets.`);

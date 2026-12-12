@@ -20,6 +20,10 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 /freebies/toolkit/sw.js
   Cache-Control: no-cache
+/freebies/tools/sw.js
+  Cache-Control: no-cache
+/freebies/tools/manifest.json
+  Cache-Control: public, max-age=300, must-revalidate
 /freebies/toolkit/*.webmanifest
   Content-Type: application/manifest+json
 /freebies/toolkit/downloads/river-field-kit.txt

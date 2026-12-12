@@ -1,0 +1,3088 @@
+{
+  "baseCommit": "34af74d6604f141ea46646b977921fc0cde4657f",
+  "inventoryDate": "2026-12-05",
+  "routes": {
+    "/404/": {
+      "file": "404/index.html",
+      "sha256": "5979d4bb0fd8fb5ba5a2fbb93f2b4e8cb706ba21ae0e1f12fa6817a0839d34e2",
+      "title": "Page not found — Cyrus Alcala"
+    },
+    "/404.html": {
+      "file": "404.html",
+      "sha256": "5979d4bb0fd8fb5ba5a2fbb93f2b4e8cb706ba21ae0e1f12fa6817a0839d34e2",
+      "title": "Page not found — Cyrus Alcala"
+    },
+    "/about/": {
+      "file": "about/index.html",
+      "sha256": "7c97c07994f1008a781a6142c1dfd47c4a847205c5d84582e9b66ae0ee7ed313",
+      "title": "About Cyrus — Cyrus Alcala"
+    },
+    "/freebies/about/": {
+      "file": "freebies/about/index.html",
+      "sha256": "c624299493ddfd5bb5c75503710d24b95497cf5a17565b1dd9676d46e1c5046f",
+      "title": "Methodology, Verification &amp; Privacy — AI Freebies River"
+    },
+    "/freebies/alternatives/adobe-audition/": {
+      "file": "freebies/alternatives/adobe-audition/index.html",
+      "sha256": "bcfa4f8dff7f9e9b29c77bd214cae01aca50a9b8bcd513cd71a63fa62db5856c",
+      "title": "Free alternatives to Adobe Audition"
+    },
+    "/freebies/alternatives/adobe-illustrator/": {
+      "file": "freebies/alternatives/adobe-illustrator/index.html",
+      "sha256": "81644cb47b181ba894efa8aff4427883a2398401e3e21497f216eab32b82f716",
+      "title": "Free alternatives to Adobe Illustrator"
+    },
+    "/freebies/alternatives/adobe-photoshop/": {
+      "file": "freebies/alternatives/adobe-photoshop/index.html",
+      "sha256": "c2e949ce2667488d1c0d2639a393fdfd3d590531a6ca2de95dfb6f908d38cb8b",
+      "title": "Free alternatives to Adobe Photoshop"
+    },
+    "/freebies/alternatives/adobe-premiere-pro/": {
+      "file": "freebies/alternatives/adobe-premiere-pro/index.html",
+      "sha256": "fb63fa083d3729f4fd14da71314d219c21f71bb6ee612671488bcf2576a616dc",
+      "title": "Free alternatives to Adobe Premiere Pro / Final Cut Pro"
+    },
+    "/freebies/alternatives/airtable/": {
+      "file": "freebies/alternatives/airtable/index.html",
+      "sha256": "fa2d89c9ccdba63358fa373d265ed6ff03c95cef4c304db8f8c02cf264706689",
+      "title": "Free alternatives to Airtable"
+    },
+    "/freebies/alternatives/chatgpt-plus/": {
+      "file": "freebies/alternatives/chatgpt-plus/index.html",
+      "sha256": "4d0fe1a0ef320e153c239b3380f1137e453257a1afc3625fa569d742ecd81603",
+      "title": "Free alternatives to ChatGPT Plus / paid AI chat assistants"
+    },
+    "/freebies/alternatives/elevenlabs-paid/": {
+      "file": "freebies/alternatives/elevenlabs-paid/index.html",
+      "sha256": "018295deb0964a7794b4c6679ee3ce1bef98499ad0ae14f1eec1698cdcf0e515",
+      "title": "Free alternatives to ElevenLabs paid plans"
+    },
+    "/freebies/alternatives/github-copilot/": {
+      "file": "freebies/alternatives/github-copilot/index.html",
+      "sha256": "f3b6394163429bd1873900190625df7b045b8565cb264aaf93b2aca963f5508e",
+      "title": "Free alternatives to GitHub Copilot / Cursor"
+    },
+    "/freebies/alternatives/grammarly-premium/": {
+      "file": "freebies/alternatives/grammarly-premium/index.html",
+      "sha256": "d821e8600ca36329550baa3b75326057f60777d39d6dab4f14248a24721a3406",
+      "title": "Free alternatives to Grammarly Premium"
+    },
+    "/freebies/alternatives/": {
+      "file": "freebies/alternatives/index.html",
+      "sha256": "81c8e6159c6cf95cfa6d259ec878333914b683268ad922f852a06cbcbe9b85aa",
+      "title": "Free alternatives to paid tools"
+    },
+    "/freebies/alternatives/loom-paid/": {
+      "file": "freebies/alternatives/loom-paid/index.html",
+      "sha256": "97bdb86b9857a5cb122789242297268b549f008f5e0c174cab350b76f26ca40c",
+      "title": "Free alternatives to Loom paid plans"
+    },
+    "/freebies/alternatives/microsoft-office/": {
+      "file": "freebies/alternatives/microsoft-office/index.html",
+      "sha256": "18b4ded6c999b25f68b243896a11fb3d9cc10a9806a611cd82bb0728cb630580",
+      "title": "Free alternatives to Microsoft Office"
+    },
+    "/freebies/alternatives/midjourney/": {
+      "file": "freebies/alternatives/midjourney/index.html",
+      "sha256": "fa5aad4f98f634ffd8f54b7f364ffa87ccb3e19d70f4538f0d8fbb38d4aa1b20",
+      "title": "Free alternatives to Midjourney / DALL-E"
+    },
+    "/freebies/alternatives/notion-paid/": {
+      "file": "freebies/alternatives/notion-paid/index.html",
+      "sha256": "316ecaa0c964e37f06b431ba5c0b6a8aef67bda3419161ef3812a6096d7e4847",
+      "title": "Free alternatives to Notion paid plans"
+    },
+    "/freebies/alternatives/otter-transcription/": {
+      "file": "freebies/alternatives/otter-transcription/index.html",
+      "sha256": "c21f14e3781ea496cfcbce0b0018faaad0f5549d17cffc564227805a1e00217c",
+      "title": "Free alternatives to Otter / paid transcription"
+    },
+    "/freebies/alternatives/paid-static-hosting/": {
+      "file": "freebies/alternatives/paid-static-hosting/index.html",
+      "sha256": "21a0a2c4a1fcb1eb2ba31f8207cd6b866aae64d231b0038e9094066be7be75ac",
+      "title": "Free alternatives to Paid static hosting plans"
+    },
+    "/freebies/alternatives/pinecone-vector-db/": {
+      "file": "freebies/alternatives/pinecone-vector-db/index.html",
+      "sha256": "19ef64200cd6828903b2e5951d33f2f0e91e0b18ee13dca0233e6866f7632c7f",
+      "title": "Free alternatives to Pinecone / hosted vector databases"
+    },
+    "/freebies/alternatives/salesforce-hubspot-crm/": {
+      "file": "freebies/alternatives/salesforce-hubspot-crm/index.html",
+      "sha256": "f098663ad5ec756b211d0c329573e39b19ff207812d953fde96c5fa957d4ba8f",
+      "title": "Free alternatives to Salesforce / HubSpot paid CRM"
+    },
+    "/freebies/alternatives/sora-veo-runway/": {
+      "file": "freebies/alternatives/sora-veo-runway/index.html",
+      "sha256": "361c1e329b08f8531cd69ce6d9481183a467d8cce940f6d114be05c2944ab6dd",
+      "title": "Free alternatives to Sora / Veo / Runway paid tiers"
+    },
+    "/freebies/alternatives/stock-media/": {
+      "file": "freebies/alternatives/stock-media/index.html",
+      "sha256": "40c98fe47bfd2ec6c310b7b0734dc54b5c7f54e3f83521f57e3a9cac0a48ab1f",
+      "title": "Free alternatives to Envato / Shutterstock stock media"
+    },
+    "/freebies/alternatives/topaz-upscaler/": {
+      "file": "freebies/alternatives/topaz-upscaler/index.html",
+      "sha256": "7c7f2b98ca00694cc35b61a665c94d429a80ad382c8bc8bb34813f2303fba84d",
+      "title": "Free alternatives to Topaz Gigapixel / Video AI"
+    },
+    "/freebies/alternatives/zapier-make/": {
+      "file": "freebies/alternatives/zapier-make/index.html",
+      "sha256": "73747c87ddde3cf841f8c55e692ebedb2589c800f3a285b31333545b922c2d0f",
+      "title": "Free alternatives to Zapier / Make paid plans"
+    },
+    "/freebies/build/": {
+      "file": "freebies/build/index.html",
+      "sha256": "d705ec0ff1e3cb1afec6f6851ef172e1e930386331ad5d9fe851309b82ee44ce",
+      "title": "Build — AI Freebies River"
+    },
+    "/freebies/catalog/": {
+      "file": "freebies/catalog/index.html",
+      "sha256": "8334d76313604e4872e955b7ca47e661fc518c2bfeb7e7037a777a3b21c6d7a0",
+      "title": "Full Catalog — AI Freebies River"
+    },
+    "/freebies/collections/": {
+      "file": "freebies/collections/index.html",
+      "sha256": "c4e6d9f92c5e8522c3d7f9b0f4bc5b7838fe2c9fb4246a7bfadf1eafccbab407",
+      "title": "Collections — Outcome Kits &amp; Learning Tracks"
+    },
+    "/freebies/connect/": {
+      "file": "freebies/connect/index.html",
+      "sha256": "1129f011e8e434a548616312093290d436f3e929e58cb26ffc62090ea9d86e75",
+      "title": "Connect — AI Freebies River"
+    },
+    "/freebies/create/": {
+      "file": "freebies/create/index.html",
+      "sha256": "be705d4323347ee738b553e51c06f105bdfdd3b173fd07cc48c0a844e2dc08c8",
+      "title": "Create — AI Freebies River"
+    },
+    "/freebies/earn/": {
+      "file": "freebies/earn/index.html",
+      "sha256": "058cef7e87486d6ccc5fd998acbfee6175c0557f6007af92c69c6b0d29403d18",
+      "title": "Earn — AI Freebies River"
+    },
+    "/freebies/effort/five-minute/": {
+      "file": "freebies/effort/five-minute/index.html",
+      "sha256": "083a46a31342a7846b0ef62bae8e614611630a3f0835c8d22b74b72eaf8adc2c",
+      "title": "5-minute — effort mode"
+    },
+    "/freebies/effort/hour/": {
+      "file": "freebies/effort/hour/index.html",
+      "sha256": "e38753486fea7a0d4f4c810368bbe7f7455a94d1f64e3a4e6ae06a11966e900c",
+      "title": "One hour — effort mode"
+    },
+    "/freebies/effort/": {
+      "file": "freebies/effort/index.html",
+      "sha256": "2761e3ec502ae9d71e8e00726e2db7fba759340c7c503db001c7cebffa0be88a",
+      "title": "Effort modes — instant to weekend to project"
+    },
+    "/freebies/effort/instant/": {
+      "file": "freebies/effort/instant/index.html",
+      "sha256": "1054aeab1b9685b12866c46684be4b82479cc8323ad1da6c6be2ae51b2120be6",
+      "title": "Instant — effort mode"
+    },
+    "/freebies/effort/project-agent/": {
+      "file": "freebies/effort/project-agent/index.html",
+      "sha256": "ccd49d275d8c9f60d6769351ff116c3c82b50afab31727e6c41d2f17544733b1",
+      "title": "Project / agent — effort mode"
+    },
+    "/freebies/effort/weekend/": {
+      "file": "freebies/effort/weekend/index.html",
+      "sha256": "e7f7fe70015cde8899deff0e9603d3a5a197423d7ea73328919cdbd98aafeb02",
+      "title": "Weekend — effort mode"
+    },
+    "/freebies/filipino/": {
+      "file": "freebies/filipino/index.html",
+      "sha256": "840412834a15fd5b276e9bdad67a2edd7d7733ee1c51c0a598ca2048e342783f",
+      "title": "Filipino &amp; Taglish Guide — AI Freebies River"
+    },
+    "/freebies/": {
+      "file": "freebies/index.html",
+      "sha256": "a14c77c01e80ccb01baaf439aec69241ba9e3bb9956e540a4fa7b0a11f604312",
+      "title": "AI Freebies River — Free AI Tools, Courses &amp; Open Workflows"
+    },
+    "/freebies/kits/ai-agent-and-mcp-starter/": {
+      "file": "freebies/kits/ai-agent-and-mcp-starter/index.html",
+      "sha256": "5b07a770ed76db9f0168a74bfdc1f5dd7b3833bb2787f56a79732b57bf8e3c2c",
+      "title": "AI Agent &amp; MCP Starter — AI Freebies River"
+    },
+    "/freebies/kits/ai-filmmaking-on-a-budget/": {
+      "file": "freebies/kits/ai-filmmaking-on-a-budget/index.html",
+      "sha256": "867a3881730c9322cc74b3b5b169a89572a931d87ee31d540103040f880fcc47",
+      "title": "AI Filmmaking on a Budget — AI Freebies River"
+    },
+    "/freebies/kits/ai-powered-va-workflow/": {
+      "file": "freebies/kits/ai-powered-va-workflow/index.html",
+      "sha256": "08f00fd125295c7434c2fcf9e4bea6374583db2483557bcfc184464cc8094dee",
+      "title": "AI-Powered Virtual Assistant Workflow — AI Freebies River"
+    },
+    "/freebies/kits/cinematic-video-prompt-toolkit/": {
+      "file": "freebies/kits/cinematic-video-prompt-toolkit/index.html",
+      "sha256": "6b358a44580de83f8fa5eb7015b99ad5d1a7ae0a22a36cd7a75c01eb2a8d18e6",
+      "title": "Cinematic Video Prompt Toolkit — AI Freebies River"
+    },
+    "/freebies/kits/filipino-starter-path/": {
+      "file": "freebies/kits/filipino-starter-path/index.html",
+      "sha256": "4a74bbf4664277372bfa7ceabd8abc6fba20e3b06b37dbf0d1cd3e3ced4b1360",
+      "title": "Filipino Starter Path: Beginner to AI-Powered VA &amp; Freelancer — AI Freebies River"
+    },
+    "/freebies/kits/": {
+      "file": "freebies/kits/index.html",
+      "sha256": "b922775e685379882486c4068ea0aeef1f89c338bbb7b3a2d4013e8a62d0d45e",
+      "title": "Outcome Kits — AI Freebies River"
+    },
+    "/freebies/kits/no-code-automation-starter/": {
+      "file": "freebies/kits/no-code-automation-starter/index.html",
+      "sha256": "497624c4b40464524adcc542bae35c3df7b75062a35f3e7a7fa4d2a0d8669bbe",
+      "title": "No-Code Automation Starter — AI Freebies River"
+    },
+    "/freebies/lab/budget-planner/": {
+      "file": "freebies/lab/budget-planner/index.html",
+      "sha256": "0a362b2a9fa02392d2ab3ce8b04e45d7cd5494db438cd3aa320471f8ac5d8ea6",
+      "title": "AI Production Budget Planner (L6) — AI Freebies River · Cyrus Alcala"
+    },
+    "/freebies/lab/caption-validator/": {
+      "file": "freebies/lab/caption-validator/index.html",
+      "sha256": "a3aeddbc72966517e71054c361c26a37167201299db204cd7e78d96d2fb7eb94",
+      "title": "Caption &amp; SRT Validator and Formatter (L5) — AI Freebies River · Cyrus Alcala"
+    },
+    "/freebies/lab/": {
+      "file": "freebies/lab/index.html",
+      "sha256": "feefee2b5a12d8a04b94d9f26c2e0230f21de9a1bc3848d344dcd2ae4af81f60",
+      "title": "AI Lab — 6 Browser-First Deterministic Tools — AI Freebies River · Cyrus Alcala"
+    },
+    "/freebies/lab/prompt-builder/": {
+      "file": "freebies/lab/prompt-builder/index.html",
+      "sha256": "c274cf59fee468ec0a8a37d9eaf5df98367bbad74565117d14b9f69192ccaeaa",
+      "title": "Structured Prompt Builder (L1) — AI Freebies River · Cyrus Alcala"
+    },
+    "/freebies/lab/prompt-builder/pocket-guide/": {
+      "file": "freebies/lab/prompt-builder/pocket-guide/index.html",
+      "sha256": "1ce47327601b95396d268f59f7cf7b38341c1c465aae56c00d72bbc3d8457d30",
+      "title": "The AI Pocket Guide · AI Freebies River"
+    },
+    "/freebies/lab/shot-list/": {
+      "file": "freebies/lab/shot-list/index.html",
+      "sha256": "f0535a4af61e93385b7c8da3c727c7bb33473595f6f2502b85526cc8d89b1a9f",
+      "title": "Cinematic Shot-List Composer (L2) — AI Freebies River · Cyrus Alcala"
+    },
+    "/freebies/lab/stack-matcher/": {
+      "file": "freebies/lab/stack-matcher/index.html",
+      "sha256": "5e43da1b536f4fc088931c848d712c2aa80db55d2ea30fbe17bb4c693c376a0c",
+      "title": "Deterministic AI Stack Matcher (L4) — AI Freebies River · Cyrus Alcala"
+    },
+    "/freebies/lab/template-validator/": {
+      "file": "freebies/lab/template-validator/index.html",
+      "sha256": "b44039aa7b2f03ce4abbd88d53a199248f37a41302fec94b35852bd1099b8a46",
+      "title": "Template Variable Tester &amp; JSON Schema Validator (L3) — AI Freebies River · Cyrus Alcala"
+    },
+    "/freebies/latest/": {
+      "file": "freebies/latest/index.html",
+      "sha256": "d9fdad56c99981e46709e4fa2a831de341d161aedfb8c61f1fe2ccb0a0793685",
+      "title": "Latest Discoveries &amp; Release Radar — AI Freebies River"
+    },
+    "/freebies/learn/": {
+      "file": "freebies/learn/index.html",
+      "sha256": "1e3fb9cb5149341ec4a5ae2c190ee818f2ac2590336e195d51979ef3c56807ad",
+      "title": "Learn — AI Freebies River"
+    },
+    "/freebies/library/": {
+      "file": "freebies/library/index.html",
+      "sha256": "d501b9bcc0fa761a3fe6e3e8e62e9b32734adaf686333af7fa82d7fdaf5b99c2",
+      "title": "Free tools and practice files — AI Freebies River"
+    },
+    "/freebies/quick-wins/ai-video-filmmaking/": {
+      "file": "freebies/quick-wins/ai-video-filmmaking/index.html",
+      "sha256": "39fdb2246935fb850e5b91736dcf73462e2bc2e5aaa4af7be6a934a6cf42569b",
+      "title": "Make AI videos &amp; filmmaking — quick-win collection"
+    },
+    "/freebies/quick-wins/build-first-ai-agent/": {
+      "file": "freebies/quick-wins/build-first-ai-agent/index.html",
+      "sha256": "1dcf6a430fc73c1782c29a1522e3e2536ef1b1fd9d3f286f617a0402f0e1bab1",
+      "title": "Build your first AI agent &amp; automation — quick-win collection"
+    },
+    "/freebies/quick-wins/commercial-use-allowed/": {
+      "file": "freebies/quick-wins/commercial-use-allowed/index.html",
+      "sha256": "976c0ef3baef464db779c8db2db02be099e4e91b045a05cd8c858d6937654da6",
+      "title": "Commercial use allowed — quick-win collection"
+    },
+    "/freebies/quick-wins/free-no-expiry/": {
+      "file": "freebies/quick-wins/free-no-expiry/index.html",
+      "sha256": "c1301b8fd1a11045d204c6f528e5890c96bfdee9227b1c4462ad0a040b6c6efa",
+      "title": "Free, no expiry — quick-win collection"
+    },
+    "/freebies/quick-wins/": {
+      "file": "freebies/quick-wins/index.html",
+      "sha256": "dfe7eb9d499ed8dde3cf723f30b33841adf1d47a8e129ec47c76a88b690965fc",
+      "title": "Quick-win collections"
+    },
+    "/freebies/quick-wins/learn-ai-from-zero/": {
+      "file": "freebies/quick-wins/learn-ai-from-zero/index.html",
+      "sha256": "52ca5668bfd2483a27a0b3c6b793d60627570429973c1646597cb2de7d9d5e46",
+      "title": "Learn AI from zero — quick-win collection"
+    },
+    "/freebies/quick-wins/no-credit-card/": {
+      "file": "freebies/quick-wins/no-credit-card/index.html",
+      "sha256": "304ae29a9d529f02cbf3f400ae91b9aee03b89d7e9ab79d7293538717b94c47a",
+      "title": "No credit card stated — quick-win collection"
+    },
+    "/freebies/quick-wins/no-signup/": {
+      "file": "freebies/quick-wins/no-signup/index.html",
+      "sha256": "b740105cc9695fa43ce69f797a1143bcb930e6e07bde78b0fd9d21d8fa7f85bc",
+      "title": "No sign-up (open in browser or app) — quick-win collection"
+    },
+    "/freebies/quick-wins/phone-no-signup/": {
+      "file": "freebies/quick-wins/phone-no-signup/index.html",
+      "sha256": "80ecfb01fc29070025669dff87b25bd87d68ddce86f0ec80a118e1112a58f0f3",
+      "title": "Phone, no sign-up — quick-win collection"
+    },
+    "/freebies/quick-wins/run-ai-locally/": {
+      "file": "freebies/quick-wins/run-ai-locally/index.html",
+      "sha256": "6145889ee1cc33e48a405ebb523670eefe0b728b5240e9f16e184cffc4f8ab46",
+      "title": "Run AI locally without subscriptions — quick-win collection"
+    },
+    "/freebies/quick-wins/subtitles-and-audio/": {
+      "file": "freebies/quick-wins/subtitles-and-audio/index.html",
+      "sha256": "ec8e65aa3493c48e38e703b05451e2dfba38a9db857f23383639f0579eb03a59",
+      "title": "Create subtitles &amp; clean audio — quick-win collection"
+    },
+    "/freebies/quick-wins/under-5-minutes/": {
+      "file": "freebies/quick-wins/under-5-minutes/index.html",
+      "sha256": "f54a0d439c8c62799e34f5616fc80af7627eb90bfa140519deeee8114d02dace",
+      "title": "Under 5 minutes — quick-win collection"
+    },
+    "/freebies/quick-wins/works-on-a-phone/": {
+      "file": "freebies/quick-wins/works-on-a-phone/index.html",
+      "sha256": "cfc50bd178419485e363d5830c21330a8e7119895c61ceb56a4304cd42d23b5e",
+      "title": "Works on a phone — quick-win collection"
+    },
+    "/freebies/r/activepieces/": {
+      "file": "freebies/r/activepieces/index.html",
+      "sha256": "7a38f81df3e255bdb980bb4ba143f041efabf6304ceb54d1b845d1e8632c3eea",
+      "title": "Activepieces — AI Freebies River"
+    },
+    "/freebies/r/adobe-podcast-enhance/": {
+      "file": "freebies/r/adobe-podcast-enhance/index.html",
+      "sha256": "753ae039e046aed299016d1286ae3a9b64c7729800e781bb949a326974aca0f5",
+      "title": "Adobe Podcast Enhance Speech — AI Freebies River"
+    },
+    "/freebies/r/agno/": {
+      "file": "freebies/r/agno/index.html",
+      "sha256": "7e47712b4477eb932aaf03ee4dde3e45fbaf5a70d46dd28fc0cf490ca91f38bb",
+      "title": "Agno — AI Freebies River"
+    },
+    "/freebies/r/ai-automation-agency-hub/": {
+      "file": "freebies/r/ai-automation-agency-hub/index.html",
+      "sha256": "f2096af268d6540ff2074a1a4397fb4a21295857998bce35fd4a59de3f407853",
+      "title": "AI Automation Agency Hub (Morningside / Liam Ottley on Skool) — AI Freebies River"
+    },
+    "/freebies/r/ai-engineering-from-scratch/": {
+      "file": "freebies/r/ai-engineering-from-scratch/index.html",
+      "sha256": "ae45bfb8ce578642b5bf3276c80cae09f31646a268b6b8127df0c55d275a506e",
+      "title": "AI Engineering from Scratch — AI Freebies River"
+    },
+    "/freebies/r/ai-stack-exchange/": {
+      "file": "freebies/r/ai-stack-exchange/index.html",
+      "sha256": "837d1b612724b4b50cb290d96488aae43520f8acdd8cda8ec26320ad7e5e9598",
+      "title": "Artificial Intelligence Stack Exchange — AI Freebies River"
+    },
+    "/freebies/r/aider/": {
+      "file": "freebies/r/aider/index.html",
+      "sha256": "87f05867c5fb56b772617864510fbff7882da6a95985afddacf07f886981fd7a",
+      "title": "Aider — AI Freebies River"
+    },
+    "/freebies/r/airtable-free/": {
+      "file": "freebies/r/airtable-free/index.html",
+      "sha256": "8eb54e8ad34f4d78f1a7a8812459c7d7330c698e2c9fc054c2d389f8c674cd0e",
+      "title": "Airtable (Free Plan) — AI Freebies River"
+    },
+    "/freebies/r/anthropic-building-effective-agents/": {
+      "file": "freebies/r/anthropic-building-effective-agents/index.html",
+      "sha256": "c38cb3b948b4cc38ee2ff5b080b83a109d87e70ae70114112e26189ece960935",
+      "title": "Anthropic: Building Effective Agents — AI Freebies River"
+    },
+    "/freebies/r/anthropic-courses/": {
+      "file": "freebies/r/anthropic-courses/index.html",
+      "sha256": "92fbd044357a7c137f59a6f72183790e074e7274c8f724b406d6777af829fc50",
+      "title": "Anthropic Academy Courses — AI Freebies River"
+    },
+    "/freebies/r/anthropic-prompt-tutorial/": {
+      "file": "freebies/r/anthropic-prompt-tutorial/index.html",
+      "sha256": "ecae1df568e029993c81bf34d575c82df747d68273a2bcad52507ef07e5e2404",
+      "title": "Anthropic Prompt Engineering Interactive Tutorial — AI Freebies River"
+    },
+    "/freebies/r/anythingllm/": {
+      "file": "freebies/r/anythingllm/index.html",
+      "sha256": "4d13a596c66dd74f4a8657e0701f03f7c8f37c8047f075a4880fc1efabe6e806",
+      "title": "AnythingLLM — AI Freebies River"
+    },
+    "/freebies/r/audacity/": {
+      "file": "freebies/r/audacity/index.html",
+      "sha256": "c91f3e31c4608a2717234445bab5277f760ecdc25309d13d6ed4ff6034273a71",
+      "title": "Audacity — AI Freebies River"
+    },
+    "/freebies/r/autogpt/": {
+      "file": "freebies/r/autogpt/index.html",
+      "sha256": "87ca4fdb81f2b1caef0c9e1bef1bc6305c02b1c8f2c2ebc48067bc7aa1fa07ec",
+      "title": "AutoGPT — AI Freebies River"
+    },
+    "/freebies/r/bens-bites/": {
+      "file": "freebies/r/bens-bites/index.html",
+      "sha256": "ac09f1511687471079100f9e28a41224e9c6c4eedab24c465b8ad79f51154b34",
+      "title": "Ben's Bites — AI newsletter archive — AI Freebies River"
+    },
+    "/freebies/r/blender/": {
+      "file": "freebies/r/blender/index.html",
+      "sha256": "0e3575baff725c8fde4332e6c2db5dd46ee93e5acfc760a983654a22a5fa075c",
+      "title": "Blender — AI Freebies River"
+    },
+    "/freebies/r/boboto-va-community/": {
+      "file": "freebies/r/boboto-va-community/index.html",
+      "sha256": "1aa2376d609f6de81e1efdb1b7bb2babcbddc769e4b42129b74f734f2ff1709c",
+      "title": "Bobo To VA Community ni Ante — AI Freebies River"
+    },
+    "/freebies/r/brevo-free/": {
+      "file": "freebies/r/brevo-free/index.html",
+      "sha256": "15217f6cadc2ba745661fbc1324ffaf5be3af1d1639916c6f67a5d3a06e2952b",
+      "title": "Brevo (Free Email Plan) — AI Freebies River"
+    },
+    "/freebies/r/browser-use/": {
+      "file": "freebies/r/browser-use/index.html",
+      "sha256": "66a92629459f61865dc119d154df80462344f2e4c6a87bb7223fd65a41886505",
+      "title": "browser-use — AI Freebies River"
+    },
+    "/freebies/r/buffer-free-plan/": {
+      "file": "freebies/r/buffer-free-plan/index.html",
+      "sha256": "1b27fd4e542ec2a270f6283c9ae6eb3f5f61f3f03d4ba56186c2909a90df17a2",
+      "title": "Buffer (Free Plan) — AI Freebies River"
+    },
+    "/freebies/r/cal-com-open/": {
+      "file": "freebies/r/cal-com-open/index.html",
+      "sha256": "340d89e2a0829c05659c5c016c65c23d4d55c5336e090aa0e09db426162ae1c9",
+      "title": "Cal.com Open Scheduling — AI Freebies River"
+    },
+    "/freebies/r/capcut-web/": {
+      "file": "freebies/r/capcut-web/index.html",
+      "sha256": "108ece60ee6e56f8ece7dda67b021c45157df55a1fc76a757a9b343e4a067d0d",
+      "title": "CapCut — AI Freebies River"
+    },
+    "/freebies/r/chainner/": {
+      "file": "freebies/r/chainner/index.html",
+      "sha256": "3b0d7773872fccaf5bf021afb87c449f9b0e05681e2cb509cdc830a54286dbe9",
+      "title": "chaiNNer — AI Freebies River"
+    },
+    "/freebies/r/chroma/": {
+      "file": "freebies/r/chroma/index.html",
+      "sha256": "ad6aa6e53c892c6b26a70f522df0d84dbb5a265b85547abf1fefa72d84996a4d",
+      "title": "Chroma — AI Freebies River"
+    },
+    "/freebies/r/claude-developer-docs/": {
+      "file": "freebies/r/claude-developer-docs/index.html",
+      "sha256": "b929adce5d7c2ddc8aec68f23fdd80f504a10f388e9f94542052e4002df88822",
+      "title": "Claude Developer Documentation &amp; Prompt Library — AI Freebies River"
+    },
+    "/freebies/r/cline/": {
+      "file": "freebies/r/cline/index.html",
+      "sha256": "e8c1ee1e2d6766630a85b0e4db81f04691b74da063903edffb3f1dccfff8a4f0",
+      "title": "Cline — AI Freebies River"
+    },
+    "/freebies/r/clockify-free/": {
+      "file": "freebies/r/clockify-free/index.html",
+      "sha256": "9a8a5d8ae87e22c4d7abd25fd726c35786f7114378659074dead6333c7aa610e",
+      "title": "Clockify (Free Time Tracker) — AI Freebies River"
+    },
+    "/freebies/r/cloudflare-pages/": {
+      "file": "freebies/r/cloudflare-pages/index.html",
+      "sha256": "6a085f693018dbe7d35b3fb0170d28d34e1962ace778fbfed2eb80242ccbd7c6",
+      "title": "Cloudflare Pages — AI Freebies River"
+    },
+    "/freebies/r/cloudflare-workers-ai-free-tier/": {
+      "file": "freebies/r/cloudflare-workers-ai-free-tier/index.html",
+      "sha256": "278c7654283fba1310a2142c4e39c5333aeac4eb96fdb4a067eaa53e730dc3c8",
+      "title": "Cloudflare Workers AI — 10,000 free Neurons per day — AI Freebies River"
+    },
+    "/freebies/r/cloudflare-workers-free-plan/": {
+      "file": "freebies/r/cloudflare-workers-free-plan/index.html",
+      "sha256": "38580051e04e8ac53488bcfad85443819ac4f308614da20e9a9c186c172dc8fe",
+      "title": "Cloudflare Workers (Free Plan) — AI Freebies River"
+    },
+    "/freebies/r/cogvideo/": {
+      "file": "freebies/r/cogvideo/index.html",
+      "sha256": "a314f73e333d9d0e1891f73f4ce11ce296c75d568c8adeaffbcc8e4df2acd29d",
+      "title": "CogVideo &amp; CogVideoX — AI Freebies River"
+    },
+    "/freebies/r/comfyui/": {
+      "file": "freebies/r/comfyui/index.html",
+      "sha256": "ca35cd3623f743c1b1505ed0d1f3060ac26a76a034df5a7002bf25054a207e49",
+      "title": "ComfyUI — AI Freebies River"
+    },
+    "/freebies/r/comfyui-docs/": {
+      "file": "freebies/r/comfyui-docs/index.html",
+      "sha256": "ac4cbc64fde6b7a16cc2535c984778130325a82c8afeb3d03ade7c284c709d3a",
+      "title": "ComfyUI Official Documentation — AI Freebies River"
+    },
+    "/freebies/r/comfyui-official-forum/": {
+      "file": "freebies/r/comfyui-official-forum/index.html",
+      "sha256": "ee11bd4a612c9924de0689dc2b1ef7bbe94bc77363c29a2ebd5043a74eeda6f8",
+      "title": "ComfyUI Official Forum — AI Freebies River"
+    },
+    "/freebies/r/continue-dev/": {
+      "file": "freebies/r/continue-dev/index.html",
+      "sha256": "3e3a3b255974391bd52052398b0a94084178c564dfd25fc5cad1af3897f04d53",
+      "title": "Continue — AI Freebies River"
+    },
+    "/freebies/r/coqui-tts/": {
+      "file": "freebies/r/coqui-tts/index.html",
+      "sha256": "b95005f538d522f6e661440626cbc7ccd2c5a51af3469c6b63b7d934272965dd",
+      "title": "Coqui TTS — AI Freebies River"
+    },
+    "/freebies/r/crewai/": {
+      "file": "freebies/r/crewai/index.html",
+      "sha256": "7af551ba92876490725d93f54aaa4f86be256593eff59ff8a2bc28e51cffe8b4",
+      "title": "CrewAI — AI Freebies River"
+    },
+    "/freebies/r/cs50-ai/": {
+      "file": "freebies/r/cs50-ai/index.html",
+      "sha256": "c53a5b9f2b77cc2af169e639baeb1014c694d44bf7288606d0a4a794616ee8f8",
+      "title": "CS50's Introduction to Artificial Intelligence with Python — AI Freebies River"
+    },
+    "/freebies/r/curious-refuge/": {
+      "file": "freebies/r/curious-refuge/index.html",
+      "sha256": "a33f1990e04727823f385e11c541dec2ad182ab449e96124b761da9fb3ff9dc4",
+      "title": "Curious Refuge — AI filmmaking school (free newsletter, paid courses) — AI Freebies River"
+    },
+    "/freebies/r/dan-koe-letters/": {
+      "file": "freebies/r/dan-koe-letters/index.html",
+      "sha256": "75846aaa68fde4d4e6d9f37a39afa3ce25a1252c955450a777d466739cd851bb",
+      "title": "Dan Koe — Public Letters Archive — AI Freebies River"
+    },
+    "/freebies/r/datatalks-data-engineering-zoomcamp/": {
+      "file": "freebies/r/datatalks-data-engineering-zoomcamp/index.html",
+      "sha256": "b2b9401282e240efeb2b06642a0baaa278f23fe1656b1fe104d7002a6907dee3",
+      "title": "DataTalksClub Data Engineering Zoomcamp — AI Freebies River"
+    },
+    "/freebies/r/datatalks-llm-zoomcamp/": {
+      "file": "freebies/r/datatalks-llm-zoomcamp/index.html",
+      "sha256": "eb8f1d28ec134899f089028a5d51126ff7f7ca82391a122ce325201b97b1676c",
+      "title": "DataTalksClub LLM Zoomcamp — AI Freebies River"
+    },
+    "/freebies/r/datatalks-ml-zoomcamp/": {
+      "file": "freebies/r/datatalks-ml-zoomcamp/index.html",
+      "sha256": "382ed0b841b3811f7d531f5f3e3f7c3f232874c75fed62abf1603044c4f72689",
+      "title": "DataTalksClub Machine Learning Zoomcamp — AI Freebies River"
+    },
+    "/freebies/r/davinci-resolve-free/": {
+      "file": "freebies/r/davinci-resolve-free/index.html",
+      "sha256": "3c2a5e277eb939e0bf7b8ef3bfaae8aa075987726859e7414c63b1f26075bbbe",
+      "title": "DaVinci Resolve (Free Edition) — AI Freebies River"
+    },
+    "/freebies/r/deeplearning-ai-courses/": {
+      "file": "freebies/r/deeplearning-ai-courses/index.html",
+      "sha256": "d137ba50406c8ba3ce34f40f0c6f03273d4bb8f918eb6d49a6f1efec9bc0fd25",
+      "title": "DeepLearning.AI Short Courses — AI Freebies River"
+    },
+    "/freebies/r/descript/": {
+      "file": "freebies/r/descript/index.html",
+      "sha256": "5d44d2dad31251bec0fc96e75033f7f3bad0c4dd80fa25d19aa8a0386403f19b",
+      "title": "Descript — AI Freebies River"
+    },
+    "/freebies/r/diataxis/": {
+      "file": "freebies/r/diataxis/index.html",
+      "sha256": "f8b5dc94613129a31c3974d60374e260b870abaf74c1edd28e7e572e882a1e2b",
+      "title": "Diátaxis Documentation Framework — AI Freebies River"
+    },
+    "/freebies/r/dify/": {
+      "file": "freebies/r/dify/index.html",
+      "sha256": "9784a4717e09d0fd7be0efcd0f83b898fc4ea6ec7f1cad9d6146fdb107a1db32",
+      "title": "Dify — AI Freebies River"
+    },
+    "/freebies/r/docuseal/": {
+      "file": "freebies/r/docuseal/index.html",
+      "sha256": "cee43472fb5bddcaafd40272dcbeefd23fa8beb19737d469e4877b87a712202f",
+      "title": "Docuseal — AI Freebies River"
+    },
+    "/freebies/r/drawio/": {
+      "file": "freebies/r/drawio/index.html",
+      "sha256": "11614370b3aa9b926a6276bbb3a984f626d1132a6e8e23c23535617b953143a9",
+      "title": "draw.io — AI Freebies River"
+    },
+    "/freebies/r/elements-of-ai/": {
+      "file": "freebies/r/elements-of-ai/index.html",
+      "sha256": "6f28ff2238c70697454d82a9d865b344f6e27c8ac66e2b145c62c9286296bcbb",
+      "title": "Elements of AI — AI Freebies River"
+    },
+    "/freebies/r/eleutherai-community/": {
+      "file": "freebies/r/eleutherai-community/index.html",
+      "sha256": "d9bf109bbe70a2df38418372d5cc3cdbd3d6a47901655c4fa7e8424a7948507e",
+      "title": "EleutherAI Open Research Community — AI Freebies River"
+    },
+    "/freebies/r/elevenlabs/": {
+      "file": "freebies/r/elevenlabs/index.html",
+      "sha256": "ab8d9cbb9a6c2b39259f18b8c35ab9347262b87745c288e64fff252cf5627fb5",
+      "title": "ElevenLabs (Free Tier) — AI Freebies River"
+    },
+    "/freebies/r/fabric-ai/": {
+      "file": "freebies/r/fabric-ai/index.html",
+      "sha256": "e97a8b27c88671bdc0b850f3d7012868475010082bf8bd6050689d7d30c1a1c2",
+      "title": "Fabric — AI Freebies River"
+    },
+    "/freebies/r/fast-ai-course/": {
+      "file": "freebies/r/fast-ai-course/index.html",
+      "sha256": "e838618b7f9d5814290cc22bd6eab61e32ab3e56cf444e91ace1e40542ad63fb",
+      "title": "Practical Deep Learning for Coders (fast.ai) — AI Freebies River"
+    },
+    "/freebies/r/fastai-course22-notebooks/": {
+      "file": "freebies/r/fastai-course22-notebooks/index.html",
+      "sha256": "2d1e4d9f199822e55ffc86e8e7889ead51d3a748d4605635427c79b6c253e2d9",
+      "title": "fast.ai Course22 Notebooks — AI Freebies River"
+    },
+    "/freebies/r/faster-whisper/": {
+      "file": "freebies/r/faster-whisper/index.html",
+      "sha256": "f37b19fb9f86be911638df8259a865afb369787b20929c930a800f28b5c010fa",
+      "title": "Faster-Whisper — AI Freebies River"
+    },
+    "/freebies/r/ffmpeg/": {
+      "file": "freebies/r/ffmpeg/index.html",
+      "sha256": "5468ccd9bceae22d59b7bf73b72b534a6337a52adcdf5125c79abbbbea4a9e51",
+      "title": "FFmpeg — AI Freebies River"
+    },
+    "/freebies/r/firecrawl/": {
+      "file": "freebies/r/firecrawl/index.html",
+      "sha256": "7c94ab1331202b76802c8a52f429a713b3131cf346298d136828d241ca605399",
+      "title": "Firecrawl — AI Freebies River"
+    },
+    "/freebies/r/fish-speech/": {
+      "file": "freebies/r/fish-speech/index.html",
+      "sha256": "426ec8955d5b1c2315089806f5c06b6e0cf91296dd8ad02f2c3b1c58c0aa45df",
+      "title": "Fish Speech — AI Freebies River"
+    },
+    "/freebies/r/flux-black-forest-labs/": {
+      "file": "freebies/r/flux-black-forest-labs/index.html",
+      "sha256": "ca5e3aa277554f75276cd4129861adfcbb6497da98e9b63f159fc792cc8c598d",
+      "title": "FLUX.1 Inference Repo (Black Forest Labs) — AI Freebies River"
+    },
+    "/freebies/r/fooocus/": {
+      "file": "freebies/r/fooocus/index.html",
+      "sha256": "b04acdba9a5f62147938051892d3987066c4fb3cdc11c1bc70d25c078c6ab659",
+      "title": "Fooocus — AI Freebies River"
+    },
+    "/freebies/r/formbricks/": {
+      "file": "freebies/r/formbricks/index.html",
+      "sha256": "69c1d060a4a9e5264f832f663a86a539561d72d98e8bea6a6897512803ab7d93",
+      "title": "Formbricks — AI Freebies River"
+    },
+    "/freebies/r/freelancers-union-contract-creator/": {
+      "file": "freebies/r/freelancers-union-contract-creator/index.html",
+      "sha256": "c39142f760384bba9d8519c04abf529b77624b54cc62ebff859ef0a9ab9e30a7",
+      "title": "Freelancers Union Contract Creator — AI Freebies River"
+    },
+    "/freebies/r/freesound/": {
+      "file": "freebies/r/freesound/index.html",
+      "sha256": "c56ae5ab90856d1f551ba878a24864aa34152ef5d05d479f09a1bdc4fdd677ab",
+      "title": "Freesound — collaborative database of CC-licensed sounds — AI Freebies River"
+    },
+    "/freebies/r/fullstack-deep-learning/": {
+      "file": "freebies/r/fullstack-deep-learning/index.html",
+      "sha256": "3ab9b67288648a71277a4b8d7e6a44dcd6482539469f533507c6521a32728072",
+      "title": "Full Stack Deep Learning (LLM Bootcamp &amp; Course) — AI Freebies River"
+    },
+    "/freebies/r/gemini-api-free-tier/": {
+      "file": "freebies/r/gemini-api-free-tier/index.html",
+      "sha256": "5dcd435ce9ea7f6165782d930c370098e40cf7851f1f3281d440f339accfd208",
+      "title": "Gemini Developer API — free tier pricing and limits — AI Freebies River"
+    },
+    "/freebies/r/gimp/": {
+      "file": "freebies/r/gimp/index.html",
+      "sha256": "33596e9f6f0a68c1b9036ba852762a4b90e98e22bac11b57ce6ea468f2843ba9",
+      "title": "GIMP — AI Freebies River"
+    },
+    "/freebies/r/github-pages/": {
+      "file": "freebies/r/github-pages/index.html",
+      "sha256": "c62e20a9fff1778d8c11f8bee3146d7ab46e09148bbd43e6f3d0cb0f0ed12714",
+      "title": "GitHub Pages — AI Freebies River"
+    },
+    "/freebies/r/google-ai-studio/": {
+      "file": "freebies/r/google-ai-studio/index.html",
+      "sha256": "36efcac9ba113b109758555870fdff7ae4e27f3bcb9901c9586e21ab186a530e",
+      "title": "Google AI Studio — AI Freebies River"
+    },
+    "/freebies/r/google-colab/": {
+      "file": "freebies/r/google-colab/index.html",
+      "sha256": "8de9170464b6cd996e0036e3dad14158002c189f3a93322812eef1537dc45c77",
+      "title": "Google Colab — AI Freebies River"
+    },
+    "/freebies/r/google-developer-documentation-style-guide/": {
+      "file": "freebies/r/google-developer-documentation-style-guide/index.html",
+      "sha256": "54c13ba6c6c82db23bf2df09919d5ec0f107886e51d967bd66c9af8f030cf4a2",
+      "title": "Google Developer Documentation Style Guide — AI Freebies River"
+    },
+    "/freebies/r/google-gemini-cookbook/": {
+      "file": "freebies/r/google-gemini-cookbook/index.html",
+      "sha256": "5c0cb2547b06a42bfd745eabfbdb019e7a65b6c1b9dfcd1acaf4c0824951bf29",
+      "title": "Google Gemini Cookbook — AI Freebies River"
+    },
+    "/freebies/r/google-machine-learning-crash-course/": {
+      "file": "freebies/r/google-machine-learning-crash-course/index.html",
+      "sha256": "f5156e19fbfb8ad5c2725db7a8f2d6bcf00fe3af2631db7059935b02cf2b4eb1",
+      "title": "Google Machine Learning Crash Course — AI Freebies River"
+    },
+    "/freebies/r/google-seo-starter-guide/": {
+      "file": "freebies/r/google-seo-starter-guide/index.html",
+      "sha256": "5ea3cbb78b9a4181c549a6fa7b59c21ab776f9d60aeb9388e9c0e9ca5c8c371e",
+      "title": "Google Search Central SEO Starter Guide — AI Freebies River"
+    },
+    "/freebies/r/google-skills/": {
+      "file": "freebies/r/google-skills/index.html",
+      "sha256": "eccf3c4da0119819732c228d9651dc871236e5e4d8f38b864eb3e31c2b701b2e",
+      "title": "Google Skills (Cloud &amp; AI Learning Paths) — AI Freebies River"
+    },
+    "/freebies/r/google-technical-writing-courses/": {
+      "file": "freebies/r/google-technical-writing-courses/index.html",
+      "sha256": "0c2d35df9ab16ce978c9bfa5d95e6bab8c5d36c1a187a5f83c5e75405e601982",
+      "title": "Google Technical Writing Courses — AI Freebies River"
+    },
+    "/freebies/r/gradio/": {
+      "file": "freebies/r/gradio/index.html",
+      "sha256": "b72a96dce5a29c9af4376073b57c3f514f6c143796a4ab47174f1229bebefb20",
+      "title": "Gradio — AI Freebies River"
+    },
+    "/freebies/r/grammarly-free/": {
+      "file": "freebies/r/grammarly-free/index.html",
+      "sha256": "6527b5b87f3ba1606fb5a939690bd779105ead449c8844a85ddfe8f8f7cd447d",
+      "title": "Grammarly (Free Writing Assistant) — AI Freebies River"
+    },
+    "/freebies/r/grow-with-google-ai/": {
+      "file": "freebies/r/grow-with-google-ai/index.html",
+      "sha256": "c9e2db56c4522001cf5f054721dbbe39189273363ab310c093459b8753f09a8b",
+      "title": "Grow with Google — Free AI Training — AI Freebies River"
+    },
+    "/freebies/r/handbrake/": {
+      "file": "freebies/r/handbrake/index.html",
+      "sha256": "0a1bcaa02e62f13dba2b1af4c3bd577821fa00cd2c3df3a88ad413dce5a7301d",
+      "title": "HandBrake — AI Freebies River"
+    },
+    "/freebies/r/hubspot-academy/": {
+      "file": "freebies/r/hubspot-academy/index.html",
+      "sha256": "36f13fbd726dd96f507eb3e2af1ccafd500922e680d33e3de9cac4d0344ab69d",
+      "title": "HubSpot Academy — AI Freebies River"
+    },
+    "/freebies/r/huggingface-diffusers/": {
+      "file": "freebies/r/huggingface-diffusers/index.html",
+      "sha256": "bc0b7277ede702e03b90f7bbf161f34979cc6b97914b670257a307b8d86b6e63",
+      "title": "Hugging Face Diffusers — AI Freebies River"
+    },
+    "/freebies/r/huggingface-discussions/": {
+      "file": "freebies/r/huggingface-discussions/index.html",
+      "sha256": "b77c9fd5880cb69aa98ec60b25c32051e097e0c91a44ab73f24225f1f08eb4d6",
+      "title": "Hugging Face Forums &amp; Discussions — AI Freebies River"
+    },
+    "/freebies/r/huggingface-learn/": {
+      "file": "freebies/r/huggingface-learn/index.html",
+      "sha256": "0d931388fb9d61c35078e768c4d94cfbe6f22e6be66c2e511e7467ea7870702b",
+      "title": "Hugging Face Learn — AI Freebies River"
+    },
+    "/freebies/r/huggingface-smol-course/": {
+      "file": "freebies/r/huggingface-smol-course/index.html",
+      "sha256": "d342d315892baf2173398abe6cc815715c022705ac155b2119e4876bcbece033",
+      "title": "Hugging Face Smol Course — AI Freebies River"
+    },
+    "/freebies/r/huggingface-spaces/": {
+      "file": "freebies/r/huggingface-spaces/index.html",
+      "sha256": "3cc2e0ffe7de625d8d1ff768e7e05d1c1ce100408463df5eac8e45f9d9742db0",
+      "title": "Hugging Face Spaces — AI Freebies River"
+    },
+    "/freebies/r/huggingface-transformers/": {
+      "file": "freebies/r/huggingface-transformers/index.html",
+      "sha256": "8d8387319fa2ef8731f6b4f23b63447dac36a2b8b1f380089e1c7d66a3ecfd65",
+      "title": "Hugging Face Transformers — AI Freebies River"
+    },
+    "/freebies/r/hunyuan-video/": {
+      "file": "freebies/r/hunyuan-video/index.html",
+      "sha256": "274154a5b2e11a5a13aaeff90b4fd853a2be510f519b71013ebbfc303ee52f7f",
+      "title": "HunyuanVideo — AI Freebies River"
+    },
+    "/freebies/r/ibm-skillsbuild/": {
+      "file": "freebies/r/ibm-skillsbuild/index.html",
+      "sha256": "6f0d182ddc20879c7990f1524c2125fb91e5cf556664cc4ae574d89b786290dd",
+      "title": "IBM SkillsBuild — AI Freebies River"
+    },
+    "/freebies/r/inkscape/": {
+      "file": "freebies/r/inkscape/index.html",
+      "sha256": "3f7fadd4ee7d8240a08f674f8338f0239665f05ed5662bf521abf0bb40c73b74",
+      "title": "Inkscape — AI Freebies River"
+    },
+    "/freebies/r/invoice-generator/": {
+      "file": "freebies/r/invoice-generator/index.html",
+      "sha256": "f1b7515b14bf68a70a1a11a33e3992cc8fef9d6e21b42b566aaba0abe018cfe5",
+      "title": "Invoice Generator — AI Freebies River"
+    },
+    "/freebies/r/invoice-ninja/": {
+      "file": "freebies/r/invoice-ninja/index.html",
+      "sha256": "1bed5388688dafc5045fffb4a0e2bba85bc8242b7178799ddd3f32550134f563",
+      "title": "Invoice Ninja — AI Freebies River"
+    },
+    "/freebies/r/invokeai/": {
+      "file": "freebies/r/invokeai/index.html",
+      "sha256": "936e8c1e149ecce5b5c12c7e6c12b9acfca09af4b4ea6bb89cd92bf12c581f68",
+      "title": "InvokeAI — AI Freebies River"
+    },
+    "/freebies/r/jan-ai/": {
+      "file": "freebies/r/jan-ai/index.html",
+      "sha256": "d484407aa725c1da33b16a437eb7b70b817cba8c73e92ccd6c822b77796b0c6f",
+      "title": "Jan — AI Freebies River"
+    },
+    "/freebies/r/kaggle-discussions/": {
+      "file": "freebies/r/kaggle-discussions/index.html",
+      "sha256": "0a6471dfaaddc22e4ccbd86d322e2806ea15766f97a2315d533b2550a34c3970",
+      "title": "Kaggle Discussions — AI Freebies River"
+    },
+    "/freebies/r/kaggle-learn/": {
+      "file": "freebies/r/kaggle-learn/index.html",
+      "sha256": "93b80c6d591ce3f1a9b74811a58b3e9731e841f8e4f412d666e893a6959d6e6a",
+      "title": "Kaggle Learn — AI Freebies River"
+    },
+    "/freebies/r/kdenlive/": {
+      "file": "freebies/r/kdenlive/index.html",
+      "sha256": "19941ecbbe00b97dc1961349fa81d42048f596906a458c42742dfb54bb24e83d",
+      "title": "Kdenlive — AI Freebies River"
+    },
+    "/freebies/r/kling-ai/": {
+      "file": "freebies/r/kling-ai/index.html",
+      "sha256": "b893ddadd0bf980ecf6831a5660374f93c0b7b84fcba785b3ef21ba8df6dd549",
+      "title": "Kling AI — AI Freebies River"
+    },
+    "/freebies/r/kokoro-tts/": {
+      "file": "freebies/r/kokoro-tts/index.html",
+      "sha256": "773b1481423c35c58b97fded89eef20ac038b9c99de6aea5fe0f86994c013e52",
+      "title": "Kokoro TTS — AI Freebies River"
+    },
+    "/freebies/r/krea-ai/": {
+      "file": "freebies/r/krea-ai/index.html",
+      "sha256": "08dcb27913e3d7fa82a3f7ba8c22ab7503f16e87c8b5810c204fbb043a6c49b9",
+      "title": "Krea AI — AI Freebies River"
+    },
+    "/freebies/r/krita/": {
+      "file": "freebies/r/krita/index.html",
+      "sha256": "f4f1142f0ac1a2c70aebd4659b861a70b99784c20c9769a9e6cb8fe485ccfaf8",
+      "title": "Krita — AI Freebies River"
+    },
+    "/freebies/r/langflow/": {
+      "file": "freebies/r/langflow/index.html",
+      "sha256": "ddf0ff2404dbe5c028d03e7e10f0c70275c51b7bc3bf825d94ae9ad3f8cf3d93",
+      "title": "Langflow — open-source visual builder for AI agents and RAG — AI Freebies River"
+    },
+    "/freebies/r/langgraph/": {
+      "file": "freebies/r/langgraph/index.html",
+      "sha256": "beb600ffc683a60c806e6d3811d70aade9f22ba09c2f9446a02a8084870f37d6",
+      "title": "LangGraph — AI Freebies River"
+    },
+    "/freebies/r/languagetool/": {
+      "file": "freebies/r/languagetool/index.html",
+      "sha256": "a0534688c8ff30a7631e575ff4d060b3fa935d162093e32afbb496fc29448600",
+      "title": "LanguageTool — AI Freebies River"
+    },
+    "/freebies/r/learn-prompting/": {
+      "file": "freebies/r/learn-prompting/index.html",
+      "sha256": "9f497d49fca594dc3cd2f2dc47745cf0f6bf2f64a46171973d7e6c481e49b1ff",
+      "title": "Learn Prompting — AI Freebies River"
+    },
+    "/freebies/r/letta/": {
+      "file": "freebies/r/letta/index.html",
+      "sha256": "2ec02474618d23d1c57ed8221f3993ea544275fe54560fc9e83d33b7c0b64759",
+      "title": "Letta — AI Freebies River"
+    },
+    "/freebies/r/libreoffice/": {
+      "file": "freebies/r/libreoffice/index.html",
+      "sha256": "0a1ccd8de3dff84def9008e727757bf55fb97b009a5797e315d8e59a535f4117",
+      "title": "LibreOffice — AI Freebies River"
+    },
+    "/freebies/r/litellm/": {
+      "file": "freebies/r/litellm/index.html",
+      "sha256": "ccd5f5aa15f94639086eba650226f8b72cf2aa5c1ef22a36d19e5152794d3d47",
+      "title": "LiteLLM — AI Freebies River"
+    },
+    "/freebies/r/liveportrait/": {
+      "file": "freebies/r/liveportrait/index.html",
+      "sha256": "bb7510c655c6b7f713365a575a2f29c41969911cdac5ffe67cef82fd1550c70e",
+      "title": "LivePortrait — AI Freebies River"
+    },
+    "/freebies/r/llama-cpp/": {
+      "file": "freebies/r/llama-cpp/index.html",
+      "sha256": "240cf318cedd648c798a0e772cd73ad2f7857887e3a1af946ded879b70ad24a0",
+      "title": "llama.cpp — AI Freebies River"
+    },
+    "/freebies/r/llamaindex/": {
+      "file": "freebies/r/llamaindex/index.html",
+      "sha256": "0e37f3ee980ad33687b517814158a09613a15cecc999ab6ddb1df18db027cf78",
+      "title": "LlamaIndex — AI Freebies River"
+    },
+    "/freebies/r/llms-from-scratch/": {
+      "file": "freebies/r/llms-from-scratch/index.html",
+      "sha256": "fed3a41e2cd93efbecb71d98afdd37665b755168473c4de37f0dd5f9be9b19cd",
+      "title": "Build a Large Language Model (From Scratch) — AI Freebies River"
+    },
+    "/freebies/r/lm-studio/": {
+      "file": "freebies/r/lm-studio/index.html",
+      "sha256": "efb814f872cf6a1e48b6c41ed5d8263e91d881f35dcf87a0ba2e22129c0e6078",
+      "title": "LM Studio — AI Freebies River"
+    },
+    "/freebies/r/lm-studio-cli/": {
+      "file": "freebies/r/lm-studio-cli/index.html",
+      "sha256": "557f4ac4cd5fecb58dfa10246d83ac18f6fd098fae08e322b9d8956541aeefd6",
+      "title": "LM Studio CLI (lms) — AI Freebies River"
+    },
+    "/freebies/r/loom-free/": {
+      "file": "freebies/r/loom-free/index.html",
+      "sha256": "8a48db3da4c1bf281c142f04aa64908f3c295e0965f9b0d687df41a6ace8a02d",
+      "title": "Loom (Starter Free) — AI Freebies River"
+    },
+    "/freebies/r/ltx-video/": {
+      "file": "freebies/r/ltx-video/index.html",
+      "sha256": "4fbfd68bfd11c407369e3574c5f16e2ac9a8d108e997cf72bc8985d8839b537d",
+      "title": "LTX-Video — AI Freebies River"
+    },
+    "/freebies/r/luma-dream-machine/": {
+      "file": "freebies/r/luma-dream-machine/index.html",
+      "sha256": "81a6f4bc4dade11b123cf8dc4e7f25f632bf8a1e365994d8f38756cdd05c5b9a",
+      "title": "Luma Dream Machine — AI Freebies River"
+    },
+    "/freebies/r/mcp-python-sdk/": {
+      "file": "freebies/r/mcp-python-sdk/index.html",
+      "sha256": "ce09fd10e08aeb85e71553943408ce6df6cee7013bf9867ec14b291ac2eb3949",
+      "title": "MCP Python SDK — AI Freebies River"
+    },
+    "/freebies/r/mcp-servers/": {
+      "file": "freebies/r/mcp-servers/index.html",
+      "sha256": "0e2cdc82fb61e30a36c339be230ae8d817916bd666c63856afd9a433696a0c00",
+      "title": "Model Context Protocol (MCP) Reference Servers — AI Freebies River"
+    },
+    "/freebies/r/mcp-specification/": {
+      "file": "freebies/r/mcp-specification/index.html",
+      "sha256": "752777bf3d71da3409b91ddd884436b7ff9d887b28f5a0f4b9f1a70a87def5da",
+      "title": "Model Context Protocol (MCP) Specification — AI Freebies River"
+    },
+    "/freebies/r/mcp-typescript-sdk/": {
+      "file": "freebies/r/mcp-typescript-sdk/index.html",
+      "sha256": "b50bea673a1ab22eed6a13fe62bc2318585747bbdeeea586f036a2ce21ab0dc0",
+      "title": "MCP TypeScript SDK — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-ascii-art/": {
+      "file": "freebies/r/mcstumble-ascii-art/index.html",
+      "sha256": "b9d24709dd7143f29a42b419471a1ad75ae4c77f05d5a3920aab93a1984baa5b",
+      "title": "ASCII Art Generator · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-aspect-ratio-calculator/": {
+      "file": "freebies/r/mcstumble-aspect-ratio-calculator/index.html",
+      "sha256": "041ac989968221d9b9e4d9cc325fc10ee0edbea4b7111babaee71fdc6174fb62",
+      "title": "Aspect Ratio Calculator · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-audio-trimmer/": {
+      "file": "freebies/r/mcstumble-audio-trimmer/index.html",
+      "sha256": "7b3d24f7000e20f0d6d0ba349786910b66a1fc2aba4ecfa040f147c2138a891f",
+      "title": "Audio Trimmer &amp; Silence Remover · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-background-remover/": {
+      "file": "freebies/r/mcstumble-background-remover/index.html",
+      "sha256": "215c37a6567bc9b610cb12b665aab60a8d2de25a28ab3156096ae925c2375c27",
+      "title": "AI Background Remover · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-barcode-generator/": {
+      "file": "freebies/r/mcstumble-barcode-generator/index.html",
+      "sha256": "492ec668c9e62bfe922f6c8a4457f8ac5b91f39b8ec21645e5aa76c325579922",
+      "title": "Barcode Generator · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-base64-tool/": {
+      "file": "freebies/r/mcstumble-base64-tool/index.html",
+      "sha256": "713ead8a677dbe595bd355d6faeb5eb553c5f35dbeed992604f2d75693da60a3",
+      "title": "Base64 Encoder/Decoder · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-bulk-image-resizer/": {
+      "file": "freebies/r/mcstumble-bulk-image-resizer/index.html",
+      "sha256": "76f000554e41a577f4453a7b8d0bcc0f9f09ad5977e9892ff8f8dfddb1e0de23",
+      "title": "Bulk Image Resizer &amp; Renamer · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-color-palette-generator/": {
+      "file": "freebies/r/mcstumble-color-palette-generator/index.html",
+      "sha256": "d291433cffbd2404ed5151881c2044d58c00cb994d33d67023eb2e3ecd54fa87",
+      "title": "Color Palette Generator · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-color-picker/": {
+      "file": "freebies/r/mcstumble-color-picker/index.html",
+      "sha256": "b74fd1c6e4c6a2b417442775663c6a725c5327ac6b875ccd0695d7cffae2e5cc",
+      "title": "Color Picker · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-contrast-checker/": {
+      "file": "freebies/r/mcstumble-contrast-checker/index.html",
+      "sha256": "44dfdbc463de6eac260962eed9b3e0f078e10ede00c70c2f62b7c94525db3e08",
+      "title": "Contrast Checker · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-countdown-timer/": {
+      "file": "freebies/r/mcstumble-countdown-timer/index.html",
+      "sha256": "3c231358c6cdb9dd9ca403f79c410ea2a14f1ae000cbcfa672843fb7e5430de7",
+      "title": "Countdown Timer · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-cron-explainer/": {
+      "file": "freebies/r/mcstumble-cron-explainer/index.html",
+      "sha256": "818d6d9476ffb82febd7461a9947ea912c600d724d9a5487b1ed420b703768ca",
+      "title": "Cron Expression Explainer · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-css-html-minifier/": {
+      "file": "freebies/r/mcstumble-css-html-minifier/index.html",
+      "sha256": "271a6b21b3302235fc16f34aec30d1ffc2dc94d3816746af611ce4724dcb2d1e",
+      "title": "CSS &amp; HTML Minifier / Beautifier · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-csv-to-json/": {
+      "file": "freebies/r/mcstumble-csv-to-json/index.html",
+      "sha256": "88caa941ca169b0bc0ce71846740e7c2b47872d70277e1b677debf44c3b4af44",
+      "title": "CSV to JSON Converter · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-date-calculator/": {
+      "file": "freebies/r/mcstumble-date-calculator/index.html",
+      "sha256": "ac42c3b6094a0d5dda5e29bf3e9c7b9707c2d2948161907ec75210a87bc637cb",
+      "title": "Date Calculator &amp; Unix Timestamp Converter · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-diff-checker/": {
+      "file": "freebies/r/mcstumble-diff-checker/index.html",
+      "sha256": "c77e8e1340aee120e0c3c73b3faca6b6844917e38b6d70279593eeafb5c9a447",
+      "title": "Text Diff Checker · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-exif-reader/": {
+      "file": "freebies/r/mcstumble-exif-reader/index.html",
+      "sha256": "0a19fb7878d6f24136991d2b4f14aaa93b6671b9500f334ff04a7e302f25c53b",
+      "title": "EXIF Data Reader · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-fake-os-loading/": {
+      "file": "freebies/r/mcstumble-fake-os-loading/index.html",
+      "sha256": "2c2160b59689abd6f4034cf078cfb7445fdc8c045a7492c4e6af4c3c622e79a5",
+      "title": "Fake Windows Update &amp; Blue Screen · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-fake-text-message/": {
+      "file": "freebies/r/mcstumble-fake-text-message/index.html",
+      "sha256": "b4cd61a1f78a4f90b46afefa602cc1484b5d3feadcffe27efbf4d305c16eb6d5",
+      "title": "Fake Text Message Generator · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-file-corrupter/": {
+      "file": "freebies/r/mcstumble-file-corrupter/index.html",
+      "sha256": "64f03656629fd9fe12a834dcc50ed9fe028b19c835a8e372aa05d6f98cf91c41",
+      "title": "File Corrupter · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-file-type-checker/": {
+      "file": "freebies/r/mcstumble-file-type-checker/index.html",
+      "sha256": "a6206e4d8d9bf91d7fd2c89e201ccd34ddaa1f8c62bb4e6367f11512a8705719",
+      "title": "File Type Checker · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-find-replace/": {
+      "file": "freebies/r/mcstumble-find-replace/index.html",
+      "sha256": "c33d91a5530a116713a826c736b7d07efc37dea61125ad32c387b07b51581dd3",
+      "title": "Find &amp; Replace Tool · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-gif-frame-extractor/": {
+      "file": "freebies/r/mcstumble-gif-frame-extractor/index.html",
+      "sha256": "45e35b7d6ce3e72893f8897d37421317d4aa4ac9699b388220e806ce3637bb7b",
+      "title": "GIF Frame Extractor · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-gif-mp4-converter/": {
+      "file": "freebies/r/mcstumble-gif-mp4-converter/index.html",
+      "sha256": "f48c2b0b4e74cbf1e804a3aea053ff72a72a9bd665ce4d18038f6d76c5c9faf1",
+      "title": "MP4 to GIF Converter · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-hash-generator/": {
+      "file": "freebies/r/mcstumble-hash-generator/index.html",
+      "sha256": "ed390b94a0bd671b41f0243df5b0adbd741370c33174490f98abf85b4aeb566d",
+      "title": "Hash &amp; UUID Generator · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-heic-to-jpg/": {
+      "file": "freebies/r/mcstumble-heic-to-jpg/index.html",
+      "sha256": "1f9de4547414b3c068b0dcbf75e91bd7d45822f24f8e450eb0a796cdabda82f3",
+      "title": "HEIC to JPG Converter · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-html-to-markdown/": {
+      "file": "freebies/r/mcstumble-html-to-markdown/index.html",
+      "sha256": "3f4a233b4e954c5f867a69004cfc462f8ddc98b755857f266ef9ceb001763c7f",
+      "title": "HTML to Markdown Converter · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-ico-generator/": {
+      "file": "freebies/r/mcstumble-ico-generator/index.html",
+      "sha256": "35770856c86b159e03f7c5245f8c7f023e34740a613b5d8b2aed30ab2b3f94d3",
+      "title": "Favicon Generator · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-image-blur/": {
+      "file": "freebies/r/mcstumble-image-blur/index.html",
+      "sha256": "1f31822080cc77a08d496fbf5fb62de88e77aeee13c54e383b67b737f092beda",
+      "title": "Blur / Pixelate Image Regions · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-image-color-picker/": {
+      "file": "freebies/r/mcstumble-image-color-picker/index.html",
+      "sha256": "2605a9eb6c3e25ccc60580ee5ce9516bfdb3dbff4966a7cdfbb1ec3ac539be5e",
+      "title": "Image Color Picker · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-image-compressor/": {
+      "file": "freebies/r/mcstumble-image-compressor/index.html",
+      "sha256": "dfd95635ca45c9597f1578fdece5cc62dfb17512571bad1ad38a76762e218775",
+      "title": "Image Compressor · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-image-resizer/": {
+      "file": "freebies/r/mcstumble-image-resizer/index.html",
+      "sha256": "95ca8367c0d7731b976a456833ad4359bf4b30fff047db5a68276afb20365ff3",
+      "title": "Image Resizer &amp; Cropper · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-image-to-base64/": {
+      "file": "freebies/r/mcstumble-image-to-base64/index.html",
+      "sha256": "4d7e33973a4770b0085b20f4a9ee04ae4c2a2f392025365433308b193c05b3c9",
+      "title": "Image ↔ Base64 Converter · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-image-watermark/": {
+      "file": "freebies/r/mcstumble-image-watermark/index.html",
+      "sha256": "68c9f8d2c5dd9f2d36676404b763c5c092ac4f7ee621c19ebfa08a8fb995de37",
+      "title": "Image Watermark Adder · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-jpg-to-png/": {
+      "file": "freebies/r/mcstumble-jpg-to-png/index.html",
+      "sha256": "4bdf1e963a62e7c8463bdf3c92c525607065a911cba6aca5b4629cdcadcb269f",
+      "title": "JPG to PNG Converter (Batch) · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-json-formatter/": {
+      "file": "freebies/r/mcstumble-json-formatter/index.html",
+      "sha256": "6792585344e0db74d61ac1f987a61ea33d05801155a6c6e1c3fd210d11595f2f",
+      "title": "JSON Formatter &amp; Validator · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-json-to-csv/": {
+      "file": "freebies/r/mcstumble-json-to-csv/index.html",
+      "sha256": "e0a740ab68b88641d5ee206f5a2e92616bb6ac56d72f4d1d377041df5a22de46",
+      "title": "JSON to CSV Converter · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-jwt-decoder/": {
+      "file": "freebies/r/mcstumble-jwt-decoder/index.html",
+      "sha256": "6bd898284cc2dfecda6d6eee3ce18c043e132733946c82d8a4e4e6f51640e128",
+      "title": "JWT Decoder · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-kanban-board/": {
+      "file": "freebies/r/mcstumble-kanban-board/index.html",
+      "sha256": "3e3eaa035e70f34fd65368d5c3649b8e7ba09b39be3e55fc09c792c6fa5ff7af",
+      "title": "Kanban Board · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-keep-screen-awake/": {
+      "file": "freebies/r/mcstumble-keep-screen-awake/index.html",
+      "sha256": "db1a27ff7aeb55d8999c2d7cd00d39326d10321eb5a3304e0c2eaf6c12f1992e",
+      "title": "Keep Screen Awake · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-l-i-tester/": {
+      "file": "freebies/r/mcstumble-l-i-tester/index.html",
+      "sha256": "273f78e771862ec1ed935d949b558d2840eba7c00368882849a57da9dec28f85",
+      "title": "I or L Checker · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-lorem-ipsum/": {
+      "file": "freebies/r/mcstumble-lorem-ipsum/index.html",
+      "sha256": "22fe9a32b67d44372d08b7b2bdc5beb45830b71ea4b8b894175a7b1dd0573bd5",
+      "title": "Layout Sample Text Generator · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-markdown-notes/": {
+      "file": "freebies/r/mcstumble-markdown-notes/index.html",
+      "sha256": "6e1e009750dadae1f06d59c73bb141a43b9c2939e9ef50ae04e7b0ad42314383",
+      "title": "Markdown Notes · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-markdown-to-html/": {
+      "file": "freebies/r/mcstumble-markdown-to-html/index.html",
+      "sha256": "52e6ea163be33e38b56269d68bbb4c699032bd540e7f6c27777c80ac560ebd0c",
+      "title": "Markdown to HTML Converter · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-meme-generator/": {
+      "file": "freebies/r/mcstumble-meme-generator/index.html",
+      "sha256": "1dd64ab799217aab6c10babc9595e62df0dfa12d7cc9d4c58fd780bb792c65af",
+      "title": "Meme Generator · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-metadata-remover/": {
+      "file": "freebies/r/mcstumble-metadata-remover/index.html",
+      "sha256": "add54001cc89e3f2371bb2ef68573c2bd5bc92f0830c8fca3a581762912d7ccb",
+      "title": "Photo Metadata Remover · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-og-image-generator/": {
+      "file": "freebies/r/mcstumble-og-image-generator/index.html",
+      "sha256": "1ef8984eac8a76dcc851c99d3010bcf2690486340bbed2e55fa52afadef58b3b",
+      "title": "OG Image Generator · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-password-generator/": {
+      "file": "freebies/r/mcstumble-password-generator/index.html",
+      "sha256": "4f0e8e0999b576735b749a6de1ad3bb51cc12dfa603fc874d4177a69bb01f26d",
+      "title": "Password Generator · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-pdf-compress/": {
+      "file": "freebies/r/mcstumble-pdf-compress/index.html",
+      "sha256": "a31bf842b3cd1a8189f505ebaf9b9a42fd5dc3f1ebaca4589518794fa986b943",
+      "title": "Compress PDF · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-pdf-extract/": {
+      "file": "freebies/r/mcstumble-pdf-extract/index.html",
+      "sha256": "258e165a413a4257d099f4a500d85c29a81a9c0a348182fc65f4011ed4e4c65f",
+      "title": "Extract Pages from PDF · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-pdf-images-to-pdf/": {
+      "file": "freebies/r/mcstumble-pdf-images-to-pdf/index.html",
+      "sha256": "809402922fdd2450c412906f7f6f3966f3fabd0469ee85cedfde590cc0cf5817",
+      "title": "Images to PDF Converter · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-pdf-merge/": {
+      "file": "freebies/r/mcstumble-pdf-merge/index.html",
+      "sha256": "9ed087e70af43909aded963bc2abe284f798e73e07625bed67d698331895960c",
+      "title": "Merge PDFs · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-pdf-split/": {
+      "file": "freebies/r/mcstumble-pdf-split/index.html",
+      "sha256": "2c6502f31139934e377a37dc97b24f3e212564c4d14fb74bdd7f3c15e0ea4536",
+      "title": "Split PDF · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-pdf-text-to-pdf/": {
+      "file": "freebies/r/mcstumble-pdf-text-to-pdf/index.html",
+      "sha256": "d5c29c1de59f36172562a12caad3e54f4e3c62146d26479d5c67982fafb79023",
+      "title": "Text to PDF Converter · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-pdf-to-images/": {
+      "file": "freebies/r/mcstumble-pdf-to-images/index.html",
+      "sha256": "f14d5e1928ca73f65cb6f87d982cd8ebde160ec55033e5c26c7612157fc3ed2a",
+      "title": "PDF to Images Converter · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-pdf-unlock/": {
+      "file": "freebies/r/mcstumble-pdf-unlock/index.html",
+      "sha256": "99f337cafa46b80ea08d5ac6c88ada8bdef5483a485e28d57c5a15f2e9c9b79b",
+      "title": "Unlock PDF · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-png-to-jpg/": {
+      "file": "freebies/r/mcstumble-png-to-jpg/index.html",
+      "sha256": "b0177ead67332a1e09631d6b42525c2df9b13a64fb8a409d56368aae8eee683a",
+      "title": "PNG to JPG Converter (Batch) · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-pomodoro-timer/": {
+      "file": "freebies/r/mcstumble-pomodoro-timer/index.html",
+      "sha256": "8f343738d8cf09b23c904498db7b3528b1b094adae5ee502c7512af866c26079",
+      "title": "Pomodoro Timer · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-qr-generator/": {
+      "file": "freebies/r/mcstumble-qr-generator/index.html",
+      "sha256": "edd2d6cd7e8a9acae6ae353764043c14c68a89a329a20862ee944f0cd8c9b1ab",
+      "title": "QR Code Generator · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-qr-scanner/": {
+      "file": "freebies/r/mcstumble-qr-scanner/index.html",
+      "sha256": "6babed5495c43a0b245256988e95835e81f7d921e9c13aa774c0039edcdd1990",
+      "title": "QR Code Scanner · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-random-picker/": {
+      "file": "freebies/r/mcstumble-random-picker/index.html",
+      "sha256": "2a4cd8d639ec9a53a7ed49ed0aa005df190f2fab744ec2f20b5e4d512a1440f5",
+      "title": "Random Picker / Spinner · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-regex-tester/": {
+      "file": "freebies/r/mcstumble-regex-tester/index.html",
+      "sha256": "e69e2c013ea86cc013ef4381bafd758d9d3e2f066413ce786d254349ee662ce4",
+      "title": "Regex Tester · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-social-crop-preview/": {
+      "file": "freebies/r/mcstumble-social-crop-preview/index.html",
+      "sha256": "24cf7709e0fd90cb0d516bb9b1dccbbba040be145709188d4c7e27130d96bec3",
+      "title": "Social Media Crop Preview · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-stopwatch/": {
+      "file": "freebies/r/mcstumble-stopwatch/index.html",
+      "sha256": "df2593c2a1907488b36fc7b90ec3ed2f6ae5576b269241e49d58eadf676b8559",
+      "title": "Stopwatch · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-svg-optimizer/": {
+      "file": "freebies/r/mcstumble-svg-optimizer/index.html",
+      "sha256": "27c9d130b4e1f6980ba61d8d5e779af98cac842f55627f8de09ae79cd3187dfb",
+      "title": "SVG Optimizer · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-svg-to-png/": {
+      "file": "freebies/r/mcstumble-svg-to-png/index.html",
+      "sha256": "1b8b9102101f4f41a3e197ff3a20d4f9f2e9d9973b6b6bb125182304742f02fc",
+      "title": "SVG to PNG Converter · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-text-case-converter/": {
+      "file": "freebies/r/mcstumble-text-case-converter/index.html",
+      "sha256": "079b7699cfddc72266b66d364e432fdc5709dfeaafafa0357223b70297b74fae",
+      "title": "Text Case Converter · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-text-encryptor/": {
+      "file": "freebies/r/mcstumble-text-encryptor/index.html",
+      "sha256": "a27da7d9595b08beb6f2f1533b435c4a164785dc2684dfc3493a7713e77ee7bf",
+      "title": "Text Encryptor · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-time-zone-converter/": {
+      "file": "freebies/r/mcstumble-time-zone-converter/index.html",
+      "sha256": "d0cf8491818b7168434ea7d9201fb14226b2283d2aec0b3f5f059217f9f59c1f",
+      "title": "Time Zone Converter · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-typing-test/": {
+      "file": "freebies/r/mcstumble-typing-test/index.html",
+      "sha256": "3fff12ca28cad7df9ec7182bdedab5ae27272a7ca59516d7332ee621016cdcc8",
+      "title": "Typing Test · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-unit-converter/": {
+      "file": "freebies/r/mcstumble-unit-converter/index.html",
+      "sha256": "c47debec50d1b43bcccb270c8afdb0444324c1dd764868f605d0d8c264d9d801",
+      "title": "Unit Converter · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-url-encoder/": {
+      "file": "freebies/r/mcstumble-url-encoder/index.html",
+      "sha256": "dfe06412cceec32479fb00b01e0b82c0e3dc9840606334721101b7c697a71605",
+      "title": "URL Encoder &amp; Decoder · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-utm-url-builder/": {
+      "file": "freebies/r/mcstumble-utm-url-builder/index.html",
+      "sha256": "e155e9b972b3a17e4e00b877c193534d59fd8c86c2824cf6142027569f4cdd4f",
+      "title": "UTM URL Builder · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-video-silence-remover/": {
+      "file": "freebies/r/mcstumble-video-silence-remover/index.html",
+      "sha256": "d9d94ea63223ee88075b41a0ee21f649ac92ae03e1324231f08a964fcb558aa7",
+      "title": "Video Silence Remover · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-video-trimmer/": {
+      "file": "freebies/r/mcstumble-video-trimmer/index.html",
+      "sha256": "d31b8820c3223b8d1471cfc62dd46694aeec0caf2b08209b91f67b42e41836f0",
+      "title": "Video Trimmer · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-webp-converter/": {
+      "file": "freebies/r/mcstumble-webp-converter/index.html",
+      "sha256": "b78c7c64dbdd7282cd099b4a01d3a811027d4c505f323897e02cb981cede33d6",
+      "title": "WebP Converter (Batch) · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mcstumble-word-counter/": {
+      "file": "freebies/r/mcstumble-word-counter/index.html",
+      "sha256": "d70558034fcda421debb55196cd16d542772b77a2c38ba6937120de770e9cf1f",
+      "title": "Word Counter · McStumble — AI Freebies River"
+    },
+    "/freebies/r/mem0/": {
+      "file": "freebies/r/mem0/index.html",
+      "sha256": "0f44142363d5491881ef38448099513d4a50fdc57bd907dbf1c3a635afda52f7",
+      "title": "Mem0 — AI Freebies River"
+    },
+    "/freebies/r/microsoft-ai-agents-for-beginners/": {
+      "file": "freebies/r/microsoft-ai-agents-for-beginners/index.html",
+      "sha256": "5cead3c2c667f4dc70f204df83c6ca18b7bd87fab938f281b64455e530340b3c",
+      "title": "Microsoft AI Agents for Beginners — AI Freebies River"
+    },
+    "/freebies/r/microsoft-ai-for-beginners/": {
+      "file": "freebies/r/microsoft-ai-for-beginners/index.html",
+      "sha256": "35ba2e7e17ee9c2344df29e58f93aa64a4286a87599f6ad5366d2d976174d9e6",
+      "title": "Microsoft AI for Beginners — AI Freebies River"
+    },
+    "/freebies/r/microsoft-clipchamp/": {
+      "file": "freebies/r/microsoft-clipchamp/index.html",
+      "sha256": "5b86b8441540a138a2ca4304a80790c4594b8be5cc67f4c0162d15ec82b504e6",
+      "title": "Microsoft Clipchamp — AI Freebies River"
+    },
+    "/freebies/r/microsoft-generative-ai-for-beginners/": {
+      "file": "freebies/r/microsoft-generative-ai-for-beginners/index.html",
+      "sha256": "99884fe3cd91fdd932ac6949bfa6dcadfe2c324de3df4d63a942328bc3750ef6",
+      "title": "Microsoft Generative AI for Beginners — AI Freebies River"
+    },
+    "/freebies/r/microsoft-learn-ai/": {
+      "file": "freebies/r/microsoft-learn-ai/index.html",
+      "sha256": "6874584e2f114a3fb09e4140794c19eb3768976533a019f2be31b04b25d3a412",
+      "title": "Microsoft Learn AI &amp; Copilot Training — AI Freebies River"
+    },
+    "/freebies/r/microsoft-ml-for-beginners/": {
+      "file": "freebies/r/microsoft-ml-for-beginners/index.html",
+      "sha256": "5bbb0a0bf37ff6daa5c96616d2d6a4620849654419d34c57c7020de9582611ba",
+      "title": "Microsoft Machine Learning for Beginners — AI Freebies River"
+    },
+    "/freebies/r/microsoft-writing-style-guide/": {
+      "file": "freebies/r/microsoft-writing-style-guide/index.html",
+      "sha256": "155ae7c2c459d7a6c7d5b1da4eff7b2f637108a8a53396e4cafc3292cdac373f",
+      "title": "Microsoft Writing Style Guide — AI Freebies River"
+    },
+    "/freebies/r/mit-6-s191/": {
+      "file": "freebies/r/mit-6-s191/index.html",
+      "sha256": "9259f785cce8add80388595ac43040ec3dba55d57911b00bb6689d41ef61882d",
+      "title": "MIT 6.S191 Introduction to Deep Learning — AI Freebies River"
+    },
+    "/freebies/r/mit-ocw/": {
+      "file": "freebies/r/mit-ocw/index.html",
+      "sha256": "e969211e12655d1e16a1f3344de5671aecc1872d0768ed438ce3bb78b8f6abcc",
+      "title": "MIT OpenCourseWare — AI Freebies River"
+    },
+    "/freebies/r/mixkit/": {
+      "file": "freebies/r/mixkit/index.html",
+      "sha256": "eed6f02f2413c405a4203a63b07f5fb99aaa41ecc5a13476d1c10ca1a9b56dee",
+      "title": "Mixkit — free stock video, music and sound effects — AI Freebies River"
+    },
+    "/freebies/r/mlabonne-llm-course/": {
+      "file": "freebies/r/mlabonne-llm-course/index.html",
+      "sha256": "22eeae92e28160bff67cb8916d568263303262a35ef52dac13753f9580a61dc6",
+      "title": "LLM Course (Maxime Labonne) — AI Freebies River"
+    },
+    "/freebies/r/mochi-1/": {
+      "file": "freebies/r/mochi-1/index.html",
+      "sha256": "40ad21beb080ae359804c6e4025e135d88f388c7c0d38c5ba6a2428af80b4acf",
+      "title": "Mochi 1 (Genmo) — AI Freebies River"
+    },
+    "/freebies/r/moviepy/": {
+      "file": "freebies/r/moviepy/index.html",
+      "sha256": "c99b8d09761fe5d9e3195f5d3a9683954333a039676febafa8ffb56285dc37f6",
+      "title": "MoviePy — AI Freebies River"
+    },
+    "/freebies/r/n8n/": {
+      "file": "freebies/r/n8n/index.html",
+      "sha256": "f687588792efba290e146c4e259fac140d5f6611e0aafe19cf04e56a4ca39906",
+      "title": "n8n — AI Freebies River"
+    },
+    "/freebies/r/n8n-community-forum/": {
+      "file": "freebies/r/n8n-community-forum/index.html",
+      "sha256": "111c219de51e1fe780f9cec9099338d11bfc89186e9a3cdf7a8508f33788dbb8",
+      "title": "n8n Community Forum — AI Freebies River"
+    },
+    "/freebies/r/n8n-self-hosted-ai-starter-kit/": {
+      "file": "freebies/r/n8n-self-hosted-ai-starter-kit/index.html",
+      "sha256": "1dad4f6795c8b411d230cc07f234e469d0ca2f0df3869ee75406b76fad057be5",
+      "title": "n8n Self-Hosted AI Starter Kit — AI Freebies River"
+    },
+    "/freebies/r/nate-herk-ai-automation-society/": {
+      "file": "freebies/r/nate-herk-ai-automation-society/index.html",
+      "sha256": "927e8cc221c43a9dd316e6347ca04dd7b14ac311bf6f8937ed986136422b7473",
+      "title": "AI Automation Society (Nate Herk on Skool) — AI Freebies River"
+    },
+    "/freebies/r/netlify-free-plan/": {
+      "file": "freebies/r/netlify-free-plan/index.html",
+      "sha256": "eeccbc74131207e29e7ea425166f538a04cb3f3d805f33a2198de01943e949e1",
+      "title": "Netlify (Free Plan) — AI Freebies River"
+    },
+    "/freebies/r/nirdiamant-genai-agents/": {
+      "file": "freebies/r/nirdiamant-genai-agents/index.html",
+      "sha256": "54fc45b5d7364bcf610bfa335e45dce36e1f06b5c30b38ef295edec9ffe7796a",
+      "title": "GenAI Agents Tutorials (NirDiamant) — AI Freebies River"
+    },
+    "/freebies/r/nirdiamant-prompt-engineering/": {
+      "file": "freebies/r/nirdiamant-prompt-engineering/index.html",
+      "sha256": "477cba2973fd18f2a0658bc572812034cbaba1281f624dd232c23ebab7e9f157",
+      "title": "Prompt Engineering Techniques (NirDiamant) — AI Freebies River"
+    },
+    "/freebies/r/nirdiamant-rag-techniques/": {
+      "file": "freebies/r/nirdiamant-rag-techniques/index.html",
+      "sha256": "cd3708a8744330b5d22db7780f8ac39883afe43410c2421f94c28a25813d99f9",
+      "title": "RAG Techniques (NirDiamant) — AI Freebies River"
+    },
+    "/freebies/r/nn-zero-to-hero/": {
+      "file": "freebies/r/nn-zero-to-hero/index.html",
+      "sha256": "06ad76e1afa9b1a34d0363db49c94564b1f02edc3dc69337c8e0e694b01c3a3e",
+      "title": "Neural Networks: Zero to Hero — AI Freebies River"
+    },
+    "/freebies/r/nocodb/": {
+      "file": "freebies/r/nocodb/index.html",
+      "sha256": "b19fae334f51640142a592230061104078520c9fac4f0d571926c890a046b64b",
+      "title": "NocoDB — AI Freebies River"
+    },
+    "/freebies/r/notion-free/": {
+      "file": "freebies/r/notion-free/index.html",
+      "sha256": "8f2796a6a2a6937edd0ca9099afc7bcc8f0e01d73e86ad2bf7aa7435e7e5a256",
+      "title": "Notion (Free Plan) — AI Freebies River"
+    },
+    "/freebies/r/obs-studio/": {
+      "file": "freebies/r/obs-studio/index.html",
+      "sha256": "4678b232b3171b644625b331cf5c8eb0dd144650dea29fee5619601867bd779e",
+      "title": "OBS Studio — AI Freebies River"
+    },
+    "/freebies/r/obsidian/": {
+      "file": "freebies/r/obsidian/index.html",
+      "sha256": "f4d8702248c2ae16973715a425faaec1af0f1125d85d6a59b74334f7b835f548",
+      "title": "Obsidian — AI Freebies River"
+    },
+    "/freebies/r/ollama/": {
+      "file": "freebies/r/ollama/index.html",
+      "sha256": "f4f727ebcfd9b0bb2e83dbb8fced85837fccf195e51fda62cff7220fe4827264",
+      "title": "Ollama — AI Freebies River"
+    },
+    "/freebies/r/open-webui/": {
+      "file": "freebies/r/open-webui/index.html",
+      "sha256": "d2c11138ab6cca3a91c0ae09aaac999a7c7c89f321cae1d4ee223c0e1ae07931",
+      "title": "Open WebUI — AI Freebies River"
+    },
+    "/freebies/r/openai-academy/": {
+      "file": "freebies/r/openai-academy/index.html",
+      "sha256": "9b5b0f64bf41ad083f925a9bb8ab772d339814f76575c9d76aa5460ab1d1ca7b",
+      "title": "OpenAI Academy — public courses, events and collections — AI Freebies River"
+    },
+    "/freebies/r/openai-developer-community/": {
+      "file": "freebies/r/openai-developer-community/index.html",
+      "sha256": "91d4b6b360b52b94a8d2814d81cc1d8a290c0525437acb1e4c0dc7441e29a885",
+      "title": "OpenAI Developer Community Forum — AI Freebies River"
+    },
+    "/freebies/r/openai-developers/": {
+      "file": "freebies/r/openai-developers/index.html",
+      "sha256": "530511f2f414412d59e4552b63d4000d9fa073f1dd1f2b14b19f4103a3aec618",
+      "title": "OpenAI Developers — Official Docs &amp; llms.txt — AI Freebies River"
+    },
+    "/freebies/r/openai-whisper/": {
+      "file": "freebies/r/openai-whisper/index.html",
+      "sha256": "6160f2b1333201c1b7c57cc053e5eaec6323187e97ff88e5b830636f4665af98",
+      "title": "OpenAI Whisper — AI Freebies River"
+    },
+    "/freebies/r/opencode/": {
+      "file": "freebies/r/opencode/index.html",
+      "sha256": "9834bbefc6c11aae7973125df2a61f052e40cc3b4c162455fb89bdb5acf3c896",
+      "title": "OpenCode — AI Freebies River"
+    },
+    "/freebies/r/openhands/": {
+      "file": "freebies/r/openhands/index.html",
+      "sha256": "63db31ab6d2799985576fb0e48479d75a682e5907757d43d872dbb9c0b2fc501",
+      "title": "OpenHands — AI Freebies River"
+    },
+    "/freebies/r/openrouter-free-models/": {
+      "file": "freebies/r/openrouter-free-models/index.html",
+      "sha256": "31d606d03a7a8fb4ed303efb36628f79f806b7e18781096d0f3748d5fa43daaa",
+      "title": "OpenRouter — free model variants (:free) — AI Freebies River"
+    },
+    "/freebies/r/pexels/": {
+      "file": "freebies/r/pexels/index.html",
+      "sha256": "9201ec2e7501cb738ee64e8b84e1026d3e165eefdb2ca514bacd9f7b7cb6fcf3",
+      "title": "Pexels · free stock photos and video — AI Freebies River"
+    },
+    "/freebies/r/pgvector/": {
+      "file": "freebies/r/pgvector/index.html",
+      "sha256": "a41c4b9cfd93003d5e1a1840f311557f89b68250fb5b64a959df502ba9d2c50e",
+      "title": "pgvector — AI Freebies River"
+    },
+    "/freebies/r/photopea/": {
+      "file": "freebies/r/photopea/index.html",
+      "sha256": "c7e3b6bc07d4c0936592c3bd14e0db144b3587cbaee6a3f3d4a31ea038ce5852",
+      "title": "Photopea — AI Freebies River"
+    },
+    "/freebies/r/pika-art/": {
+      "file": "freebies/r/pika-art/index.html",
+      "sha256": "f34b28148a9e827ddbe0157fa7cffe3de2e3abbc7b24fff572ab95a89e5f9bc1",
+      "title": "Pika (Withdrawn) — AI Freebies River"
+    },
+    "/freebies/r/piper-tts/": {
+      "file": "freebies/r/piper-tts/index.html",
+      "sha256": "e5d5c9fb314182f0284a0e7f78b89268caa868f0627000cb9002be609cfa6372",
+      "title": "Piper TTS (OHF-Voice) — AI Freebies River"
+    },
+    "/freebies/r/prompt-engineering-guide/": {
+      "file": "freebies/r/prompt-engineering-guide/index.html",
+      "sha256": "e17ebd6fa2134daaa148ee229557603d0de6aebd948725e53546981f655cf0f0",
+      "title": "DAIR.AI Prompt Engineering Guide — AI Freebies River"
+    },
+    "/freebies/r/promptfoo/": {
+      "file": "freebies/r/promptfoo/index.html",
+      "sha256": "b9e613d69279069e52ae7d39ac52d6ce1b61e4df2d566aab1934cea29e811b9d",
+      "title": "Promptfoo — AI Freebies River"
+    },
+    "/freebies/r/prompts-chat/": {
+      "file": "freebies/r/prompts-chat/index.html",
+      "sha256": "363daf6afab06cbf64940ec1f65cf0e77a00c01383e3e0e0997c8ebdd7b116fa",
+      "title": "prompts.chat (Awesome ChatGPT Prompts) — AI Freebies River"
+    },
+    "/freebies/r/pydantic-ai/": {
+      "file": "freebies/r/pydantic-ai/index.html",
+      "sha256": "2700e98884a877d2ab0bc8a6795f5bca1525d66fc2434ae3db4aee67eaef9683",
+      "title": "PydanticAI — AI Freebies River"
+    },
+    "/freebies/r/pytorch-discuss/": {
+      "file": "freebies/r/pytorch-discuss/index.html",
+      "sha256": "7e0ef5e347a7d927938d6881cc09b6ab7c82f68d7264c3d46473caf3e71ad547",
+      "title": "PyTorch Discuss Forum — AI Freebies River"
+    },
+    "/freebies/r/qdrant/": {
+      "file": "freebies/r/qdrant/index.html",
+      "sha256": "a2bfb055a93654efed889497578f168e2c2e0847d574eb19f520304f32e52cbd",
+      "title": "Qdrant — AI Freebies River"
+    },
+    "/freebies/r/real-esrgan/": {
+      "file": "freebies/r/real-esrgan/index.html",
+      "sha256": "c4e9d560914393f44029835dcd616c528d0785076871f128a2c6ac3566efd2f3",
+      "title": "Real-ESRGAN — AI Freebies River"
+    },
+    "/freebies/r/remotion/": {
+      "file": "freebies/r/remotion/index.html",
+      "sha256": "55d79c9cdf2b515fdd809a97ee88a5a335f8b3143b8c00a8f986954acf49ee01",
+      "title": "Remotion — AI Freebies River"
+    },
+    "/freebies/r/runway/": {
+      "file": "freebies/r/runway/index.html",
+      "sha256": "bebd0f8ac523256725bd29165323b16b1f7acd14e51dc40421588943ee0b0700",
+      "title": "Runway (Free Tier) — AI Freebies River"
+    },
+    "/freebies/r/runway-academy/": {
+      "file": "freebies/r/runway-academy/index.html",
+      "sha256": "91f66a2a33a8651017b7b09a8cd2a96d5320d1dd46c7fb42f77b648b8c92b523",
+      "title": "Runway Academy — AI Freebies River"
+    },
+    "/freebies/r/sadtalker/": {
+      "file": "freebies/r/sadtalker/index.html",
+      "sha256": "26869b30e6e36bc2f995e45be45e43f87f579ee7a534ee867df1d0b6004fa0f4",
+      "title": "SadTalker — AI Freebies River"
+    },
+    "/freebies/r/shotcut/": {
+      "file": "freebies/r/shotcut/index.html",
+      "sha256": "2ddb9e295dd8cb58f3940892f1ff0eac1534e938c319f0113c681f433e7e39b7",
+      "title": "Shotcut — AI Freebies River"
+    },
+    "/freebies/r/sifu-yik-substack/": {
+      "file": "freebies/r/sifu-yik-substack/index.html",
+      "sha256": "7a62fdd87fc19a1d28fa79d037c574d8f6f376d23974f2dbd274f34face3c4cc",
+      "title": "Sifu Yik's Substack (AI Tips &amp; Prompts) — AI Freebies River"
+    },
+    "/freebies/r/stable-diffusion-webui/": {
+      "file": "freebies/r/stable-diffusion-webui/index.html",
+      "sha256": "2efd1f60816d77ed6ba32b8013034883994d97dfd4926fd56785d28a21e041e9",
+      "title": "Stable Diffusion WebUI (AUTOMATIC1111) — AI Freebies River"
+    },
+    "/freebies/r/stable-diffusion-webui-forge/": {
+      "file": "freebies/r/stable-diffusion-webui-forge/index.html",
+      "sha256": "67892be0e5e5da16dc555452b267ce34caf43ded6b02ea8f9e16520eacdf89a1",
+      "title": "Stable Diffusion WebUI Forge — AI Freebies River"
+    },
+    "/freebies/r/stanford-cs229/": {
+      "file": "freebies/r/stanford-cs229/index.html",
+      "sha256": "66ff9951b8eec7ec07b63f6eef7716a44d411c974fe393ef5c2e4d5111a0f86f",
+      "title": "Stanford CS229 Machine Learning — AI Freebies River"
+    },
+    "/freebies/r/streamlit/": {
+      "file": "freebies/r/streamlit/index.html",
+      "sha256": "d918ec01858ba41f6d90bc7a996f7f95ca6ac6490325ac795c56c8fd4b8381b1",
+      "title": "Streamlit — AI Freebies River"
+    },
+    "/freebies/r/suno/": {
+      "file": "freebies/r/suno/index.html",
+      "sha256": "3c82c7ebd219f2cda91d2c2006d36f7ce04d1a6efecb6ce202eba1c709f48cd6",
+      "title": "Suno — AI Freebies River"
+    },
+    "/freebies/r/supabase/": {
+      "file": "freebies/r/supabase/index.html",
+      "sha256": "5d9db25253d08ac0bcb4218f67d927f1f3ed1199e0acf2cd171d0a5f5f4157f2",
+      "title": "Supabase — AI Freebies River"
+    },
+    "/freebies/r/tesda-ph/": {
+      "file": "freebies/r/tesda-ph/index.html",
+      "sha256": "c80e9a759d2ec4d1caedf8aa6ab7486dbdb0f7c102cb5ebe35b27d1fd3d31779",
+      "title": "TESDA Philippines — Official Portal &amp; Digital/AI Training — AI Freebies River"
+    },
+    "/freebies/r/the-rundown-ai-guides/": {
+      "file": "freebies/r/the-rundown-ai-guides/index.html",
+      "sha256": "0e42ebaa89eab4ef3f0fe367e2d3e32e40c82c1ed3853356798bb0b77da9d844",
+      "title": "The Rundown AI — free step-by-step AI guides — AI Freebies River"
+    },
+    "/freebies/r/trello-free/": {
+      "file": "freebies/r/trello-free/index.html",
+      "sha256": "29272e8d1e7e11b923da2fbd965627a1213771a75f7c82dad2fb1e76509b49b2",
+      "title": "Trello (Free Plan) — AI Freebies River"
+    },
+    "/freebies/r/twenty-crm/": {
+      "file": "freebies/r/twenty-crm/index.html",
+      "sha256": "649b269b5cd83541b67141b8fbf1ae949aac56ad6e60176a6582d94cd4565273",
+      "title": "Twenty CRM — AI Freebies River"
+    },
+    "/freebies/r/unsloth/": {
+      "file": "freebies/r/unsloth/index.html",
+      "sha256": "947690df91ce8644fc89e71bb91de2fbd87001635dbd65a086ffa18241ded3c8",
+      "title": "Unsloth — AI Freebies River"
+    },
+    "/freebies/r/upscayl/": {
+      "file": "freebies/r/upscayl/index.html",
+      "sha256": "092d69149dcef1035f44cdf87faeee75834a2551d6a34127d5311004dc39831d",
+      "title": "Upscayl — AI Freebies River"
+    },
+    "/freebies/r/va-freelance-hub/": {
+      "file": "freebies/r/va-freelance-hub/index.html",
+      "sha256": "abb40aa498a620bab954f5edd9290a95a52aa108be7a016ef90e6144baaa6945",
+      "title": "VA &amp; Freelance Hub (Remote Jobs &amp; VA Opportunities) — AI Freebies River"
+    },
+    "/freebies/r/vercel-ai-sdk/": {
+      "file": "freebies/r/vercel-ai-sdk/index.html",
+      "sha256": "36d00bf6bf62d2a2330a101846304093775b5635c6da537a197e68ab7a13957c",
+      "title": "Vercel AI SDK — AI Freebies River"
+    },
+    "/freebies/r/vercel-hobby-plan/": {
+      "file": "freebies/r/vercel-hobby-plan/index.html",
+      "sha256": "588c301571b8df56e94f63e51c0ec2d4226fbc2461e3a49725b705469ded9e5c",
+      "title": "Vercel (Hobby Plan) — AI Freebies River"
+    },
+    "/freebies/r/vibe-coders-ph/": {
+      "file": "freebies/r/vibe-coders-ph/index.html",
+      "sha256": "6b6bbcbc03fe145761da8ffc91403a4e9a2b96db0ddf8fd1481415dcea876978",
+      "title": "Vibe Coders PH — Filipino AI builder community — AI Freebies River"
+    },
+    "/freebies/r/vlc/": {
+      "file": "freebies/r/vlc/index.html",
+      "sha256": "60e5af07a4beb14239e9ef80174c5501a9c5fc30b7c023bf0cf6d123dad0ab7f",
+      "title": "VLC media player — AI Freebies River"
+    },
+    "/freebies/r/vllm/": {
+      "file": "freebies/r/vllm/index.html",
+      "sha256": "a9c5fbcc47c37e196043879077e4a0d4008b480bf2dd55c44b88d3a4b4844073",
+      "title": "vLLM — AI Freebies River"
+    },
+    "/freebies/r/wan-2-1/": {
+      "file": "freebies/r/wan-2-1/index.html",
+      "sha256": "db83611bf8937c9c343608626ef6e98569db06444b6b2d69ddee9944e417da66",
+      "title": "Wan2.1 Open Video Suite — AI Freebies River"
+    },
+    "/freebies/r/wan-2-2/": {
+      "file": "freebies/r/wan-2-2/index.html",
+      "sha256": "1a48fadee11917b904640256f780ec6037c81b628b10c83912a7fd3c9837e571",
+      "title": "Wan2.2 Mixture-of-Experts Video Models — AI Freebies River"
+    },
+    "/freebies/r/whisper-cpp/": {
+      "file": "freebies/r/whisper-cpp/index.html",
+      "sha256": "97c08fee60953b106aca41ea6de1101cbe6dc3df2a681544232b5ff4b9d4ce29",
+      "title": "whisper.cpp — AI Freebies River"
+    },
+    "/freebies/r/windmill/": {
+      "file": "freebies/r/windmill/index.html",
+      "sha256": "68061087fb3f7e9485692a301afffc0d6d74c23ed94d7a6b42404cb04dc2cc5e",
+      "title": "Windmill — AI Freebies River"
+    },
+    "/freebies/r/write-the-docs-guide/": {
+      "file": "freebies/r/write-the-docs-guide/index.html",
+      "sha256": "96414b461326750495635f4c16550cbe351c060b2276947b0d5647ceb016fb4f",
+      "title": "Write the Docs Documentation Guide — AI Freebies River"
+    },
+    "/freebies/r/zapier-free/": {
+      "file": "freebies/r/zapier-free/index.html",
+      "sha256": "7bcaacbfad4e3585824d3f794a920bc10e04f237fac82637efe2308438ce1aca",
+      "title": "Zapier (Free Plan) — AI Freebies River"
+    },
+    "/freebies/r/zotero/": {
+      "file": "freebies/r/zotero/index.html",
+      "sha256": "b2a6a995dd06e1938c82520ed9a652b2a06f6bac90b8b2d44877406c67ba975b",
+      "title": "Zotero — AI Freebies River"
+    },
+    "/freebies/ranking/": {
+      "file": "freebies/ranking/index.html",
+      "sha256": "9f26cdb3c037ce1815dbf882036a78c6c866c3c8b98744e7910d73fa78b5f1b6",
+      "title": "How ranking works"
+    },
+    "/freebies/recap/": {
+      "file": "freebies/recap/index.html",
+      "sha256": "bb72ac7fc732e10ef435a57c4f4344e707fba2f098dfad337bf019f82befbfc2",
+      "title": "Weekly River Recap — AI Freebies River"
+    },
+    "/freebies/saved/": {
+      "file": "freebies/saved/index.html",
+      "sha256": "c19c8b27de8e364c3574cbf62f600555fde8bb39e07d7d1dc3982e73e3459519",
+      "title": "Saved Bookmarks — AI Freebies River"
+    },
+    "/freebies/start/": {
+      "file": "freebies/start/index.html",
+      "sha256": "1a3cb2d4525a1d4d1535f8595f6877f4046a512e523ad1c538ba420e3adf8b5f",
+      "title": "Start Here — AI Freebies River"
+    },
+    "/freebies/toolkit/action-brief/": {
+      "file": "freebies/toolkit/action-brief/index.html",
+      "sha256": "b09dcfcc2fdf7d03bab4174a75213666b9e9d9f2e3a26f067d518d3b83b29aa9",
+      "title": "Action brief · AI Freebies River"
+    },
+    "/freebies/toolkit/compare/": {
+      "file": "freebies/toolkit/compare/index.html",
+      "sha256": "0464f36c8ea2d0e1e2a9feda67ffcc816d02df248893a5fa1a99b5c5207af98f",
+      "title": "Offer comparison · AI Freebies River"
+    },
+    "/freebies/toolkit/": {
+      "file": "freebies/toolkit/index.html",
+      "sha256": "593c2b6dd2cabc903127091c7efb08a4cd60e4ad69d60627ab33bec646d32483",
+      "title": "River Field Kit · AI Freebies River"
+    },
+    "/freebies/toolkit/message/": {
+      "file": "freebies/toolkit/message/index.html",
+      "sha256": "b186f84f820b98b430b521d24982c879370355a784ab80d917f0a1d943266731",
+      "title": "Message writer · AI Freebies River"
+    },
+    "/freebies/toolkit/poster/": {
+      "file": "freebies/toolkit/poster/index.html",
+      "sha256": "60e823c6c8cd124e707c14e215d1753a4eaef792f2a3a392e7b3c3f1a2227b81",
+      "title": "Poster maker · AI Freebies River"
+    },
+    "/freebies/toolkit/study/": {
+      "file": "freebies/toolkit/study/index.html",
+      "sha256": "a232495ee7f776226f55b0e2627f997afe79254128aae9c31840e2848eef8cc8",
+      "title": "Practice cards · AI Freebies River"
+    },
+    "/freebies/tracks/ai-agents-and-mcp/": {
+      "file": "freebies/tracks/ai-agents-and-mcp/index.html",
+      "sha256": "0aaaf6e02d78dd0747daf3b817f6a065047a7a6124f697687ef6263ee2d774b9",
+      "title": "AI Agents &amp; Model Context Protocol (MCP) Track — AI Freebies River"
+    },
+    "/freebies/tracks/ai-filmmaking/": {
+      "file": "freebies/tracks/ai-filmmaking/index.html",
+      "sha256": "34fccde27ae296446669ab8387d86a9573ebf98ceec58e3317f7e674c7ccb5d1",
+      "title": "AI Filmmaking Track: Story, Prompts, Open Video &amp; Finishing — AI Freebies River"
+    },
+    "/freebies/tracks/": {
+      "file": "freebies/tracks/index.html",
+      "sha256": "c98970591244e40f0084d98ca4d32a92797a92bf050ffc6b170e7955fc78867b",
+      "title": "Learning Tracks — AI Freebies River"
+    },
+    "/freebies/tracks/practical-ai-for-va/": {
+      "file": "freebies/tracks/practical-ai-for-va/index.html",
+      "sha256": "21718159b9d064cd806879461ccd6fcd3dfaa27d4973bb71aa9ce7f91ef0b257",
+      "title": "Practical AI for Virtual Assistants Track — AI Freebies River"
+    },
+    "/hire/": {
+      "file": "hire/index.html",
+      "sha256": "90cd55abb53e8cdcbdd6f6602ac38c1d4cbf045c601ad78f63d898efa5c3c3a4",
+      "title": "Experience & Credentials — Cyrus Alcala"
+    },
+    "/": {
+      "file": "index.html",
+      "sha256": "d11edf2f37510cacaeea2840a3eaf3fd5230f204497ce8b27e76180020c99025",
+      "title": "Cyrus Alcala — Websites & Digital Products — Cyrus Alcala"
+    },
+    "/lab/": {
+      "file": "lab/index.html",
+      "sha256": "181679003fa0e292febefa0b42b304574af130d136a176a715c888ca72587911",
+      "title": "The Lab · Experimental Playground — Cyrus Alcala"
+    },
+    "/resume/": {
+      "file": "resume/index.html",
+      "sha256": "e9cdf8919db13ff1cbd2e10afd13cfa77e75826ab18b1db293f72f6cec4df5b5",
+      "title": "Cyrus Alcala — Résumé"
+    },
+    "/services/": {
+      "file": "services/index.html",
+      "sha256": "39193e885bdeb85ef8643afc652e0c8937b3545de414abfea9b70b7130d1a4ff",
+      "title": "Services & Scope — Cyrus Alcala"
+    },
+    "/work/ai-freebies-river/": {
+      "file": "work/ai-freebies-river/index.html",
+      "sha256": "de45c397b26b8b5361186f0e009a3e8d064d56f0ba1b6d4642e71b39a32bff16",
+      "title": "AI Freebies River — Cyrus Alcala"
+    },
+    "/work/cyrusalcala/": {
+      "file": "work/cyrusalcala/index.html",
+      "sha256": "d4aec8123a8323344758f4409a3df24263c99ea1df7d12aa785e3a1e5f41504f",
+      "title": "Project zero · This website — Cyrus Alcala"
+    },
+    "/work/hvac-ad-crew/": {
+      "file": "work/hvac-ad-crew/index.html",
+      "sha256": "82f1a451e92596bd3d887c7c4857bc607c1da0312baabfe3407d44ab41e47df0",
+      "title": "HVAC Ad Crew — Cyrus Alcala"
+    },
+    "/work/": {
+      "file": "work/index.html",
+      "sha256": "92cffa7d82fec8569398fbdfa39f988b2b7e0b0c4619637a821c8f3daef334d5",
+      "title": "Selected Work — Cyrus Alcala"
+    },
+    "/work/techwriter-bot/": {
+      "file": "work/techwriter-bot/index.html",
+      "sha256": "4e062b5d62dc1c73213f5c33dcb9e028b18d1fde3dd1613427275bb6b90ae73b",
+      "title": "Techwriter Bot — Cyrus Alcala"
+    },
+    "/work/va-freelance-hub/": {
+      "file": "work/va-freelance-hub/index.html",
+      "sha256": "e679b2a4d5276f9477fd5061202206ef966396e15d5e04200f5f2fe922b685e5",
+      "title": "VA Freelance Hub — Cyrus Alcala"
+    },
+    "/work/video/": {
+      "file": "work/video/index.html",
+      "sha256": "f2172746e3a0ea6849366b6a1162b102aee6fe116caa85d6582aa8dddc71b9b4",
+      "title": "Video & creative work — Cyrus Alcala"
+    }
+  },
+  "assets": {
+    "build/assets/Cyrus-Alcala-Resume-2026.pdf": {
+      "sha256": "d552495c80decc2b367f9c24c35fb2ce31f160a1af547ccf8303484d4f9157d3",
+      "bytes": 73666,
+      "kind": "shipped"
+    },
+    "build/assets/Google-AI-Professional-Certificate.pdf": {
+      "sha256": "408adde63853d4f8409e2d3b558df6ac927eef1e56389b284e1b5fc0a454abb2",
+      "bytes": 435174,
+      "kind": "shipped"
+    },
+    "build/assets/fonts/258b9357-6f24-42ef-b818-a7edd0cf29b3.woff2": {
+      "sha256": "e17cfd15fb96909d64095015f958207063a0c07191da3512df7d560a781aebdf",
+      "bytes": 8872,
+      "kind": "shipped"
+    },
+    "build/assets/fonts/2c8631ae-56b0-4f1c-a890-d81b0fde2616.woff2": {
+      "sha256": "5ed4d31c988e73b258894244f209069ebe77dc7e564861954b21198b6de90d68",
+      "bytes": 26832,
+      "kind": "shipped"
+    },
+    "build/assets/fonts/45fc1a79-87fb-4d38-83e8-08b17ede198b.woff2": {
+      "sha256": "0a557721b1f8b36d3f3f84442689a71ca4a744300abcb46a1953f51bfc663b66",
+      "bytes": 6836,
+      "kind": "shipped"
+    },
+    "build/assets/fonts/4cb41d9e-fef1-41a9-8ca4-7e96846a5b88.woff2": {
+      "sha256": "e6222552947514482967d4785b869b1612b6ef47bb35fd8647c304e1d755940b",
+      "bytes": 10920,
+      "kind": "shipped"
+    },
+    "build/assets/fonts/4dcee1ae-3f58-4674-880a-58a84522c8a2.woff2": {
+      "sha256": "62213be8a78b42f1e29d1452d91e2f8b3e745572a9dd98d3941e39fa00b37d76",
+      "bytes": 1640,
+      "kind": "shipped"
+    },
+    "build/assets/fonts/4fa47503-d9c0-4011-a35b-2a10086475ea.woff2": {
+      "sha256": "e9110763c65b780c1282c9ee7c7acf152b16aec93d75ba2e6e8831f74c7233a7",
+      "bytes": 15644,
+      "kind": "shipped"
+    },
+    "build/assets/fonts/53eaff8e-bc3c-48b8-94d8-650da081eada.woff2": {
+      "sha256": "94593e69fad0885b2b0b74cd18d036c7e9cd6051b2256ab281a20f5bc9ccb46f",
+      "bytes": 7716,
+      "kind": "shipped"
+    },
+    "build/assets/fonts/61a388b8-6d4e-4eed-8657-77f3c4b24677.woff2": {
+      "sha256": "61d4903622aba0a9471b0a5a32d4f8d3c496a575baac0600217df10627e05d95",
+      "bytes": 4872,
+      "kind": "shipped"
+    },
+    "build/assets/fonts/6b7254b8-5d83-4a3b-aac2-049815b0c4af.woff2": {
+      "sha256": "b50a9d90a5264f20d1e45be0b948fe947ddb3644557f1e85ef5d3bd06427c944",
+      "bytes": 12984,
+      "kind": "shipped"
+    },
+    "build/assets/fonts/6efe7d61-bc16-4aa0-8992-213091f143c1.woff2": {
+      "sha256": "776f6dcaf03636cd69a5802c94808cc8896c0a66c8e9ce0fe147231b6ee01957",
+      "bytes": 30736,
+      "kind": "shipped"
+    },
+    "build/assets/fonts/8a09da1e-db4f-4e20-99dd-50eec63ceac0.woff2": {
+      "sha256": "c89b9cc0bc6262bd4f8d8494b6961601f3aefa829d08c2e3635f4d501d3a47c2",
+      "bytes": 5888,
+      "kind": "shipped"
+    },
+    "build/assets/fonts/b663ccda-ffab-4692-ac88-0d7a65257860.woff2": {
+      "sha256": "3a00a32f0242b723dcea79935747d6d27dd93675d03ef23f470dfe274e79586a",
+      "bytes": 18472,
+      "kind": "shipped"
+    },
+    "build/assets/fonts/c79cafd8-caad-4ae4-b388-97ff77f6eed5.woff2": {
+      "sha256": "a79fdb52d4a5c76552452f69202add96e287401fff03d3e8c0e38b4dcb5a99cd",
+      "bytes": 76888,
+      "kind": "shipped"
+    },
+    "build/assets/fonts/e9f756b4-09b9-46b3-951b-45ca67052ec3.woff2": {
+      "sha256": "83c005d49d8a6a50474c73a5a36ac0468076e9c4a29da7bdb14995d80560a5be",
+      "bytes": 31432,
+      "kind": "shipped"
+    },
+    "build/assets/fonts/fce5ddcd-ba00-4905-9b82-ee93e78d5f4c.woff2": {
+      "sha256": "db5ff4db83e580426280e9337a58dc57d3a83784a1b03ad80914651594441d52",
+      "bytes": 11624,
+      "kind": "shipped"
+    },
+    "build/assets/headshot-dark.webp": {
+      "sha256": "dfe19ddc8d4796247e3f11159a3ade737ecd32e3e66d63905a568e9581acc1b3",
+      "bytes": 187520,
+      "kind": "shipped"
+    },
+    "build/assets/headshot-polo.webp": {
+      "sha256": "3c62987dadc0a2a1f76f96edbee3ca32f85408c99da165b33afe0efa6aad25ef",
+      "bytes": 123938,
+      "kind": "shipped"
+    },
+    "build/assets/hvac/ad1-same-house.jpg": {
+      "sha256": "4a617d2485c34f191de2b78b900cc1e965ac90fc3d1d44aa81d12fe970f3cd5e",
+      "bytes": 44538,
+      "kind": "shipped"
+    },
+    "build/assets/hvac/ad1-same-house.mp4": {
+      "sha256": "bba0ecff63435c1fc5a152cd0802b2bd3d4a4fa2e61996490cc3d37cefadae02",
+      "bytes": 925544,
+      "kind": "shipped"
+    },
+    "build/assets/hvac/ad2-fall-rush.jpg": {
+      "sha256": "529fcb6cdb48b0fbe7724bc7751b0890b317edc8f9de7e7e16739237430875c6",
+      "bytes": 32917,
+      "kind": "shipped"
+    },
+    "build/assets/hvac/ad2-fall-rush.mp4": {
+      "sha256": "43c1387c3d25101ed9c5d5341f6566efec8de44042063a01c005cd11dc2eff17",
+      "bytes": 1624541,
+      "kind": "shipped"
+    },
+    "build/assets/hvac/ad5-before-after.jpg": {
+      "sha256": "82ad4a3e99f334f651e3ab91d660fdaa16d6c0426b3e608203fa7c5cc73d18f0",
+      "bytes": 54583,
+      "kind": "shipped"
+    },
+    "build/assets/hvac/ad5-before-after.mp4": {
+      "sha256": "1113687b232440d93b8a480b66aa3e772a8a1ee00e7e08bffa99a4c87ec10602",
+      "bytes": 909097,
+      "kind": "shipped"
+    },
+    "build/assets/hvac/ad6-phone-bill.jpg": {
+      "sha256": "4b99318c38fac06a8c89a527543603744d059d6d687118fc5a417cea323fb91d",
+      "bytes": 35607,
+      "kind": "shipped"
+    },
+    "build/assets/hvac/ad6-phone-bill.mp4": {
+      "sha256": "dfb4e5e9094f8c91735eb5cae50e16559700932739ae56f1741e9f97e3e0a836",
+      "bytes": 1517018,
+      "kind": "shipped"
+    },
+    "build/assets/hvac/ad7-vents.jpg": {
+      "sha256": "41408814cd4fd0f7aadefd00623dd04313a96b8dcaf7c0e89b85808868c9c9e9",
+      "bytes": 30326,
+      "kind": "shipped"
+    },
+    "build/assets/hvac/ad7-vents.mp4": {
+      "sha256": "4c209a3102532f3f0ac4bb198527b73d2b591ebf687b4fde53db9e8ac9db746e",
+      "bytes": 1081541,
+      "kind": "shipped"
+    },
+    "build/assets/hvac/ad8-membership.jpg": {
+      "sha256": "c2da9a92fe4a240dedc020a55ebd08993443cbfdad0e3cec42e427a00b6eb640",
+      "bytes": 34814,
+      "kind": "shipped"
+    },
+    "build/assets/hvac/ad8-membership.mp4": {
+      "sha256": "07bd879a3b8543c0b5d5560d8a869e8cce003a861b89e81274bf56ea0bc72bd9",
+      "bytes": 1190259,
+      "kind": "shipped"
+    },
+    "build/assets/projects/hvac-ad-crew-mobile.webp": {
+      "sha256": "491e343e09fe5367d9201ec4f3d33cb86526b6c3808c53b74eeceb0b845c33a5",
+      "bytes": 44042,
+      "kind": "shipped"
+    },
+    "build/assets/projects/hvac-ad-crew.webp": {
+      "sha256": "f712951080309da3a9b76b449c494eef6c7f89261da01ad632d7063967360db9",
+      "bytes": 70372,
+      "kind": "shipped"
+    },
+    "build/assets/projects/techwriter.png": {
+      "sha256": "c2fbd7c13cb2a4c396f5fb054a129d89ad78e58fcbeb1e12c749f77aacf889e0",
+      "bytes": 48903,
+      "kind": "shipped"
+    },
+    "build/assets/projects/techwriter.webp": {
+      "sha256": "02f66c4ff105e43646e564944fd8456d5cb54943b7daa20372b2dc6dba6b1507",
+      "bytes": 40774,
+      "kind": "shipped"
+    },
+    "build/assets/projects/va-hub.png": {
+      "sha256": "7f5ee4b0f50a0ba4d4a035c09ebc0d721b2157cb7fabba8c499be903d489b4a1",
+      "bytes": 50210,
+      "kind": "shipped"
+    },
+    "build/assets/projects/va-hub.webp": {
+      "sha256": "a8790b080ae3f13916a4fd49c3bd6b643ca70903feae3df66f469ba7a9a83be1",
+      "bytes": 40060,
+      "kind": "shipped"
+    },
+    "build/assets/social-card.png": {
+      "sha256": "b18895cc94b034fcba6b07d027cc78886e9345358cd7e5f2eb169298421fb56f",
+      "bytes": 156670,
+      "kind": "shipped"
+    },
+    "build/favicon.svg": {
+      "sha256": "145af08958ada0ff81e7788aa2f9d9d1a0be5d273371fce09dd674cf9a877ded",
+      "bytes": 244,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/fallback-community.svg": {
+      "sha256": "90fd17d57dd973084041ab7096c14aaef50611f76b7bf91ccccf6c70070703ec",
+      "bytes": 603,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/fallback-course.svg": {
+      "sha256": "c7eb955a40bda725ac44cc6cd11b5330b4b271759ad71879bc1d11862220808c",
+      "bytes": 561,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/fallback-prompt.svg": {
+      "sha256": "9e74de5ab88033b82c4b3840dd3cff5b59ae8029a196e66a761434a0ad986904",
+      "bytes": 565,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/fallback-repo.svg": {
+      "sha256": "7ffa082e34d9472dae63bf783d481c4a496d226f494495e4ae04f6803a7b35b0",
+      "bytes": 602,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/fallback-tool.svg": {
+      "sha256": "b03fe74c258cc95b7e3c31e619977981252f7906b2c0797f57f44ad2172f6550",
+      "bytes": 648,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/fallback-video.svg": {
+      "sha256": "7a649be07e2c1bc3f2c364aa1055a1e46fbd210783ef87d343f8bf56957432fc",
+      "bytes": 493,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/hero-riverbank-foreground.avif": {
+      "sha256": "9cbaf68f6671966644c4fc82d4d6f0ac63960c4aa24a8a25ffd0cf3abdbff5fb",
+      "bytes": 26400,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/hero-riverbank-foreground.webp": {
+      "sha256": "882d50a6aed0ba1f8a9b74f6246a34269dd192af444a1d596655d086dffca2ea",
+      "bytes": 32624,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/hero-sky-mountains.avif": {
+      "sha256": "ae310896d12db5d80f4b3c65bc498e7dfae76713c162822b76a1a59a50ef2093",
+      "bytes": 14109,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/hero-sky-mountains.webp": {
+      "sha256": "bc2fe927732e3204fdc047276e788dff8e3412d8cd4ab94ae178c3a310faa84f",
+      "bytes": 19686,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/hero-water-layer.svg": {
+      "sha256": "08f9dc51aacc5200b46b28a4d068967b4d9a365af7204ed01af755f78670980b",
+      "bytes": 2360,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/journey-build.svg": {
+      "sha256": "446fdadd5f8a8b8533cdfbd010fe439882b8b2abe94c6b019ed3ad3b14a811b4",
+      "bytes": 1641,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/journey-connect.svg": {
+      "sha256": "db6d8bb60aaf4ed666f1eae6da5d30fd4ac3daa412687f5c3566d64c930a76c0",
+      "bytes": 1233,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/journey-create.svg": {
+      "sha256": "f7b3e39ca3f188d5c9c178cdbbb2c296a5c308a96b0fb9ca2c5aa406205fd5bc",
+      "bytes": 1580,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/journey-earn.svg": {
+      "sha256": "0b7a599ab8d4f878cd1c912bb69b8c960dfef6044933d4d29869fa985f7ecbfc",
+      "bytes": 1430,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/journey-learn.svg": {
+      "sha256": "7db47ae9a4d0e5bc08bb953b9dc5d5e532050f8cd94db2ab4a5b7f651e860757",
+      "bytes": 1652,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/reference-agent.webp": {
+      "sha256": "ae380455b53cff3ba96e01be7e62cbbc4c3d84c315df9f2528e467cb3fa70ef6",
+      "bytes": 14922,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/reference-cinema.webp": {
+      "sha256": "41fbc1293aea7452c7f1d0765338dfdcdbb12cdc6a005b903241fa21f603dcdb",
+      "bytes": 14990,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/reference-featured.webp": {
+      "sha256": "daa5cf41b26ae2284038a8cf2009abba2689f6b7e06a5afc8b228b5974067875",
+      "bytes": 11962,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/reference-image.webp": {
+      "sha256": "f60b795372215d5ab4beb1a28757ea80f53f2f3a8738b3588b86ea03b8d3f563",
+      "bytes": 19702,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/reference-river-mobile.avif": {
+      "sha256": "dfb58213e1663923c8f61e631390325a7de35e8f926f2fdf2cbc09b7e48132a6",
+      "bytes": 25332,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/reference-river.avif": {
+      "sha256": "57a8d18d68ea722318ec7ada08fb504e63cd8ae7b9714f1f17e4b8f98365699e",
+      "bytes": 102188,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/reference-river.webp": {
+      "sha256": "be21486900f115985fb10cee4db9affb95edbd47668542b5bad6de4cdc13ba80",
+      "bytes": 198120,
+      "kind": "shipped"
+    },
+    "build/freebies/assets/reference-studio.webp": {
+      "sha256": "354ced190136b7db49a907330e2361610de345202f6a2e60c9cb03e6de4100cc",
+      "bytes": 16436,
+      "kind": "shipped"
+    },
+    "build/freebies/home.css": {
+      "sha256": "7b2efc9b4df8c1f05ab8b60ceced759b2e57ac9bf4bbf1179ea90ab0debbb03d",
+      "bytes": 17405,
+      "kind": "shipped"
+    },
+    "build/freebies/lab/lab.css": {
+      "sha256": "21c62da526922e1de4219a66df41f09202803801331e19e67a0639c5255c5d0b",
+      "bytes": 13484,
+      "kind": "shipped"
+    },
+    "build/freebies/lab/lab.js": {
+      "sha256": "1725071dcbb24912e8864fa24d84edca0ed2113188bb6036c1528ba16785a954",
+      "bytes": 51029,
+      "kind": "shipped"
+    },
+    "build/freebies/lab/tools/budget-planner.js": {
+      "sha256": "1f1b0a60bb17fa84d1481d9cd187956f8ae1e2dac41aa2f1e6c985536ef08b18",
+      "bytes": 11439,
+      "kind": "shipped"
+    },
+    "build/freebies/lab/tools/caption-validator.js": {
+      "sha256": "99775113343be927c22e1caa48018da1141e45790629f78ab3c7ba22ba4d0e3d",
+      "bytes": 16573,
+      "kind": "shipped"
+    },
+    "build/freebies/lab/tools/common.js": {
+      "sha256": "c054663566f38f28ac1c80ee40e9af4a85667d82b7af0b67bc1c482ccfe65434",
+      "bytes": 13486,
+      "kind": "shipped"
+    },
+    "build/freebies/lab/tools/prompt-builder.js": {
+      "sha256": "3cdb4d2148262fb081e261266a3e9cddcf0a2e7d7eca77cc207dd9d76011576c",
+      "bytes": 9360,
+      "kind": "shipped"
+    },
+    "build/freebies/lab/tools/shot-list.js": {
+      "sha256": "ed14ec4670d0abb47d256a194d5f6345e2f55d9081556b2498d3732a7f17e9f3",
+      "bytes": 14826,
+      "kind": "shipped"
+    },
+    "build/freebies/lab/tools/stack-matcher.js": {
+      "sha256": "214148a6aad7050327440f689e11e7a7bb5ba84d1071de03e862782ef8f5cd16",
+      "bytes": 31862,
+      "kind": "shipped"
+    },
+    "build/freebies/lab/tools/template-validator.js": {
+      "sha256": "b68dae7c34d7c9e07daee97bf7b3fc2e8c4666051ec31cd31ddd58a53a6f99de",
+      "bytes": 28918,
+      "kind": "shipped"
+    },
+    "build/freebies/library.css": {
+      "sha256": "0b3330264bba14396c766367a7502f080042f13ccd17c2c452244f6e3a213215",
+      "bytes": 1318,
+      "kind": "shipped"
+    },
+    "build/freebies/og/catalog.png": {
+      "sha256": "c08cc145d7346e21e104bbb0ce47e2543a7dbc58aead67dbd5461a977f54ee54",
+      "bytes": 55196,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/home.png": {
+      "sha256": "8705b1396004da371d88a2a4586cd1164724daa14e80835cbe7ec8f15b8e95ce",
+      "bytes": 55002,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/journey-build.png": {
+      "sha256": "4036a0f06a330d8625fee9b73b999ad4931dc6780a76885f39cb8d3eed80c4da",
+      "bytes": 69315,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/journey-connect.png": {
+      "sha256": "3b494e32084872ad193c049f3beab9786a2ae6377f26458dd1812e75dab8c762",
+      "bytes": 66152,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/journey-create.png": {
+      "sha256": "32b51d85941d599117a4addf9923828a9a37a1e2708a321d8c608b8774660d7b",
+      "bytes": 67490,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/journey-earn.png": {
+      "sha256": "5cf54a48815de145ee82b6565eded17823e19316210bb304183834bc2d311b3b",
+      "bytes": 65252,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/journey-learn.png": {
+      "sha256": "1d03cb894971de015a8f34c54af8e25a6a754f0d78bd7deda0ebd9e2f2daf503",
+      "bytes": 61375,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/kit-ai-agent-and-mcp-starter.png": {
+      "sha256": "25b0aa400b21480e179e7aeec8a8cd398e4b77eb294ce337585e610fc1010757",
+      "bytes": 58938,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/kit-ai-filmmaking-on-a-budget.png": {
+      "sha256": "43eb5438adf066e9e9febf7403583e10ef4ba66495b4c54a6bdc0dfb0dc7dd08",
+      "bytes": 57996,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/kit-ai-powered-va-workflow.png": {
+      "sha256": "7314af32da5b09220012de757d83e2c096e4fbb7009efca82eb5cd09fd0dc3cd",
+      "bytes": 64381,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/kit-cinematic-video-prompt-toolkit.png": {
+      "sha256": "768f6541789890fc903f68820e5a66d37a7b22263ff6f83968983e9bce912c4f",
+      "bytes": 59483,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/kit-filipino-starter-path.png": {
+      "sha256": "58fd656e10c98c47d25565a1ad0270484dbfbeeae080798614f510b463927ed5",
+      "bytes": 68537,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/kit-no-code-automation-starter.png": {
+      "sha256": "418e10153f6b113a810dc7c856c4799cb98ba5725c307e59f5ec4888bb1ad026",
+      "bytes": 58239,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-activepieces.png": {
+      "sha256": "8f7cbf32d16038e4841a3b50bcbe6bb6b07aab4a63af0e74a2f72341d0c6d6e5",
+      "bytes": 54870,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-agno.png": {
+      "sha256": "f158e288a2ebf963a9857122207d6782d36968ec1f7c9d091c6bd07d05d916bd",
+      "bytes": 52410,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-ai-engineering-from-scratch.png": {
+      "sha256": "a387d0aef0de3c6ccbc9bd48f981e40694592413c8d38e1ce2afdb7af69d2f6b",
+      "bytes": 58998,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-anythingllm.png": {
+      "sha256": "eab002afe8f354edcb86df7dfca409ab2d5ddf6da5da7e06f1d4bc8a0b32b591",
+      "bytes": 53240,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-audacity.png": {
+      "sha256": "4f67bf7ae7654faa36e195128b3b0bb88b2fc0690e6b2f2aeee736bd09c697c3",
+      "bytes": 51787,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-blender.png": {
+      "sha256": "9d536a37a36c3d16446d76ad79b1ab100d7268821ca519471e3f3414d7722950",
+      "bytes": 51258,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-browser-use.png": {
+      "sha256": "0775a345a84b22057f0b5e4459ed985da5c30525802b6b52bcbdf16dc5de6a1c",
+      "bytes": 53704,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-cal-com-open.png": {
+      "sha256": "29b8ab1669f4b99be8c03232133e6e167dc04ec227b89d9c15badd50aac34c42",
+      "bytes": 59004,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-chainner.png": {
+      "sha256": "cd4c117e641aa1a71653a1d21e04905bd6d081b66380cc467b88c9d0c40c8b51",
+      "bytes": 52642,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-chroma.png": {
+      "sha256": "4330d518148dd4e766e8644942e8c79c889767b4cfe7c080a0de6626f29547b0",
+      "bytes": 52355,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-cline.png": {
+      "sha256": "dbc721291de351b3b8e3b745be65890e4bf5773b18b24c7eaa41ab5b4bb246ce",
+      "bytes": 52312,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-comfyui.png": {
+      "sha256": "12000847e4e620ed2731a0584ca836bbb6e11ea29c4aeffcf038ceea16df164d",
+      "bytes": 51292,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-continue-dev.png": {
+      "sha256": "8b2fc789f808dc4f467a272dfed43274f5462e25c81f3db29823334920822841",
+      "bytes": 52890,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-fabric-ai.png": {
+      "sha256": "ae2baa437424ed1578764d8e680c2077345c4ef386fc0f4c184e7166253eba5d",
+      "bytes": 52021,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-faster-whisper.png": {
+      "sha256": "a2b6d936c9eae75eeff5a3e61183a7f3b203e78836026dbfe2c5c3a7664b4ac4",
+      "bytes": 55257,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-ffmpeg.png": {
+      "sha256": "9cfeb4009ed70d3f7f01f32236dbce235089fed0915537f227859d53f9470997",
+      "bytes": 51910,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-google-gemini-cookbook.png": {
+      "sha256": "0a71f86114f05601c42c92883b9e713b0cdee1415a5e318ab742115ec1359b5b",
+      "bytes": 60156,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-huggingface-smol-course.png": {
+      "sha256": "d3f16393ae0dc3ae3803163b7d392b9cd6b48ab53b5159ded02fedbed153570f",
+      "bytes": 61011,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-jan-ai.png": {
+      "sha256": "5c156273ba144f132b6875aa41f1c42083f08704b4bb2361b2924cd42b56fe08",
+      "bytes": 51403,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-kdenlive.png": {
+      "sha256": "1d2a414d51967756bcc4c45fa0a122e9d899c7dca945e5c0f8e930df76269590",
+      "bytes": 51039,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-languagetool.png": {
+      "sha256": "d13c87061c8cd4407d76cf47a036a3031de132802ae0b92edc6eced51c326264",
+      "bytes": 54310,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-litellm.png": {
+      "sha256": "ffd0d3efee335bdf1773db9a96e2437dd9e4af0462b56e7aa2321ac6076d373d",
+      "bytes": 51122,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-llama-cpp.png": {
+      "sha256": "22aa919c9c1fa60b94744aa438580395a0145618c7bcd33c242eda44fa170d1f",
+      "bytes": 52904,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-ltx-video.png": {
+      "sha256": "44f67689175c0eee442c7977f388563e23759b3806cb5dffd042cff8f2157bc8",
+      "bytes": 48988,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-mcp-python-sdk.png": {
+      "sha256": "e024ff677e8000e77529a0653529227b9c4f126e6ccd0e56ecddd3da895cd624",
+      "bytes": 52667,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-mcp-servers.png": {
+      "sha256": "a624c826e78f7e084e03dcbb43470c669a42603ba20eb884c5367c848c74dd9f",
+      "bytes": 67263,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-mcp-specification.png": {
+      "sha256": "a1da38825ac01765d02145ea2f38fa911c915f150bf69cff6e8fa2ecbfe050e5",
+      "bytes": 66359,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-mcp-typescript-sdk.png": {
+      "sha256": "93915f7e4983f7a5cbd20328128256f1bbd995e98a87de4efd1853bf6e6e6fe3",
+      "bytes": 54748,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-microsoft-ai-agents-for-beginners.png": {
+      "sha256": "62c1215889e840945fc67c703bb163bfb606a06fdf802ce52e32e6b6e735bd7f",
+      "bytes": 61283,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-microsoft-ai-for-beginners.png": {
+      "sha256": "6630b1c4456dff2d4b5c21788c250776fc818a6738614b312be40d8534ac2c85",
+      "bytes": 58261,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-microsoft-generative-ai-for-beginners.png": {
+      "sha256": "7c966d56b79df1cef6baebae0e5f91c6f56b5c5296ad7088727b7ad2b6787259",
+      "bytes": 64131,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-microsoft-ml-for-beginners.png": {
+      "sha256": "c386b505d982a048f4b74ac0eef3099f93298473c966e3c1aff989d7d4036a9e",
+      "bytes": 64031,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-ollama.png": {
+      "sha256": "b59b51ce5ffc2d561f09ab8ef88064da83e1cb793f66ff4c62b447669784f527",
+      "bytes": 51599,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-opencode.png": {
+      "sha256": "6c622fcce274d0e2547dd122972ca82f27fd14cd401658f8beada9c9b76d59d4",
+      "bytes": 52527,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-openhands.png": {
+      "sha256": "fc3a590c612bc3d57ee2fbeb8a936463b6ca65e5193968a996539b406ff412b3",
+      "bytes": 54258,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-piper-tts.png": {
+      "sha256": "b93bb1c51792940519023ed2e9f339f51e52c0ff073ffc50c83a3e660e011cd2",
+      "bytes": 55933,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-promptfoo.png": {
+      "sha256": "c76f1dcc043b21705e86ceb9b28bc57ccece514215dc611f5a2ec2fe4919619e",
+      "bytes": 52615,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-prompts-chat.png": {
+      "sha256": "adcbae7b436e5867bd91ee716b7f7ffa326344624e3bcc06760db3f526c5ee86",
+      "bytes": 64240,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-pydantic-ai.png": {
+      "sha256": "c1129e2165b531cd276d3c464c37931600cb9ea05989d94d6865f2f13f968a60",
+      "bytes": 54176,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/resource-upscayl.png": {
+      "sha256": "80d38abf655571e4669daf06191fff90c3ea8acffc440b4cf881b46f5f0c77b4",
+      "bytes": 53269,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/track-ai-agents-and-mcp.png": {
+      "sha256": "16b244337d8b6c8119e1e3ee87d8c934b432298d93039a10821338db846d8006",
+      "bytes": 67466,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/track-ai-filmmaking.png": {
+      "sha256": "78811c21fa304834927d772e1bcc912596a30e661f4c8b1db62c1cfc467fc50d",
+      "bytes": 70765,
+      "kind": "generated-og"
+    },
+    "build/freebies/og/track-practical-ai-for-va.png": {
+      "sha256": "d57302b7783f963589036f26b735f0e25cee163a952a83713797b3ae77c21c6e",
+      "bytes": 62903,
+      "kind": "generated-og"
+    },
+    "build/freebies/river.css": {
+      "sha256": "48f9f9c894e5d45c9215c257e01362c16d89c7423731acf930e74e746924d5aa",
+      "bytes": 46308,
+      "kind": "shipped"
+    },
+    "build/freebies/river.js": {
+      "sha256": "b0d37b4678c63f434a0d0874af42393aca8f10a2c0838f7dfe545cc3098882d6",
+      "bytes": 61558,
+      "kind": "shipped"
+    },
+    "build/freebies/sharing/case.css": {
+      "sha256": "f9bd3a3ae8a309842f0e82727e911c47229ae1e414bd3b753829bc54b2ff097c",
+      "bytes": 287,
+      "kind": "shipped"
+    },
+    "build/freebies/sharing/closing-slide-qr.png": {
+      "sha256": "0de918a960cc4b9bdeac3db387c462c49a03fc4e611713a0928ffde19eaa7556",
+      "bytes": 37816,
+      "kind": "shipped"
+    },
+    "build/freebies/sharing/pocket/ai-pocket-guide.pdf": {
+      "sha256": "c32dce3b50352c592728b1c8353198a4430c1b1c696a13172498537114f5b861",
+      "bytes": 81140,
+      "kind": "shipped"
+    },
+    "build/freebies/sharing/pocket/guide.css": {
+      "sha256": "139aae9f50f07d99c554302625744fecec9b1d29b20fcd593deb6b8e46b3337e",
+      "bytes": 4417,
+      "kind": "shipped"
+    },
+    "build/freebies/sharing/pocket/guide.js": {
+      "sha256": "68b9255a62f137a1d413540217818b3c2bb127dc89b2382c5193a95966a6ccdc",
+      "bytes": 3100,
+      "kind": "shipped"
+    },
+    "build/freebies/sharing/pocket/pocket-guide.png": {
+      "sha256": "4f48d84e54c32a37a5ec77a08a86cb57b383d2002efeeb54d070234f9ecc77e9",
+      "bytes": 54023,
+      "kind": "shipped"
+    },
+    "build/freebies/sharing/river-desktop.webp": {
+      "sha256": "b0750834ffe5bc3ca6655a4cd38d4ef7d89ec1cd2d26b84282a92d35c95eb48f",
+      "bytes": 52756,
+      "kind": "shipped"
+    },
+    "build/freebies/toolkit/field.css": {
+      "sha256": "6b9d4a4146fdd2d7f4b2f1e533ce802582ca6d7060a0800977da3bb654e3462b",
+      "bytes": 3505,
+      "kind": "shipped"
+    },
+    "build/freebies/toolkit/field.js": {
+      "sha256": "a1f06caf6feb9343f428247df3c927326e708af1ffe39e1ad53aca3ebfc24656",
+      "bytes": 13568,
+      "kind": "shipped"
+    },
+    "build/freebies/toolkit/icon-192.png": {
+      "sha256": "8d4168d2a08225c53ee659bfc7dd4a50c802d2858ec062222c380cad5aa5dfca",
+      "bytes": 7897,
+      "kind": "shipped"
+    },
+    "build/freebies/toolkit/icon-512.png": {
+      "sha256": "5a16756be69bd1106ea8c41e29edb87fafaebd25a8d17939992befd106bc0fe8",
+      "bytes": 17820,
+      "kind": "shipped"
+    },
+    "build/freebies/toolkit/install.js": {
+      "sha256": "d942c15d618e1db870d7030af947230eec434af57fa4f2dade3fb13924043c9b",
+      "bytes": 1496,
+      "kind": "shipped"
+    },
+    "build/freebies/toolkit/river.webp": {
+      "sha256": "daa5cf41b26ae2284038a8cf2009abba2689f6b7e06a5afc8b228b5974067875",
+      "bytes": 11962,
+      "kind": "shipped"
+    },
+    "build/freebies/toolkit/sw.js": {
+      "sha256": "28dbc7af5bd83c3b60b13ab3844758cb0e7b9672ec69fb98720146c617f827c3",
+      "bytes": 1880,
+      "kind": "shipped"
+    },
+    "build/hero-poster.webp": {
+      "sha256": "1e292a2c2b728cdf3f32f5c775f0a8dea48c683abe2e0cb0046d12369da7c90d",
+      "bytes": 33032,
+      "kind": "shipped"
+    },
+    "build/showreel-hero.mp4": {
+      "sha256": "a079ad68614dcd2483d9786ad66a78fee0ad8a379a36272b4d9cf5281687333f",
+      "bytes": 1108877,
+      "kind": "shipped"
+    },
+    "build/showreel-poster.webp": {
+      "sha256": "d6a0df665314f33f19b57f170eca602d00e690d99897fcb1048a72dee9afa48d",
+      "bytes": 11344,
+      "kind": "shipped"
+    },
+    "build/showreel.mp4": {
+      "sha256": "5180fe1d8b6fa186ff26163c8d4b409c8ed381fe72bba534355e3588fec59c0b",
+      "bytes": 622218,
+      "kind": "shipped"
+    },
+    "build/site.css": {
+      "sha256": "96f6ebc9199613cad182996fadadea9c96fcfaab52f0b1abedf1149c6c907f21",
+      "bytes": 74459,
+      "kind": "shipped"
+    },
+    "build/site.js": {
+      "sha256": "5b5d9c05dabce57ce361fca0f7418de189e6b80f5a7472e58103a5f1dee42c87",
+      "bytes": 19122,
+      "kind": "shipped"
+    },
+    "build/use-01.mp4": {
+      "sha256": "77590d7235c061d534bbd6494512f4ec1b091922e98b32e774b901feda142408",
+      "bytes": 359977,
+      "kind": "shipped"
+    },
+    "build/use-01.webp": {
+      "sha256": "0bc1aae52f46caf9156f78508b6e535e3a8feed754145e53898601213e8d2ec3",
+      "bytes": 8450,
+      "kind": "shipped"
+    },
+    "build/use-02.mp4": {
+      "sha256": "9e68ed961c86aef58efe953cd5f6b5559a0a6634cd75225b60afeb45a31c9578",
+      "bytes": 204561,
+      "kind": "shipped"
+    },
+    "build/use-02.webp": {
+      "sha256": "0bfeac8381388ab895efa18846883d5cace4a2f11e6ad835c64d5218d7cb6563",
+      "bytes": 4358,
+      "kind": "shipped"
+    },
+    "build/use-03.mp4": {
+      "sha256": "e9f8087f3c6bd63ee5c05ba5cd87d21916143b9fa48fe219067d194c847d5be0",
+      "bytes": 663948,
+      "kind": "shipped"
+    },
+    "build/use-03.webp": {
+      "sha256": "638254d6c5ecca9eea58d799f184865bfe7672aa18a7e0da019cbb960338fd3c",
+      "bytes": 38346,
+      "kind": "shipped"
+    },
+    "build/use-04.mp4": {
+      "sha256": "2c2266c493c66a4b5ca523f97dcb66a271e26a7539a5fc36a97f4de25597add6",
+      "bytes": 778765,
+      "kind": "shipped"
+    },
+    "build/use-04.webp": {
+      "sha256": "3f15a47a45638de3c8db1a5f567a8c4dce10c1de0d8ac96e60c7c4b5da5bd737",
+      "bytes": 34402,
+      "kind": "shipped"
+    },
+    "build/use-05.mp4": {
+      "sha256": "279b85296bf68d9aadf7407e1a5498e9c9ae67fb4597d25bf3bde6292c8cd82e",
+      "bytes": 248868,
+      "kind": "shipped"
+    },
+    "build/use-05.webp": {
+      "sha256": "5c5f66e8187cb1d40c3d6f23f747177adf1516ced1ddf0451efcf8cadaed4d26",
+      "bytes": 22810,
+      "kind": "shipped"
+    },
+    "build/use-06.mp4": {
+      "sha256": "73a72e62a6948701179c1b044bf433ec1a0e7683d700a3f45974e3407fd4d9c6",
+      "bytes": 917143,
+      "kind": "shipped"
+    },
+    "build/use-06.webp": {
+      "sha256": "0210ed0a645a8ac61190d8ac5a04c0be9367d957e3a2032c8568b4860612dc34",
+      "bytes": 21274,
+      "kind": "shipped"
+    },
+    "build/use-07.mp4": {
+      "sha256": "e8b1d52aaef660d19c80a190c54b18480fda99d589bff8a40cf067fa7f70c67a",
+      "bytes": 385750,
+      "kind": "shipped"
+    },
+    "build/use-07.webp": {
+      "sha256": "1c087ad5073c9d69931b72caec76d4de7956750f26a5fa8915f57f794c1bb3be",
+      "bytes": 18936,
+      "kind": "shipped"
+    },
+    "build/use-08.mp4": {
+      "sha256": "5e5a50f3aee2265f0f2f02e62f59451c954f5e3bc040272866b71b96c957e127",
+      "bytes": 224825,
+      "kind": "shipped"
+    },
+    "build/use-08.webp": {
+      "sha256": "1da6ac84090b46b26ce1616a9cca3c03a0ad7aad688288b0c50dc78ce32806d1",
+      "bytes": 7402,
+      "kind": "shipped"
+    },
+    "build/use-09.mp4": {
+      "sha256": "d7a6113df1f5474a71263fc887d18c7c9eab69dc7b706e3a09aacac716cb399a",
+      "bytes": 454240,
+      "kind": "shipped"
+    },
+    "build/use-09.webp": {
+      "sha256": "9a3db9d7cdd41e4f17c37af7bfc08f59f4d99ac1f88894f3adcfe915234feeda",
+      "bytes": 25846,
+      "kind": "shipped"
+    },
+    "build/use-10.mp4": {
+      "sha256": "b8fedf13d34dbb81c409c0cb30d70de38bb759bcaa977731350394ab8f2f804a",
+      "bytes": 376592,
+      "kind": "shipped"
+    },
+    "build/use-10.webp": {
+      "sha256": "2e726431d5942393795a69d1b3708571b90f04afce29cbb0a5c69d274c5743e6",
+      "bytes": 7474,
+      "kind": "shipped"
+    },
+    "assets/Cyrus-Alcala-Resume-2026.pdf": {
+      "sha256": "d552495c80decc2b367f9c24c35fb2ce31f160a1af547ccf8303484d4f9157d3",
+      "bytes": 73666,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/contact.cjs",
+        "src/pages.cjs"
+      ]
+    },
+    "assets/freebies-sharing/closing-slide-qr.png": {
+      "sha256": "0de918a960cc4b9bdeac3db387c462c49a03fc4e611713a0928ffde19eaa7556",
+      "bytes": 37816,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/pages.cjs"
+      ]
+    },
+    "assets/freebies-sharing/pocket/ai-pocket-guide.pdf": {
+      "sha256": "c32dce3b50352c592728b1c8353198a4430c1b1c696a13172498537114f5b861",
+      "bytes": 81140,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/pocket/page.cjs"
+      ]
+    },
+    "assets/freebies-sharing/pocket/ai-pocket-guide.zip": {
+      "sha256": "99575a21d690583b46f6e0d0cbd5afccac1ff6a30bebbfaf66847c7463c3dd60",
+      "bytes": 67609,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/pocket/page.cjs"
+      ]
+    },
+    "assets/freebies-sharing/pocket/guide.css": {
+      "sha256": "139aae9f50f07d99c554302625744fecec9b1d29b20fcd593deb6b8e46b3337e",
+      "bytes": 4417,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/pocket/page.cjs"
+      ]
+    },
+    "assets/freebies-sharing/pocket/guide.js": {
+      "sha256": "68b9255a62f137a1d413540217818b3c2bb127dc89b2382c5193a95966a6ccdc",
+      "bytes": 3100,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/pocket/page.cjs"
+      ]
+    },
+    "assets/freebies-sharing/pocket/pocket-guide.png": {
+      "sha256": "4f48d84e54c32a37a5ec77a08a86cb57b383d2002efeeb54d070234f9ecc77e9",
+      "bytes": 54023,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/pocket/page.cjs"
+      ]
+    },
+    "assets/freebies-sharing/river-desktop.webp": {
+      "sha256": "b0750834ffe5bc3ca6655a4cd38d4ef7d89ec1cd2d26b84282a92d35c95eb48f",
+      "bytes": 52756,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/pages.cjs"
+      ]
+    },
+    "assets/freebies-sharing/river-library/captions.srt": {
+      "sha256": "1b36165ed0a546071445383b36bf45a37c27de626e8b44fccf7aa05cd3728c52",
+      "bytes": 193,
+      "kind": "source",
+      "literalSourceReferences": []
+    },
+    "assets/freebies-sharing/river-library/client-handoff.md": {
+      "sha256": "720aa47f16ade9f9a59d708daa4884eea3e5e5f52fcee23ac0973138d87309b7",
+      "bytes": 927,
+      "kind": "source",
+      "literalSourceReferences": []
+    },
+    "assets/freebies-sharing/river-library/enquiry-workflow.json": {
+      "sha256": "93ffde2ba6967b40c68cca710bc3eab065d52d6c14a2b731515ef8c2aa37bbf0",
+      "bytes": 1288,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/assets.cjs"
+      ]
+    },
+    "assets/freebies-sharing/river-library/faq-checks.json": {
+      "sha256": "aa1a2bc1d0a3f6204e730dd7b0c5a4d12ac3db126075a7cbf2dcf195d0a9d4a6",
+      "bytes": 676,
+      "kind": "source",
+      "literalSourceReferences": []
+    },
+    "assets/freebies-sharing/river-library/storyboard.csv": {
+      "sha256": "ba9ab4fd30c3cd25ec33cc3de4fa3cfb09f8c172f0061d9de59da08563455bf0",
+      "bytes": 359,
+      "kind": "source",
+      "literalSourceReferences": []
+    },
+    "assets/freebies-sharing/river-library/work-sample.md": {
+      "sha256": "131208c7a872aa238459db1a51350d80e5fe9f34f6ac603b746cae7006957b58",
+      "bytes": 1132,
+      "kind": "source",
+      "literalSourceReferences": []
+    },
+    "assets/freebies/fallback-community.svg": {
+      "sha256": "90fd17d57dd973084041ab7096c14aaef50611f76b7bf91ccccf6c70070703ec",
+      "bytes": 603,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/river.js",
+        "src/freebies/templates/layout.cjs"
+      ]
+    },
+    "assets/freebies/fallback-course.svg": {
+      "sha256": "c7eb955a40bda725ac44cc6cd11b5330b4b271759ad71879bc1d11862220808c",
+      "bytes": 561,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/river.js",
+        "src/freebies/templates/layout.cjs"
+      ]
+    },
+    "assets/freebies/fallback-prompt.svg": {
+      "sha256": "9e74de5ab88033b82c4b3840dd3cff5b59ae8029a196e66a761434a0ad986904",
+      "bytes": 565,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/river.js",
+        "src/freebies/templates/layout.cjs"
+      ]
+    },
+    "assets/freebies/fallback-repo.svg": {
+      "sha256": "7ffa082e34d9472dae63bf783d481c4a496d226f494495e4ae04f6803a7b35b0",
+      "bytes": 602,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/river.js",
+        "src/freebies/templates/layout.cjs"
+      ]
+    },
+    "assets/freebies/fallback-tool.svg": {
+      "sha256": "b03fe74c258cc95b7e3c31e619977981252f7906b2c0797f57f44ad2172f6550",
+      "bytes": 648,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/river.js",
+        "src/freebies/templates/layout.cjs"
+      ]
+    },
+    "assets/freebies/fallback-video.svg": {
+      "sha256": "7a649be07e2c1bc3f2c364aa1055a1e46fbd210783ef87d343f8bf56957432fc",
+      "bytes": 493,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/river.js",
+        "src/freebies/templates/layout.cjs"
+      ]
+    },
+    "assets/freebies/hero-riverbank-foreground.avif": {
+      "sha256": "9cbaf68f6671966644c4fc82d4d6f0ac63960c4aa24a8a25ffd0cf3abdbff5fb",
+      "bytes": 26400,
+      "kind": "source",
+      "literalSourceReferences": []
+    },
+    "assets/freebies/hero-riverbank-foreground.webp": {
+      "sha256": "882d50a6aed0ba1f8a9b74f6246a34269dd192af444a1d596655d086dffca2ea",
+      "bytes": 32624,
+      "kind": "source",
+      "literalSourceReferences": []
+    },
+    "assets/freebies/hero-sky-mountains.avif": {
+      "sha256": "ae310896d12db5d80f4b3c65bc498e7dfae76713c162822b76a1a59a50ef2093",
+      "bytes": 14109,
+      "kind": "source",
+      "literalSourceReferences": []
+    },
+    "assets/freebies/hero-sky-mountains.webp": {
+      "sha256": "bc2fe927732e3204fdc047276e788dff8e3412d8cd4ab94ae178c3a310faa84f",
+      "bytes": 19686,
+      "kind": "source",
+      "literalSourceReferences": []
+    },
+    "assets/freebies/hero-water-layer.svg": {
+      "sha256": "08f9dc51aacc5200b46b28a4d068967b4d9a365af7204ed01af755f78670980b",
+      "bytes": 2360,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/templates/home.cjs"
+      ]
+    },
+    "assets/freebies/journey-build.svg": {
+      "sha256": "446fdadd5f8a8b8533cdfbd010fe439882b8b2abe94c6b019ed3ad3b14a811b4",
+      "bytes": 1641,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/data.cjs"
+      ]
+    },
+    "assets/freebies/journey-connect.svg": {
+      "sha256": "db6d8bb60aaf4ed666f1eae6da5d30fd4ac3daa412687f5c3566d64c930a76c0",
+      "bytes": 1233,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/data.cjs"
+      ]
+    },
+    "assets/freebies/journey-create.svg": {
+      "sha256": "f7b3e39ca3f188d5c9c178cdbbb2c296a5c308a96b0fb9ca2c5aa406205fd5bc",
+      "bytes": 1580,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/data.cjs"
+      ]
+    },
+    "assets/freebies/journey-earn.svg": {
+      "sha256": "0b7a599ab8d4f878cd1c912bb69b8c960dfef6044933d4d29869fa985f7ecbfc",
+      "bytes": 1430,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/data.cjs"
+      ]
+    },
+    "assets/freebies/journey-learn.svg": {
+      "sha256": "7db47ae9a4d0e5bc08bb953b9dc5d5e532050f8cd94db2ab4a5b7f651e860757",
+      "bytes": 1652,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/data.cjs"
+      ]
+    },
+    "assets/freebies/provenance.md": {
+      "sha256": "b5b29aef71120337a592f39ef326bc3f0c939a31253753a8ef80c345d3cd0693",
+      "bytes": 7350,
+      "kind": "source",
+      "literalSourceReferences": []
+    },
+    "assets/freebies/reference-agent.webp": {
+      "sha256": "ae380455b53cff3ba96e01be7e62cbbc4c3d84c315df9f2528e467cb3fa70ef6",
+      "bytes": 14922,
+      "kind": "source",
+      "literalSourceReferences": []
+    },
+    "assets/freebies/reference-cinema.webp": {
+      "sha256": "41fbc1293aea7452c7f1d0765338dfdcdbb12cdc6a005b903241fa21f603dcdb",
+      "bytes": 14990,
+      "kind": "source",
+      "literalSourceReferences": []
+    },
+    "assets/freebies/reference-featured.webp": {
+      "sha256": "daa5cf41b26ae2284038a8cf2009abba2689f6b7e06a5afc8b228b5974067875",
+      "bytes": 11962,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/templates/home.cjs",
+        "src/freebies/toolkit/build.cjs",
+        "src/freebies/library/page.cjs"
+      ]
+    },
+    "assets/freebies/reference-image.webp": {
+      "sha256": "f60b795372215d5ab4beb1a28757ea80f53f2f3a8738b3588b86ea03b8d3f563",
+      "bytes": 19702,
+      "kind": "source",
+      "literalSourceReferences": []
+    },
+    "assets/freebies/reference-river-mobile.avif": {
+      "sha256": "dfb58213e1663923c8f61e631390325a7de35e8f926f2fdf2cbc09b7e48132a6",
+      "bytes": 25332,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/river.css",
+        "src/freebies/templates/catalog.cjs",
+        "src/freebies/templates/home.cjs"
+      ]
+    },
+    "assets/freebies/reference-river.avif": {
+      "sha256": "57a8d18d68ea722318ec7ada08fb504e63cd8ae7b9714f1f17e4b8f98365699e",
+      "bytes": 102188,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/river.css",
+        "src/freebies/templates/catalog.cjs",
+        "src/freebies/templates/home.cjs"
+      ]
+    },
+    "assets/freebies/reference-river.webp": {
+      "sha256": "be21486900f115985fb10cee4db9affb95edbd47668542b5bad6de4cdc13ba80",
+      "bytes": 198120,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/freebies/templates/home.cjs"
+      ]
+    },
+    "assets/freebies/reference-studio.webp": {
+      "sha256": "354ced190136b7db49a907330e2361610de345202f6a2e60c9cb03e6de4100cc",
+      "bytes": 16436,
+      "kind": "source",
+      "literalSourceReferences": []
+    },
+    "assets/headshot-dark.webp": {
+      "sha256": "dfe19ddc8d4796247e3f11159a3ade737ecd32e3e66d63905a568e9581acc1b3",
+      "bytes": 187520,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/pages.cjs"
+      ]
+    },
+    "assets/headshot-polo.webp": {
+      "sha256": "3c62987dadc0a2a1f76f96edbee3ca32f85408c99da165b33afe0efa6aad25ef",
+      "bytes": 123938,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/pages.cjs"
+      ]
+    },
+    "assets/showreel-hero.mp4": {
+      "sha256": "6b66d2b2ae4a063e2b38b1bd6a96f7429ba8c551d394e1e63ee0a02b08463be3",
+      "bytes": 9686280,
+      "kind": "source",
+      "literalSourceReferences": [
+        "src/pages.cjs"
+      ]
+    },
+    "uploads/Asian man in polo.png": {
+      "sha256": "81e60c28344c32ef307d879df9ee033091498fa2f1baa9c302a617e1a0d43fbc",
+      "bytes": 1579407,
+      "kind": "source",
+      "literalSourceReferences": []
+    },
+    "uploads/Man in dark sweater.png": {
+      "sha256": "a805b715c65486d5b895cdce3950cff48adea770e991366018fa1458c6b03783",
+      "bytes": 1712972,
+      "kind": "source",
+      "literalSourceReferences": []
+    },
+    "uploads/extra_files-1785758133977.png": {
+      "sha256": "0ef454d517024b9cb9574e26a9259adcd3e5101addb342c03c186583a09aa266",
+      "bytes": 822374,
+      "kind": "source",
+      "literalSourceReferences": []
+    },
+    "uploads/resume_file-1785758004456.docx": {
+      "sha256": "19f65f3ce6344e2602aa5668e2d9c638e5e8b1452b8d557ab019e444ab41aadf",
+      "bytes": 8967,
+      "kind": "source",
+      "literalSourceReferences": []
+    }
+  }
+}
