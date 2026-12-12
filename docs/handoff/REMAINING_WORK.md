@@ -94,3 +94,7 @@ Only owner-gated and post-PR #5 items remain:
 2. **Owner-approved production deployment** (Cloudflare Pages / scoped Worker) and physical budget-Android / field Core Web Vitals validation.
 3. **Post-PR #5 roadmap:** gateway per-version snapshot archiving for `/freebies/signal/` historical diffs, cross-run hourly rate ledger, and progressive expansion toward Issue #2 long-term inventory targets.
 
+
+## Release candidate · December 12, 2026
+
+The [PR #5 checks](https://github.com/cyalcala/newsite/pull/5/checks) govern the merge. Retain physical low-cost handset coverage and historical Signal comparisons as future work. Production release and unattended publication require separate approval.

@@ -254,3 +254,7 @@ Issue #2 adds an outcome-first local workspace, seven public development-time de
 
 Draft [PR #5](https://github.com/cyalcala/newsite/pull/5) (`feat/river-next`, `Refs #2`) extends the Issue #2 River Next workspace with the browser-local River Tools platform (233 tools, 14 workflows, Canvas, Passport, Compass, Signal, and opt-in Pocket offline SW) while preserving all v8 protections, zero-paid-runtime constraints, and protected baseline hashes. Verification evidence is recorded in [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
 
+
+## Release candidate · December 12, 2026
+
+The final directive freezes content and capabilities for PR #5, authorizes a single merge to main on successful verification, and keeps deployment and publication separately gated. The release criteria cover the browser matrix, accessibility, performance, output integrity, budgets, local processing, existing Lean and TLA+ checks and artwork preservation.

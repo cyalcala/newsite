@@ -11,6 +11,7 @@
 export const FORMAT = 'river-passport';
 export const VERSION = 1;
 const MAX_FILES = 200;
+export const PASSPORT_MAX = 64 * 1024 * 1024;
 const ID = /^[a-z0-9][a-z0-9.-]{1,79}$/;
 
 function b64(bytes) {
@@ -29,20 +30,48 @@ async function sha256(bytes) {
   return [...d].map((x) => x.toString(16).padStart(2, '0')).join('');
 }
 
-/** items: Canvas items { name, mime, kind, data: string|Blob } */
-export async function exportPassport(prefs, items = [], { now = new Date() } = {}) {
-  const files = [];
-  for (const it of items.slice(0, MAX_FILES)) {
-    if (it.kind === 'text') {
-      const bytes = new TextEncoder().encode(it.data);
-      files.push({ name: it.name, mime: 'text/plain', kind: 'text', text: it.data, sha256: await sha256(bytes) });
-    } else {
-      const bytes = it.data instanceof Uint8Array ? it.data : new Uint8Array(await it.data.arrayBuffer());
-      files.push({ name: it.name, mime: it.mime, kind: 'file', base64: b64(bytes), sha256: await sha256(bytes) });
-    }
+// Count JSON-escaped UTF-8 in bounded chunks, keeping surrogate pairs together.
+function escapedBytes(text, available) {
+  let total = 0;
+  for (let start = 0; start < text.length;) {
+    let end = Math.min(start + 32768, text.length);
+    const tail = text.charCodeAt(end - 1);
+    const next = text.charCodeAt(end);
+    if (tail >= 0xd800 && tail <= 0xdbff && next >= 0xdc00 && next <= 0xdfff) end++;
+    total += new Blob([JSON.stringify(text.slice(start, end))]).size - 2;
+    if (total > available) break;
+    start = end;
   }
-  return { format: FORMAT, version: VERSION, created: now.toISOString(), generator: 'cyrusalcala.com/freebies/tools',
+  return total;
+}
+
+/** items: Canvas items { name, mime, kind, data: string|Blob } */
+export async function exportPassport(prefs, items = [], { now = new Date(), maxBytes = PASSPORT_MAX } = {}) {
+  const limit = Math.min(maxBytes, PASSPORT_MAX);
+  if (!Number.isSafeInteger(limit) || limit < 1) throw new Error('Invalid Passport budget.');
+  if (items.length > MAX_FILES) throw new Error('Choose 200 kept files or fewer for a Passport.');
+  const files = items.map((it) => ({
+    name: it.name, mime: it.kind === 'text' ? 'text/plain' : it.mime, kind: it.kind,
+    ...(it.kind === 'text' ? { text: '' } : { base64: '' }), sha256: '0'.repeat(64)
+  }));
+  const bundle = { format: FORMAT, version: VERSION, created: now.toISOString(), generator: 'cyrusalcala.com/freebies/tools',
     favorites: [...prefs.favorites], workflows: prefs.workflows.map(({ id, title, input, pipeline, created }) => ({ id, title, input, pipeline, created })), files };
+  const overBudget = () => new Error('This Passport would exceed the export limit. Export without files or remove large kept items.');
+  let remaining = limit - new Blob([JSON.stringify(bundle, null, 2)]).size;
+  if (remaining < 0) throw overBudget();
+  for (const it of items) {
+    remaining -= it.kind === 'text' ? escapedBytes(it.data, remaining)
+      : 4 * Math.ceil((it.data instanceof Uint8Array ? it.data.byteLength : it.data.size) / 3);
+    if (remaining < 0) throw overBudget();
+  }
+  for (const [i, it] of items.entries()) {
+    const bytes = it.kind === 'text' ? new TextEncoder().encode(it.data)
+      : it.data instanceof Uint8Array ? it.data : new Uint8Array(await it.data.arrayBuffer());
+    if (it.kind === 'text') files[i].text = it.data;
+    else files[i].base64 = b64(bytes);
+    files[i].sha256 = await sha256(bytes);
+  }
+  return bundle;
 }
 
 /**

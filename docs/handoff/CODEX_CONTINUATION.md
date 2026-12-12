@@ -70,3 +70,7 @@ Resume from feat/river-next-workspace and read the review ledger before editing.
 - **Status:** All reconciliations for Draft [PR #5](https://github.com/cyalcala/newsite/pull/5) (`feat/river-next` → `main`, `Refs #2`) are complete and locally verified: 521/521 `npm test` (with `qpdf`/`pdfinfo`), 50/50 Lean 4.36.0 + Mathlib theorems (`formal/check-lean.sh`), TLC TLA+ (`formal/check-tla.sh`), full 6-browser Playwright matrix (`940 passed, 14 intentional skips, 0 failed`), 10-route `npm run lighthouse` mobile budgets (30/30 runs), `npm audit --omit=dev` (0 vulnerabilities), and `visual-preservation.test.cjs` (2/2).
 - **Next steps:** Await owner review of PR #5 and GitHub Actions CI run before merge and separate production deployment approval. See [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
 
+
+## Release candidate · December 12, 2026
+
+Use [PR #5](https://github.com/cyalcala/newsite/pull/5) and its final checks as the source of merge status. PR #3 is fully contained in #5. Its earlier verification findings are historical.

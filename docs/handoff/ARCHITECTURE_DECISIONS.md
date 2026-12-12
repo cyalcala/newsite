@@ -100,3 +100,7 @@ The workspace uses the existing static page builder, verified catalog and River 
 - **Dynamic Compass landmark stability in Gecko:** `src/freebies/tools/compass.cjs` labels the live filter/results `<section>` with `aria-label="What do you need?"` instead of `aria-labelledby` to prevent a Firefox/Gecko accessibility-tree crash when `#rt-compass-list` re-renders under active assistive tech, preserving the identical `region` accessible name.
 - **Zero-CLS hydration & offscreen layout deferral:** Above-the-fold hydrated buttons (`[data-palette]`, `[data-fav]`) reserve layout space with `.rt-js-only { visibility: hidden; }` instead of toggling `hidden`, and `.rt-category` defers offscreen style/layout via `content-visibility: auto; contain-intrinsic-size: auto 420px;`. `/freebies/tools/` and `/freebies/compass/` are added to `lighthouserc.cjs` CI budgets.
 
+
+## Release candidate · December 12, 2026
+
+Restore Compass URL parameters through form defaults to preserve input entered before the ranking data arrives. Count the UTF-8 JSON envelope, escaped text and Base64 expansion against the shared 64 MiB Passport cap before reading binary payloads. Keep version 1 and explicit file inclusion.

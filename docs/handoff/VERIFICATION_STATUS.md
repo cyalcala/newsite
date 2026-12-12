@@ -152,3 +152,7 @@ Reconciled on `feat/river-next` (PR #5 → `main`, `Refs #2`) after resolving th
 | Jev live API | `npm run test:jev` | `NOT RUN` | Prohibited by zero-paid-runtime / no-billable-calls constraint |
 
 
+
+## Release candidate · December 12, 2026
+
+After integrating the Firefox fixes from 6ffda78, 522 repository tests passed locally with zero skips, including independent Poppler checks. Both Firefox projects passed the eight focused tests covering Compass and Passport. See [release verification](ASTRA_FINALIZATION.md#release-candidate-update) for the CI distinction.

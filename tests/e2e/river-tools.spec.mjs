@@ -179,6 +179,24 @@ test.describe('River Tools', () => {
     expect(net.external).toEqual([]);
   });
 
+  test('Compass retains a must-have chosen while the catalog is loading', async ({ page }) => {
+    let resume;
+    const pending = new Promise((resolve) => { resume = resolve; });
+    await page.route('**/freebies/data/compass.json', async (route) => {
+      await pending;
+      await route.continue();
+    });
+    try {
+      await page.goto('/freebies/compass/', { waitUntil: 'domcontentloaded' });
+      await page.getByLabel('Commercial use allowed').check();
+    } finally {
+      resume();
+    }
+    await expect(page.locator('#rt-compass-status')).toContainText('matching resources');
+    await expect(page.getByLabel('Commercial use allowed')).toBeChecked();
+    await expect(page).toHaveURL(/commercial=1/);
+  });
+
   test('Signal reports catalog health and passes axe', async ({ page }) => {
     await page.goto('/freebies/signal/');
     await expect(page.locator('.rt-stats li')).toHaveCount(6);

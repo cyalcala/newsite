@@ -128,7 +128,7 @@ test('pdf-lib is loaded lazily (no static import in the module)', () => {
   assert.ok(!/\bfetch\(|XMLHttpRequest|WebSocket|eval\(|new Function/.test(src));
 });
 
-const checker = ['qpdf', 'pdfinfo'].find((bin) => spawnSync(bin, ['--version'], { stdio: 'ignore' }).status === 0);
+const checker = ['qpdf', 'pdfinfo'].find((bin) => spawnSync(bin, [bin === 'pdfinfo' ? '-v' : '--version'], { stdio: 'ignore' }).status === 0);
 test('independent validation with qpdf/pdfinfo', { skip: checker ? false : 'qpdf and pdfinfo are not installed on PATH; skipped (no system packages are installed by tests)' }, async () => {
   const dir = mkdtempSync(join(tmpdir(), 'river-pdf-'));
   try {

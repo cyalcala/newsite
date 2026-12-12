@@ -86,3 +86,7 @@ Draft [PR #5](https://github.com/cyalcala/newsite/pull/5) (`feat/river-next` →
 - Expanded E2E coverage for `window-audio`, `worker-canvas` crop, malformed-file recovery, and fail-closed Passport tampered-file rejection; optimized mobile CLS (`0.0001` on `/freebies/tools/` and `/freebies/tools/resize-image/`) and TBT (`96 ms`, Perf `0.98` on `/freebies/tools/`), and added `/freebies/tools/` and `/freebies/compass/` to `lighthouserc.cjs`.
 - Verified **521/521** `npm test` (incl. `qpdf`/`pdfinfo`), **50/50** Lean 4.36.0 + Mathlib theorems, **TLA+ / TLC** safety/liveness/negative control, **940 passed / 0 failed** across all 6 Playwright browsers (Chromium, Firefox, WebKit × desktop + mobile, 18 specs), **10-route** `npm run lighthouse` mobile budgets, `npm audit --omit=dev` (0 vulnerabilities), and `visual-preservation.test.cjs` (2/2). Ready for owner review; unmerged and undeployed. See [ASTRA_FINALIZATION.md](ASTRA_FINALIZATION.md).
 
+
+## Release candidate · December 12, 2026
+
+The [PR #5 candidate](https://github.com/cyalcala/newsite/pull/5) includes the full history of #3, the Firefox compatibility fixes, early Compass input preservation and Passport export limits. Scope is frozen at 233 native tools, 14 workflows and 277 catalog resources.

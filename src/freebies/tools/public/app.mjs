@@ -496,8 +496,6 @@ async function initCanvas() {
   initPassport(refresh);
 }
 
-const PASSPORT_FORMAT = 'river-passport';
-const PASSPORT_MAX = 64 * 1024 * 1024;
 async function initPassport(refreshCanvas) {
   const exp = $('#rt-pass-export'), withFiles = $('#rt-pass-files'), size = $('#rt-pass-size'), imp = $('#rt-pass-import'), preview = $('#rt-pass-preview'), status = $('#rt-pass-status');
   if (!exp) return;
@@ -509,7 +507,6 @@ async function initPassport(refreshCanvas) {
       const items = withFiles.checked ? await canvas.list() : [];
       const bundle = await exportPassport(prefs.read(), items);
       const text = JSON.stringify(bundle, null, 2);
-      if (text.length > PASSPORT_MAX) { status.textContent = 'This Passport would exceed 64 MiB. Export without files or remove large kept items.'; return; }
       download(text, `river-passport-${new Date().toISOString().slice(0, 10)}.json`);
       status.textContent = `Passport downloaded: ${bundle.favorites.length} favourites, ${bundle.workflows.length} workflows, ${bundle.files.length} files.`;
     } catch (e) { status.textContent = e.message || 'Could not create the Passport.'; }
@@ -517,8 +514,8 @@ async function initPassport(refreshCanvas) {
   const handleImport = async () => {
     const f = imp.files[0]; imp.value = '';
     if (!f) return;
+    const { parsePassport, PASSPORT_MAX } = await import('./passport.mjs');
     if (f.size > PASSPORT_MAX) { status.textContent = 'That file is larger than a Passport can be (64 MiB).'; return; }
-    const { parsePassport } = await import('./passport.mjs');
     const r = parsePassport(await f.text(), { knownTools: new Set((await loadManifest().catch(() => ({ tools: [] }))).tools.map((t) => t.id)) });
     if (!r.ok) { status.textContent = r.error; preview.hidden = true; return; }
     const b = r.value;
@@ -591,10 +588,20 @@ async function initCompass() {
   const ranges = $$('[data-weight]', form);
   let limit = 40;
   const params = new URLSearchParams(location.search);
-  form.q.value = params.get('q')?.slice(0, 120) || '';
-  if (data.journeys.some((j) => j.id === params.get('journey'))) form.journey.value = params.get('journey');
-  for (const k of ['commercial', 'noAccount', 'phone', 'noGpu', 'open']) form[k].checked = params.get(k) === '1';
-  for (const r of ranges) { const v = params.get('w.' + r.dataset.weight); if (v !== null) r.value = String(sanitizeWeights({ [r.dataset.weight]: v })[r.dataset.weight]); r.nextElementSibling.textContent = r.value; }
+  // Restore shared URLs as form defaults. The browser preserves a live value the
+  // visitor already edited while the static ranking data was downloading.
+  if (params.has('q')) form.q.defaultValue = params.get('q').slice(0, 120);
+  const journey = params.get('journey');
+  if (!form.journey.value && data.journeys.some((j) => j.id === journey)) form.journey.value = journey;
+  for (const key of ['commercial', 'noAccount', 'phone', 'noGpu', 'open']) {
+    if (params.has(key)) form[key].defaultChecked = params.get(key) === '1';
+  }
+  for (const range of ranges) {
+    const key = range.dataset.weight;
+    const value = params.get('w.' + key);
+    if (value !== null) range.defaultValue = String(sanitizeWeights({ [key]: value })[key]);
+    range.nextElementSibling.textContent = range.value;
+  }
   const item = (it) => h('li', { class: 'rt-compass-item', 'data-slug': it.slug }, h('article', {},
     h('h3', {}, h('a', { href: it.url, text: it.title }), ' ', h('span', { class: 'rt-score', title: 'Compass score', text: String(Math.round(it.score * 100)) })),
     h('p', { text: it.summary }),

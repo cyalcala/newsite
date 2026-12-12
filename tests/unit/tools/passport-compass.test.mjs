@@ -23,6 +23,18 @@ test('Passport round-trips favourites, workflows and files with verified hashes'
   assert.deepEqual(await verifyFiles(r.value.files), []);
 });
 
+test('Passport checks the exact serialized UTF-8 budget before reading any binary files', async () => {
+  const now = new Date('2026-12-05Z');
+  const text = 'a'.repeat(32767) + '🌊京都\n"\\' + String.fromCharCode(0xd800);
+  const binary = new Blob([new Uint8Array(40)]);
+  const mixed = [{ kind: 'file', name: 'first', mime: 'image/png', data: binary }, { kind: 'text', name: '京都', data: text }];
+  const bundle = await exportPassport(prefs, mixed, { now });
+  const exact = Buffer.byteLength(JSON.stringify(bundle, null, 2));
+  assert.deepEqual(await exportPassport(prefs, mixed, { now, maxBytes: exact }), bundle);
+  binary.arrayBuffer = () => assert.fail('over-budget batch read a binary payload');
+  await assert.rejects(exportPassport(prefs, mixed, { now, maxBytes: exact - 1 }), /export limit/);
+});
+
 test('Passport detects tampered files and skips unknown tools', async () => {
   const doc = await exportPassport(prefs, items);
   doc.files[0].text = 'tampered';

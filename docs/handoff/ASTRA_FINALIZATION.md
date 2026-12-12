@@ -1,5 +1,16 @@
 # Astra Finalization — River Next & River Tools (`feat/river-next`, PR #5, Refs #2)
 
+## Release candidate update
+
+December 12, 2026. The previous tables below describe the December 8 checkpoint. The authoritative browser, Lighthouse, audit and theorem results for the merge candidate are attached to [PR #5](https://github.com/cyalcala/newsite/pull/5/checks). PR #3 is its ancestor. The owner authorized a single merge of #5 into main after verification. Production and unattended publication require a separate decision.
+
+- The Firefox accessibility crash was reproduced in the Gecko accessibility tree while axe examined the Compass section labelled by its child heading. Using the same accessible name directly on the section fixed both Firefox projects. All axe assertions remain in place. A separate delayed-data check demonstrated a lost filter selection. Compass now preserves an early selection while restoring query defaults.
+- Passport checks the UTF-8 length of the serialized export including file encoding before reading any binary data. An exact-limit export succeeds. A one-byte-over batch fails before reading its first binary payload.
+- The previous hosted run skipped the optional independent PDF test. The checker now detects Poppler via pdfinfo -v. CI ensures a checker is available. The local candidate passed 522/522 tests with zero skips, 8/8 offline Jev checks, lint, the 612-page build and validation of ten schemas with 277 active resources. Independent PDF parsing covered eight generated files. Desktop and mobile Firefox passed all eight focused Compass and Passport cases without a retry.
+- TLC reproduced 917 safety states, 438 liveness states and the expected negative control. The 50 Lean declarations and their proofs are unchanged. The prior [Lean job](https://github.com/cyalcala/newsite/actions/runs/47978612858/job/147182160569) checked all 50. The final hosted run also checks each theorem and its axioms.
+- The remaining backlog includes testing on physical budget phones and retaining historical snapshots for per-field Signal differences. To roll back a merge commit, create a review branch from main, run git revert -m 1 with the merge SHA, rebuild and run the release gates before merging the revert.
+
+
 Date: **2026-12-08**  
 Branch: `feat/river-next` (targets `main` directly; includes all PR #3 commits on top of `34af74d`, River Tools commits `bf675bd`..`87df8ce`, plus Astra reconciliation fixes, browser coverage, performance optimizations, and formal verification)  
 PR: Draft [PR #5](https://github.com/cyalcala/newsite/pull/5) (`Refs #2`, base: `main`)

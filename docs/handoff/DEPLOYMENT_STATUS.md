@@ -67,3 +67,7 @@ River Next is a draft-branch change. The public home reported catalog v15 and 26
 
 PR #5 now targets `main` directly (including PR #3) with all local formal, 6-browser Playwright, Lighthouse, and visual-preservation gates green. Still draft, unmerged, and undeployed pending explicit owner approval; unattended cron publication remains disabled.
 
+
+## Release candidate · December 12, 2026
+
+The merge authorization applies only after successful mandatory checks on #5. The scoped production Worker, Pages deployment and scheduled publication controls are outside that authorization. A source rollback after a merge uses git revert -m 1 on the recorded merge SHA followed by normal validation and review.
