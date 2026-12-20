@@ -41,10 +41,11 @@
 /freebies/llms.txt
   Content-Type: text/plain; charset=utf-8
   Cache-Control: public, max-age=300, must-revalidate
-/freebies/data/version.json
-  Cache-Control: public, max-age=60, must-revalidate
 /freebies/data/*.json
   Cache-Control: public, max-age=300, must-revalidate
+/freebies/data/version.json
+  ! Cache-Control
+  Cache-Control: public, max-age=60, must-revalidate
 /freebies/feed.xml
   Content-Type: application/rss+xml; charset=utf-8
   Cache-Control: public, max-age=300

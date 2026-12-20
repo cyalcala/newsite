@@ -1,0 +1,40 @@
+{
+  "slug": "llama-cpp",
+  "stable_id": "github:ggml-org/llama.cpp",
+  "task_family": "Coding & Local Models",
+  "action_verb": "Download from source",
+  "concrete_output": "Ultra-lean C++ local LLM CLI or localhost web server running GGUF models on older 8 GB RAM CPUs without a GPU.",
+  "ideal_user": "Developers and tinkerers squeezing maximum speed and memory efficiency out of older laptops.",
+  "reason_to_skip": "Skip if you want one-command model management (use Ollama instead).",
+  "free_path": "Download a prebuilt release binary from github.com/ggml-org/llama.cpp/releases, grab a Q4_K_M GGUF model, and start llama-server -m model.gguf --ctx-size 4096.",
+  "prerequisites": "Linux, macOS, or Windows with 8 GB RAM.",
+  "first_paid_boundary": "None (MIT open-source engine).",
+  "meaningful_unknowns": "Tokens/sec depends strongly on laptop RAM bandwidth and AVX2/NEON instructions.",
+  "steps": [
+    "Download the prebuilt release archive matching your OS/CPU from github.com/ggml-org/llama.cpp/releases.",
+    "Download a 3B Q4_K_M Apache-2.0 GGUF file (~2 GB).",
+    "Launch llama-server -m model.gguf --host 127.0.0.1 --port 8080 --ctx-size 4096.",
+    "Open http://127.0.0.1:8080 in your browser for local zero-upload prompting."
+  ],
+  "sample_input": "Short structured brief requesting a 5-bullet checklist from local notes.",
+  "expected_output_format": "Local web UI chat or JSON API output.",
+  "quality_check": "Confirm server binds strictly to 127.0.0.1 (never 0.0.0.0 on public Wi-Fi) and verify output accuracy.",
+  "failure_modes": [
+    {
+      "mode": "High context length (--ctx-size 32768) exhausts 8 GB RAM.",
+      "recovery": "Cap --ctx-size at 4096 or 8192 and use Q4_K_M quantization."
+    },
+    {
+      "mode": "Old repository link github.com/ggerganov/llama.cpp bookmarked.",
+      "recovery": "Use the current official canonical org github.com/ggml-org/llama.cpp (history preserved in River)."
+    }
+  ],
+  "competing_alternative_slug": "ollama",
+  "alternative_tradeoff": "Ollama simplifies model pulling and desktop UX; llama.cpp gives lower memory overhead and direct GGUF control.",
+  "rights_and_privacy_note": "MIT license; 100% offline. Bind only to 127.0.0.1.",
+  "sources": [
+    "https://github.com/ggml-org/llama.cpp"
+  ],
+  "evidence_date": "2026-12-20",
+  "untested_steps": "GGUF inference benchmark not executed in sandbox; GitHub metadata verified 2026-12-20."
+}

@@ -39,8 +39,8 @@
     "limits": "Ad-supported free version in browser; no account needed.",
     "registration_required": false,
     "account_required": false,
-    "cost_notes": "Free browser usage with ads; optional paid Premium removes ads.",
-    "region": null,
+    "cost_notes": "Free ad-supported browser editor processing files locally on device; optional Premium removes ads and adds cloud storage.",
+    "region": "Global (browser-local web app)",
     "free_portion": "Full layered raster/vector/PSD browser editor.",
     "upsell": "Optional Photopea Premium subscription removes ads.",
     "evidence_url": "https://www.photopea.com/"
@@ -67,7 +67,7 @@
   "event": null,
   "verification": {
     "level": "editorially_curated",
-    "last_verified_at": "2026-11-28T03:16:22.803Z",
+    "last_verified_at": "2026-12-20T05:40:15.000Z",
     "evidence_urls": [
       "https://www.photopea.com/"
     ]
@@ -75,7 +75,7 @@
   "first_discovered_at": "2026-11-28T03:16:22.803Z",
   "upstream_updated_at": null,
   "first_published_at": "2026-11-28T03:16:22.803Z",
-  "updated_at": "2026-11-28T03:16:22.803Z",
+  "updated_at": "2026-12-20T05:40:15.000Z",
   "metrics": null,
   "rank": {
     "score": 91,

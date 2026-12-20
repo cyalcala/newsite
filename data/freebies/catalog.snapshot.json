@@ -1,22 +1,22 @@
 {
   "schema_version": "1.0.0",
-  "catalog_version": 17,
-  "generated_at": "2026-12-04T08:09:26.672Z",
-  "last_success_at": "2026-12-04T08:09:26.094Z",
-  "last_attempt_at": "2026-12-04T08:09:26.407Z",
+  "catalog_version": 19,
+  "generated_at": "2026-12-20T05:47:19.133Z",
+  "last_success_at": "2026-12-20T05:47:17.549Z",
+  "last_attempt_at": "2026-12-20T05:47:18.485Z",
   "pipeline_status": "ok",
   "counts": {
-    "active": 277,
-    "fetched": 278,
-    "observed": 278,
-    "qualified": 277,
+    "active": 282,
+    "fetched": 283,
+    "observed": 283,
+    "qualified": 282,
     "held": 0,
     "quarantined": 0,
     "withdrawn": 1,
     "expired": 0,
-    "first_published": 278,
-    "updated": 0,
-    "replayed": 278
+    "first_published": 283,
+    "updated": 22,
+    "replayed": 283
   },
   "resources": [
     {
@@ -825,7 +825,7 @@
         "registration_required": false,
         "account_required": false,
         "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
-        "region": null,
+        "region": "Global (local open-source software)",
         "free_portion": "Public repository under GPL-3.0 license.",
         "upsell": null,
         "evidence_url": "https://github.com/KDE/kdenlive/blob/master/COPYING"
@@ -852,21 +852,21 @@
       "event": null,
       "verification": {
         "level": "editorially_curated",
-        "last_verified_at": "2026-11-28T03:16:31.072Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://github.com/KDE/kdenlive",
           "https://github.com/KDE/kdenlive/blob/master/COPYING"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:31.072Z",
-      "upstream_updated_at": "2026-11-28T02:14:22Z",
+      "upstream_updated_at": "2026-12-20T04:05:02Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-29T09:35:25.307Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": {
-        "github_stars": 6206,
-        "forks": 594,
+        "github_stars": 6349,
+        "forks": 622,
         "archived": false,
-        "last_push_at": "2026-11-28T02:14:22Z",
+        "last_push_at": "2026-12-20T04:05:02Z",
         "momentum_score": null,
         "momentum_window_days": null
       },
@@ -893,7 +893,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -1053,7 +1053,7 @@
         "registration_required": false,
         "account_required": false,
         "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
-        "region": null,
+        "region": "Global (local open-source software)",
         "free_portion": "Public repository under MIT license.",
         "upsell": null,
         "evidence_url": "https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE"
@@ -1080,21 +1080,21 @@
       "event": null,
       "verification": {
         "level": "editorially_curated",
-        "last_verified_at": "2026-11-28T03:16:28.460Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://github.com/SYSTRAN/faster-whisper",
           "https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:28.460Z",
-      "upstream_updated_at": "2026-11-25T18:03:50Z",
+      "upstream_updated_at": "2026-12-19T18:49:45Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": {
-        "github_stars": 27074,
-        "forks": 2310,
+        "github_stars": 27632,
+        "forks": 2426,
         "archived": false,
-        "last_push_at": "2026-11-25T18:03:50Z",
+        "last_push_at": "2026-12-19T18:49:45Z",
         "momentum_score": null,
         "momentum_window_days": null
       },
@@ -1118,7 +1118,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -1163,7 +1163,7 @@
         "registration_required": false,
         "account_required": false,
         "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
-        "region": null,
+        "region": "Global (local open-source software)",
         "free_portion": "Public repository under MIT license.",
         "upsell": null,
         "evidence_url": "https://github.com/activepieces/activepieces/blob/main/LICENSE"
@@ -1190,21 +1190,21 @@
       "event": null,
       "verification": {
         "level": "editorially_curated",
-        "last_verified_at": "2026-11-28T03:16:39.458Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://github.com/activepieces/activepieces",
           "https://github.com/activepieces/activepieces/blob/main/LICENSE"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:39.458Z",
-      "upstream_updated_at": "2026-11-28T01:04:38Z",
+      "upstream_updated_at": "2026-12-19T20:19:59Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": {
-        "github_stars": 25759,
-        "forks": 4529,
+        "github_stars": 26209,
+        "forks": 4706,
         "archived": false,
-        "last_push_at": "2026-11-28T01:04:38Z",
+        "last_push_at": "2026-12-19T20:19:59Z",
         "momentum_score": null,
         "momentum_window_days": null
       },
@@ -1228,7 +1228,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -1273,7 +1273,7 @@
         "registration_required": false,
         "account_required": false,
         "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
-        "region": null,
+        "region": "Global (local open-source software)",
         "free_portion": "Public repository under GPL-3.0 license.",
         "upsell": null,
         "evidence_url": "https://github.com/audacity/audacity/blob/master/LICENSE.txt"
@@ -1300,21 +1300,21 @@
       "event": null,
       "verification": {
         "level": "editorially_curated",
-        "last_verified_at": "2026-11-28T03:16:33.431Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://github.com/audacity/audacity",
           "https://github.com/audacity/audacity/blob/master/LICENSE.txt"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:33.431Z",
-      "upstream_updated_at": "2026-11-27T17:19:33Z",
+      "upstream_updated_at": "2026-12-18T13:36:40Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": {
-        "github_stars": 19201,
-        "forks": 2756,
+        "github_stars": 19388,
+        "forks": 2798,
         "archived": false,
-        "last_push_at": "2026-11-27T17:19:33Z",
+        "last_push_at": "2026-12-18T13:36:40Z",
         "momentum_score": null,
         "momentum_window_days": null
       },
@@ -1336,7 +1336,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -1597,7 +1597,7 @@
         "registration_required": false,
         "account_required": false,
         "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
-        "region": null,
+        "region": "Global (local open-source software)",
         "free_portion": "Public repository under MIT license.",
         "upsell": null,
         "evidence_url": "https://github.com/ggml-org/llama.cpp/blob/master/LICENSE"
@@ -1624,21 +1624,21 @@
       "event": null,
       "verification": {
         "level": "editorially_curated",
-        "last_verified_at": "2026-11-28T03:16:35.616Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://github.com/ggml-org/llama.cpp",
           "https://github.com/ggml-org/llama.cpp/blob/master/LICENSE"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:35.616Z",
-      "upstream_updated_at": "2026-11-28T03:16:30Z",
+      "upstream_updated_at": "2026-12-20T04:25:15Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": {
-        "github_stars": 136459,
-        "forks": 26190,
+        "github_stars": 139915,
+        "forks": 27460,
         "archived": false,
-        "last_push_at": "2026-11-28T03:16:30Z",
+        "last_push_at": "2026-12-20T04:25:15Z",
         "momentum_score": null,
         "momentum_window_days": null
       },
@@ -1664,7 +1664,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -2152,7 +2152,7 @@
         "registration_required": false,
         "account_required": false,
         "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
-        "region": null,
+        "region": "Global (local open-source software)",
         "free_portion": "Public repository under MIT license.",
         "upsell": null,
         "evidence_url": "https://github.com/ollama/ollama/blob/main/LICENSE"
@@ -2179,21 +2179,21 @@
       "event": null,
       "verification": {
         "level": "editorially_curated",
-        "last_verified_at": "2026-11-28T03:16:35.711Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://github.com/ollama/ollama",
           "https://github.com/ollama/ollama/blob/main/LICENSE"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:35.711Z",
-      "upstream_updated_at": "2026-11-27T21:07:02Z",
+      "upstream_updated_at": "2026-12-19T20:14:55Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": {
-        "github_stars": 188332,
-        "forks": 19246,
+        "github_stars": 190792,
+        "forks": 19723,
         "archived": false,
-        "last_push_at": "2026-11-27T21:07:02Z",
+        "last_push_at": "2026-12-19T20:14:55Z",
         "momentum_score": null,
         "momentum_window_days": null
       },
@@ -2219,7 +2219,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -3014,7 +3014,7 @@
         "registration_required": false,
         "account_required": false,
         "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
-        "region": null,
+        "region": "Global (local open-source software)",
         "free_portion": "Public repository under GPL-3.0 license.",
         "upsell": null,
         "evidence_url": "https://github.com/Comfy-Org/ComfyUI/blob/master/LICENSE"
@@ -3041,21 +3041,21 @@
       "event": null,
       "verification": {
         "level": "editorially_curated",
-        "last_verified_at": "2026-11-28T03:16:25.673Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://github.com/Comfy-Org/ComfyUI",
           "https://github.com/Comfy-Org/ComfyUI/blob/master/LICENSE"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:25.673Z",
-      "upstream_updated_at": "2026-11-28T02:20:26Z",
+      "upstream_updated_at": "2026-12-20T04:33:01Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": {
-        "github_stars": 148937,
-        "forks": 17755,
+        "github_stars": 152098,
+        "forks": 18325,
         "archived": false,
-        "last_push_at": "2026-11-28T02:20:26Z",
+        "last_push_at": "2026-12-20T04:33:01Z",
         "momentum_score": null,
         "momentum_window_days": null
       },
@@ -3082,7 +3082,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -4806,7 +4806,7 @@
         "registration_required": false,
         "account_required": false,
         "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
-        "region": null,
+        "region": "Global (local open-source software)",
         "free_portion": "Public repository under MIT license.",
         "upsell": null,
         "evidence_url": "https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE"
@@ -4833,21 +4833,21 @@
       "event": null,
       "verification": {
         "level": "source_verified",
-        "last_verified_at": "2026-11-28T03:16:37.431Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://github.com/ggml-org/whisper.cpp",
           "https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:37.431Z",
-      "upstream_updated_at": "2026-11-26T10:14:53Z",
+      "upstream_updated_at": "2026-12-11T11:43:49Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": {
-        "github_stars": 55591,
-        "forks": 6363,
+        "github_stars": 56276,
+        "forks": 6430,
         "archived": false,
-        "last_push_at": "2026-11-26T10:14:53Z",
+        "last_push_at": "2026-12-11T11:43:49Z",
         "momentum_score": null,
         "momentum_window_days": null
       },
@@ -4869,7 +4869,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -7440,7 +7440,7 @@
         "registration_required": false,
         "account_required": false,
         "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
-        "region": null,
+        "region": "Global (local open-source software)",
         "free_portion": "Public repository under Sustainable Use License v1.0 license.",
         "upsell": null,
         "evidence_url": "https://github.com/n8n-io/n8n/blob/master/LICENSE.md"
@@ -7467,21 +7467,21 @@
       "event": null,
       "verification": {
         "level": "editorially_curated",
-        "last_verified_at": "2026-11-28T03:16:40.191Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://github.com/n8n-io/n8n",
           "https://github.com/n8n-io/n8n/blob/master/LICENSE.md"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:40.191Z",
-      "upstream_updated_at": "2026-11-28T02:43:28Z",
+      "upstream_updated_at": "2026-12-20T05:37:05Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": {
-        "github_stars": 212343,
-        "forks": 61690,
+        "github_stars": 214712,
+        "forks": 61897,
         "archived": false,
-        "last_push_at": "2026-11-28T02:43:28Z",
+        "last_push_at": "2026-12-20T05:37:05Z",
         "momentum_score": null,
         "momentum_window_days": null
       },
@@ -7505,7 +7505,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -10658,7 +10658,7 @@
         "registration_required": false,
         "account_required": false,
         "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
-        "region": null,
+        "region": "Global (local open-source software)",
         "free_portion": "All 9 lesson notebooks and exercises are public and free to read.",
         "upsell": "Running live API cells requires an Anthropic API key (paid usage); reading/adapting concepts is free.",
         "evidence_url": "https://github.com/anthropics/prompt-eng-interactive-tutorial/blob/master/README.md"
@@ -10685,21 +10685,21 @@
       "event": null,
       "verification": {
         "level": "editorially_curated",
-        "last_verified_at": "2026-11-28T03:16:46.476Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://github.com/anthropics/prompt-eng-interactive-tutorial",
           "https://github.com/anthropics/prompt-eng-interactive-tutorial/blob/master/README.md"
         ]
       },
       "first_discovered_at": "2026-11-28T03:16:46.476Z",
-      "upstream_updated_at": "2026-08-28T05:31:39Z",
+      "upstream_updated_at": "2026-12-15T05:06:36Z",
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": {
-        "github_stars": 39930,
-        "forks": 4463,
+        "github_stars": 40862,
+        "forks": 4594,
         "archived": false,
-        "last_push_at": "2026-08-28T05:31:39Z",
+        "last_push_at": "2026-12-15T05:06:36Z",
         "momentum_score": null,
         "momentum_window_days": null
       },
@@ -10720,7 +10720,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 3,
+      "content_version": 4,
       "safety_flags": []
     },
     {
@@ -12372,8 +12372,8 @@
         "limits": "OpenCourseWare lectures, notes, and problem sets are completely free; edX verified certificate is optional and paid.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Free via OpenCourseWare (CC BY-NC-SA 4.0); optional paid edX verified certificate.",
-        "region": null,
+        "cost_notes": "Free OpenCourseWare lessons and free CS50 certificate path; optional edX Verified Certificate is paid.",
+        "region": "Global (Harvard OpenCourseWare)",
         "free_portion": "Full 7-week video lectures, slides, source code, and assignments.",
         "upsell": "Optional paid edX verified certificate.",
         "evidence_url": "https://cs50.harvard.edu/ai"
@@ -12400,7 +12400,7 @@
       "event": null,
       "verification": {
         "level": "editorially_curated",
-        "last_verified_at": "2026-11-28T03:16:24.778Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://cs50.harvard.edu/ai"
         ]
@@ -12408,7 +12408,7 @@
       "first_discovered_at": "2026-11-28T03:16:24.778Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": null,
       "rank": {
         "score": 64.6,
@@ -12424,7 +12424,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -12668,7 +12668,7 @@
         "registration_required": true,
         "account_required": true,
         "cost_notes": "Introduction to AI course and certificate are completely free.",
-        "region": null,
+        "region": "Global (multi-language online course)",
         "free_portion": "Full Introduction to AI course + free completion certificate; Building AI exercises are free to read.",
         "upsell": "Optional paid certificate for Part 2 (Building AI).",
         "evidence_url": "https://www.elementsofai.com/"
@@ -12695,7 +12695,7 @@
       "event": null,
       "verification": {
         "level": "editorially_curated",
-        "last_verified_at": "2026-11-28T03:16:25.133Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://www.elementsofai.com/"
         ]
@@ -12703,7 +12703,7 @@
       "first_discovered_at": "2026-11-28T03:16:25.133Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-28T08:29:14.835Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": null,
       "rank": {
         "score": 64.6,
@@ -12719,7 +12719,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -14208,8 +14208,8 @@
         "limits": "Ad-supported free version in browser; no account needed.",
         "registration_required": false,
         "account_required": false,
-        "cost_notes": "Free browser usage with ads; optional paid Premium removes ads.",
-        "region": null,
+        "cost_notes": "Free ad-supported browser editor processing files locally on device; optional Premium removes ads and adds cloud storage.",
+        "region": "Global (browser-local web app)",
         "free_portion": "Full layered raster/vector/PSD browser editor.",
         "upsell": "Optional Photopea Premium subscription removes ads.",
         "evidence_url": "https://www.photopea.com/"
@@ -14236,7 +14236,7 @@
       "event": null,
       "verification": {
         "level": "editorially_curated",
-        "last_verified_at": "2026-11-28T03:16:22.803Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://www.photopea.com/"
         ]
@@ -14244,7 +14244,7 @@
       "first_discovered_at": "2026-11-28T03:16:22.803Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": null,
       "rank": {
         "score": 63.2,
@@ -14263,7 +14263,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -22423,10 +22423,10 @@
       ],
       "access": {
         "class": "free_tier_limited",
-        "limits": "Free tier caps usage at 10,000 characters/month and requires attribution with no commercial license.",
+        "limits": "Free ($0/mo): 10,000 credits/month, 3 Studio projects, attribution required, NO commercial license. Commercial license begins on paid Starter plan ($6/mo standard).",
         "registration_required": true,
         "account_required": true,
-        "cost_notes": "Free tier non-commercial only with attribution; Starter+ plans add commercial license.",
+        "cost_notes": "Free tier is strictly non-commercial with attribution; commercial voiceovers require Starter+ paid subscription.",
         "region": null,
         "free_portion": "10,000 monthly credits in browser TTS studio.",
         "upsell": "Starter, Creator, and Pro paid plans.",
@@ -22454,7 +22454,7 @@
       "event": null,
       "verification": {
         "level": "source_verified",
-        "last_verified_at": "2026-11-29T09:31:15.183Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://elevenlabs.io/",
           "https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform"
@@ -22463,7 +22463,7 @@
       "first_discovered_at": "2026-11-28T03:16:24.140Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-29T09:35:25.307Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": null,
       "rank": {
         "score": 59.2,
@@ -22481,7 +22481,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -23381,11 +23381,11 @@
       ],
       "access": {
         "class": "freemium",
-        "limits": "Free version caps output at 4K 60fps and omits Studio-only neural AI tools; requires download registration.",
+        "limits": "Free desktop version exports up to 4K 60fps with no watermark; DaVinci Resolve Studio (one-time paid) adds Neural Engine AI effects, noise reduction, and 10-bit HDR.",
         "registration_required": true,
         "account_required": false,
         "cost_notes": "Free edition has no watermark or time expiry; DaVinci Resolve Studio is a one-time paid upgrade.",
-        "region": null,
+        "region": "Global (local desktop installer)",
         "free_portion": "Full non-linear editor, Cut, Fusion, Fairlight audio, and primary color grading.",
         "upsell": "DaVinci Resolve Studio ($295 one-time) unlocks multi-GPU, noise reduction, and extra AI effects.",
         "evidence_url": "https://www.blackmagicdesign.com/products/davinciresolve"
@@ -23412,7 +23412,7 @@
       "event": null,
       "verification": {
         "level": "editorially_curated",
-        "last_verified_at": "2026-11-28T03:16:22.790Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://www.blackmagicdesign.com/products/davinciresolve"
         ]
@@ -23420,7 +23420,7 @@
       "first_discovered_at": "2026-11-28T03:16:22.790Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": null,
       "rank": {
         "score": 59,
@@ -23440,7 +23440,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -23771,11 +23771,11 @@
       ],
       "access": {
         "class": "free_tier_limited",
-        "limits": "Free plan includes unlimited static requests/bandwidth, 500 builds/month, and 1 concurrent build.",
+        "limits": "Free tier includes 500 builds/month, 1 concurrent build, 20-minute build timeout, unlimited static requests, and up to 100 custom domains per project.",
         "registration_required": true,
         "account_required": true,
         "cost_notes": "Generous free tier for static sites; custom domain registration billed separately if used.",
-        "region": null,
+        "region": "Global (Cloudflare edge network)",
         "free_portion": "Unlimited static sites and bandwidth on pages.dev subdomains or custom domains.",
         "upsell": "Workers Paid / Pages Pro for higher build concurrency and server Functions.",
         "evidence_url": "https://www.cloudflare.com/products/pages"
@@ -23802,7 +23802,7 @@
       "event": null,
       "verification": {
         "level": "source_verified",
-        "last_verified_at": "2026-11-28T03:16:28.160Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://www.cloudflare.com/products/pages"
         ]
@@ -23810,7 +23810,7 @@
       "first_discovered_at": "2026-11-28T03:16:28.160Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": null,
       "rank": {
         "score": 57.1,
@@ -23826,7 +23826,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -23864,7 +23864,7 @@
       ],
       "access": {
         "class": "free_tier_limited",
-        "limits": "Free plan includes 1 transcription hour/month and 720p watermarked exports on restricted features.",
+        "limits": "Free ($0/mo): 60 media minutes (1 hr)/month per editor; 720p watermarked exports on restricted features. Paid Hobbyist plan unlocks 10 media hours/month and 1080p watermark-free export.",
         "registration_required": true,
         "account_required": true,
         "cost_notes": "Free tier limited to 1 hr/mo transcription; paid plans unlock 1080p/4K and higher limits.",
@@ -23895,7 +23895,7 @@
       "event": null,
       "verification": {
         "level": "source_verified",
-        "last_verified_at": "2026-11-29T09:33:31.404Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://www.descript.com/",
           "https://www.descript.com/terms-storyblocks"
@@ -23904,7 +23904,7 @@
       "first_discovered_at": "2026-11-28T03:16:22.830Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-29T09:35:25.307Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": null,
       "rank": {
         "score": 57.1,
@@ -23920,7 +23920,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -23963,11 +23963,11 @@
       ],
       "access": {
         "class": "free_tier_limited",
-        "limits": "Free GitHub account and public repository required on the free plan. Published sites are capped at 1 GB, with a 100 GB/month soft bandwidth limit.",
+        "limits": "Free for public repositories: 1 GB published site limit, 100 GB/month soft bandwidth limit, 10 builds/hour. Not permitted for e-commerce, commercial transactions, or SaaS hosting.",
         "registration_required": true,
         "account_required": true,
         "cost_notes": "Free for public repositories on github.io.",
-        "region": null,
+        "region": "Global",
         "free_portion": "Static HTTPS hosting directly from GitHub repositories.",
         "upsell": "GitHub Pro for private repository GitHub Pages.",
         "evidence_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
@@ -23994,7 +23994,7 @@
       "event": null,
       "verification": {
         "level": "source_verified",
-        "last_verified_at": "2026-11-28T03:16:28.176Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://pages.github.com/",
           "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
@@ -24003,7 +24003,7 @@
       "first_discovered_at": "2026-11-28T03:16:28.176Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T08:29:14.835Z",
-      "updated_at": "2026-11-29T08:58:16.360Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": null,
       "rank": {
         "score": 57.1,
@@ -24019,7 +24019,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 2,
+      "content_version": 3,
       "safety_flags": []
     },
     {
@@ -24440,11 +24440,11 @@
       ],
       "access": {
         "class": "free_public_with_optional_paid",
-        "limits": "Free desktop software. Install on your own computer; processing uses your hardware. Optional online file storage has separate limits.",
+        "limits": "Unlimited local library storage; 300 MB free Zotero online sync storage. Paid sync tiers: 2 GB ($20/yr), 6 GB ($60/yr), Unlimited ($120/yr).",
         "registration_required": false,
         "account_required": false,
         "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware. Optional online file storage has separate limits.",
-        "region": null,
+        "region": "Global (local app + optional cloud sync)",
         "free_portion": "Free desktop software.",
         "upsell": "Optional paid Zotero Storage: 2 GB $20/yr, 6 GB $60/yr, unlimited $120/yr (300 MB free), per zotero.org/storage on 2026-11-29",
         "evidence_url": "https://www.zotero.org/storage"
@@ -24469,7 +24469,7 @@
       "event": null,
       "verification": {
         "level": "source_verified",
-        "last_verified_at": "2026-11-28T14:28:20.596Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://www.zotero.org/",
           "https://www.zotero.org/support/licensing"
@@ -24478,7 +24478,7 @@
       "first_discovered_at": "2026-11-28T14:28:20.596Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-28T14:39:33.925Z",
-      "updated_at": "2026-11-29T06:44:10.135Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": null,
       "rank": {
         "score": 53.6,
@@ -24494,7 +24494,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 3,
+      "content_version": 4,
       "safety_flags": []
     },
     {
@@ -24626,11 +24626,11 @@
       ],
       "access": {
         "class": "free_tier_limited",
-        "limits": "Free allocation of 10,000 Neurons per day; usage beyond that requires the Workers Paid plan, and further operations fail with an error when a limit is hit. A Cloudflare account is needed.",
+        "limits": "10,000 Neurons/day at no charge, resetting daily at 00:00 UTC. Requires a Cloudflare account. Exceeding the daily allocation fails until reset unless upgraded.",
         "registration_required": true,
         "account_required": true,
-        "cost_notes": "Free up to 10,000 Neurons/day; $0.011 per 1,000 Neurons on Paid.",
-        "region": null,
+        "cost_notes": "Free up to 10,000 Neurons/day; Paid Workers AI billed at $0.011 per 1,000 Neurons.",
+        "region": "Global (Cloudflare edge network)",
         "free_portion": "10,000 Neurons per day on the Workers Free plan.",
         "upsell": "Workers Paid plan for additional Neurons.",
         "evidence_url": "https://developers.cloudflare.com/workers-ai/platform/pricing"
@@ -24655,7 +24655,7 @@
       "event": null,
       "verification": {
         "level": "source_verified",
-        "last_verified_at": "2026-11-29T06:30:00.000Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://developers.cloudflare.com/workers-ai/platform/pricing"
         ]
@@ -24663,7 +24663,7 @@
       "first_discovered_at": "2026-11-29T06:30:00.000Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-29T06:28:44.367Z",
-      "updated_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": null,
       "rank": {
         "score": 56.4,
@@ -24679,7 +24679,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -25028,7 +25028,7 @@
       "event": null,
       "verification": {
         "level": "source_verified",
-        "last_verified_at": "2026-11-29T06:30:00.000Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
           "https://aistudio.google.com/docs/pricing",
           "https://aistudio.google.com/docs/rate-limits"
@@ -25037,7 +25037,7 @@
       "first_discovered_at": "2026-11-29T06:30:00.000Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-29T06:28:44.367Z",
-      "updated_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": null,
       "rank": {
         "score": 56.4,
@@ -25053,7 +25053,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -25347,7 +25347,7 @@
       "slug": "openrouter-free-models",
       "title": "OpenRouter — free model variants (:free)",
       "summary": "OpenRouter lists models whose ID ends in ':free'. Docs state 20 requests per minute and 50 or 1,000 requests per day depending on credits ever purchased. On 2026-11-29 the public models API listed 10 ':free' IDs, while the pricing page said '25+ free models'; check the live list.",
-      "canonical_url": "https://openrouter.ai/docs/api-reference/limits",
+      "canonical_url": "https://openrouter.ai/docs/api_reference/limits",
       "source_id": "openrouter",
       "contributor": {
         "name": "OpenRouter",
@@ -25386,7 +25386,7 @@
         "region": null,
         "free_portion": "Models whose ID ends in :free.",
         "upsell": "Paid models and higher limits by purchasing credits.",
-        "evidence_url": "https://openrouter.ai/docs/api-reference/limits"
+        "evidence_url": "https://openrouter.ai/docs/api_reference/limits"
       },
       "license": {
         "spdx": null,
@@ -25408,9 +25408,9 @@
       "event": null,
       "verification": {
         "level": "source_verified",
-        "last_verified_at": "2026-11-29T06:30:00.000Z",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
         "evidence_urls": [
-          "https://openrouter.ai/docs/api-reference/limits",
+          "https://openrouter.ai/docs/api_reference/limits",
           "https://openrouter.ai/pricing",
           "https://openrouter.ai/api/v1/models"
         ]
@@ -25418,7 +25418,7 @@
       "first_discovered_at": "2026-11-29T06:30:00.000Z",
       "upstream_updated_at": null,
       "first_published_at": "2026-11-29T06:28:44.367Z",
-      "updated_at": "2026-11-29T06:28:44.367Z",
+      "updated_at": "2026-12-20T05:47:19.133Z",
       "metrics": null,
       "rank": {
         "score": 56.4,
@@ -25434,7 +25434,7 @@
       },
       "status": "active",
       "suppressed": false,
-      "content_version": 1,
+      "content_version": 2,
       "safety_flags": []
     },
     {
@@ -27437,6 +27437,571 @@
       "suppressed": false,
       "content_version": 1,
       "safety_flags": []
+    },
+    {
+      "stable_id": "github:excalidraw/excalidraw",
+      "slug": "excalidraw",
+      "title": "Excalidraw",
+      "summary": "MIT-licensed browser-local hand-drawn diagram and wireframe whiteboard with zero signup, no watermark, and direct PNG/SVG export.",
+      "canonical_url": "https://github.com/excalidraw/excalidraw",
+      "source_id": "github_api",
+      "contributor": {
+        "name": "excalidraw",
+        "url": "https://github.com/excalidraw"
+      },
+      "resource_type": "tool",
+      "journeys": [
+        "create",
+        "build",
+        "earn"
+      ],
+      "categories": [
+        "design",
+        "productivity"
+      ],
+      "tags": [
+        "diagrams",
+        "whiteboard",
+        "wireframes",
+        "svg",
+        "png",
+        "no-signup",
+        "mit",
+        "phone-friendly"
+      ],
+      "use_cases": [
+        "Sketch system architectures, client workflows, and slide visuals locally in the browser",
+        "Export clean transparent PNG or SVG diagrams without watermarks or sign-in"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "creators",
+        "developers",
+        "freelancers",
+        "students"
+      ],
+      "access": {
+        "class": "osi_open_source",
+        "limits": "Core open-source browser whiteboard at excalidraw.com is free with no account; optional hosted Excalidraw+ workspace is paid.",
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "Free in browser or self-hosted under MIT; paid Excalidraw+ adds cloud teams/folders.",
+        "region": "Global (browser-local and open-source)",
+        "free_portion": "Unlimited local canvas editing and PNG/SVG/.excalidraw export without login.",
+        "upsell": "Optional Excalidraw+ hosted cloud workspace.",
+        "evidence_url": "https://github.com/excalidraw/excalidraw/blob/master/LICENSE"
+      },
+      "license": {
+        "spdx": "MIT",
+        "code": "MIT",
+        "weights": null,
+        "content": null,
+        "commercial_use": "allowed",
+        "evidence_url": "https://github.com/excalidraw/excalidraw/blob/master/LICENSE"
+      },
+      "requirements": {
+        "os": [
+          "web",
+          "android",
+          "ios",
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "hardware": "Any modern phone or laptop browser",
+        "gpu_required": false,
+        "phone_friendly": true,
+        "setup": "web_browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
+        "evidence_urls": [
+          "https://github.com/excalidraw/excalidraw",
+          "https://github.com/excalidraw/excalidraw/blob/master/LICENSE"
+        ]
+      },
+      "first_discovered_at": "2026-12-20T05:40:15.000Z",
+      "upstream_updated_at": "2026-12-19T14:43:49Z",
+      "first_published_at": "2026-12-20T05:47:14.382Z",
+      "updated_at": "2026-12-20T05:47:14.382Z",
+      "metrics": {
+        "github_stars": 137698,
+        "forks": 16682,
+        "archived": false,
+        "last_push_at": "2026-12-19T14:43:49Z",
+        "momentum_score": null,
+        "momentum_window_days": null
+      },
+      "rank": {
+        "score": 84.3,
+        "reasons": [
+          "Quality rubric 89/100",
+          "Verification level: source_verified",
+          "Updated within 30 days",
+          "Permanent/open access (osi_open_source)"
+        ]
+      },
+      "related": {
+        "kits": [
+          "ai-powered-va-workflow"
+        ],
+        "tracks": [],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "github:OpenRefine/OpenRefine",
+      "slug": "openrefine",
+      "title": "OpenRefine",
+      "summary": "BSD-3-Clause local desktop workbench for cleaning messy spreadsheets, clustering near-duplicate labels, and exporting repeatable CSV/JSON transformations without cloud uploads.",
+      "canonical_url": "https://github.com/OpenRefine/OpenRefine",
+      "source_id": "github_api",
+      "contributor": {
+        "name": "OpenRefine",
+        "url": "https://github.com/OpenRefine"
+      },
+      "resource_type": "tool",
+      "journeys": [
+        "earn",
+        "build"
+      ],
+      "categories": [
+        "data-cleaning",
+        "productivity"
+      ],
+      "tags": [
+        "spreadsheets",
+        "csv",
+        "data-cleaning",
+        "offline",
+        "no-upload",
+        "bsd-3-clause"
+      ],
+      "use_cases": [
+        "Clean messy client CSV/Excel exports locally with reproducible JSON operation history",
+        "Deduplicate inconsistent names, currencies, and dates without uploading client sheets"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "freelancers",
+        "va",
+        "analysts",
+        "researchers"
+      ],
+      "access": {
+        "class": "osi_open_source",
+        "limits": "Free local desktop app with no row paywalls or account requirement; bounded only by local RAM.",
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "No software fee; runs locally on desktop browser UI via localhost.",
+        "region": "Global (local open-source software)",
+        "free_portion": "Full BSD-3-Clause data cleaning, faceting, clustering, and operation-history replay.",
+        "upsell": null,
+        "evidence_url": "https://github.com/OpenRefine/OpenRefine/blob/master/LICENSE.txt"
+      },
+      "license": {
+        "spdx": "BSD-3-Clause",
+        "code": "BSD-3-Clause",
+        "weights": null,
+        "content": null,
+        "commercial_use": "allowed",
+        "evidence_url": "https://github.com/OpenRefine/OpenRefine/blob/master/LICENSE.txt"
+      },
+      "requirements": {
+        "os": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "hardware": "Standard laptop/desktop (4–8 GB RAM)",
+        "gpu_required": false,
+        "phone_friendly": false,
+        "setup": "desktop_installer"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
+        "evidence_urls": [
+          "https://github.com/OpenRefine/OpenRefine",
+          "https://github.com/OpenRefine/OpenRefine/blob/master/LICENSE.txt"
+        ]
+      },
+      "first_discovered_at": "2026-12-20T05:40:15.000Z",
+      "upstream_updated_at": "2026-12-18T19:32:56Z",
+      "first_published_at": "2026-12-20T05:47:14.382Z",
+      "updated_at": "2026-12-20T05:47:14.382Z",
+      "metrics": {
+        "github_stars": 12243,
+        "forks": 2243,
+        "archived": false,
+        "last_push_at": "2026-12-18T19:32:56Z",
+        "momentum_score": null,
+        "momentum_window_days": null
+      },
+      "rank": {
+        "score": 82.2,
+        "reasons": [
+          "Quality rubric 86/100",
+          "Verification level: source_verified",
+          "Updated within 30 days",
+          "Permanent/open access (osi_open_source)"
+        ]
+      },
+      "related": {
+        "kits": [
+          "ai-powered-va-workflow"
+        ],
+        "tracks": [
+          "practical-ai-for-va"
+        ],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "github:SubtitleEdit/subtitleedit",
+      "slug": "subtitle-edit",
+      "title": "Subtitle Edit",
+      "summary": "MIT-licensed desktop subtitle editor with waveform sync, SRT/VTT export, and offline Whisper or Vosk speech-to-text caption generation.",
+      "canonical_url": "https://github.com/SubtitleEdit/subtitleedit",
+      "source_id": "github_api",
+      "contributor": {
+        "name": "SubtitleEdit",
+        "url": "https://github.com/SubtitleEdit"
+      },
+      "resource_type": "tool",
+      "journeys": [
+        "create",
+        "earn"
+      ],
+      "categories": [
+        "transcription",
+        "video-editing",
+        "offline-ai"
+      ],
+      "tags": [
+        "subtitles",
+        "srt",
+        "vtt",
+        "captions",
+        "whisper",
+        "offline",
+        "mit"
+      ],
+      "use_cases": [
+        "Generate and sync SRT/VTT captions offline without watermarks",
+        "Fix subtitle timing, line length, and mixed English/Tagalog names before export"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "creators",
+        "freelancers",
+        "educators",
+        "filmmakers"
+      ],
+      "access": {
+        "class": "osi_open_source",
+        "limits": "Free open-source desktop editor; offline Whisper models download locally with zero export watermark or minute caps.",
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "No software fee; runs on local PC hardware (CPU supported, GPU optional for faster Whisper inference).",
+        "region": "Global (local open-source software)",
+        "free_portion": "Full MIT-licensed subtitle editor, waveform sync, SRT/VTT/ASS export, and local speech-to-text engines.",
+        "upsell": null,
+        "evidence_url": "https://github.com/SubtitleEdit/subtitleedit/blob/main/LICENSE.txt"
+      },
+      "license": {
+        "spdx": "MIT",
+        "code": "MIT",
+        "weights": null,
+        "content": null,
+        "commercial_use": "allowed",
+        "evidence_url": "https://github.com/SubtitleEdit/subtitleedit/blob/main/LICENSE.txt"
+      },
+      "requirements": {
+        "os": [
+          "windows",
+          "linux"
+        ],
+        "hardware": "Standard PC (4–8 GB RAM; GPU optional)",
+        "gpu_required": false,
+        "phone_friendly": false,
+        "setup": "desktop_installer"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
+        "evidence_urls": [
+          "https://github.com/SubtitleEdit/subtitleedit",
+          "https://github.com/SubtitleEdit/subtitleedit/blob/main/LICENSE.txt"
+        ]
+      },
+      "first_discovered_at": "2026-12-20T05:40:15.000Z",
+      "upstream_updated_at": "2026-12-20T04:34:06Z",
+      "first_published_at": "2026-12-20T05:47:14.382Z",
+      "updated_at": "2026-12-20T05:47:14.382Z",
+      "metrics": {
+        "github_stars": 15387,
+        "forks": 1443,
+        "archived": false,
+        "last_push_at": "2026-12-20T04:34:06Z",
+        "momentum_score": null,
+        "momentum_window_days": null
+      },
+      "rank": {
+        "score": 82.2,
+        "reasons": [
+          "Quality rubric 86/100",
+          "Verification level: source_verified",
+          "Updated within 30 days",
+          "Permanent/open access (osi_open_source)"
+        ]
+      },
+      "related": {
+        "kits": [
+          "ai-filmmaking-on-a-budget"
+        ],
+        "tracks": [
+          "ai-filmmaking"
+        ],
+        "lab": [
+          "caption-validator"
+        ]
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "github:tesseract-ocr/tesseract",
+      "slug": "tesseract-ocr",
+      "title": "Tesseract OCR",
+      "summary": "Apache-2.0 open-source offline OCR engine supporting 100+ languages (including English and Tagalog traineddata) for local scanned image and PDF text extraction with zero uploads.",
+      "canonical_url": "https://github.com/tesseract-ocr/tesseract",
+      "source_id": "github_api",
+      "contributor": {
+        "name": "tesseract-ocr",
+        "url": "https://github.com/tesseract-ocr"
+      },
+      "resource_type": "tool",
+      "journeys": [
+        "build",
+        "earn"
+      ],
+      "categories": [
+        "offline-ai",
+        "document-tools"
+      ],
+      "tags": [
+        "ocr",
+        "pdf",
+        "scanned-pdf",
+        "offline",
+        "no-upload",
+        "apache-2.0",
+        "tagalog"
+      ],
+      "use_cases": [
+        "Extract text from scanned PDFs and receipts locally without uploading confidential client files",
+        "Batch OCR documents offline in English or Tagalog on CPU"
+      ],
+      "skill_level": "intermediate",
+      "audience": [
+        "freelancers",
+        "developers",
+        "researchers",
+        "va"
+      ],
+      "access": {
+        "class": "osi_open_source",
+        "limits": "No page caps, no account, and no cloud upload; runs locally on CPU.",
+        "registration_required": false,
+        "account_required": false,
+        "cost_notes": "No software fee; runs locally on user hardware.",
+        "region": "Global (local open-source software)",
+        "free_portion": "Complete Apache-2.0 OCR engine and open language traineddata packs.",
+        "upsell": null,
+        "evidence_url": "https://github.com/tesseract-ocr/tesseract/blob/main/LICENSE"
+      },
+      "license": {
+        "spdx": "Apache-2.0",
+        "code": "Apache-2.0",
+        "weights": "Apache-2.0 (tessdata language models)",
+        "content": null,
+        "commercial_use": "allowed",
+        "evidence_url": "https://github.com/tesseract-ocr/tesseract/blob/main/LICENSE"
+      },
+      "requirements": {
+        "os": [
+          "linux",
+          "macos",
+          "windows"
+        ],
+        "hardware": "Standard CPU laptop/desktop (4 GB RAM)",
+        "gpu_required": false,
+        "phone_friendly": false,
+        "setup": "local_cli"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
+        "evidence_urls": [
+          "https://github.com/tesseract-ocr/tesseract",
+          "https://github.com/tesseract-ocr/tesseract/blob/main/LICENSE"
+        ]
+      },
+      "first_discovered_at": "2026-12-20T05:40:15.000Z",
+      "upstream_updated_at": "2026-12-19T18:45:04Z",
+      "first_published_at": "2026-12-20T05:47:14.382Z",
+      "updated_at": "2026-12-20T05:47:14.382Z",
+      "metrics": {
+        "github_stars": 77988,
+        "forks": 10963,
+        "archived": false,
+        "last_push_at": "2026-12-19T18:45:04Z",
+        "momentum_score": null,
+        "momentum_window_days": null
+      },
+      "rank": {
+        "score": 82.2,
+        "reasons": [
+          "Quality rubric 86/100",
+          "Verification level: source_verified",
+          "Updated within 30 days",
+          "Permanent/open access (osi_open_source)"
+        ]
+      },
+      "related": {
+        "kits": [
+          "ai-powered-va-workflow"
+        ],
+        "tracks": [
+          "practical-ai-for-va"
+        ],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
+    },
+    {
+      "stable_id": "curated:upou-model",
+      "slug": "upou-model",
+      "title": "UPOU MODeL (UP Open University MOOCs)",
+      "summary": "Official Massive Open Online Course platform of the University of the Philippines Open University offering free, self-paced Open Educational Resources courses in educational media, technology, and digital skills.",
+      "canonical_url": "https://model.upou.edu.ph/",
+      "source_id": "upou_model",
+      "contributor": {
+        "name": "University of the Philippines Open University",
+        "url": "https://model.upou.edu.ph/"
+      },
+      "resource_type": "public_course",
+      "journeys": [
+        "learn",
+        "earn"
+      ],
+      "categories": [
+        "filipino-learning",
+        "education"
+      ],
+      "tags": [
+        "philippines",
+        "upou",
+        "mooc",
+        "free-course",
+        "oer",
+        "certificate",
+        "phone-friendly"
+      ],
+      "use_cases": [
+        "Complete free self-paced Philippine public university courses in digital literacy and media production",
+        "Earn verifiable UPOU MODeL MOOC e-certificates where offered on eligible courses"
+      ],
+      "skill_level": "beginner",
+      "audience": [
+        "filipino-learners",
+        "students",
+        "educators",
+        "freelancers"
+      ],
+      "access": {
+        "class": "free_hosted_no_expiry",
+        "limits": "Free account registration required to enroll in MOOCs; individual course schedules and certificate eligibility vary by offering.",
+        "registration_required": true,
+        "account_required": true,
+        "cost_notes": "Free self-paced MOOC enrollment using Open Educational Resources; confirm per-course e-certificate criteria on the course page.",
+        "region": "Global (Philippines-hosted by UP Open University)",
+        "free_portion": "Open self-paced MOOC lessons and OER materials on UPOU MODeL.",
+        "upsell": null,
+        "evidence_url": "https://model.upou.edu.ph/"
+      },
+      "license": {
+        "spdx": null,
+        "code": null,
+        "weights": null,
+        "content": "UPOU MOOCs use Open Educational Resources (OERs); individual course reuse licenses vary per course page.",
+        "commercial_use": "unknown",
+        "evidence_url": "https://model.upou.edu.ph/"
+      },
+      "requirements": {
+        "os": [
+          "web",
+          "android",
+          "ios"
+        ],
+        "hardware": "Any modern phone or laptop browser",
+        "gpu_required": false,
+        "phone_friendly": true,
+        "setup": "web_browser"
+      },
+      "event": null,
+      "verification": {
+        "level": "source_verified",
+        "last_verified_at": "2026-12-20T05:40:15.000Z",
+        "evidence_urls": [
+          "https://model.upou.edu.ph/"
+        ]
+      },
+      "first_discovered_at": "2026-12-20T05:40:15.000Z",
+      "upstream_updated_at": null,
+      "first_published_at": "2026-12-20T05:47:14.382Z",
+      "updated_at": "2026-12-20T05:47:14.382Z",
+      "metrics": null,
+      "rank": {
+        "score": 65.2,
+        "reasons": [
+          "Quality rubric 76/100",
+          "Verification level: source_verified",
+          "Permanent/open access (free_hosted_no_expiry)"
+        ]
+      },
+      "related": {
+        "kits": [
+          "filipino-starter-path"
+        ],
+        "tracks": [
+          "practical-ai-for-va"
+        ],
+        "lab": []
+      },
+      "status": "active",
+      "suppressed": false,
+      "content_version": 1,
+      "safety_flags": []
     }
   ],
   "unavailable": [
@@ -27450,6 +28015,168 @@
     }
   ],
   "changes": [
+    {
+      "stable_id": "github:excalidraw/excalidraw",
+      "action": "published",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "github:OpenRefine/OpenRefine",
+      "action": "published",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "github:SubtitleEdit/subtitleedit",
+      "action": "published",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "github:tesseract-ocr/tesseract",
+      "action": "published",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "curated:upou-model",
+      "action": "published",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "github:KDE/kdenlive",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "github:SYSTRAN/faster-whisper",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "github:activepieces/activepieces",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "github:audacity/audacity",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "github:ggml-org/llama.cpp",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "github:ollama/ollama",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "github:Comfy-Org/ComfyUI",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "github:ggml-org/whisper.cpp",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "github:anthropics/prompt-eng-interactive-tutorial",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "github:n8n-io/n8n",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "curated:cs50-ai",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "curated:elements-of-ai",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "curated:photopea",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "curated:elevenlabs",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "curated:davinci-resolve-free",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "curated:descript",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "curated:github-pages",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "curated:cloudflare-pages",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "curated:cloudflare-workers-ai-free-tier",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "curated:gemini-api-free-tier",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "curated:openrouter-free-models",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    {
+      "stable_id": "curated:zotero",
+      "action": "updated",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
     {
       "stable_id": "curated:invoice-generator",
       "action": "published",

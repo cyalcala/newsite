@@ -1,0 +1,958 @@
+{
+  "evaluated_at": "2026-12-20T06:20:01.613Z",
+  "catalog_size_1x": 282,
+  "catalog_size_10x_in_memory": 2820,
+  "tuning": {
+    "total_queries": 42,
+    "answerable_denominator": 35,
+    "top3_useful_hits": 35,
+    "top3_useful_rate_pct": 100,
+    "unanswerable_denominator": 6,
+    "correct_abstentions": 6,
+    "abstention_rate_pct": 100,
+    "meta_route_hits": "1/1",
+    "hard_constraint_violations": 0,
+    "coverage_pct": 85.7,
+    "failed_ids": []
+  },
+  "holdout": {
+    "total_queries": 22,
+    "answerable_denominator": 18,
+    "top3_useful_hits": 18,
+    "top3_useful_rate_pct": 100,
+    "unanswerable_denominator": 3,
+    "correct_abstentions": 3,
+    "abstention_rate_pct": 100,
+    "meta_route_hits": "1/1",
+    "hard_constraint_violations": 0,
+    "coverage_pct": 86.4,
+    "failed_ids": []
+  },
+  "overall": {
+    "total_queries": 64,
+    "answerable_denominator": 53,
+    "top3_useful_hits": 53,
+    "top3_useful_rate_pct": 100,
+    "unanswerable_denominator": 9,
+    "correct_abstentions": 9,
+    "abstention_rate_pct": 100,
+    "meta_route_hits": "2/2",
+    "hard_constraint_violations": 0,
+    "coverage_pct": 85.9,
+    "failed_ids": []
+  },
+  "latency_ms": {
+    "catalog_1x": {
+      "p50": 3.07,
+      "p95": 6.48,
+      "max": 15.17
+    },
+    "catalog_10x": {
+      "p50": 27.65,
+      "p95": 43.59,
+      "max": 50.71
+    }
+  },
+  "details": [
+    {
+      "id": "Q01",
+      "split": "tuning",
+      "query": "Pang subtitle sa Tagalog video, libre, walang watermark, phone lang",
+      "expect_mode": "abstained",
+      "actual_mode": "abstained",
+      "top3": [],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q02",
+      "split": "tuning",
+      "query": "Remove background on Android, transparent PNG, no signup",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:excalidraw/excalidraw",
+        "curated:photopea"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q03",
+      "split": "tuning",
+      "query": "I need a voiceover for a paying client, Filipino language, no card",
+      "expect_mode": "abstained",
+      "actual_mode": "abstained",
+      "top3": [],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q04",
+      "split": "tuning",
+      "query": "Free OCR for a scanned PDF, walang upload",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:tesseract-ocr/tesseract"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q05",
+      "split": "tuning",
+      "query": "Transcribe a one-hour meeting and download SRT",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:SYSTRAN/faster-whisper",
+        "github:ggml-org/whisper.cpp",
+        "github:mltframework/shotcut"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q06",
+      "split": "tuning",
+      "query": "Summarize a public 80-page PDF with page references",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:Mintplex-Labs/anything-llm",
+        "github:tesseract-ocr/tesseract",
+        "curated:google-ai-studio"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q07",
+      "split": "tuning",
+      "query": "Clean a noisy podcast without sending it to a server",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:audacity/audacity",
+        "github:FFmpeg/FFmpeg",
+        "github:SYSTRAN/faster-whisper"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q08",
+      "split": "tuning",
+      "query": "AI coding assistant for an old laptop, no paid API",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:continuedev/continue",
+        "github:ggml-org/llama.cpp",
+        "github:ollama/ollama"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q09",
+      "split": "tuning",
+      "query": "Create a portfolio website without buying a domain",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "curated:cloudflare-pages",
+        "curated:pexels",
+        "curated:github-pages"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q10",
+      "split": "tuning",
+      "query": "Course with a free certificate, not just free lessons",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "curated:cs50-ai",
+        "curated:elements-of-ai",
+        "curated:kaggle-learn"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q11",
+      "split": "tuning",
+      "query": "Run an open model on 8 GB RAM without a GPU",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:continuedev/continue",
+        "github:ggml-org/llama.cpp",
+        "github:Mintplex-Labs/anything-llm"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q12",
+      "split": "tuning",
+      "query": "Find a reusable automation template with no paid connector",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:activepieces/activepieces",
+        "github:n8n-io/n8n",
+        "curated:cloudflare-workers-ai-free-tier"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q13",
+      "split": "tuning",
+      "query": "What changed this week for the tools I saved?",
+      "expect_mode": "saved_changes_route",
+      "actual_mode": "saved_changes_route",
+      "top3": [],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": [
+        "Showing your saved-item change tracker and River Signal feed."
+      ]
+    },
+    {
+      "id": "Q14",
+      "split": "tuning",
+      "query": "Which free video editor still exports 1080p without a logo?",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:mltframework/shotcut",
+        "github:KDE/kdenlive",
+        "github:FFmpeg/FFmpeg"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q15",
+      "split": "tuning",
+      "query": "Turn client notes into a proposal without uploading the notes",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:Mintplex-Labs/anything-llm",
+        "github:excalidraw/excalidraw",
+        "curated:libreoffice"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q16",
+      "split": "tuning",
+      "query": "Gumawa ng product poster sa cellphone para sa kliyente",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:excalidraw/excalidraw",
+        "curated:pexels"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q17",
+      "split": "tuning",
+      "query": "offline srt subtitles for Tagalog video no watermark",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:ggml-org/whisper.cpp",
+        "github:SubtitleEdit/subtitleedit",
+        "github:SYSTRAN/faster-whisper"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q18",
+      "split": "tuning",
+      "query": "clean messy csv spreadsheet walang upload commercial client",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:OpenRefine/OpenRefine",
+        "curated:libreoffice"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q19",
+      "split": "tuning",
+      "query": "draw client workflow diagram on phone no signup commercial use",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:excalidraw/excalidraw",
+        "curated:pexels"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q20",
+      "split": "tuning",
+      "query": "vector logo poster design offline for paying client",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "curated:gimp",
+        "curated:inkscape",
+        "github:excalidraw/excalidraw"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q21",
+      "split": "tuning",
+      "query": "commercial portfolio hosting without buying a domain",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "curated:cloudflare-pages",
+        "curated:pexels"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q22",
+      "split": "tuning",
+      "query": "free forever video editor without watermark commercial use",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:mltframework/shotcut",
+        "github:SubtitleEdit/subtitleedit",
+        "github:KDE/kdenlive"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": [
+        "\"Free forever\" is not a binding provider guarantee. Showing recurring free access with no published end date."
+      ]
+    },
+    {
+      "id": "Q23",
+      "split": "tuning",
+      "query": "ai-only local llm cpu only walang upload",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:ggml-org/llama.cpp",
+        "github:Mintplex-Labs/anything-llm",
+        "github:ollama/ollama"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q24",
+      "split": "tuning",
+      "query": "free stock video b-roll commercial use no signup",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:KDE/kdenlive",
+        "github:mltframework/shotcut",
+        "github:FFmpeg/FFmpeg"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q25",
+      "split": "tuning",
+      "query": "commercial automation workflow self-hosted no card",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:activepieces/activepieces"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q26",
+      "split": "tuning",
+      "query": "organize research pdfs offline no signup",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:tesseract-ocr/tesseract",
+        "curated:zotero",
+        "curated:libreoffice"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q27",
+      "split": "tuning",
+      "query": "freelance contract template no card phone",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:excalidraw/excalidraw",
+        "curated:freelancers-union-contract-creator",
+        "curated:google-ai-studio"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q28",
+      "split": "tuning",
+      "query": "free ai course on android with free certificate",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "curated:elements-of-ai",
+        "curated:kaggle-learn"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q29",
+      "split": "tuning",
+      "query": "run comfyui on android phone offline",
+      "expect_mode": "abstained",
+      "actual_mode": "abstained",
+      "top3": [],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q30",
+      "split": "tuning",
+      "query": "ocr scanned pdf on android phone walang upload",
+      "expect_mode": "abstained",
+      "actual_mode": "abstained",
+      "top3": [],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q31",
+      "split": "tuning",
+      "query": "elevenlabs commercial voiceover no card",
+      "expect_mode": "abstained",
+      "actual_mode": "abstained",
+      "top3": [],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q32",
+      "split": "tuning",
+      "query": "subtitl transript wav audio offline no watermark",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:ggml-org/whisper.cpp",
+        "github:SubtitleEdit/subtitleedit",
+        "github:audacity/audacity"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q33",
+      "split": "tuning",
+      "query": "voiceover tts offline cpu only commercial use",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:OHF-Voice/piper1-gpl"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q34",
+      "split": "tuning",
+      "query": "clean podcats audio offline no signup",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:audacity/audacity",
+        "github:FFmpeg/FFmpeg",
+        "github:SYSTRAN/faster-whisper"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q35",
+      "split": "tuning",
+      "query": "summarize pdf offline without sending to a server",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:Mintplex-Labs/anything-llm",
+        "github:tesseract-ocr/tesseract",
+        "curated:libreoffice"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q36",
+      "split": "tuning",
+      "query": "free philippines university mooc online course",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "curated:upou-model",
+        "curated:elements-of-ai",
+        "curated:cs50-ai"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q37",
+      "split": "tuning",
+      "query": "burn srt subtitles into mp4 video locally walang watermark",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:mltframework/shotcut",
+        "github:SubtitleEdit/subtitleedit",
+        "github:ggml-org/whisper.cpp"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q38",
+      "split": "tuning",
+      "query": "remove backround transparent png offline commercial use",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "curated:gimp",
+        "github:excalidraw/excalidraw",
+        "curated:inkscape"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q39",
+      "split": "tuning",
+      "query": "free llm api no credit card no gpu",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:continuedev/continue",
+        "github:ggml-org/llama.cpp",
+        "github:ollama/ollama"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q40",
+      "split": "tuning",
+      "query": "ai video generation offline on 8 gb ram without a gpu on android",
+      "expect_mode": "abstained",
+      "actual_mode": "abstained",
+      "top3": [],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q41",
+      "split": "tuning",
+      "query": "open source office suite for client proposals offline",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "curated:libreoffice",
+        "github:excalidraw/excalidraw",
+        "github:Mintplex-Labs/anything-llm"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q42",
+      "split": "tuning",
+      "query": "free coding course with certificate no card",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "curated:cs50-ai",
+        "curated:elements-of-ai",
+        "curated:kaggle-learn"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q43",
+      "split": "holdout",
+      "query": "walang watermark video editor para sa kliyente offline",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:mltframework/shotcut",
+        "github:SubtitleEdit/subtitleedit",
+        "github:KDE/kdenlive"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q44",
+      "split": "holdout",
+      "query": "extract text from scanned pdf in tagalog no upload",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:tesseract-ocr/tesseract"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q45",
+      "split": "holdout",
+      "query": "denoise voice recording locally on modest laptop without gpu",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:audacity/audacity",
+        "github:FFmpeg/FFmpeg",
+        "github:OHF-Voice/piper1-gpl"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q46",
+      "split": "holdout",
+      "query": "make srt captions for tagalog video on laptop without watermark",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:ggml-org/whisper.cpp",
+        "github:SubtitleEdit/subtitleedit",
+        "github:SYSTRAN/faster-whisper"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q47",
+      "split": "holdout",
+      "query": "deploy static portfolio site for client without buying a domain",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "curated:cloudflare-pages",
+        "curated:pexels"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q48",
+      "split": "holdout",
+      "query": "deduplicate messy excel csv client sheet offline no signup",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:OpenRefine/OpenRefine",
+        "curated:libreoffice"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q49",
+      "split": "holdout",
+      "query": "run gguf model on cpu only no account",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:ggml-org/llama.cpp",
+        "github:Mintplex-Labs/anything-llm",
+        "github:ollama/ollama"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q50",
+      "split": "holdout",
+      "query": "sketch architecture diagram in browser no signup transparent png",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:excalidraw/excalidraw",
+        "curated:gimp",
+        "curated:inkscape"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q51",
+      "split": "holdout",
+      "query": "free ai certificate course on mobile phone no card",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "curated:elements-of-ai",
+        "curated:kaggle-learn"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q52",
+      "split": "holdout",
+      "query": "code autocomplete in vs code without paid api no gpu",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:continuedev/continue",
+        "github:ggml-org/llama.cpp",
+        "github:ollama/ollama"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q53",
+      "split": "holdout",
+      "query": "summarize confidential client pdf without uploading to server",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:Mintplex-Labs/anything-llm",
+        "github:tesseract-ocr/tesseract",
+        "curated:libreoffice"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q54",
+      "split": "holdout",
+      "query": "self hosted open source automation no paid connector commercial",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:activepieces/activepieces"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q55",
+      "split": "holdout",
+      "query": "free voiceover in tagalog on phone only commercial use no signup",
+      "expect_mode": "abstained",
+      "actual_mode": "abstained",
+      "top3": [],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q56",
+      "split": "holdout",
+      "query": "transcribe 1 hour meeting on android phone offline export srt",
+      "expect_mode": "abstained",
+      "actual_mode": "abstained",
+      "top3": [],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q57",
+      "split": "holdout",
+      "query": "make print poster on laptop offline no watermark for client",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "curated:inkscape",
+        "curated:gimp",
+        "github:excalidraw/excalidraw"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q58",
+      "split": "holdout",
+      "query": "anong nagbago sa saved tools ko this week",
+      "expect_mode": "saved_changes_route",
+      "actual_mode": "saved_changes_route",
+      "top3": [],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": [
+        "Showing your saved-item change tracker and River Signal feed."
+      ]
+    },
+    {
+      "id": "Q59",
+      "split": "holdout",
+      "query": "harvard ai course with free certifcate",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "curated:cs50-ai"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q60",
+      "split": "holdout",
+      "query": "run neural voiceover locally without gpu walang upload",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:OHF-Voice/piper1-gpl"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q61",
+      "split": "holdout",
+      "query": "free bibliography pdf manager offline no card",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:tesseract-ocr/tesseract",
+        "curated:zotero",
+        "curated:libreoffice"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q62",
+      "split": "holdout",
+      "query": "free forever spreadsheet cleanup without upload",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:OpenRefine/OpenRefine",
+        "curated:libreoffice"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": [
+        "\"Free forever\" is not a binding provider guarantee. Showing recurring free access with no published end date."
+      ]
+    },
+    {
+      "id": "Q63",
+      "split": "holdout",
+      "query": "ai-only coding assistant offline on android phone no signup",
+      "expect_mode": "abstained",
+      "actual_mode": "abstained",
+      "top3": [],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    },
+    {
+      "id": "Q64",
+      "split": "holdout",
+      "query": "convert audio to wav and clean noise offline commercial",
+      "expect_mode": "confirmed_matches",
+      "actual_mode": "confirmed_matches",
+      "top3": [
+        "github:audacity/audacity",
+        "github:FFmpeg/FFmpeg",
+        "github:OHF-Voice/piper1-gpl"
+      ],
+      "disqualifier_hits": [],
+      "passed": true,
+      "notices": []
+    }
+  ]
+}

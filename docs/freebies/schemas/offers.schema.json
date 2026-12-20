@@ -1,0 +1,257 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cyrusalcala.com/freebies/schemas/offers.schema.json",
+  "title": "AI Freebies River Evidence-Backed Offer Layer",
+  "description": "Structured per-product/plan/region/platform/task free-access evidence layer with explicit unknowns and positive-proof assertions.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "updated_at", "offers"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "updated_at": { "type": "string", "format": "date-time" },
+    "offers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "offer_id",
+          "stable_id",
+          "plan",
+          "region",
+          "platform",
+          "task_families",
+          "domain_class",
+          "start_gates",
+          "zero_payment_output",
+          "allowance",
+          "export",
+          "localization",
+          "device",
+          "privacy",
+          "rights",
+          "assertions"
+        ],
+        "properties": {
+          "offer_id": { "type": "string", "minLength": 3, "maxLength": 160 },
+          "stable_id": { "type": "string", "minLength": 3, "maxLength": 200 },
+          "plan": { "type": "string", "minLength": 1, "maxLength": 80 },
+          "region": { "type": ["string", "null"], "maxLength": 120 },
+          "platform": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "minLength": 1, "maxLength": 40 }
+          },
+          "task_families": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "minLength": 1, "maxLength": 60 }
+          },
+          "domain_class": {
+            "type": "string",
+            "enum": ["ai_native", "ai_workflow_companion", "ordinary_utility", "learning_material"]
+          },
+          "action_verb": {
+            "type": "string",
+            "enum": ["Try in River", "Open provider", "Download from source", "Read guide"]
+          },
+          "start_gates": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "no_account",
+              "no_card",
+              "no_phone_verification",
+              "no_api_key",
+              "no_application",
+              "no_institutional_email"
+            ],
+            "properties": {
+              "no_account": { "type": ["boolean", "null"] },
+              "no_card": { "type": ["boolean", "null"] },
+              "no_phone_verification": { "type": ["boolean", "null"] },
+              "no_api_key": { "type": ["boolean", "null"] },
+              "no_application": { "type": ["boolean", "null"] },
+              "no_institutional_email": { "type": ["boolean", "null"] }
+            }
+          },
+          "zero_payment_output": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["summary", "first_paywall", "stages"],
+            "properties": {
+              "summary": { "type": "string", "minLength": 1, "maxLength": 360 },
+              "first_paywall": { "type": ["string", "null"], "maxLength": 320 },
+              "stages": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["preview", "generate", "save", "download", "commercial_delivery"],
+                "properties": {
+                  "preview": { "type": ["boolean", "null"] },
+                  "generate": { "type": ["boolean", "null"] },
+                  "save": { "type": ["boolean", "null"] },
+                  "download": { "type": ["boolean", "null"] },
+                  "commercial_delivery": { "type": ["boolean", "null"] }
+                }
+              }
+            }
+          },
+          "allowance": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "recurring_free",
+              "quantity",
+              "unit",
+              "reset_period",
+              "reset_timezone",
+              "rollover",
+              "one_time_credit_expiry",
+              "queue_restrictions",
+              "model_restrictions",
+              "max_file_size",
+              "max_duration",
+              "max_resolution",
+              "rate_limits"
+            ],
+            "properties": {
+              "recurring_free": { "type": ["boolean", "null"] },
+              "quantity": { "type": ["number", "null"] },
+              "unit": { "type": ["string", "null"], "maxLength": 80 },
+              "reset_period": {
+                "type": ["string", "null"],
+                "enum": ["none_unlimited", "daily", "weekly", "monthly", "one_time", "per_minute", null]
+              },
+              "reset_timezone": { "type": ["string", "null"], "maxLength": 60 },
+              "rollover": { "type": ["boolean", "null"] },
+              "one_time_credit_expiry": { "type": ["string", "null"], "maxLength": 120 },
+              "queue_restrictions": { "type": ["string", "null"], "maxLength": 180 },
+              "model_restrictions": { "type": ["string", "null"], "maxLength": 180 },
+              "max_file_size": { "type": ["string", "null"], "maxLength": 80 },
+              "max_duration": { "type": ["string", "null"], "maxLength": 80 },
+              "max_resolution": { "type": ["string", "null"], "maxLength": 80 },
+              "rate_limits": { "type": ["string", "null"], "maxLength": 200 }
+            }
+          },
+          "export": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["no_watermark", "free_export", "formats", "paid_features", "third_party_charges_separately"],
+            "properties": {
+              "no_watermark": { "type": ["boolean", "null"] },
+              "free_export": { "type": ["boolean", "null"] },
+              "formats": { "type": "array", "items": { "type": "string", "maxLength": 40 } },
+              "paid_features": { "type": ["string", "null"], "maxLength": 280 },
+              "third_party_charges_separately": { "type": ["boolean", "null"] }
+            }
+          },
+          "localization": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["works_in_ph", "ui_english", "filipino_taglish_processing"],
+            "properties": {
+              "works_in_ph": { "type": ["boolean", "null"] },
+              "ui_english": { "type": ["boolean", "null"] },
+              "filipino_taglish_processing": { "type": ["boolean", "null"] }
+            }
+          },
+          "device": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "works_on_android",
+              "works_on_low_ram_pc",
+              "works_offline",
+              "works_without_gpu",
+              "can_finish_not_just_open",
+              "setup_cost",
+              "download_size",
+              "hardware_caveats"
+            ],
+            "properties": {
+              "works_on_android": { "type": ["boolean", "null"] },
+              "works_on_low_ram_pc": { "type": ["boolean", "null"] },
+              "works_offline": { "type": ["boolean", "null"] },
+              "works_without_gpu": { "type": ["boolean", "null"] },
+              "can_finish_not_just_open": { "type": ["boolean", "null"] },
+              "setup_cost": { "type": ["string", "null"], "maxLength": 140 },
+              "download_size": { "type": ["string", "null"], "maxLength": 80 },
+              "hardware_caveats": { "type": ["string", "null"], "maxLength": 240 }
+            }
+          },
+          "privacy": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["leaves_device", "public_by_default", "retention_training_documented"],
+            "properties": {
+              "leaves_device": { "type": ["boolean", "null"] },
+              "public_by_default": { "type": ["boolean", "null"] },
+              "retention_training_documented": { "type": ["string", "null"], "maxLength": 260 }
+            }
+          },
+          "rights": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "software",
+              "hosted_service",
+              "weights",
+              "assets",
+              "templates",
+              "generated_output",
+              "client_use_allowed",
+              "free_certificate"
+            ],
+            "properties": {
+              "software": { "type": ["string", "null"], "maxLength": 200 },
+              "hosted_service": { "type": ["string", "null"], "maxLength": 200 },
+              "weights": { "type": ["string", "null"], "maxLength": 200 },
+              "assets": { "type": ["string", "null"], "maxLength": 200 },
+              "templates": { "type": ["string", "null"], "maxLength": 200 },
+              "generated_output": { "type": ["string", "null"], "maxLength": 240 },
+              "client_use_allowed": { "type": ["boolean", "null"] },
+              "free_certificate": { "type": ["boolean", "null"] }
+            }
+          },
+          "assertions": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "claim",
+                "value",
+                "scope",
+                "evidence_url",
+                "observed_at",
+                "method",
+                "reviewer",
+                "next_review_at",
+                "conflict_status"
+              ],
+              "properties": {
+                "claim": { "type": "string", "minLength": 1, "maxLength": 80 },
+                "value": { "type": ["boolean", "string", "number", "null"] },
+                "scope": { "type": "string", "minLength": 1, "maxLength": 140 },
+                "evidence_url": { "type": "string", "format": "uri", "pattern": "^https://" },
+                "observed_at": { "type": "string", "format": "date-time" },
+                "method": {
+                  "type": "string",
+                  "enum": ["http_get", "pricing_page_read", "license_file_read", "github_api", "hands_on_test", "user_report_unverified"]
+                },
+                "reviewer": { "type": "string", "minLength": 1, "maxLength": 80 },
+                "source_revision": { "type": ["string", "null"], "maxLength": 100 },
+                "next_review_at": { "type": "string", "format": "date-time" },
+                "conflict_status": {
+                  "type": "string",
+                  "enum": ["none", "investigating", "conflicted_suspended", "resolved"]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

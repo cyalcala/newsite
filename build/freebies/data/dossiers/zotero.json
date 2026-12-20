@@ -1,0 +1,41 @@
+{
+  "slug": "zotero",
+  "stable_id": "curated:zotero",
+  "task_family": "PDF & Documents",
+  "action_verb": "Download from source",
+  "concrete_output": "Organized offline library of annotated PDFs with one-click verified citations and exported bibliographies.",
+  "ideal_user": "Students, researchers, and technical writers organizing dozens of reference PDFs without paying subscription fees.",
+  "reason_to_skip": "Skip if you expect built-in AI summarization (Zotero is a deterministic research organizer, not an AI summarizer).",
+  "free_path": "Install Zotero Desktop (AGPL-3.0) with unlimited local storage; skip cloud file sync or stay within the free 300 MB cloud sync quota.",
+  "prerequisites": "Windows, macOS, Linux, iOS, or Android.",
+  "first_paid_boundary": "Cloud PDF file sync beyond 300 MB costs $20/yr (2 GB), $60/yr (6 GB), or $120/yr (Unlimited); local storage stays unlimited free.",
+  "meaningful_unknowns": "Third-party community plugins carry their own licenses and maintenance status.",
+  "steps": [
+    "Download Zotero from zotero.org (no account required for local-only use).",
+    "Drag your PDFs into a new Collection so Zotero retrieves bibliographic metadata.",
+    "Highlight key claims and add page-anchored notes inside the built-in PDF reader.",
+    "Export a clean bibliography (APA/IEEE/BibTeX/Markdown) via Right-click Collection -> Create Bibliography."
+  ],
+  "sample_input": "3 public research PDFs with dates, tables, and page numbers.",
+  "expected_output_format": "Annotated local library + exported BibTeX, RIS, or Markdown citation list.",
+  "quality_check": "Verify author names, publication year, and page numbers in exported citations against PDF cover pages.",
+  "failure_modes": [
+    {
+      "mode": "Cloud sync hits 300 MB cap.",
+      "recovery": "Disable file syncing in Settings -> Sync while keeping metadata sync free (or back up the local Zotero data folder directly)."
+    },
+    {
+      "mode": "Scanned PDF fails automatic metadata lookup.",
+      "recovery": "Run Tesseract OCR first or enter DOI/ISBN manually via Add Item by Identifier."
+    }
+  ],
+  "competing_alternative_slug": "anythingllm",
+  "alternative_tradeoff": "AnythingLLM adds local AI Q&A over PDFs, while Zotero guarantees exact deterministic citations and page annotations.",
+  "rights_and_privacy_note": "AGPL-3.0 software; zero upload unless you opt into Zotero Cloud Sync. Commercial research/client reporting permitted.",
+  "sources": [
+    "https://www.zotero.org/",
+    "https://www.zotero.org/storage"
+  ],
+  "evidence_date": "2026-12-20",
+  "untested_steps": "Desktop Zotero app not launched in headless sandbox; pricing page verified live on 2026-12-20."
+}

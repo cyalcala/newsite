@@ -32,11 +32,11 @@
   ],
   "access": {
     "class": "free_public_with_optional_paid",
-    "limits": "Free desktop software. Install on your own computer; processing uses your hardware. Optional online file storage has separate limits.",
+    "limits": "Unlimited local library storage; 300 MB free Zotero online sync storage. Paid sync tiers: 2 GB ($20/yr), 6 GB ($60/yr), Unlimited ($120/yr).",
     "registration_required": false,
     "account_required": false,
     "cost_notes": "Free desktop software. Install on your own computer; processing uses your hardware. Optional online file storage has separate limits.",
-    "region": null,
+    "region": "Global (local app + optional cloud sync)",
     "free_portion": "Free desktop software.",
     "upsell": "Optional paid Zotero Storage: 2 GB $20/yr, 6 GB $60/yr, unlimited $120/yr (300 MB free), per zotero.org/storage on 2026-11-29",
     "evidence_url": "https://www.zotero.org/storage"
@@ -61,7 +61,7 @@
   "event": null,
   "verification": {
     "level": "source_verified",
-    "last_verified_at": "2026-11-28T14:28:20.596Z",
+    "last_verified_at": "2026-12-20T05:40:15.000Z",
     "evidence_urls": [
       "https://www.zotero.org/",
       "https://www.zotero.org/support/licensing"
@@ -70,7 +70,7 @@
   "first_discovered_at": "2026-11-28T14:28:20.596Z",
   "upstream_updated_at": null,
   "first_published_at": "2026-11-28T14:28:20.596Z",
-  "updated_at": "2026-11-28T14:28:20.596Z",
+  "updated_at": "2026-12-20T05:40:15.000Z",
   "metrics": null,
   "rank": {
     "score": 0,

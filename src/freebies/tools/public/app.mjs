@@ -579,22 +579,31 @@ async function initCompass() {
   const form = $('[data-compass]');
   if (!form) return;
   const list = $('#rt-compass-list'), status = $('#rt-compass-status'), more = $('#rt-compass-more');
+  const noticesEl = $('#rt-compass-notices'), abstainEl = $('#rt-compass-abstention');
+  const unverifiedBox = $('#rt-compass-unverified'), unverifiedSummary = $('#rt-unverified-summary'), unverifiedList = $('#rt-unverified-list');
+  const compareBox = $('#rt-compass-compare'), compareBody = $('#rt-compare-body'), compareClear = $('#rt-compare-clear');
+
   let data;
   try { data = await (await fetch('/freebies/data/compass.json')).json(); } catch { status.textContent = 'Personal ranking needs the Compass data, which could not load. The default ranking is shown.'; return; }
   const { FACTORS, DEFAULT_WEIGHTS, rank, explain, sanitizeWeights } = await import('./compass-score.mjs');
+  const { runOutcomeSearch } = await import('./outcome-search.mjs');
+
   const RIGHTS = { allowed: 'Commercial use allowed', restricted: 'Commercial use restricted', noncommercial_only: 'Non-commercial only' };
   const yn = (v) => (v === true ? 'Yes' : v === false ? 'No' : 'Unknown');
   const access = Object.fromEntries($$('.rt-compass-item').map((li) => [li.dataset.slug, li.querySelector('.rt-tags span')?.textContent]));
+  const bySlug = new Map(data.items.map((it) => [it.slug, it]));
   const ranges = $$('[data-weight]', form);
+  const allCheckKeys = ['commercial', 'noAccount', 'phone', 'noGpu', 'open', 'noWatermark', 'noUpload', 'noCard', 'freeCertificate', 'aiOnly'];
+  const outcomeOnlyKeys = ['noWatermark', 'noUpload', 'noCard', 'freeCertificate', 'aiOnly'];
   let limit = 40;
+  const comparedSlugs = [];
+
   const params = new URLSearchParams(location.search);
-  // Restore shared URLs as form defaults. The browser preserves a live value the
-  // visitor already edited while the static ranking data was downloading.
-  if (params.has('q')) form.q.defaultValue = params.get('q').slice(0, 120);
+  if (params.has('q')) form.q.defaultValue = params.get('q').slice(0, 160);
   const journey = params.get('journey');
   if (!form.journey.value && data.journeys.some((j) => j.id === journey)) form.journey.value = journey;
-  for (const key of ['commercial', 'noAccount', 'phone', 'noGpu', 'open']) {
-    if (params.has(key)) form[key].defaultChecked = params.get(key) === '1';
+  for (const key of allCheckKeys) {
+    if (form[key] && params.has(key)) form[key].defaultChecked = params.get(key) === '1';
   }
   for (const range of ranges) {
     const key = range.dataset.weight;
@@ -602,27 +611,169 @@ async function initCompass() {
     if (value !== null) range.defaultValue = String(sanitizeWeights({ [key]: value })[key]);
     range.nextElementSibling.textContent = range.value;
   }
-  const item = (it) => h('li', { class: 'rt-compass-item', 'data-slug': it.slug }, h('article', {},
-    h('h3', {}, h('a', { href: it.url, text: it.title }), ' ', h('span', { class: 'rt-score', title: 'Compass score', text: String(Math.round(it.score * 100)) })),
-    h('p', { text: it.summary }),
-    h('p', { class: 'rt-tags' }, h('span', { text: access[it.slug] || it.access_class?.replace(/_/g, ' ') || 'Access type unknown' }), h('span', { text: RIGHTS[it.commercial_use] || 'Commercial use unknown' }), h('span', { text: 'Phone: ' + yn(it.phone_friendly) }), h('span', { text: 'Needs GPU: ' + yn(it.gpu_required) }), h('span', { text: 'Verified ' + (it.last_verified ? it.last_verified.slice(0, 10) : 'Unknown') })),
-    h('p', { class: 'rt-why', text: explain(it, weights()) }),
-    h('details', {}, h('summary', { text: 'Why this score' }), h('dl', { class: 'rt-factors' }, FACTORS.map((f) => { const v = it.factors[f.id]; return h('div', {}, h('dt', { text: f.label }), h('dd', {}, v === null ? h('span', { class: 'rt-unknown', text: 'Unknown' }) : [h('meter', { min: '0', max: '1', value: String(v), 'aria-label': f.label }), ' ', h('span', { text: Math.round(v * 100) + '%' })])); })),
-      it.limits ? h('p', {}, h('strong', { text: 'Published limits:' }), ' ' + it.limits) : null)));
+
+  const renderCompare = () => {
+    if (!compareBox || !compareBody) return;
+    if (comparedSlugs.length === 0) {
+      compareBox.hidden = true;
+      compareBody.replaceChildren();
+      return;
+    }
+    compareBox.hidden = false;
+    const picked = comparedSlugs.map((s) => bySlug.get(s)).filter(Boolean);
+    const rows = [
+      ['Access type', (it) => access[it.slug] || it.access_class?.replace(/_/g, ' ') || 'Unknown'],
+      ['Free limits', (it) => it.limits || 'Unknown'],
+      ['First paywall', (it) => it.first_paywall || 'None documented'],
+      ['Commercial use', (it) => RIGHTS[it.commercial_use] || 'Unknown'],
+      ['No card required', (it) => yn(it.claims?.no_card)],
+      ['No watermark', (it) => yn(it.claims?.no_watermark)],
+      ['Stays on device (no upload)', (it) => yn(it.claims?.no_upload)],
+      ['Phone friendly', (it) => yn(it.phone_friendly)],
+      ['Needs GPU', (it) => yn(it.gpu_required)],
+      ['Region', (it) => it.region || 'Unknown'],
+      ['Last checked', (it) => (it.last_verified ? it.last_verified.slice(0, 10) : 'Unknown')]
+    ];
+    const table = h('table', { class: 'rt-compare-table' },
+      h('caption', { class: 'rt-visually-hidden', text: 'Side-by-side comparison of selected resources' }),
+      h('thead', {}, h('tr', {},
+        h('th', { scope: 'col', text: 'Question' }),
+        ...picked.map((it) => h('th', { scope: 'col' }, h('a', { href: it.url, text: it.title })))
+      )),
+      h('tbody', {}, rows.map(([label, fn]) => {
+        const vals = picked.map((it) => fn(it));
+        const differs = new Set(vals).size > 1;
+        return h('tr', { class: differs ? 'rt-diff-row' : '' },
+          h('th', { scope: 'row', text: label }),
+          ...vals.map((val, idx) => h('td', { 'data-item': picked[idx].title, class: differs ? 'rt-diff-cell' : '', text: val }))
+        );
+      }))
+    );
+    compareBody.replaceChildren(table);
+  };
+
+  if (compareClear) {
+    compareClear.addEventListener('click', () => {
+      comparedSlugs.length = 0;
+      for (const cb of $$('[data-compare-slug]', list)) cb.checked = false;
+      renderCompare();
+    });
+  }
+
   const weights = () => Object.fromEntries(ranges.map((r) => [r.dataset.weight, Number(r.value)]));
+  const item = (it, outcomeMode) => {
+    const scoreNum = outcomeMode ? Math.round(it.relevance_score ?? 0) : Math.round((it.score ?? 0) * 100);
+    const whyText = outcomeMode ? it.fit_explanation : explain(it, weights());
+    const cb = h('input', { type: 'checkbox', 'data-compare-slug': it.slug });
+    cb.checked = comparedSlugs.includes(it.slug);
+    cb.addEventListener('change', () => {
+      const idx = comparedSlugs.indexOf(it.slug);
+      if (cb.checked && idx === -1) {
+        if (comparedSlugs.length >= 3) { cb.checked = false; status.textContent = 'Compare holds up to 3 items. Clear one before adding another.'; return; }
+        comparedSlugs.push(it.slug);
+      } else if (!cb.checked && idx !== -1) {
+        comparedSlugs.splice(idx, 1);
+      }
+      renderCompare();
+    });
+    return h('li', { class: 'rt-compass-item', 'data-slug': it.slug }, h('article', {},
+      h('h3', {},
+        h('a', { href: it.url, text: it.title }),
+        it.badge ? h('span', { class: 'rt-role-badge', text: it.badge }) : null,
+        ' ',
+        h('span', { class: 'rt-score', title: outcomeMode ? '100-point outcome fit score' : 'Compass score', text: String(scoreNum) })
+      ),
+      h('p', { text: it.summary }),
+      h('p', { class: 'rt-tags' },
+        h('span', { text: access[it.slug] || it.access_class?.replace(/_/g, ' ') || 'Access type unknown' }),
+        h('span', { text: RIGHTS[it.commercial_use] || 'Commercial use unknown' }),
+        h('span', { text: 'Phone: ' + yn(it.phone_friendly) }),
+        h('span', { text: 'Needs GPU: ' + yn(it.gpu_required) }),
+        h('span', { text: 'Checked ' + (it.last_verified ? it.last_verified.slice(0, 10) : 'Unknown') })
+      ),
+      h('p', { class: 'rt-why', text: whyText }),
+      it.key_limitation ? h('p', { class: 'rt-limit-note' }, h('strong', { text: 'Key limitation: ' }), it.key_limitation) : null,
+      h('p', { class: 'rt-item-actions' },
+        h('a', { href: it.canonical_url || it.url, target: '_blank', rel: 'noopener noreferrer', text: (it.action_verb || 'Open provider') + ' ↗' }),
+        ' · ',
+        h('label', { class: 'rt-compare-pick' }, cb, ' Compare')
+      ),
+      h('details', {}, h('summary', { text: 'Why this score' }),
+        h('dl', { class: 'rt-factors' }, FACTORS.map((f) => {
+          const v = it.factors[f.id];
+          return h('div', {}, h('dt', { text: f.label }), h('dd', {}, v === null ? h('span', { class: 'rt-unknown', text: 'Unknown' }) : [h('meter', { min: '0', max: '1', value: String(v), 'aria-label': f.label }), ' ', h('span', { text: Math.round(v * 100) + '%' })]));
+        })),
+        it.limits ? h('p', {}, h('strong', { text: 'Published limits:' }), ' ' + it.limits) : null
+      )
+    ));
+  };
+
   const apply = () => {
-    const req = Object.fromEntries(['commercial', 'noAccount', 'phone', 'noGpu', 'open'].map((k) => [k, form[k].checked]));
-    const out = rank(data.items, { weights: weights(), req, query: form.q.value, journey: form.journey.value });
-    list.replaceChildren(...out.slice(0, limit).map(item));
-    more.hidden = out.length <= limit;
-    status.textContent = out.length ? `Showing ${Math.min(limit, out.length)} of ${out.length} matching resources (catalog of ${data.items.length}).` : 'Nothing matches every must-have. Remove a filter or try a broader word.';
+    const req = Object.fromEntries(allCheckKeys.map((k) => [k, Boolean(form[k]?.checked)]));
+    const queryStr = form.q.value.trim();
+    const useOutcome = queryStr.length > 0 || outcomeOnlyKeys.some((k) => req[k]);
+
+    if (noticesEl) { noticesEl.hidden = true; noticesEl.replaceChildren(); }
+    if (abstainEl) { abstainEl.hidden = true; abstainEl.replaceChildren(); }
+    if (unverifiedBox) { unverifiedBox.hidden = true; unverifiedList.replaceChildren(); }
+
+    let out = [];
+    if (useOutcome) {
+      const res = runOutcomeSearch(data.items, queryStr, { req, journey: form.journey.value, asOf: data.asOf, synonyms: data.synonyms });
+      if (res.notices?.length && noticesEl) {
+        noticesEl.hidden = false;
+        noticesEl.replaceChildren(...res.notices.map((n) => h('p', { text: n })));
+        if (res.redirect_hint) {
+          noticesEl.append(h('p', {}, h('a', { href: res.redirect_hint, text: 'Open Signal saved-tool change tracker →' })));
+        }
+      }
+      if (res.mode === 'saved_changes_route') {
+        list.replaceChildren();
+        more.hidden = true;
+        status.textContent = 'Routed to saved-tool change tracker on River Signal.';
+      } else {
+        out = res.results;
+        list.replaceChildren(...out.slice(0, limit).map((it) => item(it, true)));
+        more.hidden = out.length <= limit;
+        status.textContent = out.length
+          ? `Showing ${Math.min(limit, out.length)} of ${out.length} confirmed matching resources (catalog of ${data.items.length}).`
+          : `0 confirmed matching resources (catalog of ${data.items.length}).`;
+        if (res.abstention && abstainEl) {
+          abstainEl.hidden = false;
+          abstainEl.replaceChildren(
+            h('h3', { text: 'No confirmed match for every requirement' }),
+            h('p', { text: res.abstention.message }),
+            h('ul', {}, res.abstention.obstacles.map((o) => h('li', { text: o }))),
+            res.abstention.protected_note ? h('p', { class: 'rt-quiet', text: res.abstention.protected_note }) : null,
+            res.abstention.relaxable_constraints.length ? h('p', { text: 'Relaxable constraints: ' + res.abstention.relaxable_constraints.join(', ') }) : null,
+            res.abstention.fallback_suggestion ? h('p', {}, h('a', { href: res.abstention.fallback_suggestion.href, text: res.abstention.fallback_suggestion.label + ' →' })) : null
+          );
+        }
+        if (res.unverified?.length && unverifiedBox) {
+          unverifiedBox.hidden = false;
+          unverifiedSummary.textContent = `Show ${res.unverified.length} unverified task match(es) lacking positive proof`;
+          unverifiedList.replaceChildren(...res.unverified.map((u) =>
+            h('li', {}, h('a', { href: u.url, text: u.title }), ' — ', h('span', { class: 'rt-quiet', text: u.key_limitation }))
+          ));
+        }
+      }
+    } else {
+      out = rank(data.items, { weights: weights(), req, query: '', journey: form.journey.value });
+      list.replaceChildren(...out.slice(0, limit).map((it) => item(it, false)));
+      more.hidden = out.length <= limit;
+      status.textContent = out.length
+        ? `Showing ${Math.min(limit, out.length)} of ${out.length} matching resources (catalog of ${data.items.length}).`
+        : 'Nothing matches every must-have. Remove a filter or try a broader word.';
+    }
+
     const next = new URLSearchParams();
-    if (form.q.value.trim()) next.set('q', form.q.value.trim());
+    if (queryStr) next.set('q', queryStr);
     if (form.journey.value) next.set('journey', form.journey.value);
     for (const [k, v] of Object.entries(req)) if (v) next.set(k, '1');
     for (const r of ranges) if (Number(r.value) !== DEFAULT_WEIGHTS[r.dataset.weight]) next.set('w.' + r.dataset.weight, r.value);
     history.replaceState(null, '', location.pathname + (next.size ? '?' + next : ''));
   };
+
   form.addEventListener('submit', (e) => { e.preventDefault(); limit = 40; apply(); });
   form.addEventListener('input', (e) => { if (e.target.matches('[data-weight]')) e.target.nextElementSibling.textContent = e.target.value; limit = 40; apply(); });
   $('[data-reset-weights]', form).addEventListener('click', () => { for (const r of ranges) { r.value = DEFAULT_WEIGHTS[r.dataset.weight]; r.nextElementSibling.textContent = r.value; } apply(); });
@@ -630,10 +781,79 @@ async function initCompass() {
   apply();
 }
 
+// ---------------------------------------------------------------- River Signal saved-item tracker
+async function initSignalSavedImpact() {
+  const host = $('#rt-signal-saved-list');
+  const cursorEl = $('#rt-signal-cursor');
+  const ackBtn = $('#rt-signal-ack');
+  const resetBtn = $('#rt-signal-reset');
+  if (!host || !cursorEl) return;
+
+  let signal;
+  try { signal = await (await fetch('/freebies/data/signal.json')).json(); } catch { return; }
+
+  const readJsonLS = (k, fb) => {
+    try { return JSON.parse(localStorage.getItem(k) || 'null') ?? fb; } catch { return fb; }
+  };
+  const writeJsonLS = (k, v) => {
+    try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; }
+  };
+
+  const render = () => {
+    const saved = readJsonLS('river_saved_resources_v1', []);
+    const savedArr = Array.isArray(saved) ? saved : [];
+    const savedIds = new Set(savedArr.map((s) => s.stable_id || s.id).filter(Boolean));
+    const savedSlugs = new Set(savedArr.map((s) => s.slug).filter(Boolean));
+    const lastSeen = readJsonLS('river_last_seen_v1', null);
+    const ackVer = Number(lastSeen?.catalog_version || 0);
+    const curVer = Number(signal.catalogVersion || 0);
+
+    const sinceAck = (signal.material || []).filter((m) => (m.catalog_version || 0) > ackVer);
+    const affectingSaved = sinceAck.filter((m) => savedIds.has(m.stable_id) || savedSlugs.has(m.slug));
+
+    if (ackVer > 0 && ackVer < curVer) {
+      cursorEl.textContent = `Comparing since your last acknowledged release v${ackVer} → current v${curVer}: ${sinceAck.length} substantive change(s), ${affectingSaved.length} affecting your ${savedArr.length} saved item(s).`;
+    } else if (ackVer >= curVer && curVer > 0) {
+      cursorEl.textContent = `You acknowledged release v${ackVer}. Watching ${savedArr.length} saved item(s) for future changes.`;
+    }
+
+    host.replaceChildren();
+    if (affectingSaved.length > 0) {
+      host.append(
+        h('p', { class: 'rt-limit-note', text: `${affectingSaved.length} change(s) affect tools you saved:` }),
+        h('ul', { class: 'rt-signal-list' }, affectingSaved.map((m) =>
+          h('li', {}, h('a', { href: m.href, text: m.title }), ` (${m.event_type || 'updated'}, v${m.catalog_version}): ${m.task_impact || 'Terms updated.'}`)
+        ))
+      );
+    } else if (savedArr.length > 0) {
+      host.append(h('p', { class: 'rt-quiet', text: `None of your ${savedArr.length} saved resource(s) had a recorded restriction since v${ackVer || curVer}.` }));
+    }
+
+    if (ackBtn) ackBtn.hidden = !(curVer > 0 && ackVer < curVer);
+    if (resetBtn) resetBtn.hidden = !(ackVer > 0);
+  };
+
+  if (ackBtn) {
+    ackBtn.addEventListener('click', () => {
+      writeJsonLS('river_last_seen_v1', { catalog_version: signal.catalogVersion, seen_at: new Date().toISOString() });
+      render();
+    });
+  }
+  if (resetBtn) {
+    resetBtn.addEventListener('click', () => {
+      try { localStorage.removeItem('river_last_seen_v1'); } catch {}
+      render();
+    });
+  }
+  render();
+}
+
 initPalette();
 initIndex();
 initOffline();
 initCompass();
+initSignalSavedImpact();
 initToolPage();
 initWorkflows();
 initCanvas();
+

@@ -1,0 +1,40 @@
+{
+  "slug": "ollama",
+  "stable_id": "github:ollama/ollama",
+  "task_family": "Coding & Local Models",
+  "action_verb": "Download from source",
+  "concrete_output": "Private local open-weight LLM running offline on an 8 GB RAM laptop (CPU-only) for drafting proposals, summarizing notes, or local IDE coding.",
+  "ideal_user": "Freelancers, developers, and privacy-focused users on modest laptops who refuse to upload client data or pay API fees.",
+  "reason_to_skip": "Skip on smartphones or 4 GB RAM laptops; for heavy 70B reasoning, a free cloud tier (on public text) is faster.",
+  "free_path": "Install Ollama (MIT), pull a 4-bit quantized 3B model sized for 8 GB RAM (ollama pull qwen2.5:3b), and chat offline or connect Continue/Aider/AnythingLLM.",
+  "prerequisites": "Linux, macOS, or Windows laptop with >=8 GB RAM (CPU supported; GPU optional).",
+  "first_paid_boundary": "None (MIT open-source local runtime).",
+  "meaningful_unknowns": "Output quality on 3B CPU models is lower than frontier cloud models — verify facts and code tests rigorously.",
+  "steps": [
+    "Install Ollama from github.com/ollama/ollama (zero account or card).",
+    "On an 8 GB RAM CPU laptop, pull an Apache-2.0 small model: ollama pull qwen2.5:3b (or qwen2.5-coder:1.5b for IDE autocomplete).",
+    "Run ollama run qwen2.5:3b and paste your fictional/private client notes locally.",
+    "Export drafted Markdown and verify all scope numbers and dates manually."
+  ],
+  "sample_input": "Private client discovery notes (3 bullets of requirements, timeline, and budget range) turned into a structured proposal outline.",
+  "expected_output_format": "Plain text / Markdown draft or local OpenAI-compatible HTTP endpoint at 127.0.0.1:11434.",
+  "quality_check": "Confirm RAM stays under 80% during generation, verify zero outbound uploads, and fact-check every deliverable and price figure.",
+  "failure_modes": [
+    {
+      "mode": "Pulling an 8B/14B model causes heavy disk swapping on 8 GB RAM.",
+      "recovery": "Remove the large model and use 1.5B–3B Q4 quantized variants."
+    },
+    {
+      "mode": "Selected model weights have non-commercial restrictions.",
+      "recovery": "Prefer Apache-2.0 weights (e.g., Qwen2.5, Mistral Apache releases) for paying client deliverables."
+    }
+  ],
+  "competing_alternative_slug": "llama-cpp",
+  "alternative_tradeoff": "llama.cpp uses even less memory and offers finer GGUF quantization tuning, while Ollama is far easier to install and manage.",
+  "rights_and_privacy_note": "Ollama is MIT-licensed and 100% offline. Commercial output rights depend on the model weights you pull (choose Apache-2.0/MIT models).",
+  "sources": [
+    "https://github.com/ollama/ollama"
+  ],
+  "evidence_date": "2026-12-20",
+  "untested_steps": "Multi-GB model download not performed in sandbox; GitHub MIT license and active status verified 2026-12-20."
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "gimp",
+  "stable_id": "curated:gimp",
+  "task_family": "Image & Design",
+  "action_verb": "Download from source",
+  "concrete_output": "Retouched product photo with clean alpha-channel transparent PNG background exported completely offline.",
+  "ideal_user": "E-commerce sellers and freelancers on laptops who refuse to upload client product photos to cloud background removers.",
+  "reason_to_skip": "Skip if you need mobile browser editing (use Photopea) or one-click AI masking.",
+  "free_path": "Install GIMP (GPL-3.0), add an alpha channel to your product layer, isolate the foreground with Foreground Select or Paths tool, invert & clear background, and Export As PNG.",
+  "prerequisites": "Linux, macOS, or Windows PC (~300 MB installer).",
+  "first_paid_boundary": "None (GPL-3.0 open-source desktop software).",
+  "meaningful_unknowns": "Manual masking takes 3–8 minutes per complex fine-edge photo compared to AI cutout tools.",
+  "steps": [
+    "Open your product photo and click Layer -> Transparency -> Add Alpha Channel.",
+    "Use Fuzzy Select (uniform background) or Foreground Select / Paths tool (complex edges) to trace the product.",
+    "Apply Select -> Feather (1–2 px), then Select -> Invert and press Delete to reveal checkerboard transparency.",
+    "Crop to content (Image -> Crop to Content) and resize if needed.",
+    "Click File -> Export As -> product-cutout.png and verify alpha transparency."
+  ],
+  "sample_input": "High-resolution product photo (1600x1600) with plain desk background.",
+  "expected_output_format": "RGBA .png with true alpha channel and zero watermark.",
+  "quality_check": "Inspect alpha channel and edge halo on a contrasting dark canvas, and verify final pixel dimensions.",
+  "failure_modes": [
+    {
+      "mode": "Deleting background fills with white instead of transparent.",
+      "recovery": "Click Layer -> Transparency -> Add Alpha Channel BEFORE pressing Delete."
+    },
+    {
+      "mode": "Saving creates .xcf instead of .png.",
+      "recovery": "Use File -> Export As (Ctrl+Shift+E) for PNG/JPG; Save is for layered .xcf projects."
+    }
+  ],
+  "competing_alternative_slug": "photopea",
+  "alternative_tradeoff": "Photopea works in-browser on Android with one-click Remove BG, while GIMP is 100% offline with confirmed commercial ownership and zero ads.",
+  "rights_and_privacy_note": "GPL-3.0 offline editor; client commercial delivery permitted with zero upload.",
+  "sources": [
+    "https://www.gimp.org/",
+    "https://www.gimp.org/about/COPYING"
+  ],
+  "evidence_date": "2026-11-28",
+  "untested_steps": "Desktop GUI not run in headless sandbox."
+}

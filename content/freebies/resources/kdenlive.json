@@ -39,7 +39,7 @@
     "registration_required": false,
     "account_required": false,
     "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
-    "region": null,
+    "region": "Global (local open-source software)",
     "free_portion": "Public repository under GPL-3.0 license.",
     "upsell": null,
     "evidence_url": "https://github.com/KDE/kdenlive/blob/master/COPYING"
@@ -66,21 +66,21 @@
   "event": null,
   "verification": {
     "level": "editorially_curated",
-    "last_verified_at": "2026-11-28T03:16:31.072Z",
+    "last_verified_at": "2026-12-20T05:40:15.000Z",
     "evidence_urls": [
       "https://github.com/KDE/kdenlive",
       "https://github.com/KDE/kdenlive/blob/master/COPYING"
     ]
   },
   "first_discovered_at": "2026-11-28T03:16:31.072Z",
-  "upstream_updated_at": "2026-11-28T02:14:22Z",
+  "upstream_updated_at": "2026-12-20T04:05:02Z",
   "first_published_at": "2026-11-28T03:16:31.072Z",
-  "updated_at": "2026-11-28T03:16:31.072Z",
+  "updated_at": "2026-12-20T05:40:15.000Z",
   "metrics": {
-    "github_stars": 6206,
-    "forks": 594,
+    "github_stars": 6349,
+    "forks": 622,
     "archived": false,
-    "last_push_at": "2026-11-28T02:14:22Z"
+    "last_push_at": "2026-12-20T04:05:02Z"
   },
   "rank": {
     "score": 89,

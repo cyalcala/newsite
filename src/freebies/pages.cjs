@@ -22,6 +22,10 @@ const {
   renderSavedPage,
   renderAboutPage
 } = require('./templates/editorial.cjs');
+const {
+  renderGuidesIndexPage,
+  renderPathsPage
+} = require('./templates/guides-paths.cjs');
 
 function renderLabPlaceholderPage() {
   return renderRiverPageShell({
@@ -57,6 +61,8 @@ function buildFreebiesPages(options = {}) {
     ...require('./toolkit/pages.cjs').pages,
     require('./library/page.cjs').renderLibrary(data),
     require('./templates/filipino.cjs').renderFilipinoGuidePage(data),
+    renderGuidesIndexPage(data),
+    renderPathsPage(data),
     renderCatalogPage(data),
     renderStartHerePage(data),
     renderCollectionsIndexPage(data),
@@ -66,7 +72,7 @@ function buildFreebiesPages(options = {}) {
     renderLatestPage(data),
     renderRecapPage(data),
     renderSavedPage(),
-    renderAboutPage()
+    renderAboutPage(data)
   ];
 
   for (const journey of data.journeys) {

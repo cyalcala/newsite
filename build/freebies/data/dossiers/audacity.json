@@ -1,0 +1,41 @@
+{
+  "slug": "audacity",
+  "stable_id": "github:audacity/audacity",
+  "task_family": "Audio & Podcast",
+  "action_verb": "Download from source",
+  "concrete_output": "Noise-reduced, loudness-normalized podcast or voiceover WAV/MP3 edited 100% offline with zero server upload.",
+  "ideal_user": "Podcasters, voice artists, and VAs cleaning noisy room or electric-fan recordings on a modest laptop without uploading private audio.",
+  "reason_to_skip": "Skip if you only have a smartphone (use River Tools browser WAV cleanup for trim/mono/normalize on mobile).",
+  "free_path": "Install Audacity (GPL-3.0), capture a 2-second room-tone Noise Profile, apply Noise Reduction + High-Pass Filter + Loudness Normalization (-16 LUFS), and export WAV or MP3.",
+  "prerequisites": "Linux, macOS, or Windows PC (4 GB RAM sufficient).",
+  "first_paid_boundary": "None (GPL-3.0 desktop editor; optional audio.com cloud sharing is unnecessary and skippable).",
+  "meaningful_unknowns": "Heavy street traffic or barking dogs require more than static spectral Noise Reduction; consider optional local OpenVINO AI Noise Suppression plugin on supported CPUs.",
+  "steps": [
+    "Open your raw voice recording in Audacity (File -> Import -> Audio).",
+    "Highlight 1–2 seconds of pure background noise (electric fan/room hum), then open Effect -> Noise Removal and Repair -> Noise Reduction -> Get Noise Profile.",
+    "Select the full track (Ctrl+A) and apply Noise Reduction (12 dB reduction, sensitivity 6, smoothing 3).",
+    "Apply Effect -> EQ and Filters -> High-Pass Filter (80 Hz) to remove rumble, then Loudness Normalization (-16 LUFS mono/stereo).",
+    "Export via File -> Export Audio -> Save to computer (WAV 16-bit PCM or 192 kbps MP3)."
+  ],
+  "sample_input": "30-second spoken recording with steady 60 Hz hum and electric-fan noise plus 2 seconds of silence at start.",
+  "expected_output_format": "Cleaned 16-bit 44.1/48 kHz WAV or MP3 file saved locally.",
+  "quality_check": "Listen on headphones: confirm fan hiss dropped noticeably, sibilants ('s'/'t') do not sound metallic/underwater, and peak meters stay below -1 dBFS.",
+  "failure_modes": [
+    {
+      "mode": "Voice sounds robotic or underwater.",
+      "recovery": "Undo (Ctrl+Z) and reduce Noise Reduction strength from 18–24 dB down to 9–12 dB."
+    },
+    {
+      "mode": "Accidentally clicks Save to Cloud instead of local export.",
+      "recovery": "Always choose 'Export to computer' so private client audio never leaves your laptop."
+    }
+  ],
+  "competing_alternative_slug": "adobe-podcast-enhance",
+  "alternative_tradeoff": "Adobe Podcast Enhance removes severe non-stationary reverb/traffic better via cloud AI, but requires an Adobe login and uploads your audio to external servers.",
+  "rights_and_privacy_note": "GPL-3.0 desktop software; unlimited commercial client audio delivery permitted. 100% local when avoiding optional cloud export.",
+  "sources": [
+    "https://github.com/audacity/audacity"
+  ],
+  "evidence_date": "2026-12-20",
+  "untested_steps": "Audacity GUI not launched in headless container; complementary River Tools WAV trim/mono/normalize pipeline was tested hands-on."
+}

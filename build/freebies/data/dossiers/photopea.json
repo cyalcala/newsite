@@ -1,0 +1,41 @@
+{
+  "slug": "photopea",
+  "stable_id": "curated:photopea",
+  "task_family": "Image & Design",
+  "action_verb": "Open provider",
+  "concrete_output": "Full-resolution transparent PNG product cutout or layered PSD social poster created in browser without signup or watermark.",
+  "ideal_user": "Creators and freelancers on Android or low-RAM laptops needing Photoshop-style layers and transparent PNG export immediately without installing software.",
+  "reason_to_skip": "Skip if you need formal open-source commercial ToS guarantees (Photopea is proprietary ad-supported) or hate banner ads on small screens.",
+  "free_path": "Open photopea.com directly (no account), drag in a product photo, use Select -> Remove BG or Magic Cut, refine edges on a layer mask, and File -> Export as -> PNG.",
+  "prerequisites": "Modern mobile or desktop browser (Chrome/Firefox/Safari).",
+  "first_paid_boundary": "Photopea Premium removes sidebar ads, doubles undo history, and adds cloud storage / extra AI generative credits.",
+  "meaningful_unknowns": "Built-in stock templates and fonts carry separate licenses; Photopea's proprietary ToS commercial clause is not archived as confirmed in River.",
+  "steps": [
+    "Visit https://www.photopea.com/ (no login needed) and open your product image.",
+    "Duplicate the background layer, then use Select -> Remove BG or Layer -> Raster Mask with Quick Selection.",
+    "Zoom to 200% along fine hair/product edges and clean stray fringe with a soft black/white mask brush.",
+    "Confirm checkerboard transparency is visible behind the subject.",
+    "Click File -> Export as -> PNG at full target dimensions (e.g., 1080x1080) and inspect the alpha channel."
+  ],
+  "sample_input": "Original product photo (e.g., ceramic coffee mug on a plain desk, 1600x1600 JPG).",
+  "expected_output_format": "RGBA transparent .png file at original or 1080x1080 resolution with zero watermark.",
+  "quality_check": "Place the exported PNG onto a dark background in River Field Kit Poster Maker or River Tools to verify true alpha transparency (no white halo or baked checkerboard) and exact pixel dimensions.",
+  "failure_modes": [
+    {
+      "mode": "Subject edges look jagged after automatic Remove BG.",
+      "recovery": "Use Select -> Modify -> Feather (1 px) on the mask rather than hard deleting pixels."
+    },
+    {
+      "mode": "Accidentally exports JPG instead of PNG, filling transparency with white.",
+      "recovery": "Re-export explicitly via File -> Export as -> PNG and inspect alpha channel."
+    }
+  ],
+  "competing_alternative_slug": "gimp",
+  "alternative_tradeoff": "GIMP is 100% offline open-source (GPL-3.0) with confirmed commercial output rights and zero ads, but requires a desktop install.",
+  "rights_and_privacy_note": "Core image editing runs client-side in browser RAM without uploading your photos, though external ad scripts load. Use only your own or rights-cleared fonts/assets.",
+  "sources": [
+    "https://www.photopea.com/"
+  ],
+  "evidence_date": "2026-12-20",
+  "untested_steps": "Interactive Photopea canvas session not automated; transparent PNG alpha verification and square 1080x1080 poster delivery were tested hands-on via River Field Kit & sharp."
+}

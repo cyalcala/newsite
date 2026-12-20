@@ -41,7 +41,7 @@
     "registration_required": false,
     "account_required": false,
     "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
-    "region": null,
+    "region": "Global (local open-source software)",
     "free_portion": "Public repository under MIT license.",
     "upsell": null,
     "evidence_url": "https://github.com/ollama/ollama/blob/main/LICENSE"
@@ -68,21 +68,21 @@
   "event": null,
   "verification": {
     "level": "editorially_curated",
-    "last_verified_at": "2026-11-28T03:16:35.711Z",
+    "last_verified_at": "2026-12-20T05:40:15.000Z",
     "evidence_urls": [
       "https://github.com/ollama/ollama",
       "https://github.com/ollama/ollama/blob/main/LICENSE"
     ]
   },
   "first_discovered_at": "2026-11-28T03:16:35.711Z",
-  "upstream_updated_at": "2026-11-27T21:07:02Z",
+  "upstream_updated_at": "2026-12-19T20:14:55Z",
   "first_published_at": "2026-11-28T03:16:35.711Z",
-  "updated_at": "2026-11-28T03:16:35.711Z",
+  "updated_at": "2026-12-20T05:40:15.000Z",
   "metrics": {
-    "github_stars": 188332,
-    "forks": 19246,
+    "github_stars": 190792,
+    "forks": 19723,
     "archived": false,
-    "last_push_at": "2026-11-27T21:07:02Z"
+    "last_push_at": "2026-12-19T20:14:55Z"
   },
   "rank": {
     "score": 96,

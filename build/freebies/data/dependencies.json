@@ -1,0 +1,6301 @@
+{
+  "schema_version": "1.0.0",
+  "total_tracked_resources": 282,
+  "nodes": {
+    "github:calcom/cal.diy": {
+      "stable_id": "github:calcom/cal.diy",
+      "slug": "cal-com-open",
+      "title": "Cal.com Open Scheduling",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "earn",
+        "freelancing",
+        "scheduling"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:languagetool-org/languagetool": {
+      "stable_id": "github:languagetool-org/languagetool",
+      "slug": "languagetool",
+      "title": "LanguageTool",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "create",
+        "earn",
+        "va-tools",
+        "writing-qa"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:microsoft/AI-For-Beginners": {
+      "stable_id": "github:microsoft/AI-For-Beginners",
+      "slug": "microsoft-ai-for-beginners",
+      "title": "Microsoft AI for Beginners",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-fundamentals",
+        "curricula",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:microsoft/ai-agents-for-beginners": {
+      "stable_id": "github:microsoft/ai-agents-for-beginners",
+      "slug": "microsoft-ai-agents-for-beginners",
+      "title": "Microsoft AI Agents for Beginners",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "curricula",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:microsoft/generative-ai-for-beginners": {
+      "stable_id": "github:microsoft/generative-ai-for-beginners",
+      "slug": "microsoft-generative-ai-for-beginners",
+      "title": "Microsoft Generative AI for Beginners",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "curricula",
+        "generative-ai",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:modelcontextprotocol/modelcontextprotocol": {
+      "stable_id": "github:modelcontextprotocol/modelcontextprotocol",
+      "slug": "mcp-specification",
+      "title": "Model Context Protocol (MCP) Specification",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "learn",
+        "mcp"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:FFmpeg/FFmpeg": {
+      "stable_id": "github:FFmpeg/FFmpeg",
+      "slug": "ffmpeg",
+      "title": "FFmpeg",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "Video & Subtitles",
+        "ai-audio",
+        "audio_cleanup",
+        "build",
+        "create",
+        "video-editing",
+        "video_editing",
+        "video_subtitles"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "ffmpeg"
+      ],
+      "paths": [],
+      "fallbacks": [
+        "github:KDE/kdenlive"
+      ]
+    },
+    "github:KDE/kdenlive": {
+      "stable_id": "github:KDE/kdenlive",
+      "slug": "kdenlive",
+      "title": "Kdenlive",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "Video & Subtitles",
+        "ai-video",
+        "create",
+        "video-editing",
+        "video_editing",
+        "video_subtitles"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "kdenlive"
+      ],
+      "paths": [
+        "transcript-to-vertical-video-captions"
+      ],
+      "fallbacks": [
+        "github:mltframework/shotcut"
+      ]
+    },
+    "github:Mintplex-Labs/anything-llm": {
+      "stable_id": "github:Mintplex-Labs/anything-llm",
+      "slug": "anythingllm",
+      "title": "AnythingLLM",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "PDF & Documents",
+        "build",
+        "earn",
+        "freelance_proposals",
+        "local-llm",
+        "local_models",
+        "offline-ai",
+        "pdf_documents",
+        "rag"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "anythingllm"
+      ],
+      "paths": [
+        "public-document-to-checked-summary-outline"
+      ],
+      "fallbacks": [
+        "curated:google-ai-studio"
+      ]
+    },
+    "github:SYSTRAN/faster-whisper": {
+      "stable_id": "github:SYSTRAN/faster-whisper",
+      "slug": "faster-whisper",
+      "title": "Faster-Whisper",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "Video & Subtitles",
+        "ai-audio",
+        "audio_transcription",
+        "build",
+        "create",
+        "earn",
+        "transcription",
+        "video_subtitles"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "faster-whisper"
+      ],
+      "paths": [],
+      "fallbacks": [
+        "github:ggml-org/whisper.cpp"
+      ]
+    },
+    "github:activepieces/activepieces": {
+      "stable_id": "github:activepieces/activepieces",
+      "slug": "activepieces",
+      "title": "Activepieces",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "Portfolio Hosting & Automation",
+        "automation",
+        "automation_workflows",
+        "build",
+        "earn",
+        "no-code"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "activepieces"
+      ],
+      "paths": [],
+      "fallbacks": [
+        "github:n8n-io/n8n"
+      ]
+    },
+    "github:audacity/audacity": {
+      "stable_id": "github:audacity/audacity",
+      "slug": "audacity",
+      "title": "Audacity",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "Audio & Podcast",
+        "ai-audio",
+        "audio-editing",
+        "audio_cleanup",
+        "create",
+        "earn",
+        "podcast"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "audacity"
+      ],
+      "paths": [
+        "spoken-recording-cleanup-and-transcript"
+      ],
+      "fallbacks": [
+        "curated:adobe-podcast-enhance"
+      ]
+    },
+    "github:cline/cline": {
+      "stable_id": "github:cline/cline",
+      "slug": "cline",
+      "title": "Cline",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "coding-assistants",
+        "mcp"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:danielmiessler/Fabric": {
+      "stable_id": "github:danielmiessler/Fabric",
+      "slug": "fabric-ai",
+      "title": "Fabric",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "cli-workflows",
+        "create",
+        "earn",
+        "prompts"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:ggml-org/llama.cpp": {
+      "stable_id": "github:ggml-org/llama.cpp",
+      "slug": "llama-cpp",
+      "title": "llama.cpp",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "Coding & Local Models",
+        "build",
+        "coding_assistant",
+        "local-llm",
+        "local_models",
+        "offline-ai"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "llama-cpp"
+      ],
+      "paths": [],
+      "fallbacks": [
+        "github:ollama/ollama"
+      ]
+    },
+    "github:janhq/jan": {
+      "stable_id": "github:janhq/jan",
+      "slug": "jan-ai",
+      "title": "Jan",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "earn",
+        "local-llm",
+        "offline-ai"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:modelcontextprotocol/python-sdk": {
+      "stable_id": "github:modelcontextprotocol/python-sdk",
+      "slug": "mcp-python-sdk",
+      "title": "MCP Python SDK",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "mcp"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:modelcontextprotocol/servers": {
+      "stable_id": "github:modelcontextprotocol/servers",
+      "slug": "mcp-servers",
+      "title": "Model Context Protocol (MCP) Reference Servers",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "learn",
+        "mcp"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:modelcontextprotocol/typescript-sdk": {
+      "stable_id": "github:modelcontextprotocol/typescript-sdk",
+      "slug": "mcp-typescript-sdk",
+      "title": "MCP TypeScript SDK",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "mcp"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:ollama/ollama": {
+      "stable_id": "github:ollama/ollama",
+      "slug": "ollama",
+      "title": "Ollama",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "Coding & Local Models",
+        "build",
+        "coding_assistant",
+        "create",
+        "freelance_proposals",
+        "local-llm",
+        "local_models",
+        "offline-ai",
+        "pdf_documents"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "ollama"
+      ],
+      "paths": [],
+      "fallbacks": [
+        "github:ggml-org/llama.cpp"
+      ]
+    },
+    "github:promptfoo/promptfoo": {
+      "stable_id": "github:promptfoo/promptfoo",
+      "slug": "promptfoo",
+      "title": "Promptfoo",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "evals",
+        "prompts"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:pydantic/pydantic-ai": {
+      "stable_id": "github:pydantic/pydantic-ai",
+      "slug": "pydantic-ai",
+      "title": "PydanticAI",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "structured-output"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:f/prompts.chat": {
+      "stable_id": "github:f/prompts.chat",
+      "slug": "prompts-chat",
+      "title": "prompts.chat (Awesome ChatGPT Prompts)",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "create",
+        "earn",
+        "learn",
+        "prompts",
+        "templates"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:google-gemini/cookbook": {
+      "stable_id": "github:google-gemini/cookbook",
+      "slug": "google-gemini-cookbook",
+      "title": "Google Gemini Cookbook",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "create",
+        "learn",
+        "multimodal",
+        "prompts"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:huggingface/smol-course": {
+      "stable_id": "github:huggingface/smol-course",
+      "slug": "huggingface-smol-course",
+      "title": "Hugging Face Smol Course",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "fine-tuning",
+        "learn",
+        "local-llm"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:microsoft/ML-For-Beginners": {
+      "stable_id": "github:microsoft/ML-For-Beginners",
+      "slug": "microsoft-ml-for-beginners",
+      "title": "Microsoft Machine Learning for Beginners",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "curricula",
+        "learn",
+        "machine-learning"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:rohitg00/ai-engineering-from-scratch": {
+      "stable_id": "github:rohitg00/ai-engineering-from-scratch",
+      "slug": "ai-engineering-from-scratch",
+      "title": "AI Engineering from Scratch",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-engineering",
+        "build",
+        "curricula",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:Comfy-Org/ComfyUI": {
+      "stable_id": "github:Comfy-Org/ComfyUI",
+      "slug": "comfyui",
+      "title": "ComfyUI",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-image",
+        "ai-video",
+        "build",
+        "create",
+        "image_design",
+        "video_editing",
+        "workflows"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:Lightricks/LTX-Video": {
+      "stable_id": "github:Lightricks/LTX-Video",
+      "slug": "ltx-video",
+      "title": "LTX-Video",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-video",
+        "build",
+        "create",
+        "open-weights"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:upscayl/upscayl": {
+      "stable_id": "github:upscayl/upscayl",
+      "slug": "upscayl",
+      "title": "Upscayl",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-image",
+        "create",
+        "offline-ai",
+        "upscaling"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:BerriAI/litellm": {
+      "stable_id": "github:BerriAI/litellm",
+      "slug": "litellm",
+      "title": "LiteLLM",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "llm-routing",
+        "serving"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:OHF-Voice/piper1-gpl": {
+      "stable_id": "github:OHF-Voice/piper1-gpl",
+      "slug": "piper-tts",
+      "title": "Piper TTS (OHF-Voice)",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "Audio & Podcast",
+        "ai-audio",
+        "build",
+        "create",
+        "offline-ai",
+        "tts",
+        "voiceover_tts"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "piper-tts"
+      ],
+      "paths": [],
+      "fallbacks": [
+        "curated:elevenlabs"
+      ]
+    },
+    "github:OpenHands/OpenHands": {
+      "stable_id": "github:OpenHands/OpenHands",
+      "slug": "openhands",
+      "title": "OpenHands",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "coding-assistants"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:agno-agi/agno": {
+      "stable_id": "github:agno-agi/agno",
+      "slug": "agno",
+      "title": "Agno",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "mcp"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:anomalyco/opencode": {
+      "stable_id": "github:anomalyco/opencode",
+      "slug": "opencode",
+      "title": "OpenCode",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "coding-assistants"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:blender/blender": {
+      "stable_id": "github:blender/blender",
+      "slug": "blender",
+      "title": "Blender",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "3d-vfx",
+        "create",
+        "video-editing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:browser-use/browser-use": {
+      "stable_id": "github:browser-use/browser-use",
+      "slug": "browser-use",
+      "title": "browser-use",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "browser-automation",
+        "build"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:chaiNNer-org/chaiNNer": {
+      "stable_id": "github:chaiNNer-org/chaiNNer",
+      "slug": "chainner",
+      "title": "chaiNNer",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-image",
+        "create",
+        "upscaling"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:chroma-core/chroma": {
+      "stable_id": "github:chroma-core/chroma",
+      "slug": "chroma",
+      "title": "Chroma",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "databases",
+        "rag"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:continuedev/continue": {
+      "stable_id": "github:continuedev/continue",
+      "slug": "continue-dev",
+      "title": "Continue",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "Coding & Local Models",
+        "Portfolio Hosting & Automation",
+        "build",
+        "coding-assistants",
+        "coding_assistant",
+        "local-llm"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "continue-dev"
+      ],
+      "paths": [
+        "beginner-portfolio-rights-safe-deploy"
+      ],
+      "fallbacks": [
+        "github:Aider-AI/aider"
+      ]
+    },
+    "github:crewAIInc/crewAI": {
+      "stable_id": "github:crewAIInc/crewAI",
+      "slug": "crewai",
+      "title": "CrewAI",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "automation",
+        "build"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:docusealco/docuseal": {
+      "stable_id": "github:docusealco/docuseal",
+      "slug": "docuseal",
+      "title": "Docuseal",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "documents",
+        "earn",
+        "freelancing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:firecrawl/firecrawl": {
+      "stable_id": "github:firecrawl/firecrawl",
+      "slug": "firecrawl",
+      "title": "Firecrawl",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "data-extraction",
+        "rag"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:formbricks/formbricks": {
+      "stable_id": "github:formbricks/formbricks",
+      "slug": "formbricks",
+      "title": "Formbricks",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "client-ops",
+        "earn",
+        "forms"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:ggml-org/whisper.cpp": {
+      "stable_id": "github:ggml-org/whisper.cpp",
+      "slug": "whisper-cpp",
+      "title": "whisper.cpp",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "Audio & Podcast",
+        "Video & Subtitles",
+        "ai-audio",
+        "audio_transcription",
+        "build",
+        "create",
+        "offline-ai",
+        "transcription",
+        "video_subtitles"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "whisper-cpp"
+      ],
+      "paths": [
+        "spoken-recording-cleanup-and-transcript"
+      ],
+      "fallbacks": [
+        "github:SYSTRAN/faster-whisper",
+        "github:SubtitleEdit/subtitleedit"
+      ]
+    },
+    "github:gradio-app/gradio": {
+      "stable_id": "github:gradio-app/gradio",
+      "slug": "gradio",
+      "title": "Gradio",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "create",
+        "ml-frameworks",
+        "ui-prototyping"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:huggingface/transformers": {
+      "stable_id": "github:huggingface/transformers",
+      "slug": "huggingface-transformers",
+      "title": "Hugging Face Transformers",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "learn",
+        "ml-frameworks",
+        "open-weights"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:langchain-ai/langgraph": {
+      "stable_id": "github:langchain-ai/langgraph",
+      "slug": "langgraph",
+      "title": "LangGraph",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "workflows"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:lmstudio-ai/lms": {
+      "stable_id": "github:lmstudio-ai/lms",
+      "slug": "lm-studio-cli",
+      "title": "LM Studio CLI (lms)",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "local-llm",
+        "offline-ai"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:mem0ai/mem0": {
+      "stable_id": "github:mem0ai/mem0",
+      "slug": "mem0",
+      "title": "Mem0",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "memory"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:mltframework/shotcut": {
+      "stable_id": "github:mltframework/shotcut",
+      "slug": "shotcut",
+      "title": "Shotcut",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "Video & Subtitles",
+        "create",
+        "video-editing",
+        "video_editing",
+        "video_subtitles"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "shotcut"
+      ],
+      "paths": [],
+      "fallbacks": [
+        "github:KDE/kdenlive"
+      ]
+    },
+    "github:obsproject/obs-studio": {
+      "stable_id": "github:obsproject/obs-studio",
+      "slug": "obs-studio",
+      "title": "OBS Studio",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "create",
+        "creator-tools",
+        "earn",
+        "video-recording"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:pgvector/pgvector": {
+      "stable_id": "github:pgvector/pgvector",
+      "slug": "pgvector",
+      "title": "pgvector",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "databases",
+        "rag"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:qdrant/qdrant": {
+      "stable_id": "github:qdrant/qdrant",
+      "slug": "qdrant",
+      "title": "Qdrant",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "databases",
+        "rag"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:rasbt/LLMs-from-scratch": {
+      "stable_id": "github:rasbt/LLMs-from-scratch",
+      "slug": "llms-from-scratch",
+      "title": "Build a Large Language Model (From Scratch)",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "deep-learning",
+        "learn",
+        "llm-engineering"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:run-llama/llama_index": {
+      "stable_id": "github:run-llama/llama_index",
+      "slug": "llamaindex",
+      "title": "LlamaIndex",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "rag"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:streamlit/streamlit": {
+      "stable_id": "github:streamlit/streamlit",
+      "slug": "streamlit",
+      "title": "Streamlit",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "data-apps",
+        "earn",
+        "ui-prototyping"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:supabase/supabase": {
+      "stable_id": "github:supabase/supabase",
+      "slug": "supabase",
+      "title": "Supabase",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "backend",
+        "build",
+        "databases",
+        "earn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:twentyhq/twenty": {
+      "stable_id": "github:twentyhq/twenty",
+      "slug": "twenty-crm",
+      "title": "Twenty CRM",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "crm",
+        "earn",
+        "freelancing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:vercel/ai": {
+      "stable_id": "github:vercel/ai",
+      "slug": "vercel-ai-sdk",
+      "title": "Vercel AI SDK",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "structured-output",
+        "web-ai"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:windmill-labs/windmill": {
+      "stable_id": "github:windmill-labs/windmill",
+      "slug": "windmill",
+      "title": "Windmill",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "automation",
+        "build",
+        "developer-tools"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:openai/whisper": {
+      "stable_id": "github:openai/whisper",
+      "slug": "openai-whisper",
+      "title": "OpenAI Whisper",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-audio",
+        "build",
+        "create",
+        "earn",
+        "transcription"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:huggingface/diffusers": {
+      "stable_id": "github:huggingface/diffusers",
+      "slug": "huggingface-diffusers",
+      "title": "Hugging Face Diffusers",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-image",
+        "ai-video",
+        "build",
+        "create",
+        "ml-frameworks"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:invoke-ai/InvokeAI": {
+      "stable_id": "github:invoke-ai/InvokeAI",
+      "slug": "invokeai",
+      "title": "InvokeAI",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-image",
+        "create",
+        "offline-ai"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:unslothai/unsloth": {
+      "stable_id": "github:unslothai/unsloth",
+      "slug": "unsloth",
+      "title": "Unsloth",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "fine-tuning",
+        "local-llm"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:vllm-project/vllm": {
+      "stable_id": "github:vllm-project/vllm",
+      "slug": "vllm",
+      "title": "vLLM",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "local-llm",
+        "serving"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:invoiceninja/invoiceninja": {
+      "stable_id": "github:invoiceninja/invoiceninja",
+      "slug": "invoice-ninja",
+      "title": "Invoice Ninja",
+      "access_class": "source_available",
+      "commercial_use": "restricted",
+      "tasks": [
+        "build",
+        "earn",
+        "freelancing",
+        "invoicing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:Wan-Video/Wan2.2": {
+      "stable_id": "github:Wan-Video/Wan2.2",
+      "slug": "wan-2-2",
+      "title": "Wan2.2 Mixture-of-Experts Video Models",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-video",
+        "build",
+        "create",
+        "open-weights"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:letta-ai/letta": {
+      "stable_id": "github:letta-ai/letta",
+      "slug": "letta",
+      "title": "Letta",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "memory"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:n8n-io/n8n": {
+      "stable_id": "github:n8n-io/n8n",
+      "slug": "n8n",
+      "title": "n8n",
+      "access_class": "source_available",
+      "commercial_use": "restricted",
+      "tasks": [
+        "ai-agents",
+        "automation",
+        "automation_workflows",
+        "build",
+        "earn",
+        "no-code"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:NirDiamant/Prompt_Engineering": {
+      "stable_id": "github:NirDiamant/Prompt_Engineering",
+      "slug": "nirdiamant-prompt-engineering",
+      "title": "Prompt Engineering Techniques (NirDiamant)",
+      "access_class": "personal_noncommercial",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "curricula",
+        "learn",
+        "prompts"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:genmoai/mochi": {
+      "stable_id": "github:genmoai/mochi",
+      "slug": "mochi-1",
+      "title": "Mochi 1 (Genmo)",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-video",
+        "build",
+        "create",
+        "open-weights"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:anthropic-courses": {
+      "stable_id": "curated:anthropic-courses",
+      "slug": "anthropic-courses",
+      "title": "Anthropic Academy Courses",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "learn",
+        "mcp",
+        "prompts"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:clockify-free": {
+      "stable_id": "curated:clockify-free",
+      "slug": "clockify-free",
+      "title": "Clockify (Free Time Tracker)",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "freelancing",
+        "time-tracking"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:fast-ai-course": {
+      "stable_id": "curated:fast-ai-course",
+      "slug": "fast-ai-course",
+      "title": "Practical Deep Learning for Coders (fast.ai)",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "build",
+        "curricula",
+        "deep-learning",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:hubspot-academy": {
+      "stable_id": "curated:hubspot-academy",
+      "slug": "hubspot-academy",
+      "title": "HubSpot Academy",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "crm",
+        "earn",
+        "learn",
+        "marketing",
+        "va-tools"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:huggingface-learn": {
+      "stable_id": "curated:huggingface-learn",
+      "slug": "huggingface-learn",
+      "title": "Hugging Face Learn",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "curricula",
+        "learn",
+        "llm-engineering"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:kaggle-learn": {
+      "stable_id": "curated:kaggle-learn",
+      "slug": "kaggle-learn",
+      "title": "Kaggle Learn",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "free_learning_certificate",
+        "learn",
+        "machine-learning",
+        "python"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mit-6-s191": {
+      "stable_id": "curated:mit-6-s191",
+      "slug": "mit-6-s191",
+      "title": "MIT 6.S191 Introduction to Deep Learning",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "curricula",
+        "deep-learning",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:obsidian": {
+      "stable_id": "curated:obsidian",
+      "slug": "obsidian",
+      "title": "Obsidian",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "create",
+        "earn",
+        "knowledge-management",
+        "learn",
+        "va-tools"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:tesda-ph": {
+      "stable_id": "curated:tesda-ph",
+      "slug": "tesda-ph",
+      "title": "TESDA Philippines — Official Portal & Digital/AI Training",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "career-prep",
+        "certifications",
+        "earn",
+        "filipino-va",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:va-freelance-hub": {
+      "stable_id": "curated:va-freelance-hub",
+      "slug": "va-freelance-hub",
+      "title": "VA & Freelance Hub (Remote Jobs & VA Opportunities)",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "filipino-va",
+        "remote-jobs"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:DataTalksClub/data-engineering-zoomcamp": {
+      "stable_id": "github:DataTalksClub/data-engineering-zoomcamp",
+      "slug": "datatalks-data-engineering-zoomcamp",
+      "title": "DataTalksClub Data Engineering Zoomcamp",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "curricula",
+        "data-engineering",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:DataTalksClub/llm-zoomcamp": {
+      "stable_id": "github:DataTalksClub/llm-zoomcamp",
+      "slug": "datatalks-llm-zoomcamp",
+      "title": "DataTalksClub LLM Zoomcamp",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "learn",
+        "llm-engineering",
+        "rag"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:DataTalksClub/machine-learning-zoomcamp": {
+      "stable_id": "github:DataTalksClub/machine-learning-zoomcamp",
+      "slug": "datatalks-ml-zoomcamp",
+      "title": "DataTalksClub Machine Learning Zoomcamp",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "learn",
+        "machine-learning",
+        "mlops"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:NirDiamant/GenAI_Agents": {
+      "stable_id": "github:NirDiamant/GenAI_Agents",
+      "slug": "nirdiamant-genai-agents",
+      "title": "GenAI Agents Tutorials (NirDiamant)",
+      "access_class": "personal_noncommercial",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "curricula",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:NirDiamant/RAG_Techniques": {
+      "stable_id": "github:NirDiamant/RAG_Techniques",
+      "slug": "nirdiamant-rag-techniques",
+      "title": "RAG Techniques (NirDiamant)",
+      "access_class": "personal_noncommercial",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "build",
+        "curricula",
+        "learn",
+        "rag"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:Significant-Gravitas/AutoGPT": {
+      "stable_id": "github:Significant-Gravitas/AutoGPT",
+      "slug": "autogpt",
+      "title": "AutoGPT",
+      "access_class": "source_available",
+      "commercial_use": "restricted",
+      "tasks": [
+        "ai-agents",
+        "automation",
+        "build"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:dair-ai/Prompt-Engineering-Guide": {
+      "stable_id": "github:dair-ai/Prompt-Engineering-Guide",
+      "slug": "prompt-engineering-guide",
+      "title": "DAIR.AI Prompt Engineering Guide",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "create",
+        "curricula",
+        "learn",
+        "prompts"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:karpathy/nn-zero-to-hero": {
+      "stable_id": "github:karpathy/nn-zero-to-hero",
+      "slug": "nn-zero-to-hero",
+      "title": "Neural Networks: Zero to Hero",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-fundamentals",
+        "deep-learning",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:langgenius/dify": {
+      "stable_id": "github:langgenius/dify",
+      "slug": "dify",
+      "title": "Dify",
+      "access_class": "source_available",
+      "commercial_use": "restricted",
+      "tasks": [
+        "ai-agents",
+        "automation",
+        "build",
+        "earn",
+        "rag"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:nocodb/nocodb": {
+      "stable_id": "github:nocodb/nocodb",
+      "slug": "nocodb",
+      "title": "NocoDB",
+      "access_class": "source_available",
+      "commercial_use": "restricted",
+      "tasks": [
+        "build",
+        "databases",
+        "earn",
+        "no-code",
+        "va-tools"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:open-webui/open-webui": {
+      "stable_id": "github:open-webui/open-webui",
+      "slug": "open-webui",
+      "title": "Open WebUI",
+      "access_class": "source_available",
+      "commercial_use": "restricted",
+      "tasks": [
+        "build",
+        "earn",
+        "local-llm",
+        "rag"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:remotion-dev/remotion": {
+      "stable_id": "github:remotion-dev/remotion",
+      "slug": "remotion",
+      "title": "Remotion",
+      "access_class": "source_available",
+      "commercial_use": "restricted",
+      "tasks": [
+        "build",
+        "code-video",
+        "create",
+        "video-editing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:Zulko/moviepy": {
+      "stable_id": "github:Zulko/moviepy",
+      "slug": "moviepy",
+      "title": "MoviePy",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "automation",
+        "build",
+        "create",
+        "video-editing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:fishaudio/fish-speech": {
+      "stable_id": "github:fishaudio/fish-speech",
+      "slug": "fish-speech",
+      "title": "Fish Speech",
+      "access_class": "source_available",
+      "commercial_use": "restricted",
+      "tasks": [
+        "ai-audio",
+        "build",
+        "create",
+        "tts"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:hexgrad/kokoro": {
+      "stable_id": "github:hexgrad/kokoro",
+      "slug": "kokoro-tts",
+      "title": "Kokoro TTS",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-audio",
+        "build",
+        "create",
+        "tts"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:KlingAIResearch/LivePortrait": {
+      "stable_id": "github:KlingAIResearch/LivePortrait",
+      "slug": "liveportrait",
+      "title": "LivePortrait",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-video",
+        "avatar-animation",
+        "create"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:mlabonne/llm-course": {
+      "stable_id": "github:mlabonne/llm-course",
+      "slug": "mlabonne-llm-course",
+      "title": "LLM Course (Maxime Labonne)",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "build",
+        "fine-tuning",
+        "learn",
+        "llm-engineering"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:Wan-Video/Wan2.1": {
+      "stable_id": "github:Wan-Video/Wan2.1",
+      "slug": "wan-2-1",
+      "title": "Wan2.1 Open Video Suite",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-video",
+        "build",
+        "create",
+        "open-weights"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:anthropics/prompt-eng-interactive-tutorial": {
+      "stable_id": "github:anthropics/prompt-eng-interactive-tutorial",
+      "slug": "anthropic-prompt-tutorial",
+      "title": "Anthropic Prompt Engineering Interactive Tutorial",
+      "access_class": "free_public_with_optional_paid",
+      "commercial_use": "unknown",
+      "tasks": [
+        "create",
+        "curricula",
+        "learn",
+        "prompts"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:claude-developer-docs": {
+      "stable_id": "curated:claude-developer-docs",
+      "slug": "claude-developer-docs",
+      "title": "Claude Developer Documentation & Prompt Library",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "developer-tools",
+        "learn",
+        "mcp",
+        "prompts"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:stanford-cs229": {
+      "stable_id": "curated:stanford-cs229",
+      "slug": "stanford-cs229",
+      "title": "Stanford CS229 Machine Learning",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "learn",
+        "machine-learning",
+        "math"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:Aider-AI/aider": {
+      "stable_id": "github:Aider-AI/aider",
+      "slug": "aider",
+      "title": "Aider",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "coding-assistants",
+        "coding_assistant"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:adobe-podcast-enhance": {
+      "stable_id": "curated:adobe-podcast-enhance",
+      "slug": "adobe-podcast-enhance",
+      "title": "Adobe Podcast Enhance Speech",
+      "access_class": "free_tier_limited",
+      "commercial_use": "unknown",
+      "tasks": [
+        "Audio & Podcast",
+        "ai-audio",
+        "audio_cleanup",
+        "create",
+        "earn",
+        "noise-removal",
+        "podcast"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "adobe-podcast-enhance"
+      ],
+      "paths": [],
+      "fallbacks": [
+        "github:audacity/audacity"
+      ]
+    },
+    "curated:comfyui-official-forum": {
+      "stable_id": "curated:comfyui-official-forum",
+      "slug": "comfyui-official-forum",
+      "title": "ComfyUI Official Forum",
+      "access_class": "genuinely_free_membership",
+      "commercial_use": "unknown",
+      "tasks": [
+        "ai-video",
+        "build",
+        "communities",
+        "connect",
+        "create"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:google-ai-studio": {
+      "stable_id": "curated:google-ai-studio",
+      "slug": "google-ai-studio",
+      "title": "Google AI Studio",
+      "access_class": "free_tier_limited",
+      "commercial_use": "unknown",
+      "tasks": [
+        "PDF & Documents",
+        "build",
+        "coding_assistant",
+        "create",
+        "freelance_proposals",
+        "learn",
+        "multimodal",
+        "pdf_documents",
+        "prompts",
+        "prototyping"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "google-ai-studio"
+      ],
+      "paths": [],
+      "fallbacks": [
+        "github:Mintplex-Labs/anything-llm"
+      ]
+    },
+    "curated:google-colab": {
+      "stable_id": "curated:google-colab",
+      "slug": "google-colab",
+      "title": "Google Colab",
+      "access_class": "free_tier_limited",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "cloud-gpu",
+        "create",
+        "learn",
+        "notebooks"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:loom-free": {
+      "stable_id": "curated:loom-free",
+      "slug": "loom-free",
+      "title": "Loom (Starter Free)",
+      "access_class": "free_tier_limited",
+      "commercial_use": "unknown",
+      "tasks": [
+        "create",
+        "earn",
+        "va-tools",
+        "video-recording"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:luma-dream-machine": {
+      "stable_id": "curated:luma-dream-machine",
+      "slug": "luma-dream-machine",
+      "title": "Luma Dream Machine",
+      "access_class": "free_tier_limited",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "ai-video",
+        "create"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:n8n-community-forum": {
+      "stable_id": "curated:n8n-community-forum",
+      "slug": "n8n-community-forum",
+      "title": "n8n Community Forum",
+      "access_class": "genuinely_free_membership",
+      "commercial_use": "unknown",
+      "tasks": [
+        "automation",
+        "build",
+        "communities",
+        "connect",
+        "earn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:zapier-free": {
+      "stable_id": "curated:zapier-free",
+      "slug": "zapier-free",
+      "title": "Zapier (Free Plan)",
+      "access_class": "free_tier_limited",
+      "commercial_use": "unknown",
+      "tasks": [
+        "automation",
+        "build",
+        "earn",
+        "no-code"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:huggingface-spaces": {
+      "stable_id": "curated:huggingface-spaces",
+      "slug": "huggingface-spaces",
+      "title": "Hugging Face Spaces",
+      "access_class": "free_tier_limited",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "demos",
+        "learn",
+        "no-gpu",
+        "open-weights"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:gimp": {
+      "stable_id": "curated:gimp",
+      "slug": "gimp",
+      "title": "GIMP",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "Image & Design",
+        "create",
+        "creator_poster",
+        "design",
+        "earn",
+        "image-editing",
+        "image_design"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "gimp"
+      ],
+      "paths": [],
+      "fallbacks": [
+        "curated:photopea"
+      ]
+    },
+    "curated:lm-studio": {
+      "stable_id": "curated:lm-studio",
+      "slug": "lm-studio",
+      "title": "LM Studio",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "local-llm",
+        "offline-ai"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:Tencent-Hunyuan/HunyuanVideo": {
+      "stable_id": "github:Tencent-Hunyuan/HunyuanVideo",
+      "slug": "hunyuan-video",
+      "title": "HunyuanVideo",
+      "access_class": "source_available",
+      "commercial_use": "restricted",
+      "tasks": [
+        "ai-video",
+        "build",
+        "create",
+        "open-weights"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:boboto-va-community": {
+      "stable_id": "curated:boboto-va-community",
+      "slug": "boboto-va-community",
+      "title": "Bobo To VA Community ni Ante",
+      "access_class": "free_public_with_optional_paid",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "connect",
+        "earn",
+        "filipino-va",
+        "va-fundamentals"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:cs50-ai": {
+      "stable_id": "curated:cs50-ai",
+      "slug": "cs50-ai",
+      "title": "CS50's Introduction to Artificial Intelligence with Python",
+      "access_class": "free_public_with_optional_paid",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "Free-Certificate Learning",
+        "ai-fundamentals",
+        "curricula",
+        "free_learning_certificate",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "cs50-ai"
+      ],
+      "paths": [],
+      "fallbacks": [
+        "curated:elements-of-ai"
+      ]
+    },
+    "curated:dan-koe-letters": {
+      "stable_id": "curated:dan-koe-letters",
+      "slug": "dan-koe-letters",
+      "title": "Dan Koe — Public Letters Archive",
+      "access_class": "free_public_with_optional_paid",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "create",
+        "creator-business",
+        "earn",
+        "writing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:deeplearning-ai-courses": {
+      "stable_id": "curated:deeplearning-ai-courses",
+      "slug": "deeplearning-ai-courses",
+      "title": "DeepLearning.AI Short Courses",
+      "access_class": "free_public_with_optional_paid",
+      "commercial_use": "restricted",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "learn",
+        "mcp",
+        "rag"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:elements-of-ai": {
+      "stable_id": "curated:elements-of-ai",
+      "slug": "elements-of-ai",
+      "title": "Elements of AI",
+      "access_class": "free_public_with_optional_paid",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "Free-Certificate Learning",
+        "ai-fundamentals",
+        "certifications",
+        "free_learning_certificate",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "elements-of-ai"
+      ],
+      "paths": [
+        "free-learning-to-portfolio-output"
+      ],
+      "fallbacks": [
+        "curated:cs50-ai",
+        "curated:upou-model"
+      ]
+    },
+    "curated:grow-with-google-ai": {
+      "stable_id": "curated:grow-with-google-ai",
+      "slug": "grow-with-google-ai",
+      "title": "Grow with Google — Free AI Training",
+      "access_class": "free_public_with_optional_paid",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "ai-fundamentals",
+        "earn",
+        "educators",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:nate-herk-ai-automation-society": {
+      "stable_id": "curated:nate-herk-ai-automation-society",
+      "slug": "nate-herk-ai-automation-society",
+      "title": "AI Automation Society (Nate Herk on Skool)",
+      "access_class": "free_public_with_optional_paid",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "automation",
+        "build",
+        "communities",
+        "connect",
+        "earn",
+        "filipino-va"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:sifu-yik-substack": {
+      "stable_id": "curated:sifu-yik-substack",
+      "slug": "sifu-yik-substack",
+      "title": "Sifu Yik's Substack (AI Tips & Prompts)",
+      "access_class": "free_public_with_optional_paid",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "connect",
+        "create",
+        "creator-business",
+        "learn",
+        "prompts"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:AUTOMATIC1111/stable-diffusion-webui": {
+      "stable_id": "github:AUTOMATIC1111/stable-diffusion-webui",
+      "slug": "stable-diffusion-webui",
+      "title": "Stable Diffusion WebUI (AUTOMATIC1111)",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-image",
+        "build",
+        "create",
+        "offline-ai"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:OpenTalker/SadTalker": {
+      "stable_id": "github:OpenTalker/SadTalker",
+      "slug": "sadtalker",
+      "title": "SadTalker",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-video",
+        "avatar-animation",
+        "create"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:black-forest-labs/flux": {
+      "stable_id": "github:black-forest-labs/flux",
+      "slug": "flux-black-forest-labs",
+      "title": "FLUX.1 Inference Repo (Black Forest Labs)",
+      "access_class": "osi_open_source",
+      "commercial_use": "restricted",
+      "tasks": [
+        "ai-image",
+        "build",
+        "create",
+        "open-weights"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:coqui-ai/TTS": {
+      "stable_id": "github:coqui-ai/TTS",
+      "slug": "coqui-tts",
+      "title": "Coqui TTS",
+      "access_class": "osi_open_source",
+      "commercial_use": "restricted",
+      "tasks": [
+        "ai-audio",
+        "build",
+        "create",
+        "tts"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:lllyasviel/Fooocus": {
+      "stable_id": "github:lllyasviel/Fooocus",
+      "slug": "fooocus",
+      "title": "Fooocus",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-image",
+        "create",
+        "offline-ai"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:lllyasviel/stable-diffusion-webui-forge": {
+      "stable_id": "github:lllyasviel/stable-diffusion-webui-forge",
+      "slug": "stable-diffusion-webui-forge",
+      "title": "Stable Diffusion WebUI Forge",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-image",
+        "build",
+        "create",
+        "offline-ai"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:xinntao/Real-ESRGAN": {
+      "stable_id": "github:xinntao/Real-ESRGAN",
+      "slug": "real-esrgan",
+      "title": "Real-ESRGAN",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-image",
+        "build",
+        "create",
+        "upscaling"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:zai-org/CogVideo": {
+      "stable_id": "github:zai-org/CogVideo",
+      "slug": "cogvideo",
+      "title": "CogVideo & CogVideoX",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-video",
+        "build",
+        "create",
+        "open-weights"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:ai-automation-agency-hub": {
+      "stable_id": "curated:ai-automation-agency-hub",
+      "slug": "ai-automation-agency-hub",
+      "title": "AI Automation Agency Hub (Morningside / Liam Ottley on Skool)",
+      "access_class": "application_gated_free",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "agency-ops",
+        "automation",
+        "communities",
+        "connect",
+        "earn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:capcut-web": {
+      "stable_id": "curated:capcut-web",
+      "slug": "capcut-web",
+      "title": "CapCut",
+      "access_class": "freemium",
+      "commercial_use": "restricted",
+      "tasks": [
+        "ai-video",
+        "create",
+        "earn",
+        "video-editing",
+        "video_editing",
+        "video_subtitles"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:notion-free": {
+      "stable_id": "curated:notion-free",
+      "slug": "notion-free",
+      "title": "Notion (Free Plan)",
+      "access_class": "freemium",
+      "commercial_use": "unknown",
+      "tasks": [
+        "create",
+        "earn",
+        "knowledge-management",
+        "va-tools"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:photopea": {
+      "stable_id": "curated:photopea",
+      "slug": "photopea",
+      "title": "Photopea",
+      "access_class": "freemium",
+      "commercial_use": "unknown",
+      "tasks": [
+        "Image & Design",
+        "create",
+        "creator_poster",
+        "design",
+        "earn",
+        "image-editing",
+        "image_design"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "photopea"
+      ],
+      "paths": [
+        "product-photo-cutout-and-social-post"
+      ],
+      "fallbacks": [
+        "curated:gimp"
+      ]
+    },
+    "curated:runway": {
+      "stable_id": "curated:runway",
+      "slug": "runway",
+      "title": "Runway (Free Tier)",
+      "access_class": "free_credits_expiring",
+      "commercial_use": "unknown",
+      "tasks": [
+        "ai-video",
+        "create",
+        "video-editing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mit-ocw": {
+      "stable_id": "curated:mit-ocw",
+      "slug": "mit-ocw",
+      "title": "MIT OpenCourseWare",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "earn",
+        "learn",
+        "learning-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:handbrake": {
+      "stable_id": "curated:handbrake",
+      "slug": "handbrake",
+      "title": "HandBrake",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "earn",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:inkscape": {
+      "stable_id": "curated:inkscape",
+      "slug": "inkscape",
+      "title": "Inkscape",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "Image & Design",
+        "creator_poster",
+        "earn",
+        "image_design",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "inkscape"
+      ],
+      "paths": [],
+      "fallbacks": [
+        "curated:photopea"
+      ]
+    },
+    "curated:krita": {
+      "stable_id": "curated:krita",
+      "slug": "krita",
+      "title": "Krita",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "earn",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:libreoffice": {
+      "stable_id": "curated:libreoffice",
+      "slug": "libreoffice",
+      "title": "LibreOffice",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "Spreadsheets & Freelance",
+        "earn",
+        "freelance_proposals",
+        "learn",
+        "pdf_documents",
+        "productivity-resources",
+        "spreadsheet_cleanup"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "libreoffice"
+      ],
+      "paths": [
+        "client-brief-to-scoped-proposal-zero-upload"
+      ],
+      "fallbacks": [
+        "github:OpenRefine/OpenRefine"
+      ]
+    },
+    "curated:vlc": {
+      "stable_id": "curated:vlc",
+      "slug": "vlc",
+      "title": "VLC media player",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "earn",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-ascii-art": {
+      "stable_id": "curated:mcstumble-ascii-art",
+      "slug": "mcstumble-ascii-art",
+      "title": "ASCII Art Generator · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "text-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-aspect-ratio-calculator": {
+      "stable_id": "curated:mcstumble-aspect-ratio-calculator",
+      "slug": "mcstumble-aspect-ratio-calculator",
+      "title": "Aspect Ratio Calculator · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "design-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-audio-trimmer": {
+      "stable_id": "curated:mcstumble-audio-trimmer",
+      "slug": "mcstumble-audio-trimmer",
+      "title": "Audio Trimmer & Silence Remover · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-background-remover": {
+      "stable_id": "curated:mcstumble-background-remover",
+      "slug": "mcstumble-background-remover",
+      "title": "AI Background Remover · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-barcode-generator": {
+      "stable_id": "curated:mcstumble-barcode-generator",
+      "slug": "mcstumble-barcode-generator",
+      "title": "Barcode Generator · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "developer-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-base64-tool": {
+      "stable_id": "curated:mcstumble-base64-tool",
+      "slug": "mcstumble-base64-tool",
+      "title": "Base64 Encoder/Decoder · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "developer-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-bulk-image-resizer": {
+      "stable_id": "curated:mcstumble-bulk-image-resizer",
+      "slug": "mcstumble-bulk-image-resizer",
+      "title": "Bulk Image Resizer & Renamer · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-color-palette-generator": {
+      "stable_id": "curated:mcstumble-color-palette-generator",
+      "slug": "mcstumble-color-palette-generator",
+      "title": "Color Palette Generator · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "design-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-color-picker": {
+      "stable_id": "curated:mcstumble-color-picker",
+      "slug": "mcstumble-color-picker",
+      "title": "Color Picker · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "design-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-contrast-checker": {
+      "stable_id": "curated:mcstumble-contrast-checker",
+      "slug": "mcstumble-contrast-checker",
+      "title": "Contrast Checker · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "design-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-countdown-timer": {
+      "stable_id": "curated:mcstumble-countdown-timer",
+      "slug": "mcstumble-countdown-timer",
+      "title": "Countdown Timer · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-cron-explainer": {
+      "stable_id": "curated:mcstumble-cron-explainer",
+      "slug": "mcstumble-cron-explainer",
+      "title": "Cron Expression Explainer · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "developer-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-css-html-minifier": {
+      "stable_id": "curated:mcstumble-css-html-minifier",
+      "slug": "mcstumble-css-html-minifier",
+      "title": "CSS & HTML Minifier / Beautifier · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "developer-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-csv-to-json": {
+      "stable_id": "curated:mcstumble-csv-to-json",
+      "slug": "mcstumble-csv-to-json",
+      "title": "CSV to JSON Converter · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "developer-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-date-calculator": {
+      "stable_id": "curated:mcstumble-date-calculator",
+      "slug": "mcstumble-date-calculator",
+      "title": "Date Calculator & Unix Timestamp Converter · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-diff-checker": {
+      "stable_id": "curated:mcstumble-diff-checker",
+      "slug": "mcstumble-diff-checker",
+      "title": "Text Diff Checker · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "developer-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-exif-reader": {
+      "stable_id": "curated:mcstumble-exif-reader",
+      "slug": "mcstumble-exif-reader",
+      "title": "EXIF Data Reader · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-fake-os-loading": {
+      "stable_id": "curated:mcstumble-fake-os-loading",
+      "slug": "mcstumble-fake-os-loading",
+      "title": "Fake Windows Update & Blue Screen · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-fake-text-message": {
+      "stable_id": "curated:mcstumble-fake-text-message",
+      "slug": "mcstumble-fake-text-message",
+      "title": "Fake Text Message Generator · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-file-corrupter": {
+      "stable_id": "curated:mcstumble-file-corrupter",
+      "slug": "mcstumble-file-corrupter",
+      "title": "File Corrupter · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "developer-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-file-type-checker": {
+      "stable_id": "curated:mcstumble-file-type-checker",
+      "slug": "mcstumble-file-type-checker",
+      "title": "File Type Checker · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "developer-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-find-replace": {
+      "stable_id": "curated:mcstumble-find-replace",
+      "slug": "mcstumble-find-replace",
+      "title": "Find & Replace Tool · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "text-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-gif-frame-extractor": {
+      "stable_id": "curated:mcstumble-gif-frame-extractor",
+      "slug": "mcstumble-gif-frame-extractor",
+      "title": "GIF Frame Extractor · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-gif-mp4-converter": {
+      "stable_id": "curated:mcstumble-gif-mp4-converter",
+      "slug": "mcstumble-gif-mp4-converter",
+      "title": "MP4 to GIF Converter · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-hash-generator": {
+      "stable_id": "curated:mcstumble-hash-generator",
+      "slug": "mcstumble-hash-generator",
+      "title": "Hash & UUID Generator · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "developer-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-heic-to-jpg": {
+      "stable_id": "curated:mcstumble-heic-to-jpg",
+      "slug": "mcstumble-heic-to-jpg",
+      "title": "HEIC to JPG Converter · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-html-to-markdown": {
+      "stable_id": "curated:mcstumble-html-to-markdown",
+      "slug": "mcstumble-html-to-markdown",
+      "title": "HTML to Markdown Converter · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "text-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-ico-generator": {
+      "stable_id": "curated:mcstumble-ico-generator",
+      "slug": "mcstumble-ico-generator",
+      "title": "Favicon Generator · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-image-blur": {
+      "stable_id": "curated:mcstumble-image-blur",
+      "slug": "mcstumble-image-blur",
+      "title": "Blur / Pixelate Image Regions · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-image-color-picker": {
+      "stable_id": "curated:mcstumble-image-color-picker",
+      "slug": "mcstumble-image-color-picker",
+      "title": "Image Color Picker · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-image-compressor": {
+      "stable_id": "curated:mcstumble-image-compressor",
+      "slug": "mcstumble-image-compressor",
+      "title": "Image Compressor · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-image-resizer": {
+      "stable_id": "curated:mcstumble-image-resizer",
+      "slug": "mcstumble-image-resizer",
+      "title": "Image Resizer & Cropper · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-image-to-base64": {
+      "stable_id": "curated:mcstumble-image-to-base64",
+      "slug": "mcstumble-image-to-base64",
+      "title": "Image ↔ Base64 Converter · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-image-watermark": {
+      "stable_id": "curated:mcstumble-image-watermark",
+      "slug": "mcstumble-image-watermark",
+      "title": "Image Watermark Adder · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-jpg-to-png": {
+      "stable_id": "curated:mcstumble-jpg-to-png",
+      "slug": "mcstumble-jpg-to-png",
+      "title": "JPG to PNG Converter (Batch) · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-json-formatter": {
+      "stable_id": "curated:mcstumble-json-formatter",
+      "slug": "mcstumble-json-formatter",
+      "title": "JSON Formatter & Validator · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "developer-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-json-to-csv": {
+      "stable_id": "curated:mcstumble-json-to-csv",
+      "slug": "mcstumble-json-to-csv",
+      "title": "JSON to CSV Converter · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "developer-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-jwt-decoder": {
+      "stable_id": "curated:mcstumble-jwt-decoder",
+      "slug": "mcstumble-jwt-decoder",
+      "title": "JWT Decoder · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "developer-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-kanban-board": {
+      "stable_id": "curated:mcstumble-kanban-board",
+      "slug": "mcstumble-kanban-board",
+      "title": "Kanban Board · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-keep-screen-awake": {
+      "stable_id": "curated:mcstumble-keep-screen-awake",
+      "slug": "mcstumble-keep-screen-awake",
+      "title": "Keep Screen Awake · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-l-i-tester": {
+      "stable_id": "curated:mcstumble-l-i-tester",
+      "slug": "mcstumble-l-i-tester",
+      "title": "I or L Checker · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "text-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-lorem-ipsum": {
+      "stable_id": "curated:mcstumble-lorem-ipsum",
+      "slug": "mcstumble-lorem-ipsum",
+      "title": "Layout Sample Text Generator · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "text-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-markdown-notes": {
+      "stable_id": "curated:mcstumble-markdown-notes",
+      "slug": "mcstumble-markdown-notes",
+      "title": "Markdown Notes · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-markdown-to-html": {
+      "stable_id": "curated:mcstumble-markdown-to-html",
+      "slug": "mcstumble-markdown-to-html",
+      "title": "Markdown to HTML Converter · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "text-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-meme-generator": {
+      "stable_id": "curated:mcstumble-meme-generator",
+      "slug": "mcstumble-meme-generator",
+      "title": "Meme Generator · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-metadata-remover": {
+      "stable_id": "curated:mcstumble-metadata-remover",
+      "slug": "mcstumble-metadata-remover",
+      "title": "Photo Metadata Remover · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-og-image-generator": {
+      "stable_id": "curated:mcstumble-og-image-generator",
+      "slug": "mcstumble-og-image-generator",
+      "title": "OG Image Generator · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "design-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-password-generator": {
+      "stable_id": "curated:mcstumble-password-generator",
+      "slug": "mcstumble-password-generator",
+      "title": "Password Generator · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-pdf-compress": {
+      "stable_id": "curated:mcstumble-pdf-compress",
+      "slug": "mcstumble-pdf-compress",
+      "title": "Compress PDF · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "pdf-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-pdf-extract": {
+      "stable_id": "curated:mcstumble-pdf-extract",
+      "slug": "mcstumble-pdf-extract",
+      "title": "Extract Pages from PDF · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "pdf-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-pdf-images-to-pdf": {
+      "stable_id": "curated:mcstumble-pdf-images-to-pdf",
+      "slug": "mcstumble-pdf-images-to-pdf",
+      "title": "Images to PDF Converter · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "pdf-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-pdf-merge": {
+      "stable_id": "curated:mcstumble-pdf-merge",
+      "slug": "mcstumble-pdf-merge",
+      "title": "Merge PDFs · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "pdf-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-pdf-split": {
+      "stable_id": "curated:mcstumble-pdf-split",
+      "slug": "mcstumble-pdf-split",
+      "title": "Split PDF · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "pdf-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-pdf-text-to-pdf": {
+      "stable_id": "curated:mcstumble-pdf-text-to-pdf",
+      "slug": "mcstumble-pdf-text-to-pdf",
+      "title": "Text to PDF Converter · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "pdf-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-pdf-to-images": {
+      "stable_id": "curated:mcstumble-pdf-to-images",
+      "slug": "mcstumble-pdf-to-images",
+      "title": "PDF to Images Converter · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "pdf-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-pdf-unlock": {
+      "stable_id": "curated:mcstumble-pdf-unlock",
+      "slug": "mcstumble-pdf-unlock",
+      "title": "Unlock PDF · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "pdf-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-png-to-jpg": {
+      "stable_id": "curated:mcstumble-png-to-jpg",
+      "slug": "mcstumble-png-to-jpg",
+      "title": "PNG to JPG Converter (Batch) · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-pomodoro-timer": {
+      "stable_id": "curated:mcstumble-pomodoro-timer",
+      "slug": "mcstumble-pomodoro-timer",
+      "title": "Pomodoro Timer · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-qr-generator": {
+      "stable_id": "curated:mcstumble-qr-generator",
+      "slug": "mcstumble-qr-generator",
+      "title": "QR Code Generator · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "developer-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-qr-scanner": {
+      "stable_id": "curated:mcstumble-qr-scanner",
+      "slug": "mcstumble-qr-scanner",
+      "title": "QR Code Scanner · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "developer-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-random-picker": {
+      "stable_id": "curated:mcstumble-random-picker",
+      "slug": "mcstumble-random-picker",
+      "title": "Random Picker / Spinner · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-regex-tester": {
+      "stable_id": "curated:mcstumble-regex-tester",
+      "slug": "mcstumble-regex-tester",
+      "title": "Regex Tester · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "developer-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-social-crop-preview": {
+      "stable_id": "curated:mcstumble-social-crop-preview",
+      "slug": "mcstumble-social-crop-preview",
+      "title": "Social Media Crop Preview · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-stopwatch": {
+      "stable_id": "curated:mcstumble-stopwatch",
+      "slug": "mcstumble-stopwatch",
+      "title": "Stopwatch · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-svg-optimizer": {
+      "stable_id": "curated:mcstumble-svg-optimizer",
+      "slug": "mcstumble-svg-optimizer",
+      "title": "SVG Optimizer · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "developer-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-svg-to-png": {
+      "stable_id": "curated:mcstumble-svg-to-png",
+      "slug": "mcstumble-svg-to-png",
+      "title": "SVG to PNG Converter · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-text-case-converter": {
+      "stable_id": "curated:mcstumble-text-case-converter",
+      "slug": "mcstumble-text-case-converter",
+      "title": "Text Case Converter · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "text-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-text-encryptor": {
+      "stable_id": "curated:mcstumble-text-encryptor",
+      "slug": "mcstumble-text-encryptor",
+      "title": "Text Encryptor · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "text-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-time-zone-converter": {
+      "stable_id": "curated:mcstumble-time-zone-converter",
+      "slug": "mcstumble-time-zone-converter",
+      "title": "Time Zone Converter · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-typing-test": {
+      "stable_id": "curated:mcstumble-typing-test",
+      "slug": "mcstumble-typing-test",
+      "title": "Typing Test · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-unit-converter": {
+      "stable_id": "curated:mcstumble-unit-converter",
+      "slug": "mcstumble-unit-converter",
+      "title": "Unit Converter · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-url-encoder": {
+      "stable_id": "curated:mcstumble-url-encoder",
+      "slug": "mcstumble-url-encoder",
+      "title": "URL Encoder & Decoder · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "developer-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-utm-url-builder": {
+      "stable_id": "curated:mcstumble-utm-url-builder",
+      "slug": "mcstumble-utm-url-builder",
+      "title": "UTM URL Builder · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "developer-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-video-silence-remover": {
+      "stable_id": "curated:mcstumble-video-silence-remover",
+      "slug": "mcstumble-video-silence-remover",
+      "title": "Video Silence Remover · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-video-trimmer": {
+      "stable_id": "curated:mcstumble-video-trimmer",
+      "slug": "mcstumble-video-trimmer",
+      "title": "Video Trimmer · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-webp-converter": {
+      "stable_id": "curated:mcstumble-webp-converter",
+      "slug": "mcstumble-webp-converter",
+      "title": "WebP Converter (Batch) · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "create",
+        "image-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mcstumble-word-counter": {
+      "stable_id": "curated:mcstumble-word-counter",
+      "slug": "mcstumble-word-counter",
+      "title": "Word Counter · McStumble",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "learn",
+        "text-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:ai-stack-exchange": {
+      "stable_id": "curated:ai-stack-exchange",
+      "slug": "ai-stack-exchange",
+      "title": "Artificial Intelligence Stack Exchange",
+      "access_class": "genuinely_free_membership",
+      "commercial_use": "allowed",
+      "tasks": [
+        "communities",
+        "connect",
+        "learn",
+        "q-and-a"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:airtable-free": {
+      "stable_id": "curated:airtable-free",
+      "slug": "airtable-free",
+      "title": "Airtable (Free Plan)",
+      "access_class": "free_tier_limited",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "databases",
+        "earn",
+        "no-code",
+        "va-tools"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:brevo-free": {
+      "stable_id": "curated:brevo-free",
+      "slug": "brevo-free",
+      "title": "Brevo (Free Email Plan)",
+      "access_class": "free_tier_limited",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "email-ops",
+        "marketing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:eleutherai-community": {
+      "stable_id": "curated:eleutherai-community",
+      "slug": "eleutherai-community",
+      "title": "EleutherAI Open Research Community",
+      "access_class": "genuinely_free_membership",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "communities",
+        "connect",
+        "learn",
+        "research"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:elevenlabs": {
+      "stable_id": "curated:elevenlabs",
+      "slug": "elevenlabs",
+      "title": "ElevenLabs (Free Tier)",
+      "access_class": "free_tier_limited",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "ai-audio",
+        "create",
+        "tts",
+        "voiceover_tts"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:huggingface-discussions": {
+      "stable_id": "curated:huggingface-discussions",
+      "slug": "huggingface-discussions",
+      "title": "Hugging Face Forums & Discussions",
+      "access_class": "genuinely_free_membership",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "communities",
+        "connect",
+        "learn",
+        "open-weights"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:ibm-skillsbuild": {
+      "stable_id": "curated:ibm-skillsbuild",
+      "slug": "ibm-skillsbuild",
+      "title": "IBM SkillsBuild",
+      "access_class": "genuinely_free_membership",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "ai-fundamentals",
+        "certifications",
+        "earn",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:kaggle-discussions": {
+      "stable_id": "curated:kaggle-discussions",
+      "slug": "kaggle-discussions",
+      "title": "Kaggle Discussions",
+      "access_class": "genuinely_free_membership",
+      "commercial_use": "unknown",
+      "tasks": [
+        "communities",
+        "connect",
+        "learn",
+        "machine-learning"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:kling-ai": {
+      "stable_id": "curated:kling-ai",
+      "slug": "kling-ai",
+      "title": "Kling AI",
+      "access_class": "free_tier_limited",
+      "commercial_use": "restricted",
+      "tasks": [
+        "ai-video",
+        "create"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:krea-ai": {
+      "stable_id": "curated:krea-ai",
+      "slug": "krea-ai",
+      "title": "Krea AI",
+      "access_class": "free_tier_limited",
+      "commercial_use": "restricted",
+      "tasks": [
+        "ai-image",
+        "ai-video",
+        "create"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:openai-developer-community": {
+      "stable_id": "curated:openai-developer-community",
+      "slug": "openai-developer-community",
+      "title": "OpenAI Developer Community Forum",
+      "access_class": "genuinely_free_membership",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "communities",
+        "connect",
+        "developer-tools"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:pytorch-discuss": {
+      "stable_id": "curated:pytorch-discuss",
+      "slug": "pytorch-discuss",
+      "title": "PyTorch Discuss Forum",
+      "access_class": "genuinely_free_membership",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "communities",
+        "connect",
+        "deep-learning"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:suno": {
+      "stable_id": "curated:suno",
+      "slug": "suno",
+      "title": "Suno",
+      "access_class": "free_tier_limited",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "ai-audio",
+        "create",
+        "music"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:trello-free": {
+      "stable_id": "curated:trello-free",
+      "slug": "trello-free",
+      "title": "Trello (Free Plan)",
+      "access_class": "free_tier_limited",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "project-management",
+        "va-tools"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:davinci-resolve-free": {
+      "stable_id": "curated:davinci-resolve-free",
+      "slug": "davinci-resolve-free",
+      "title": "DaVinci Resolve (Free Edition)",
+      "access_class": "freemium",
+      "commercial_use": "unknown",
+      "tasks": [
+        "Video & Subtitles",
+        "ai-video",
+        "create",
+        "video-editing",
+        "video_editing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "davinci-resolve-free"
+      ],
+      "paths": [],
+      "fallbacks": [
+        "github:KDE/kdenlive"
+      ]
+    },
+    "curated:google-skills": {
+      "stable_id": "curated:google-skills",
+      "slug": "google-skills",
+      "title": "Google Skills (Cloud & AI Learning Paths)",
+      "access_class": "free_public_with_optional_paid",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "build",
+        "cloud",
+        "generative-ai",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:learn-prompting": {
+      "stable_id": "curated:learn-prompting",
+      "slug": "learn-prompting",
+      "title": "Learn Prompting",
+      "access_class": "free_public_with_optional_paid",
+      "commercial_use": "noncommercial_only",
+      "tasks": [
+        "create",
+        "curricula",
+        "learn",
+        "prompts"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:microsoft-learn-ai": {
+      "stable_id": "curated:microsoft-learn-ai",
+      "slug": "microsoft-learn-ai",
+      "title": "Microsoft Learn AI & Copilot Training",
+      "access_class": "free_public_with_optional_paid",
+      "commercial_use": "restricted",
+      "tasks": [
+        "ai-fundamentals",
+        "curricula",
+        "earn",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:cloudflare-pages": {
+      "stable_id": "curated:cloudflare-pages",
+      "slug": "cloudflare-pages",
+      "title": "Cloudflare Pages",
+      "access_class": "free_tier_limited",
+      "commercial_use": "unknown",
+      "tasks": [
+        "Free-Certificate Learning",
+        "Portfolio Hosting & Automation",
+        "build",
+        "earn",
+        "hosting",
+        "portfolio_hosting",
+        "static-sites"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "cloudflare-pages"
+      ],
+      "paths": [
+        "beginner-portfolio-rights-safe-deploy",
+        "free-learning-to-portfolio-output"
+      ],
+      "fallbacks": [
+        "curated:github-pages",
+        "curated:netlify-free-plan"
+      ]
+    },
+    "curated:descript": {
+      "stable_id": "curated:descript",
+      "slug": "descript",
+      "title": "Descript",
+      "access_class": "free_tier_limited",
+      "commercial_use": "restricted",
+      "tasks": [
+        "audio_transcription",
+        "create",
+        "transcription",
+        "video-editing",
+        "video_editing",
+        "video_subtitles"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:github-pages": {
+      "stable_id": "curated:github-pages",
+      "slug": "github-pages",
+      "title": "GitHub Pages",
+      "access_class": "free_tier_limited",
+      "commercial_use": "restricted",
+      "tasks": [
+        "build",
+        "earn",
+        "hosting",
+        "learn",
+        "portfolio_hosting",
+        "static-sites"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:grammarly-free": {
+      "stable_id": "curated:grammarly-free",
+      "slug": "grammarly-free",
+      "title": "Grammarly (Free Writing Assistant)",
+      "access_class": "freemium",
+      "commercial_use": "unknown",
+      "tasks": [
+        "create",
+        "earn",
+        "va-tools",
+        "writing-qa"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:microsoft-clipchamp": {
+      "stable_id": "curated:microsoft-clipchamp",
+      "slug": "microsoft-clipchamp",
+      "title": "Microsoft Clipchamp",
+      "access_class": "freemium",
+      "commercial_use": "unknown",
+      "tasks": [
+        "create",
+        "earn",
+        "video-editing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:fastai/course22": {
+      "stable_id": "github:fastai/course22",
+      "slug": "fastai-course22-notebooks",
+      "title": "fast.ai Course22 Notebooks",
+      "access_class": "source_available",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "deep-learning",
+        "learn",
+        "notebooks"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:drawio": {
+      "stable_id": "curated:drawio",
+      "slug": "drawio",
+      "title": "draw.io",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "allowed",
+      "tasks": [
+        "earn",
+        "learn",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:zotero": {
+      "stable_id": "curated:zotero",
+      "slug": "zotero",
+      "title": "Zotero",
+      "access_class": "free_public_with_optional_paid",
+      "commercial_use": "allowed",
+      "tasks": [
+        "PDF & Documents",
+        "earn",
+        "learn",
+        "pdf_documents",
+        "productivity-resources"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "zotero"
+      ],
+      "paths": [],
+      "fallbacks": [
+        "github:Mintplex-Labs/anything-llm"
+      ]
+    },
+    "curated:bens-bites": {
+      "stable_id": "curated:bens-bites",
+      "slug": "bens-bites",
+      "title": "Ben's Bites — AI newsletter archive",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "communities",
+        "connect",
+        "generative-ai",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:cloudflare-workers-ai-free-tier": {
+      "stable_id": "curated:cloudflare-workers-ai-free-tier",
+      "slug": "cloudflare-workers-ai-free-tier",
+      "title": "Cloudflare Workers AI — 10,000 free Neurons per day",
+      "access_class": "free_tier_limited",
+      "commercial_use": "unknown",
+      "tasks": [
+        "ai-agents",
+        "automation_workflows",
+        "build",
+        "coding_assistant",
+        "developer-resources",
+        "local_models"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:comfyui-docs": {
+      "stable_id": "curated:comfyui-docs",
+      "slug": "comfyui-docs",
+      "title": "ComfyUI Official Documentation",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-image",
+        "ai-video",
+        "build",
+        "create",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:curious-refuge": {
+      "stable_id": "curated:curious-refuge",
+      "slug": "curious-refuge",
+      "title": "Curious Refuge — AI filmmaking school (free newsletter, paid courses)",
+      "access_class": "freemium",
+      "commercial_use": "unknown",
+      "tasks": [
+        "ai-video",
+        "create",
+        "generative-ai",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:freesound": {
+      "stable_id": "curated:freesound",
+      "slug": "freesound",
+      "title": "Freesound — collaborative database of CC-licensed sounds",
+      "access_class": "genuinely_free_membership",
+      "commercial_use": "unknown",
+      "tasks": [
+        "ai-audio",
+        "create"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:gemini-api-free-tier": {
+      "stable_id": "curated:gemini-api-free-tier",
+      "slug": "gemini-api-free-tier",
+      "title": "Gemini Developer API — free tier pricing and limits",
+      "access_class": "free_tier_limited",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "developer-resources",
+        "generative-ai",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:langflow": {
+      "stable_id": "curated:langflow",
+      "slug": "langflow",
+      "title": "Langflow — open-source visual builder for AI agents and RAG",
+      "access_class": "osi_open_source",
+      "commercial_use": "unknown",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "learn",
+        "no-code"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:mixkit": {
+      "stable_id": "curated:mixkit",
+      "slug": "mixkit",
+      "title": "Mixkit — free stock video, music and sound effects",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "ai-audio",
+        "create",
+        "video-editing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:openai-academy": {
+      "stable_id": "curated:openai-academy",
+      "slug": "openai-academy",
+      "title": "OpenAI Academy — public courses, events and collections",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "ai-fundamentals",
+        "build",
+        "generative-ai",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:openrouter-free-models": {
+      "stable_id": "curated:openrouter-free-models",
+      "slug": "openrouter-free-models",
+      "title": "OpenRouter — free model variants (:free)",
+      "access_class": "free_tier_limited",
+      "commercial_use": "unknown",
+      "tasks": [
+        "ai-agents",
+        "automation_workflows",
+        "build",
+        "coding_assistant",
+        "developer-resources",
+        "learn",
+        "pdf_documents"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:the-rundown-ai-guides": {
+      "stable_id": "curated:the-rundown-ai-guides",
+      "slug": "the-rundown-ai-guides",
+      "title": "The Rundown AI — free step-by-step AI guides",
+      "access_class": "free_public_with_optional_paid",
+      "commercial_use": "unknown",
+      "tasks": [
+        "ai-fundamentals",
+        "earn",
+        "generative-ai",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:vibe-coders-ph": {
+      "stable_id": "curated:vibe-coders-ph",
+      "slug": "vibe-coders-ph",
+      "title": "Vibe Coders PH — Filipino AI builder community",
+      "access_class": "free_public_with_optional_paid",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "communities",
+        "connect",
+        "filipino-va",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:fullstack-deep-learning": {
+      "stable_id": "curated:fullstack-deep-learning",
+      "slug": "fullstack-deep-learning",
+      "title": "Full Stack Deep Learning (LLM Bootcamp & Course)",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "curricula",
+        "generative-ai",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:n8n-io/self-hosted-ai-starter-kit": {
+      "stable_id": "github:n8n-io/self-hosted-ai-starter-kit",
+      "slug": "n8n-self-hosted-ai-starter-kit",
+      "title": "n8n Self-Hosted AI Starter Kit",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "ai-agents",
+        "automation",
+        "build",
+        "earn",
+        "local-ai"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:openai-developers": {
+      "stable_id": "curated:openai-developers",
+      "slug": "openai-developers",
+      "title": "OpenAI Developers — Official Docs & llms.txt",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "ai-agents",
+        "apis",
+        "build",
+        "documentation",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:pexels": {
+      "stable_id": "curated:pexels",
+      "slug": "pexels",
+      "title": "Pexels · free stock photos and video",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "restricted",
+      "tasks": [
+        "create",
+        "creator_poster",
+        "image-generation",
+        "portfolio_hosting",
+        "video-editing",
+        "video_editing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:anthropic-building-effective-agents": {
+      "stable_id": "curated:anthropic-building-effective-agents",
+      "slug": "anthropic-building-effective-agents",
+      "title": "Anthropic: Building Effective Agents",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "ai-agents",
+        "build",
+        "learn",
+        "llm-engineering"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:buffer-free-plan": {
+      "stable_id": "curated:buffer-free-plan",
+      "slug": "buffer-free-plan",
+      "title": "Buffer (Free Plan)",
+      "access_class": "free_tier_limited",
+      "commercial_use": "unknown",
+      "tasks": [
+        "create",
+        "earn",
+        "marketing",
+        "scheduling",
+        "va-tools"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:cloudflare-workers-free-plan": {
+      "stable_id": "curated:cloudflare-workers-free-plan",
+      "slug": "cloudflare-workers-free-plan",
+      "title": "Cloudflare Workers (Free Plan)",
+      "access_class": "free_tier_limited",
+      "commercial_use": "unknown",
+      "tasks": [
+        "apis",
+        "backend",
+        "build",
+        "hosting"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:diataxis": {
+      "stable_id": "curated:diataxis",
+      "slug": "diataxis",
+      "title": "Diátaxis Documentation Framework",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "documentation",
+        "learn",
+        "writing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:freelancers-union-contract-creator": {
+      "stable_id": "curated:freelancers-union-contract-creator",
+      "slug": "freelancers-union-contract-creator",
+      "title": "Freelancers Union Contract Creator",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "client-ops",
+        "earn",
+        "freelance_proposals",
+        "freelancing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:google-developer-documentation-style-guide": {
+      "stable_id": "curated:google-developer-documentation-style-guide",
+      "slug": "google-developer-documentation-style-guide",
+      "title": "Google Developer Documentation Style Guide",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "allowed",
+      "tasks": [
+        "documentation",
+        "earn",
+        "learn",
+        "writing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:google-machine-learning-crash-course": {
+      "stable_id": "curated:google-machine-learning-crash-course",
+      "slug": "google-machine-learning-crash-course",
+      "title": "Google Machine Learning Crash Course",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "ai-fundamentals",
+        "build",
+        "learn",
+        "machine-learning"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:google-seo-starter-guide": {
+      "stable_id": "curated:google-seo-starter-guide",
+      "slug": "google-seo-starter-guide",
+      "title": "Google Search Central SEO Starter Guide",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "allowed",
+      "tasks": [
+        "earn",
+        "learn",
+        "marketing",
+        "web-ai"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:google-technical-writing-courses": {
+      "stable_id": "curated:google-technical-writing-courses",
+      "slug": "google-technical-writing-courses",
+      "title": "Google Technical Writing Courses",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "career-prep",
+        "documentation",
+        "earn",
+        "learn",
+        "writing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:invoice-generator": {
+      "stable_id": "curated:invoice-generator",
+      "slug": "invoice-generator",
+      "title": "Invoice Generator",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "freelancing",
+        "invoicing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:microsoft-writing-style-guide": {
+      "stable_id": "curated:microsoft-writing-style-guide",
+      "slug": "microsoft-writing-style-guide",
+      "title": "Microsoft Writing Style Guide",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "documentation",
+        "earn",
+        "learn",
+        "writing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:netlify-free-plan": {
+      "stable_id": "curated:netlify-free-plan",
+      "slug": "netlify-free-plan",
+      "title": "Netlify (Free Plan)",
+      "access_class": "free_tier_limited",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "earn",
+        "hosting",
+        "portfolio_hosting",
+        "static-sites"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:runway-academy": {
+      "stable_id": "curated:runway-academy",
+      "slug": "runway-academy",
+      "title": "Runway Academy",
+      "access_class": "free_public_with_optional_paid",
+      "commercial_use": "unknown",
+      "tasks": [
+        "ai-video",
+        "create",
+        "learn",
+        "video-editing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:vercel-hobby-plan": {
+      "stable_id": "curated:vercel-hobby-plan",
+      "slug": "vercel-hobby-plan",
+      "title": "Vercel (Hobby Plan)",
+      "access_class": "free_tier_limited",
+      "commercial_use": "unknown",
+      "tasks": [
+        "build",
+        "developer-tools",
+        "hosting"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "curated:write-the-docs-guide": {
+      "stable_id": "curated:write-the-docs-guide",
+      "slug": "write-the-docs-guide",
+      "title": "Write the Docs Documentation Guide",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "connect",
+        "documentation",
+        "learn",
+        "writing"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    },
+    "github:excalidraw/excalidraw": {
+      "stable_id": "github:excalidraw/excalidraw",
+      "slug": "excalidraw",
+      "title": "Excalidraw",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "Image & Design",
+        "Portfolio Hosting & Automation",
+        "build",
+        "create",
+        "design",
+        "earn",
+        "freelance_proposals",
+        "image_design",
+        "productivity"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "excalidraw"
+      ],
+      "paths": [
+        "beginner-portfolio-rights-safe-deploy"
+      ],
+      "fallbacks": [
+        "curated:inkscape",
+        "curated:pexels"
+      ]
+    },
+    "github:OpenRefine/OpenRefine": {
+      "stable_id": "github:OpenRefine/OpenRefine",
+      "slug": "openrefine",
+      "title": "OpenRefine",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "Spreadsheets & Freelance",
+        "build",
+        "data-cleaning",
+        "earn",
+        "productivity",
+        "spreadsheet_cleanup"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "openrefine"
+      ],
+      "paths": [
+        "repeatable-spreadsheet-cleanup-reporting"
+      ],
+      "fallbacks": [
+        "curated:libreoffice"
+      ]
+    },
+    "github:SubtitleEdit/subtitleedit": {
+      "stable_id": "github:SubtitleEdit/subtitleedit",
+      "slug": "subtitle-edit",
+      "title": "Subtitle Edit",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "Video & Subtitles",
+        "audio_transcription",
+        "create",
+        "earn",
+        "offline-ai",
+        "transcription",
+        "video-editing",
+        "video_subtitles"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "subtitle-edit"
+      ],
+      "paths": [
+        "transcript-to-vertical-video-captions"
+      ],
+      "fallbacks": [
+        "github:ggml-org/whisper.cpp"
+      ]
+    },
+    "github:tesseract-ocr/tesseract": {
+      "stable_id": "github:tesseract-ocr/tesseract",
+      "slug": "tesseract-ocr",
+      "title": "Tesseract OCR",
+      "access_class": "osi_open_source",
+      "commercial_use": "allowed",
+      "tasks": [
+        "PDF & Documents",
+        "build",
+        "document-tools",
+        "earn",
+        "offline-ai",
+        "offline_ocr",
+        "pdf_documents"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [
+        "tesseract-ocr"
+      ],
+      "paths": [
+        "public-document-to-checked-summary-outline"
+      ],
+      "fallbacks": [
+        "github:Mintplex-Labs/anything-llm"
+      ]
+    },
+    "curated:upou-model": {
+      "stable_id": "curated:upou-model",
+      "slug": "upou-model",
+      "title": "UPOU MODeL (UP Open University MOOCs)",
+      "access_class": "free_hosted_no_expiry",
+      "commercial_use": "unknown",
+      "tasks": [
+        "earn",
+        "education",
+        "filipino-learning",
+        "free_learning_certificate",
+        "learn"
+      ],
+      "kits": [],
+      "tracks": [],
+      "alternatives": [],
+      "dossiers": [],
+      "paths": [],
+      "fallbacks": []
+    }
+  },
+  "paths_index": {
+    "transcript-to-vertical-video-captions": {
+      "id": "transcript-to-vertical-video-captions",
+      "title": "Transcript to vertical video plan, SRT/VTT captions, and export checklist",
+      "task_family": "Video & Subtitles",
+      "requires_commercial_use": true,
+      "summary": "Turn a raw script or spoken transcript into a 9:16 shot plan, verified watermark-free SRT/WebVTT caption files, and a 1080p vertical MP4 using local deterministic tools plus open-source editors.",
+      "prerequisites": "Plain-text transcript (.txt) or raw clip (.mp4/.wav); desktop laptop (Windows/Linux/macOS, >=8 GB RAM) for local MP4 rendering; modern browser for River Lab & River Tools.",
+      "expected_output": "9:16 vertical shot list JSON/text, validated UTF-8 .srt and .vtt caption files, and watermark-free 1080x1920 H.264 MP4.",
+      "bottleneck": {
+        "calculable": true,
+        "shared_pools": [],
+        "finished_outputs_per_month": "Unlimited local runs (hardware time bound only; zero hosted credit pool).",
+        "unresolved_cost": false,
+        "notes": "Every mandatory step runs locally in your browser or open-source desktop software. No external quota or paid tier is consumed."
+      },
+      "quality_checks": [
+        "Timestamps increase monotonically with zero cue overlaps in River's Subtitle Validator.",
+        "Every proper noun, currency figure, and Tagalog/English transition matches the spoken audio.",
+        "Exported 1080x1920 MP4 has zero software logo watermark and captions stay clear of Reels/TikTok bottom UI margins."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Structure the 9:16 shot plan from your transcript",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River AI Lab — Shot List Generator (deterministic local form, not AI)",
+          "river_route": "/freebies/lab/shot-list/",
+          "input_formats": [
+            "txt"
+          ],
+          "output_formats": [
+            "json",
+            "txt"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Export the shot list text/JSON to guide your clip cuts and B-roll timing.",
+          "fallback_label": "Write scene timestamps in any plain-text editor (.txt)."
+        },
+        {
+          "step": 2,
+          "title": "Generate and edit synced SRT captions locally",
+          "tool_kind": "external_local_oss",
+          "tool_label": "Subtitle Edit (MIT desktop app with offline Whisper/Vosk)",
+          "stable_id": "github:SubtitleEdit/subtitleedit",
+          "slug": "subtitle-edit",
+          "input_formats": [
+            "txt",
+            "mp4",
+            "wav"
+          ],
+          "output_formats": [
+            "srt"
+          ],
+          "allowance_consumed": "0 credits (local CPU/disk only)",
+          "privacy_boundary": "local_desktop_zero_upload",
+          "handoff": "Save UTF-8 SubRip (.srt) after fixing proper nouns and line wraps (<=42 chars/line).",
+          "fallback_stable_id": "github:ggml-org/whisper.cpp",
+          "fallback_slug": "whisper-cpp",
+          "fallback_label": "whisper.cpp CLI (-osrt) on macOS/Linux/Windows"
+        },
+        {
+          "step": 3,
+          "title": "Validate timing, fix overlaps, and convert SRT to WebVTT",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — Fix subtitle timing and convert to WebVTT (deterministic browser utility)",
+          "river_route": "/freebies/tools/workflows/#subtitles-delay-to-vtt",
+          "input_formats": [
+            "srt"
+          ],
+          "output_formats": [
+            "srt",
+            "vtt"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Download the repaired .srt (for video burn-in) and .vtt (for web players); also check with /freebies/tools/subtitle-validator/.",
+          "fallback_label": "Run Subtitle Edit Tools -> Fix common errors locally."
+        },
+        {
+          "step": 4,
+          "title": "Assemble 1080x1920 vertical MP4 without a watermark",
+          "tool_kind": "external_local_oss",
+          "tool_label": "Kdenlive (GPL-3.0 desktop video editor)",
+          "stable_id": "github:KDE/kdenlive",
+          "slug": "kdenlive",
+          "input_formats": [
+            "srt",
+            "mp4",
+            "wav"
+          ],
+          "output_formats": [
+            "mp4"
+          ],
+          "allowance_consumed": "0 credits (local CPU/GPU render)",
+          "privacy_boundary": "local_desktop_zero_upload",
+          "handoff": "Import the validated .srt track via Project -> Subtitles -> Import Subtitle File and render H.264 1080x1920 MP4.",
+          "fallback_stable_id": "github:mltframework/shotcut",
+          "fallback_slug": "shotcut",
+          "fallback_label": "Shotcut (GPL-3.0 desktop editor) or FFmpeg CLI burn-in"
+        }
+      ]
+    },
+    "spoken-recording-cleanup-and-transcript": {
+      "id": "spoken-recording-cleanup-and-transcript",
+      "title": "Spoken recording to noise-cleaned WAV and checked transcript",
+      "task_family": "Audio & Podcast",
+      "requires_commercial_use": true,
+      "summary": "Convert a raw phone or client meeting recording into a clean 16-bit mono WAV, transcribe offline without uploading confidential audio, and complete a structured manual accuracy pass.",
+      "prerequisites": "Recorded audio (.mp3, .m4a, .wav, .ogg); browser for local WAV prep; desktop laptop for offline transcription.",
+      "expected_output": "Normalized -1 dBFS mono WAV, timestamped .srt and .txt transcript with verified names/numbers.",
+      "bottleneck": {
+        "calculable": true,
+        "shared_pools": [],
+        "finished_outputs_per_month": "Unlimited local runs (no monthly minute cap when using River Tools + Audacity + whisper.cpp).",
+        "unresolved_cost": false,
+        "notes": "Avoids Descript's 60 min/mo Free limit and Adobe Podcast Enhance's 30 min/day cloud upload requirement for confidential recordings."
+      },
+      "quality_checks": [
+        "WAV output peaks cleanly at -1 dBFS without clipping and silent heads/tails are trimmed.",
+        "Spot-check start, middle, and final 30 seconds of the transcript for timestamp drift.",
+        "Verify all dates, Peso/USD numbers, and client names by ear before delivery."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Decode, trim silence, convert to mono, and normalize to -1 dBFS",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — Clean up a voice recording (deterministic browser DSP, not AI)",
+          "river_route": "/freebies/tools/workflows/#voice-note-cleanup",
+          "input_formats": [
+            "mp3",
+            "m4a",
+            "wav",
+            "ogg"
+          ],
+          "output_formats": [
+            "wav"
+          ],
+          "allowance_consumed": "0 credits (browser memory bound; best on clips <=50 MB)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Download the normalized mono .wav file to your local folder.",
+          "fallback_stable_id": "github:audacity/audacity",
+          "fallback_slug": "audacity",
+          "fallback_label": "Audacity (desktop GPL-3.0) for files >50 MB or heavy fan/hum noise reduction"
+        },
+        {
+          "step": 2,
+          "title": "Optional desktop noise reduction for electric-fan or street hum",
+          "tool_kind": "external_local_oss",
+          "tool_label": "Audacity (GPL-3.0 desktop audio editor)",
+          "stable_id": "github:audacity/audacity",
+          "slug": "audacity",
+          "input_formats": [
+            "wav"
+          ],
+          "output_formats": [
+            "wav"
+          ],
+          "allowance_consumed": "0 credits (unlimited local)",
+          "privacy_boundary": "local_desktop_zero_upload",
+          "handoff": "Sample 2s of room noise -> Noise Reduction (12 dB) -> High-Pass Filter 80 Hz -> export 16 kHz mono WAV.",
+          "fallback_stable_id": "curated:adobe-podcast-enhance",
+          "fallback_slug": "adobe-podcast-enhance",
+          "fallback_label": "Adobe Podcast Enhance Speech Free (ONLY for non-confidential audio; 30 min/day upload cap)"
+        },
+        {
+          "step": 3,
+          "title": "Generate local timestamped SRT and text transcript",
+          "tool_kind": "external_local_oss",
+          "tool_label": "whisper.cpp (MIT local speech-to-text)",
+          "stable_id": "github:ggml-org/whisper.cpp",
+          "slug": "whisper-cpp",
+          "input_formats": [
+            "wav"
+          ],
+          "output_formats": [
+            "srt",
+            "txt"
+          ],
+          "allowance_consumed": "0 credits (local CPU compute)",
+          "privacy_boundary": "local_desktop_zero_upload",
+          "handoff": "Run whisper-cli with ggml-small.bin (-osrt -otxt) and save both files.",
+          "fallback_stable_id": "github:SYSTRAN/faster-whisper",
+          "fallback_slug": "faster-whisper",
+          "fallback_label": "faster-whisper (Python int8 CPU with Silero VAD)"
+        },
+        {
+          "step": 4,
+          "title": "Convert SRT to clean transcript and redact sensitive details before sharing",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — Subtitles to Transcript + Share Safely (deterministic local utilities)",
+          "river_route": "/freebies/tools/subtitles-to-transcript/",
+          "input_formats": [
+            "srt",
+            "txt"
+          ],
+          "output_formats": [
+            "txt"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Strip timecodes if delivering plain notes, run /freebies/tools/redact-personal-data/ if sharing publicly, and verify names/numbers against the WAV.",
+          "fallback_label": "Review and edit the .txt output directly in a local text editor."
+        }
+      ]
+    },
+    "product-photo-cutout-and-social-post": {
+      "id": "product-photo-cutout-and-social-post",
+      "title": "Product photo to transparent PNG cutout and small-business social post",
+      "task_family": "Image & Design",
+      "requires_commercial_use": true,
+      "summary": "Cut out a product photo cleanly into a verified transparent PNG (checking real alpha channel and exact pixel dimensions) and assemble a 1080x1080 small-business social post without watermarks or accounts.",
+      "prerequisites": "Original rights-cleared product photo (.jpg/.png/.webp); browser on phone or laptop.",
+      "expected_output": "Verified RGBA transparent PNG cutout plus a clean 1080x1080 PNG/JPG social post with EXIF GPS stripped.",
+      "bottleneck": {
+        "calculable": true,
+        "shared_pools": [],
+        "finished_outputs_per_month": "Unlimited (Photopea free browser editor + River Field Kit Poster + River Tools image utilities carry no export quota; Photopea displays sidebar ads).",
+        "unresolved_cost": false,
+        "notes": "Explicitly avoids remove.bg (observed redirecting into Canva sunsetting flow) and paid background-remover credit traps."
+      },
+      "quality_checks": [
+        "Open the cutout PNG in River's Image Info tool and confirm RGBA/alpha transparency and expected pixel width/height (never rely on a checkerboard preview alone).",
+        "Confirm final 1080x1080 social post has zero watermarks, legible contrast on price/CTA text, and zero GPS EXIF metadata."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Strip camera EXIF/GPS metadata from the source product photo",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — Remove photo metadata (deterministic local browser utility)",
+          "river_route": "/freebies/tools/remove-photo-metadata/",
+          "input_formats": [
+            "jpg",
+            "png",
+            "webp"
+          ],
+          "output_formats": [
+            "png",
+            "jpg"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Download the metadata-stripped copy before editing.",
+          "fallback_label": "Use Photopea's Export As PNG with metadata unchecked."
+        },
+        {
+          "step": 2,
+          "title": "Remove background and export full-resolution transparent PNG",
+          "tool_kind": "external_hosted",
+          "tool_label": "Photopea (browser-local WebGL editor; hosted site with ads, files processed locally)",
+          "stable_id": "curated:photopea",
+          "slug": "photopea",
+          "input_formats": [
+            "png",
+            "jpg"
+          ],
+          "output_formats": [
+            "png"
+          ],
+          "allowance_consumed": "0 credits (no account required; ad-supported UI)",
+          "privacy_boundary": "external_upload_explicit",
+          "handoff": "Open photopea.com manually, run Select -> Remove BG (or Quick Selection + layer mask), refine fine edges, and File -> Export as -> PNG.",
+          "fallback_stable_id": "curated:gimp",
+          "fallback_slug": "gimp",
+          "fallback_label": "GIMP (desktop GPL-3.0 Foreground Select + Alpha Channel export)"
+        },
+        {
+          "step": 3,
+          "title": "Compose the 1080x1080 social poster locally",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Field Kit — Poster Maker & Square Social Images (deterministic browser canvas)",
+          "river_route": "/freebies/toolkit/poster/",
+          "input_formats": [
+            "png"
+          ],
+          "output_formats": [
+            "png",
+            "jpg"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Place the transparent PNG cutout, add product headline/price, export 1080x1080 PNG, or run /freebies/tools/workflows/#square-social-images.",
+          "fallback_stable_id": "curated:inkscape",
+          "fallback_slug": "inkscape",
+          "fallback_label": "Inkscape (desktop GPL-2.0+ vector layout + 1080x1080 PNG export)"
+        },
+        {
+          "step": 4,
+          "title": "Verify dimensions and inspect transparency before client handoff",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — Image Info (deterministic browser inspector)",
+          "river_route": "/freebies/tools/image-info/",
+          "input_formats": [
+            "png",
+            "jpg"
+          ],
+          "output_formats": [
+            "png",
+            "jpg"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Verify exact width/height (1080x1080), file size, and inspect edges on both light and dark backgrounds.",
+          "fallback_label": "Inspect image properties in OS file viewer."
+        }
+      ]
+    },
+    "public-document-to-checked-summary-outline": {
+      "id": "public-document-to-checked-summary-outline",
+      "title": "Public document to page-referenced checked summary and presentation outline",
+      "task_family": "PDF & Documents",
+      "requires_commercial_use": false,
+      "summary": "Prepare a public PDF locally (OCR if scanned, inspect metadata, fix broken line wraps), generate a page-referenced summary using either local AnythingLLM or hosted Google AI Studio, and verify every figure and missing field against the source.",
+      "prerequisites": "Public, non-confidential PDF (.pdf) — never upload private client data to hosted free tiers that may log prompts.",
+      "expected_output": "Page-referenced bullet summary plus 6-slide presentation outline (.md/.txt) with every number verified against source pages.",
+      "bottleneck": {
+        "calculable": false,
+        "shared_pools": [
+          {
+            "pool_id": "google_ai_studio_free_rpd",
+            "steps": [
+              3
+            ],
+            "notes": "Google AI Studio free API/web requests per day vary by model family and are subject to provider rate changes; local AnythingLLM + Ollama has zero external quota."
+          }
+        ],
+        "finished_outputs_per_month": "Unknown for Google AI Studio hosted free tier (dynamic RPD/TPM caps); Unlimited when run locally via AnythingLLM + Ollama.",
+        "unresolved_cost": false,
+        "notes": "Separates local deterministic PDF inspection/formatting (Steps 1–2) from AI summarization (Step 3). For confidential documents, use the local AnythingLLM + Ollama fallback exclusively."
+      },
+      "quality_checks": [
+        "Verify every date, table total, and percentage in the summary against the cited page number.",
+        "Confirm intentionally missing or ambiguous values in the PDF are reported as 'Not stated in document' rather than hallucinated.",
+        "Confirm confidential documents never leave the device (use AnythingLLM + Ollama instead of Google AI Studio)."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Inspect PDF page count and strip unnecessary metadata locally",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — PDF Info & Remove PDF Metadata (deterministic browser pdf-lib, not AI)",
+          "river_route": "/freebies/tools/pdf-info/",
+          "input_formats": [
+            "pdf"
+          ],
+          "output_formats": [
+            "pdf"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Confirm page count and whether text is selectable. If scanned image-only, run Step 2 (Tesseract OCR); otherwise proceed to Step 3.",
+          "fallback_label": "Run local pdfinfo CLI."
+        },
+        {
+          "step": 2,
+          "title": "Run offline OCR if scanned, or fix broken PDF copy line-breaks",
+          "tool_kind": "external_local_oss",
+          "tool_label": "Tesseract OCR (Apache-2.0 local OCR) + River Fix PDF Copy utility",
+          "stable_id": "github:tesseract-ocr/tesseract",
+          "slug": "tesseract-ocr",
+          "river_route": "/freebies/tools/workflows/#pdf-copy-to-paragraphs",
+          "input_formats": [
+            "pdf",
+            "png"
+          ],
+          "output_formats": [
+            "txt",
+            "pdf"
+          ],
+          "allowance_consumed": "0 credits (unlimited local)",
+          "privacy_boundary": "local_desktop_zero_upload",
+          "handoff": "Extract selectable text with page markers (e.g., '--- Page 1 ---') before summarizing.",
+          "fallback_label": "Copy text per page manually and clean hard breaks in /freebies/tools/workflows/#pdf-copy-to-paragraphs."
+        },
+        {
+          "step": 3,
+          "title": "Summarize with mandatory page citations and missing-field check",
+          "tool_kind": "external_local_oss",
+          "tool_label": "AnythingLLM (MIT local RAG desktop app with Ollama) — zero upload",
+          "stable_id": "github:Mintplex-Labs/anything-llm",
+          "slug": "anythingllm",
+          "input_formats": [
+            "pdf",
+            "txt"
+          ],
+          "output_formats": [
+            "md",
+            "txt"
+          ],
+          "allowance_consumed": "0 credits (local 8–16 GB RAM)",
+          "privacy_boundary": "local_desktop_zero_upload",
+          "handoff": "Upload PDF into a local workspace and ask: 'Summarize key facts, table totals, dates, and explicitly list any missing values with exact [Page N] citations.'",
+          "fallback_stable_id": "curated:google-ai-studio",
+          "fallback_slug": "google-ai-studio",
+          "fallback_label": "Google AI Studio (hosted free tier — PUBLIC documents only; review data logging terms before uploading)"
+        },
+        {
+          "step": 4,
+          "title": "Verify citations and format a 6-slide presentation outline",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River AI Lab — Prompt Builder & Local Verification Checklist (deterministic)",
+          "river_route": "/freebies/lab/prompt-builder/",
+          "input_formats": [
+            "md",
+            "txt"
+          ],
+          "output_formats": [
+            "md",
+            "txt"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Cross-check each cited page number and figure against the source PDF before exporting your slide outline to LibreOffice Impress.",
+          "fallback_stable_id": "curated:libreoffice",
+          "fallback_slug": "libreoffice",
+          "fallback_label": "LibreOffice Impress (MPL-2.0 local slide deck creation)"
+        }
+      ]
+    },
+    "client-brief-to-scoped-proposal-zero-upload": {
+      "id": "client-brief-to-scoped-proposal-zero-upload",
+      "title": "Client brief to scoped proposal and delivery checklist (zero upload)",
+      "task_family": "Spreadsheets & Freelance",
+      "requires_commercial_use": true,
+      "summary": "Turn messy client notes into a structured action brief, itemized quote, and clean PDF proposal entirely inside your browser and LibreOffice — zero client data ever uploaded to external AI servers.",
+      "prerequisites": "Client brief notes (.txt); browser on phone or laptop; optional LibreOffice or Ollama for local drafting.",
+      "expected_output": "Scoped action brief (.md/.txt), itemized project quote, and clean numbered delivery checklist PDF.",
+      "bottleneck": {
+        "calculable": true,
+        "shared_pools": [],
+        "finished_outputs_per_month": "Unlimited (100% browser-local and local open-source software).",
+        "unresolved_cost": false,
+        "notes": "Solves the confidentiality requirement directly: zero bytes leave the freelancer's device."
+      },
+      "quality_checks": [
+        "Every deliverable has an explicit scope boundary, revision cap, milestone date, and exclusion line.",
+        "Quote math (subtotal, tax/discount, deposit split) matches the itemized scope line-by-line.",
+        "Confirm zero personal identifiers from unrelated clients remain in exported PDF metadata."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Redact sensitive identifiers if creating a reusable template",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — Share text without personal data (deterministic local redactor)",
+          "river_route": "/freebies/tools/workflows/#share-safely",
+          "input_formats": [
+            "txt"
+          ],
+          "output_formats": [
+            "txt"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Keep original notes local; optionally redact emails/phones before archiving anonymized samples.",
+          "fallback_label": "Skip directly to Step 2 when drafting directly for the client."
+        },
+        {
+          "step": 2,
+          "title": "Structure scope, milestones, and risks in Action Brief",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Field Kit — Action Brief (deterministic offline-ready form, not AI)",
+          "river_route": "/freebies/toolkit/action-brief/",
+          "input_formats": [
+            "txt"
+          ],
+          "output_formats": [
+            "md",
+            "txt"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Fill goals, deliverables, out-of-scope boundaries, and acceptance criteria; copy or export Markdown.",
+          "fallback_stable_id": "github:ollama/ollama",
+          "fallback_slug": "ollama",
+          "fallback_label": "Ollama local model (e.g., Qwen/Llama on >=8 GB RAM) for local prose expansion without upload"
+        },
+        {
+          "step": 3,
+          "title": "Generate itemized project quote and payment schedule",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — Project Quote Builder (deterministic local calculator)",
+          "river_route": "/freebies/tools/project-quote-builder/",
+          "input_formats": [
+            "md",
+            "txt"
+          ],
+          "output_formats": [
+            "txt",
+            "md"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Enter line items, currency (PHP/USD), and deposit terms; copy the formatted quote block.",
+          "fallback_stable_id": "curated:libreoffice",
+          "fallback_slug": "libreoffice",
+          "fallback_label": "LibreOffice Calc + Writer template exported directly to PDF"
+        },
+        {
+          "step": 4,
+          "title": "Format final client proposal PDF and strip authoring metadata",
+          "tool_kind": "external_local_oss",
+          "tool_label": "LibreOffice Writer (MPL-2.0) + River Remove PDF Metadata",
+          "stable_id": "curated:libreoffice",
+          "slug": "libreoffice",
+          "river_route": "/freebies/tools/remove-pdf-metadata/",
+          "input_formats": [
+            "md",
+            "txt"
+          ],
+          "output_formats": [
+            "pdf"
+          ],
+          "allowance_consumed": "0 credits (unlimited local)",
+          "privacy_boundary": "local_desktop_zero_upload",
+          "handoff": "Paste scope + quote + delivery checklist into Writer, Export as PDF, then strip metadata in /freebies/tools/remove-pdf-metadata/.",
+          "fallback_label": "Browser Print -> Save as PDF from River Action Brief + Quote Builder."
+        }
+      ]
+    },
+    "beginner-portfolio-rights-safe-deploy": {
+      "id": "beginner-portfolio-rights-safe-deploy",
+      "title": "Beginner portfolio sample with rights-safe assets and free HTTPS deployment",
+      "task_family": "Portfolio Hosting & Automation",
+      "requires_commercial_use": true,
+      "summary": "Assemble a single-page portfolio sample using rights-checked visuals, clean local metadata/resizing, and deploy to a free HTTPS *.pages.dev URL without buying a custom domain or entering a credit card.",
+      "prerequisites": "Portfolio copy + 2–3 work samples; free Cloudflare or GitHub account (no credit card required for static sites).",
+      "expected_output": "Live HTTPS portfolio URL on *.pages.dev with documented asset attribution list and zero broken links.",
+      "bottleneck": {
+        "calculable": true,
+        "shared_pools": [
+          {
+            "pool_id": "cloudflare_pages_builds_per_month",
+            "steps": [
+              4
+            ],
+            "notes": "Cloudflare Pages Free provides 500 builds/month and unlimited static bandwidth on *.pages.dev."
+          }
+        ],
+        "finished_outputs_per_month": "Up to 500 deploys/month on Cloudflare Pages Free (unlimited visitor bandwidth; commercial portfolio use permitted).",
+        "unresolved_cost": false,
+        "notes": "Explicitly uses Cloudflare Pages instead of GitHub Pages when a freelancer markets paid commercial services (GitHub Pages prohibits commercial transactions/e-commerce)."
+      },
+      "quality_checks": [
+        "Every stock photo or diagram has a recorded license line (original work, Pexels license, or MIT/CC0) in ATTRIBUTION.md.",
+        "All portfolio images are EXIF-stripped and <=1600 px on the long edge.",
+        "Live *.pages.dev page passes mobile 360px layout check with zero console errors."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Create original diagrams or source rights-checked B-roll visuals",
+          "tool_kind": "external_local_oss",
+          "tool_label": "Excalidraw (MIT browser-local diagrams) + Pexels (free commercial photos)",
+          "stable_id": "github:excalidraw/excalidraw",
+          "slug": "excalidraw",
+          "input_formats": [
+            "txt"
+          ],
+          "output_formats": [
+            "svg",
+            "png"
+          ],
+          "allowance_consumed": "0 credits (no signup required on excalidraw.com)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Export clean SVG/PNG workflow diagrams and record source URLs + license for every non-original image.",
+          "fallback_stable_id": "curated:pexels",
+          "fallback_slug": "pexels",
+          "fallback_label": "Pexels stock photos (verify trademark/logo restrictions on commercial client work)"
+        },
+        {
+          "step": 2,
+          "title": "Strip metadata and optimize portfolio images for fast mobile load",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — Prepare photos for sharing (deterministic browser pipeline)",
+          "river_route": "/freebies/tools/workflows/#photos-for-sharing",
+          "input_formats": [
+            "png",
+            "jpg",
+            "webp"
+          ],
+          "output_formats": [
+            "jpg",
+            "png"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Save stripped, resized <=1600 px images into your static site's assets/ folder.",
+          "fallback_label": "Export web-sized images from Photopea or GIMP."
+        },
+        {
+          "step": 3,
+          "title": "Write static HTML/CSS portfolio (optionally assisted locally)",
+          "tool_kind": "external_local_oss",
+          "tool_label": "Continue + Ollama (Apache-2.0/MIT local editor assistant) or plain HTML",
+          "stable_id": "github:continuedev/continue",
+          "slug": "continue-dev",
+          "input_formats": [
+            "svg",
+            "png",
+            "jpg",
+            "txt"
+          ],
+          "output_formats": [
+            "html",
+            "zip"
+          ],
+          "allowance_consumed": "0 credits (local editor/compute)",
+          "privacy_boundary": "local_desktop_zero_upload",
+          "handoff": "Verify index.html opens cleanly offline; bundle with River Tools /freebies/tools/workflows/#bundle-files-zip if using Direct Upload.",
+          "fallback_label": "Edit a clean single-file HTML/CSS template directly without AI."
+        },
+        {
+          "step": 4,
+          "title": "Deploy static bundle to free HTTPS *.pages.dev URL",
+          "tool_kind": "external_hosted",
+          "tool_label": "Cloudflare Pages Free (500 builds/mo, unlimited static bandwidth, no card)",
+          "stable_id": "curated:cloudflare-pages",
+          "slug": "cloudflare-pages",
+          "input_formats": [
+            "html",
+            "zip"
+          ],
+          "output_formats": [
+            "url"
+          ],
+          "allowance_consumed": "1 build of 500/month free pool",
+          "privacy_boundary": "public_host_publish",
+          "handoff": "Upload the static folder via Cloudflare Pages Direct Upload or connect a Git repo; verify your live https://<project>.pages.dev URL.",
+          "fallback_stable_id": "curated:netlify-free-plan",
+          "fallback_slug": "netlify-free-plan",
+          "fallback_label": "Netlify Free (100 GB/mo bandwidth; check commercial terms) or GitHub Pages (personal/non-e-commerce portfolios)"
+        }
+      ]
+    },
+    "repeatable-spreadsheet-cleanup-reporting": {
+      "id": "repeatable-spreadsheet-cleanup-reporting",
+      "title": "Repeatable spreadsheet cleanup, formula sanitization, and reporting process",
+      "task_family": "Spreadsheets & Freelance",
+      "requires_commercial_use": true,
+      "summary": "Clean messy exports locally (clustering typos in OpenRefine, neutralizing CSV formula injection, deduplicating rows, and producing a sorted Markdown summary report) with zero cloud uploads.",
+      "prerequisites": "Raw .csv or .xlsx export; browser for River Tools; optional OpenRefine desktop install for large multi-thousand-row clustering.",
+      "expected_output": "Formula-safe cleaned .csv, saved repeatable JSON recipe (if using OpenRefine), and sorted Markdown report table (.md).",
+      "bottleneck": {
+        "calculable": true,
+        "shared_pools": [],
+        "finished_outputs_per_month": "Unlimited local runs (no row caps or SaaS credits).",
+        "unresolved_cost": false,
+        "notes": "100% deterministic local processing — zero LLM hallucination risk on financial totals or counts."
+      },
+      "quality_checks": [
+        "Confirm row count before vs after deduplication matches expected unique keys.",
+        "Confirm any cell starting with =, +, -, or @ was neutralized before opening in Excel/Sheets.",
+        "Verify column sums in LibreOffice Calc or River CSV Column Statistics match the Markdown report."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Cluster messy names, dates, and categories locally with repeatable JSON history",
+          "tool_kind": "external_local_oss",
+          "tool_label": "OpenRefine (BSD-3-Clause local browser UI on 127.0.0.1)",
+          "stable_id": "github:OpenRefine/OpenRefine",
+          "slug": "openrefine",
+          "input_formats": [
+            "csv",
+            "xlsx"
+          ],
+          "output_formats": [
+            "csv",
+            "json"
+          ],
+          "allowance_consumed": "0 credits (unlimited local)",
+          "privacy_boundary": "local_desktop_zero_upload",
+          "handoff": "Run Text Facet -> Cluster & Edit, export the Undo/Redo JSON recipe for next month, and Export -> Comma-separated value (.csv).",
+          "fallback_stable_id": "curated:libreoffice",
+          "fallback_slug": "libreoffice",
+          "fallback_label": "LibreOffice Calc (save as UTF-8 .csv)"
+        },
+        {
+          "step": 2,
+          "title": "Trim whitespace, drop empties/duplicates, and neutralize CSV formula injection",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — Make a CSV safe and tidy (deterministic browser workflow)",
+          "river_route": "/freebies/tools/workflows/#spreadsheet-safe-csv",
+          "input_formats": [
+            "csv"
+          ],
+          "output_formats": [
+            "csv"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Download the sanitized .csv ready for safe client delivery.",
+          "fallback_label": "Run River Tools /freebies/tools/csv-injection-sanitizer/ individually."
+        },
+        {
+          "step": 3,
+          "title": "Generate sorted Markdown summary table and check column statistics",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — CSV to Sorted Markdown Table + Column Statistics",
+          "river_route": "/freebies/tools/workflows/#csv-to-markdown-report",
+          "input_formats": [
+            "csv"
+          ],
+          "output_formats": [
+            "md"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Paste the Markdown report into your client update and double-check numeric totals with /freebies/tools/csv-column-statistics/.",
+          "fallback_stable_id": "curated:libreoffice",
+          "fallback_slug": "libreoffice",
+          "fallback_label": "LibreOffice Calc Pivot Table exported to PDF"
+        }
+      ]
+    },
+    "free-learning-to-portfolio-output": {
+      "id": "free-learning-to-portfolio-output",
+      "title": "Free learning path to a demonstrable portfolio output (separating certificate fees)",
+      "task_family": "Free-Certificate Learning",
+      "requires_commercial_use": false,
+      "summary": "Complete a verified zero-cost course (explicitly separating genuine free certificates from paid upgrade upsells), log structured study takeaways, and publish one concrete capstone artifact proving applied skill.",
+      "prerequisites": "Web browser and free course account; ~10–30 study hours depending on course chosen.",
+      "expected_output": "Verified free completion certificate (Elements of AI / CS50 / UPOU MODeL where offered) PLUS one live public portfolio project showing applied output.",
+      "bottleneck": {
+        "calculable": true,
+        "shared_pools": [],
+        "finished_outputs_per_month": "Unlimited self-paced progress (0 PHP / $0 tuition and $0 certificate on Elements of AI and CS50 free certificate tracks; check individual UPOU MODeL MOOC windows).",
+        "unresolved_cost": false,
+        "notes": "Explicitly separates free Harvard/CS50 and University of Helsinki Elements of AI certificates from edX's optional paid Verified Certificate ($199–$299, never required)."
+      },
+      "quality_checks": [
+        "Confirm certificate claim rules before enrolling (do NOT pay for an optional edX Verified upgrade unless an employer specifically requires ID-proctored verification).",
+        "Publish at least one real artifact (documented prompt system, cleaned dataset, or deployed micro-site) alongside the certificate so hiring managers see proof of work."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Complete a verified zero-cost course with transparent certificate terms",
+          "tool_kind": "external_hosted",
+          "tool_label": "Elements of AI (University of Helsinki + MinnaLearn — free lessons & free certificate)",
+          "stable_id": "curated:elements-of-ai",
+          "slug": "elements-of-ai",
+          "input_formats": [
+            "txt"
+          ],
+          "output_formats": [
+            "pdf",
+            "txt"
+          ],
+          "allowance_consumed": "$0 tuition and $0 certificate upon passing exercises",
+          "privacy_boundary": "external_upload_explicit",
+          "handoff": "Download your completion certificate PDF and save chapter notes locally.",
+          "fallback_stable_id": "curated:upou-model",
+          "fallback_slug": "upou-model",
+          "fallback_label": "UPOU MODeL (UP Open University MOOCs) or CS50's Introduction to AI with Python (free CS50 certificate via Harvard; edX verified is optional paid)"
+        },
+        {
+          "step": 2,
+          "title": "Distill study notes into a concrete capstone brief",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Field Kit — Study Notes & Action Brief (deterministic local workspace)",
+          "river_route": "/freebies/toolkit/study/",
+          "input_formats": [
+            "txt"
+          ],
+          "output_formats": [
+            "md",
+            "txt"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Turn one concept you mastered into a 1-page worked case study with sample input, steps, and verification checklist.",
+          "fallback_label": "Draft the case study in LibreOffice Writer or plain Markdown."
+        },
+        {
+          "step": 3,
+          "title": "Publish your capstone artifact alongside your certificate",
+          "tool_kind": "external_hosted",
+          "tool_label": "Cloudflare Pages Free (*.pages.dev static portfolio)",
+          "stable_id": "curated:cloudflare-pages",
+          "slug": "cloudflare-pages",
+          "input_formats": [
+            "md",
+            "txt",
+            "pdf"
+          ],
+          "output_formats": [
+            "url"
+          ],
+          "allowance_consumed": "1 build of 500/month free pool",
+          "privacy_boundary": "public_host_publish",
+          "handoff": "Publish the worked case study on your free HTTPS portfolio page so clients see real work beyond a badge.",
+          "fallback_stable_id": "curated:github-pages",
+          "fallback_slug": "github-pages",
+          "fallback_label": "GitHub Pages (free for personal learning portfolios and study repos)"
+        }
+      ]
+    }
+  }
+}

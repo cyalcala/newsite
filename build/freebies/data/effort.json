@@ -80,10 +80,11 @@
           }
         ]
       },
-      "count": 96,
+      "count": 97,
       "stable_ids": [
         "github:modelcontextprotocol/modelcontextprotocol",
         "github:rohitg00/ai-engineering-from-scratch",
+        "github:excalidraw/excalidraw",
         "github:f/prompts.chat",
         "github:dair-ai/Prompt-Engineering-Guide",
         "curated:claude-developer-docs",
@@ -292,7 +293,7 @@
           }
         ]
       },
-      "count": 21,
+      "count": 24,
       "stable_ids": [
         "github:Mintplex-Labs/anything-llm",
         "github:audacity/audacity",
@@ -308,8 +309,11 @@
         "github:lmstudio-ai/lms",
         "github:obsproject/obs-studio",
         "github:anomalyco/opencode",
+        "github:OpenRefine/OpenRefine",
         "github:OHF-Voice/piper1-gpl",
         "github:mltframework/shotcut",
+        "github:SubtitleEdit/subtitleedit",
+        "github:tesseract-ocr/tesseract",
         "github:openai/whisper",
         "curated:obsidian",
         "github:Aider-AI/aider",
@@ -338,7 +342,7 @@
           }
         ]
       },
-      "count": 38,
+      "count": 39,
       "stable_ids": [
         "github:microsoft/ai-agents-for-beginners",
         "github:microsoft/AI-For-Beginners",
@@ -369,6 +373,7 @@
         "curated:comfyui-docs",
         "curated:google-machine-learning-crash-course",
         "curated:google-technical-writing-courses",
+        "curated:upou-model",
         "curated:cs50-ai",
         "curated:deeplearning-ai-courses",
         "curated:elements-of-ai",

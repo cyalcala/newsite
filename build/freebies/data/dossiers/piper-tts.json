@@ -1,0 +1,40 @@
+{
+  "slug": "piper-tts",
+  "stable_id": "github:OHF-Voice/piper1-gpl",
+  "task_family": "Audio & Podcast",
+  "action_verb": "Download from source",
+  "concrete_output": "Local CPU-generated neural voiceover WAV file with zero subscription, zero character caps, and zero server uploads.",
+  "ideal_user": "Developers and creators needing fast offline English voiceovers or prototype narrations without paying ElevenLabs.",
+  "reason_to_skip": "Skip if you need verified natural Filipino/Tagalog commercial voices (not verified in River) or expressive cinema acting.",
+  "free_path": "Install Piper locally, download an open ONNX voice model (checking its model card license), pipe script text into piper --model voice.onnx --output_file out.wav.",
+  "prerequisites": "Linux, macOS, or Windows PC (no GPU needed; ~60 MB per voice).",
+  "first_paid_boundary": "None (GPL-3.0 local neural TTS engine).",
+  "meaningful_unknowns": "Filipino/Tagalog voice quality and individual community voice model licenses must be checked per ONNX model card.",
+  "steps": [
+    "Install Piper from github.com/OHF-Voice/piper1-gpl and select an English voice with an explicit MIT/CC0/permissive license.",
+    "Prepare a short plain-text script with clear punctuation and spelled-out acronyms.",
+    "Run: echo 'Welcome to our product guide.' | piper --model en_US-lessac-medium.onnx --output_file voice.wav.",
+    "Pass voice.wav through River Tools' WAV Normalize (-1 dBFS) for consistent loudness."
+  ],
+  "sample_input": "Plain-text 40-word onboarding narration script.",
+  "expected_output_format": "22.05 kHz WAV audio file.",
+  "quality_check": "Listen for pronunciation of brand names/numbers and confirm the downloaded voice model card permits commercial client use.",
+  "failure_modes": [
+    {
+      "mode": "Acronyms or Tagalog words mispronounced.",
+      "recovery": "Respell phonetically in the input script or record human voice cleaned with Audacity."
+    },
+    {
+      "mode": "Selected community voice model carries non-commercial dataset restrictions.",
+      "recovery": "Switch to a voice trained on public-domain/CC0 datasets (e.g., LibriTTS-R / LJSpeech public domain checks)."
+    }
+  ],
+  "competing_alternative_slug": "elevenlabs",
+  "alternative_tradeoff": "ElevenLabs sounds more expressive and supports Filipino, but its free tier forbids commercial use and caps at 10k credits/month.",
+  "rights_and_privacy_note": "Engine is GPL-3.0 and runs 100% offline. Always verify the specific voice model card's license separately before commercial client delivery.",
+  "sources": [
+    "https://github.com/OHF-Voice/piper1-gpl"
+  ],
+  "evidence_date": "2026-11-28",
+  "untested_steps": "ONNX voice model download and synthesis not run in sandbox."
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "google-ai-studio",
+  "stable_id": "curated:google-ai-studio",
+  "task_family": "PDF & Documents",
+  "action_verb": "Open provider",
+  "concrete_output": "Page-referenced summary and presentation outline of a public 80-page PDF using Gemini's long context window at $0.",
+  "ideal_user": "Students, analysts, and creators summarizing strictly PUBLIC reports/manuals on phone or low-RAM laptop without local GPU.",
+  "reason_to_skip": "NEVER use the free tier for confidential client notes, NDA contracts, or private PII — free-tier inputs may be reviewed and used to improve Google products.",
+  "free_path": "Sign in to aistudio.google.com with a free Google account (no card), attach a PUBLIC PDF, prompt for structured page-referenced bullets, and cross-check every number.",
+  "prerequisites": "Free Google account + browser.",
+  "first_paid_boundary": "Paid Gemini API billing required for higher rate limits and non-training/zero-retention data terms.",
+  "meaningful_unknowns": "Exact free-tier model availability and RPM/RPD quotas shift frequently; commercial output terms depend on Gemini API Additional Terms.",
+  "steps": [
+    "Confirm the PDF is 100% public (strip any private metadata with River Tools first if unsure).",
+    "Open aistudio.google.com, click '+' -> Upload File, and attach the public PDF.",
+    "Prompt: 'Summarize key findings with exact page numbers (e.g., p. 12). List any missing figures as UNKNOWN. Output a 5-slide outline.'",
+    "Verify every cited statistic and page number manually against the PDF before quoting."
+  ],
+  "sample_input": "Public 80-page annual industry report or synthetic 3-page public brief PDF.",
+  "expected_output_format": "Markdown summary with explicit page numbers + 5-slide presentation outline.",
+  "quality_check": "Spot-check every number, date, and page citation against the PDF; reject any ungrounded claim.",
+  "failure_modes": [
+    {
+      "mode": "Page citation is off by 1–2 pages due to cover/roman numerals.",
+      "recovery": "Ask for both PDF page index and printed section heading so you can verify quickly."
+    },
+    {
+      "mode": "Free-tier rate limit (HTTP 429) triggers on repeated long-PDF queries.",
+      "recovery": "Wait for reset or fall back to local Ollama/AnythingLLM for offline chunked review."
+    }
+  ],
+  "competing_alternative_slug": "anythingllm",
+  "alternative_tradeoff": "AnythingLLM keeps private documents 100% offline with zero cloud upload, while Google AI Studio handles 80-page public PDFs effortlessly on weak hardware.",
+  "rights_and_privacy_note": "Documents upload to Google servers. Do NOT upload private client material on the free tier.",
+  "sources": [
+    "https://aistudio.google.com/welcome",
+    "https://aistudio.google.com/docs/pricing"
+  ],
+  "evidence_date": "2026-12-20",
+  "untested_steps": "Authenticated Google account upload not performed per zero-account policy; pricing URL verified 2026-12-20."
+}

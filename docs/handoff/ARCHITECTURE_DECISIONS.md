@@ -104,3 +104,12 @@ The workspace uses the existing static page builder, verified catalog and River 
 ## Release candidate · December 12, 2026
 
 Restore Compass URL parameters through form defaults to preserve input entered before the ranking data arrives. Count the UTF-8 JSON envelope, escaped text and Base64 expansion against the shared 64 MiB Passport cap before reading binary payloads. Keep version 1 and explicit file inclusion.
+
+
+## Candidate v19 Architectural Additions · December 20, 2026
+
+- **Offer Evidence Layer & Dependency Graph (`src/freebies/offers.cjs`, `src/freebies/dependency-map.cjs`, `content/freebies/offers.json`):** Separates structured tri-state scoped claims (`verified / negated / unknown`), conflict suspension, credit-pool bottleneck arithmetic, and offer-to-workflow impact recomputation without weakening `river/shared/eligibility.cjs`.
+- **Outcome Search Overlay (`src/freebies/tools/public/outcome-search.mjs`):** Preserves `compass-score.mjs` untouched (protecting existing Lean 4 proofs) while adding deterministic English/Taglish intent parsing, typo tolerance, strict hard-constraint enforcement, `"free forever"` honesty notice, Compare-up-to-3, separate unverified disclosure, and explicit abstention.
+- **Partitioned Dossiers & Zero-Auto-Advance Returning Cursor:** Decision-ready dossiers emit per-slug JSON under `/freebies/data/dossiers/<slug>.json` (never fetched on `/freebies/`). `river.js` never auto-advances an existing `river_last_seen_v1` cursor on page load or failed fetch, requiring explicit `"Mark changes seen"` acknowledgement while surfacing Saved Tool Alerts.
+- **Accountable Pipeline Ops (`river/ops/*`, `river/adapters/channels.ts`):** Separates `public_change` from `routine_recheck` channels, uses atomic review-queue persistence with optimistic revision concurrency, guards against HTTP 200 login/bot walls and unexplained mass drops, and keeps `.github/workflows/freebies-cadence.yml` in safe `draft_review` mode by default.
+- **`_headers` Cache-Control Detach:** Reordered `/freebies/data/*.json` before `/freebies/data/version.json` with `! Cache-Control` in `scripts/build-site.cjs` to eliminate the duplicate `Cache-Control` header observed on live v15.

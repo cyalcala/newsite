@@ -62,6 +62,7 @@
               <span class="river-badge river-badge-free">Open Source (OSI)</span>
               <span class="river-badge river-badge-neutral">Tool</span>
               <span class="river-badge river-badge-ver">Editorially curated</span>
+              <span class="river-badge river-badge-info">Download from source</span>
             </div>
             <h1 id="river-detail-heading">Ollama</h1>
             <p class="river-detail-contrib">Original contributor: <a href="https://github.com/ollama" target="_blank" rel="noopener noreferrer">ollama ↗</a></p>
@@ -74,9 +75,11 @@
 
         <div class="river-detail-actions">
           <a class="river-btn river-btn-primary" href="https://github.com/ollama/ollama" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
+          <a class="river-btn river-btn-secondary" href="#river-dossier-heading">Read guide</a>
           <button type="button" class="river-btn river-btn-secondary" data-save-id="github:ollama/ollama" data-save-slug="ollama" data-save-title="Ollama" aria-pressed="false">Save</button>
           <button type="button" class="river-btn river-btn-secondary" data-copy-text="https://github.com/ollama/ollama" data-copy-label="Upstream address copied to clipboard.">Copy upstream address</button>
           <button type="button" class="river-btn river-btn-secondary" data-share-url="https://cyrusalcala.com/freebies/r/ollama/" data-share-title="Ollama">Share</button>
+          <a class="river-btn river-btn-ghost" href="/freebies/about/?item=ollama&amp;reason=paywall#corrections">Report issue</a>
           <span class="river-share-status" data-river-share-status aria-live="polite"></span>
         </div>
 
@@ -90,8 +93,8 @@
             <div><dt>Limits</dt><dd>Free source code; local or cloud compute costs apply.</dd></div>
             <div><dt>Cost notes</dt><dd>No software fee; user provides local hardware or cloud runtime.</dd></div>
             <div><dt>Upsell / paid tier</dt><dd>Unknown</dd></div>
-            <div><dt>Region</dt><dd>Unknown</dd></div>
-            <div><dt>Last verified</dt><dd><time datetime="2026-11-28">Nov 28, 2026</time></dd></div>
+            <div><dt>Region</dt><dd>Global (local open-source software)</dd></div>
+            <div><dt>Last verified</dt><dd><time datetime="2026-12-20">Dec 20, 2026</time></dd></div>
           </dl>
         </div>
 
@@ -99,6 +102,107 @@
       </div>
     </div>
   </section>
+
+  <section class="river-offer-section" aria-label="Structured offer evidence">
+    <div class="river-container">
+      <div class="river-detail-panel river-offer-panel">
+        <h3>Structured Free-Tier &amp; Offer Evidence</h3>
+        <p class="river-muted-text">Tri-state scoped claims (verified / negated / unknown). Unknown cells are never guessed or inferred.</p>
+        <div class="river-table-scroll">
+          <table class="river-offer-table">
+            <thead>
+              <tr>
+                <th scope="col">Plan &amp; Region</th>
+                <th scope="col">Allowance</th>
+                <th scope="col">No watermark</th>
+                <th scope="col">No card</th>
+                <th scope="col">Commercial client use</th>
+                <th scope="col">Offline / local</th>
+                <th scope="col">Data stays local</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Open Source Local Runtime (MIT)</strong><br><small>Region: Global</small></td>
+                <td>Unlimited local (hardware-bound)</td>
+                <td><span>Verified watermark-free</span></td>
+                <td><span>No card required</span></td>
+                <td><span>Allowed</span></td>
+                <td><span>Offline capable</span></td>
+                <td><span>0 bytes uploaded</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="river-offer-paywall"><strong>Zero-payment output:</strong> Run open-weight LLMs (Qwen, Llama, Gemma, Phi) offline on an 8 GB RAM laptop without a GPU via 4-bit quantization.</p>
+        <p class="river-offer-paywall"><strong>First paid boundary:</strong> None documented on this free offer</p>
+        <details class="river-offer-assertions"><summary>Dated claim assertions (1)</summary><ul><li><strong>works_without_gpu:</strong> true (CPU execution for quantized 1B-4B models on 8 GB RAM) — checked <time datetime="2026-12-20">Dec 20, 2026</time> via github_api · <a href="https://github.com/ollama/ollama" target="_blank" rel="noopener noreferrer">Source ↗</a></li></ul></details>
+      </div>
+    </div>
+  </section>
+<section class="river-detail-dossier" aria-labelledby="river-dossier-heading">
+      <div class="river-container">
+        <p class="river-kicker">Decision-Ready Guide · Coding &amp; Local Models</p>
+        <h2 id="river-dossier-heading">Practical Decision Guide: Ollama</h2>
+        <div class="river-detail-two-col">
+          <div class="river-detail-panel">
+            <h3>1. Fit, Output &amp; When to Skip</h3>
+            <dl class="river-dl-grid">
+              <div><dt>Concrete output</dt><dd>Private local open-weight LLM running offline on an 8 GB RAM laptop (CPU-only) for drafting proposals, summarizing notes, or local IDE coding.</dd></div>
+              <div><dt>Ideal user</dt><dd>Freelancers, developers, and privacy-focused users on modest laptops who refuse to upload client data or pay API fees.</dd></div>
+              <div><dt>Reason to skip</dt><dd>Skip on smartphones or 4 GB RAM laptops; for heavy 70B reasoning, a free cloud tier (on public text) is faster.</dd></div>
+              <div><dt>Recommended action</dt><dd>Download from source</dd></div>
+            </dl>
+          </div>
+          <div class="river-detail-panel">
+            <h3>2. Free Path, Limits &amp; Unknowns</h3>
+            <dl class="river-dl-grid">
+              <div><dt>Exact free path</dt><dd>Install Ollama (MIT), pull a 4-bit quantized 3B model sized for 8 GB RAM (ollama pull qwen2.5:3b), and chat offline or connect Continue/Aider/AnythingLLM.</dd></div>
+              <div><dt>Prerequisites</dt><dd>Linux, macOS, or Windows laptop with &gt;=8 GB RAM (CPU supported; GPU optional).</dd></div>
+              <div><dt>First paid boundary</dt><dd>None (MIT open-source local runtime).</dd></div>
+              <div><dt>Meaningful unknowns</dt><dd>Output quality on 3B CPU models is lower than frontier cloud models — verify facts and code tests rigorously.</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="river-detail-two-col river-dossier-spacer">
+          <div class="river-detail-panel">
+            <h3>3. Step-by-Step Workflow &amp; Sample Input</h3>
+            <p class="river-dossier-sample"><strong>Public sample input:</strong> Private client discovery notes (3 bullets of requirements, timeline, and budget range) turned into a structured proposal outline.</p>
+            <ol class="river-dossier-steps"><li>Install Ollama from github.com/ollama/ollama (zero account or card).</li><li>On an 8 GB RAM CPU laptop, pull an Apache-2.0 small model: ollama pull qwen2.5:3b (or qwen2.5-coder:1.5b for IDE autocomplete).</li><li>Run ollama run qwen2.5:3b and paste your fictional/private client notes locally.</li><li>Export drafted Markdown and verify all scope numbers and dates manually.</li></ol>
+          </div>
+          <div class="river-detail-panel">
+            <h3>4. Expected Output &amp; Verification Check</h3>
+            <dl class="river-dl-grid">
+              <div><dt>Expected output format</dt><dd>Plain text / Markdown draft or local OpenAI-compatible HTTP endpoint at 127.0.0.1:11434.</dd></div>
+              <div><dt>Quality check</dt><dd>Confirm RAM stays under 80% during generation, verify zero outbound uploads, and fact-check every deliverable and price figure.</dd></div>
+            </dl>
+            <h3>5. Likely Failure Modes &amp; Recovery</h3>
+            <ul class="river-dossier-failures"><li><strong>Pulling an 8B/14B model causes heavy disk swapping on 8 GB RAM.</strong><br><span>Recovery: Remove the large model and use 1.5B–3B Q4 quantized variants.</span></li><li><strong>Selected model weights have non-commercial restrictions.</strong><br><span>Recovery: Prefer Apache-2.0 weights (e.g., Qwen2.5, Mistral Apache releases) for paying client deliverables.</span></li></ul>
+          </div>
+        </div>
+
+        <div class="river-detail-two-col river-dossier-spacer">
+          <div class="river-detail-panel">
+            <h3>6. Rights, Privacy &amp; Dated Evidence</h3>
+            <p>Ollama is MIT-licensed and 100% offline. Commercial output rights depend on the model weights you pull (choose Apache-2.0/MIT models).</p>
+            <p class="river-muted-text"><strong>Evidence checked:</strong> <time datetime="2026-12-20">2026-12-20</time></p>
+            <p class="river-muted-text"><strong>Untested boundaries:</strong> Multi-GB model download not performed in sandbox; GitHub MIT license and active status verified 2026-12-20.</p>
+            <ul><li><a href="https://github.com/ollama/ollama" target="_blank" rel="noopener noreferrer">https://github.com/ollama/ollama ↗</a></li></ul>
+          </div>
+          <div class="river-detail-panel">
+            <h3>7. Next Actions &amp; Competing Alternative</h3>
+            <p><strong>Competing alternative:</strong> <a href="/freebies/r/llama-cpp/">llama.cpp</a> — llama.cpp uses even less memory and offers finer GGUF quantization tuning, while Ollama is far easier to install and manage.</p>
+
+            <div class="river-detail-actions">
+              <a class="river-btn river-btn-secondary" href="/freebies/compass/">Compare in Compass</a>
+              <a class="river-btn river-btn-secondary" href="/freebies/paths/">End-to-End Paths</a>
+              <a class="river-btn river-btn-ghost" href="/freebies/about/?item=ollama&amp;reason=paywall#corrections">Report paywall or issue</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
   <section class="river-detail-explore" aria-labelledby="river-explore-level-heading">
     <div class="river-container">
@@ -117,7 +221,7 @@
           <ul><li>Run private open-weight models on laptop/desktop</li><li>Power local agents and coding tools offline</li></ul>
           <details><summary>Usefulness evidence · 15/20 points documented</summary>
           <p>Each factor earns up to two points for documented evidence. A zero means an advantage has yet to be established. This is an editorial evidence score.</p>
-          <dl><dt>Practical usefulness · 2/2</dt><dd>Included in an original worked kit.</dd><dt>Actual cost · 2/2</dt><dd>No software fee; user provides local hardware or cloud runtime.</dd><dt>Accessibility · 1/2</dt><dd>desktop_installer</dd><dt>Reliability · 1/2</dt><dd>Source evidence on record. See verification history.</dd><dt>Commercial applicability · 2/2</dt><dd>allowed</dd><dt>Learning value · 2/2</dt><dd>Worked exercise with sample input and output.</dd><dt>Documentation quality · 2/2</dt><dd>River supplies steps and an expected result.</dd><dt>Recency · 2/2</dt><dd>2026-11-28T03:16:35.711Z</dd><dt>Reproducibility · 1/2</dt><dd>Worked example available. Independent reproduction of this external tool is unconfirmed.</dd><dt>Advantage over a paid alternative · 0/2</dt><dd>No controlled comparison for this individual resource.</dd></dl></details>
+          <dl><dt>Practical usefulness · 2/2</dt><dd>Included in an original worked kit.</dd><dt>Actual cost · 2/2</dt><dd>No software fee; user provides local hardware or cloud runtime.</dd><dt>Accessibility · 1/2</dt><dd>desktop_installer</dd><dt>Reliability · 1/2</dt><dd>Source evidence on record. See verification history.</dd><dt>Commercial applicability · 2/2</dt><dd>allowed</dd><dt>Learning value · 2/2</dt><dd>Worked exercise with sample input and output.</dd><dt>Documentation quality · 2/2</dt><dd>River supplies steps and an expected result.</dd><dt>Recency · 2/2</dt><dd>2026-12-20T05:40:15.000Z</dd><dt>Reproducibility · 1/2</dt><dd>Worked example available. Independent reproduction of this external tool is unconfirmed.</dd><dt>Advantage over a paid alternative · 0/2</dt><dd>No controlled comparison for this individual resource.</dd></dl></details>
         </div>
 
         <div class="river-detail-panel">
@@ -131,10 +235,10 @@
           </dl>
           <h3>Repository &amp; maintenance</h3>
           <dl class="river-dl-grid">
-  <div><dt>GitHub stars</dt><dd>188,332</dd></div>
-  <div><dt>Forks</dt><dd>19,246</dd></div>
+  <div><dt>GitHub stars</dt><dd>190,792</dd></div>
+  <div><dt>Forks</dt><dd>19,723</dd></div>
   <div><dt>Archived</dt><dd>No</dd></div>
-  <div><dt>Last push</dt><dd><time datetime="2026-11-27">Nov 27, 2026</time></dd></div>
+  <div><dt>Last push</dt><dd><time datetime="2026-12-19">Dec 19, 2026</time></dd></div>
 
 </dl>
         </div>
@@ -168,9 +272,9 @@
           <dl class="river-dl-grid">
             <div><dt>Verification level</dt><dd>Editorially curated</dd></div>
             <div><dt>First discovered</dt><dd><time datetime="2026-11-28">Nov 28, 2026</time></dd></div>
-            <div><dt>Upstream updated</dt><dd><time datetime="2026-11-27">Nov 27, 2026</time></dd></div>
+            <div><dt>Upstream updated</dt><dd><time datetime="2026-12-19">Dec 19, 2026</time></dd></div>
             <div><dt>First published</dt><dd><time datetime="2026-11-28">Nov 28, 2026</time></dd></div>
-            <div><dt>Record updated</dt><dd><time datetime="2026-11-28">Nov 28, 2026</time></dd></div>
+            <div><dt>Record updated</dt><dd><time datetime="2026-12-20">Dec 20, 2026</time></dd></div>
             <div><dt>Stable ID</dt><dd><code>github:ollama/ollama</code></dd></div>
           </dl>
           <h4>Verification evidence</h4>

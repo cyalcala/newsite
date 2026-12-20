@@ -1,0 +1,93 @@
+name: AI Freebies River Cadence & Parity
+
+# Gated recurring operations workflow (Section 06).
+# Recurring schedule stays DISABLED until owner explicitly enables vars.RIVER_CADENCE_ENABLED == 'true'.
+# Two operating modes:
+#   1. draft_review (default): evaluates due reviews, runs bounded dry-run, uploads durable review packets & parity drift report. Never mutates production.
+#   2. deterministic_publish (owner-enabled only): allows narrowly scoped deterministic expiry/recheck candidate export after all validation gates; still holds price ambiguity, rights changes, new sources, and conflicting claims for editorial review.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Operating mode (draft_review default; deterministic_publish requires owner opt-in)
+        type: choice
+        options:
+          - draft_review
+          - deterministic_publish
+        default: draft_review
+      request_budget:
+        description: Max outbound HTTP requests for this run (<= 40)
+        type: string
+        default: '40'
+      max_items:
+        description: Max review packets to process in this slice
+        type: string
+        default: '50'
+  # Uncomment schedule ONLY after owner approves recurring GitHub Actions usage:
+  # schedule:
+  #   - cron: '17 */6 * * *'
+
+concurrency:
+  group: river-cadence-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  cadence-and-parity:
+    name: River Cadence (${{ inputs.mode || 'draft_review' }})
+    if: github.event_name == 'workflow_dispatch' || vars.RIVER_CADENCE_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install locked dependencies
+        run: npm ci
+
+      - name: Run bounded accountable dry-run & durable review queue
+        env:
+          RIVER_OPERATING_MODE: ${{ inputs.mode || 'draft_review' }}
+        run: |
+          npm run river:dry-run -- \
+            --budget "${{ inputs.request_budget || '40' }}" \
+            --max-items "${{ inputs.max_items || '50' }}" \
+            --out .river-local/ci-cadence
+
+      - name: Run public parity monitor (detects unpublished approved changes)
+        run: |
+          node scripts/river-parity.mjs \
+            --out-json .river-local/ci-cadence/parity.json \
+            --out-md .river-local/ci-cadence/parity.md
+
+      - name: Surface approved changes awaiting release
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const p = JSON.parse(fs.readFileSync(".river-local/ci-cadence/parity.json", "utf8"));
+            const liveV = p.public?.version_json?.catalog_version;
+            const repoV = p.snapshot?.catalog_version;
+            if (p.public?.reachable && liveV !== repoV) {
+              const delta = p.live_vs_candidate?.net_delta ?? "unknown";
+              const ageDays = Math.floor((Date.now() - Date.parse(p.public.version_json.generated_at)) / 86400000);
+              console.log(`::warning::Public River is behind main: live v${liveV} (${ageDays}d old) vs repo v${repoV} (net delta ${delta}). Owner-approved scoped Worker release required.`);
+            }
+          '
+
+      - name: Upload durable review queue & parity artifacts
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: river-cadence-artifacts-${{ github.run_id }}
+          path: .river-local/ci-cadence/
+          retention-days: 30

@@ -40,7 +40,7 @@
     "registration_required": true,
     "account_required": true,
     "cost_notes": "Introduction to AI course and certificate are completely free.",
-    "region": null,
+    "region": "Global (multi-language online course)",
     "free_portion": "Full Introduction to AI course + free completion certificate; Building AI exercises are free to read.",
     "upsell": "Optional paid certificate for Part 2 (Building AI).",
     "evidence_url": "https://www.elementsofai.com/"
@@ -67,7 +67,7 @@
   "event": null,
   "verification": {
     "level": "editorially_curated",
-    "last_verified_at": "2026-11-28T03:16:25.133Z",
+    "last_verified_at": "2026-12-20T05:40:15.000Z",
     "evidence_urls": [
       "https://www.elementsofai.com/"
     ]
@@ -75,7 +75,7 @@
   "first_discovered_at": "2026-11-28T03:16:25.133Z",
   "upstream_updated_at": null,
   "first_published_at": "2026-11-28T03:16:25.133Z",
-  "updated_at": "2026-11-28T03:16:25.133Z",
+  "updated_at": "2026-12-20T05:40:15.000Z",
   "metrics": null,
   "rank": {
     "score": 95,

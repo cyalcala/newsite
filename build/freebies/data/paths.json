@@ -1,0 +1,807 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-20T06:00:00Z",
+  "paths": [
+    {
+      "id": "transcript-to-vertical-video-captions",
+      "title": "Transcript to vertical video plan, SRT/VTT captions, and export checklist",
+      "task_family": "Video & Subtitles",
+      "requires_commercial_use": true,
+      "summary": "Turn a raw script or spoken transcript into a 9:16 shot plan, verified watermark-free SRT/WebVTT caption files, and a 1080p vertical MP4 using local deterministic tools plus open-source editors.",
+      "prerequisites": "Plain-text transcript (.txt) or raw clip (.mp4/.wav); desktop laptop (Windows/Linux/macOS, >=8 GB RAM) for local MP4 rendering; modern browser for River Lab & River Tools.",
+      "expected_output": "9:16 vertical shot list JSON/text, validated UTF-8 .srt and .vtt caption files, and watermark-free 1080x1920 H.264 MP4.",
+      "bottleneck": {
+        "calculable": true,
+        "shared_pools": [],
+        "finished_outputs_per_month": "Unlimited local runs (hardware time bound only; zero hosted credit pool).",
+        "unresolved_cost": false,
+        "notes": "Every mandatory step runs locally in your browser or open-source desktop software. No external quota or paid tier is consumed."
+      },
+      "quality_checks": [
+        "Timestamps increase monotonically with zero cue overlaps in River's Subtitle Validator.",
+        "Every proper noun, currency figure, and Tagalog/English transition matches the spoken audio.",
+        "Exported 1080x1920 MP4 has zero software logo watermark and captions stay clear of Reels/TikTok bottom UI margins."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Structure the 9:16 shot plan from your transcript",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River AI Lab — Shot List Generator (deterministic local form, not AI)",
+          "river_route": "/freebies/lab/shot-list/",
+          "input_formats": [
+            "txt"
+          ],
+          "output_formats": [
+            "json",
+            "txt"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Export the shot list text/JSON to guide your clip cuts and B-roll timing.",
+          "fallback_label": "Write scene timestamps in any plain-text editor (.txt)."
+        },
+        {
+          "step": 2,
+          "title": "Generate and edit synced SRT captions locally",
+          "tool_kind": "external_local_oss",
+          "tool_label": "Subtitle Edit (MIT desktop app with offline Whisper/Vosk)",
+          "stable_id": "github:SubtitleEdit/subtitleedit",
+          "slug": "subtitle-edit",
+          "input_formats": [
+            "txt",
+            "mp4",
+            "wav"
+          ],
+          "output_formats": [
+            "srt"
+          ],
+          "allowance_consumed": "0 credits (local CPU/disk only)",
+          "privacy_boundary": "local_desktop_zero_upload",
+          "handoff": "Save UTF-8 SubRip (.srt) after fixing proper nouns and line wraps (<=42 chars/line).",
+          "fallback_stable_id": "github:ggml-org/whisper.cpp",
+          "fallback_slug": "whisper-cpp",
+          "fallback_label": "whisper.cpp CLI (-osrt) on macOS/Linux/Windows"
+        },
+        {
+          "step": 3,
+          "title": "Validate timing, fix overlaps, and convert SRT to WebVTT",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — Fix subtitle timing and convert to WebVTT (deterministic browser utility)",
+          "river_route": "/freebies/tools/workflows/#subtitles-delay-to-vtt",
+          "input_formats": [
+            "srt"
+          ],
+          "output_formats": [
+            "srt",
+            "vtt"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Download the repaired .srt (for video burn-in) and .vtt (for web players); also check with /freebies/tools/subtitle-validator/.",
+          "fallback_label": "Run Subtitle Edit Tools -> Fix common errors locally."
+        },
+        {
+          "step": 4,
+          "title": "Assemble 1080x1920 vertical MP4 without a watermark",
+          "tool_kind": "external_local_oss",
+          "tool_label": "Kdenlive (GPL-3.0 desktop video editor)",
+          "stable_id": "github:KDE/kdenlive",
+          "slug": "kdenlive",
+          "input_formats": [
+            "srt",
+            "mp4",
+            "wav"
+          ],
+          "output_formats": [
+            "mp4"
+          ],
+          "allowance_consumed": "0 credits (local CPU/GPU render)",
+          "privacy_boundary": "local_desktop_zero_upload",
+          "handoff": "Import the validated .srt track via Project -> Subtitles -> Import Subtitle File and render H.264 1080x1920 MP4.",
+          "fallback_stable_id": "github:mltframework/shotcut",
+          "fallback_slug": "shotcut",
+          "fallback_label": "Shotcut (GPL-3.0 desktop editor) or FFmpeg CLI burn-in"
+        }
+      ]
+    },
+    {
+      "id": "spoken-recording-cleanup-and-transcript",
+      "title": "Spoken recording to noise-cleaned WAV and checked transcript",
+      "task_family": "Audio & Podcast",
+      "requires_commercial_use": true,
+      "summary": "Convert a raw phone or client meeting recording into a clean 16-bit mono WAV, transcribe offline without uploading confidential audio, and complete a structured manual accuracy pass.",
+      "prerequisites": "Recorded audio (.mp3, .m4a, .wav, .ogg); browser for local WAV prep; desktop laptop for offline transcription.",
+      "expected_output": "Normalized -1 dBFS mono WAV, timestamped .srt and .txt transcript with verified names/numbers.",
+      "bottleneck": {
+        "calculable": true,
+        "shared_pools": [],
+        "finished_outputs_per_month": "Unlimited local runs (no monthly minute cap when using River Tools + Audacity + whisper.cpp).",
+        "unresolved_cost": false,
+        "notes": "Avoids Descript's 60 min/mo Free limit and Adobe Podcast Enhance's 30 min/day cloud upload requirement for confidential recordings."
+      },
+      "quality_checks": [
+        "WAV output peaks cleanly at -1 dBFS without clipping and silent heads/tails are trimmed.",
+        "Spot-check start, middle, and final 30 seconds of the transcript for timestamp drift.",
+        "Verify all dates, Peso/USD numbers, and client names by ear before delivery."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Decode, trim silence, convert to mono, and normalize to -1 dBFS",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — Clean up a voice recording (deterministic browser DSP, not AI)",
+          "river_route": "/freebies/tools/workflows/#voice-note-cleanup",
+          "input_formats": [
+            "mp3",
+            "m4a",
+            "wav",
+            "ogg"
+          ],
+          "output_formats": [
+            "wav"
+          ],
+          "allowance_consumed": "0 credits (browser memory bound; best on clips <=50 MB)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Download the normalized mono .wav file to your local folder.",
+          "fallback_stable_id": "github:audacity/audacity",
+          "fallback_slug": "audacity",
+          "fallback_label": "Audacity (desktop GPL-3.0) for files >50 MB or heavy fan/hum noise reduction"
+        },
+        {
+          "step": 2,
+          "title": "Optional desktop noise reduction for electric-fan or street hum",
+          "tool_kind": "external_local_oss",
+          "tool_label": "Audacity (GPL-3.0 desktop audio editor)",
+          "stable_id": "github:audacity/audacity",
+          "slug": "audacity",
+          "input_formats": [
+            "wav"
+          ],
+          "output_formats": [
+            "wav"
+          ],
+          "allowance_consumed": "0 credits (unlimited local)",
+          "privacy_boundary": "local_desktop_zero_upload",
+          "handoff": "Sample 2s of room noise -> Noise Reduction (12 dB) -> High-Pass Filter 80 Hz -> export 16 kHz mono WAV.",
+          "fallback_stable_id": "curated:adobe-podcast-enhance",
+          "fallback_slug": "adobe-podcast-enhance",
+          "fallback_label": "Adobe Podcast Enhance Speech Free (ONLY for non-confidential audio; 30 min/day upload cap)"
+        },
+        {
+          "step": 3,
+          "title": "Generate local timestamped SRT and text transcript",
+          "tool_kind": "external_local_oss",
+          "tool_label": "whisper.cpp (MIT local speech-to-text)",
+          "stable_id": "github:ggml-org/whisper.cpp",
+          "slug": "whisper-cpp",
+          "input_formats": [
+            "wav"
+          ],
+          "output_formats": [
+            "srt",
+            "txt"
+          ],
+          "allowance_consumed": "0 credits (local CPU compute)",
+          "privacy_boundary": "local_desktop_zero_upload",
+          "handoff": "Run whisper-cli with ggml-small.bin (-osrt -otxt) and save both files.",
+          "fallback_stable_id": "github:SYSTRAN/faster-whisper",
+          "fallback_slug": "faster-whisper",
+          "fallback_label": "faster-whisper (Python int8 CPU with Silero VAD)"
+        },
+        {
+          "step": 4,
+          "title": "Convert SRT to clean transcript and redact sensitive details before sharing",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — Subtitles to Transcript + Share Safely (deterministic local utilities)",
+          "river_route": "/freebies/tools/subtitles-to-transcript/",
+          "input_formats": [
+            "srt",
+            "txt"
+          ],
+          "output_formats": [
+            "txt"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Strip timecodes if delivering plain notes, run /freebies/tools/redact-personal-data/ if sharing publicly, and verify names/numbers against the WAV.",
+          "fallback_label": "Review and edit the .txt output directly in a local text editor."
+        }
+      ]
+    },
+    {
+      "id": "product-photo-cutout-and-social-post",
+      "title": "Product photo to transparent PNG cutout and small-business social post",
+      "task_family": "Image & Design",
+      "requires_commercial_use": true,
+      "summary": "Cut out a product photo cleanly into a verified transparent PNG (checking real alpha channel and exact pixel dimensions) and assemble a 1080x1080 small-business social post without watermarks or accounts.",
+      "prerequisites": "Original rights-cleared product photo (.jpg/.png/.webp); browser on phone or laptop.",
+      "expected_output": "Verified RGBA transparent PNG cutout plus a clean 1080x1080 PNG/JPG social post with EXIF GPS stripped.",
+      "bottleneck": {
+        "calculable": true,
+        "shared_pools": [],
+        "finished_outputs_per_month": "Unlimited (Photopea free browser editor + River Field Kit Poster + River Tools image utilities carry no export quota; Photopea displays sidebar ads).",
+        "unresolved_cost": false,
+        "notes": "Explicitly avoids remove.bg (observed redirecting into Canva sunsetting flow) and paid background-remover credit traps."
+      },
+      "quality_checks": [
+        "Open the cutout PNG in River's Image Info tool and confirm RGBA/alpha transparency and expected pixel width/height (never rely on a checkerboard preview alone).",
+        "Confirm final 1080x1080 social post has zero watermarks, legible contrast on price/CTA text, and zero GPS EXIF metadata."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Strip camera EXIF/GPS metadata from the source product photo",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — Remove photo metadata (deterministic local browser utility)",
+          "river_route": "/freebies/tools/remove-photo-metadata/",
+          "input_formats": [
+            "jpg",
+            "png",
+            "webp"
+          ],
+          "output_formats": [
+            "png",
+            "jpg"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Download the metadata-stripped copy before editing.",
+          "fallback_label": "Use Photopea's Export As PNG with metadata unchecked."
+        },
+        {
+          "step": 2,
+          "title": "Remove background and export full-resolution transparent PNG",
+          "tool_kind": "external_hosted",
+          "tool_label": "Photopea (browser-local WebGL editor; hosted site with ads, files processed locally)",
+          "stable_id": "curated:photopea",
+          "slug": "photopea",
+          "input_formats": [
+            "png",
+            "jpg"
+          ],
+          "output_formats": [
+            "png"
+          ],
+          "allowance_consumed": "0 credits (no account required; ad-supported UI)",
+          "privacy_boundary": "external_upload_explicit",
+          "handoff": "Open photopea.com manually, run Select -> Remove BG (or Quick Selection + layer mask), refine fine edges, and File -> Export as -> PNG.",
+          "fallback_stable_id": "curated:gimp",
+          "fallback_slug": "gimp",
+          "fallback_label": "GIMP (desktop GPL-3.0 Foreground Select + Alpha Channel export)"
+        },
+        {
+          "step": 3,
+          "title": "Compose the 1080x1080 social poster locally",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Field Kit — Poster Maker & Square Social Images (deterministic browser canvas)",
+          "river_route": "/freebies/toolkit/poster/",
+          "input_formats": [
+            "png"
+          ],
+          "output_formats": [
+            "png",
+            "jpg"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Place the transparent PNG cutout, add product headline/price, export 1080x1080 PNG, or run /freebies/tools/workflows/#square-social-images.",
+          "fallback_stable_id": "curated:inkscape",
+          "fallback_slug": "inkscape",
+          "fallback_label": "Inkscape (desktop GPL-2.0+ vector layout + 1080x1080 PNG export)"
+        },
+        {
+          "step": 4,
+          "title": "Verify dimensions and inspect transparency before client handoff",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — Image Info (deterministic browser inspector)",
+          "river_route": "/freebies/tools/image-info/",
+          "input_formats": [
+            "png",
+            "jpg"
+          ],
+          "output_formats": [
+            "png",
+            "jpg"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Verify exact width/height (1080x1080), file size, and inspect edges on both light and dark backgrounds.",
+          "fallback_label": "Inspect image properties in OS file viewer."
+        }
+      ]
+    },
+    {
+      "id": "public-document-to-checked-summary-outline",
+      "title": "Public document to page-referenced checked summary and presentation outline",
+      "task_family": "PDF & Documents",
+      "requires_commercial_use": false,
+      "summary": "Prepare a public PDF locally (OCR if scanned, inspect metadata, fix broken line wraps), generate a page-referenced summary using either local AnythingLLM or hosted Google AI Studio, and verify every figure and missing field against the source.",
+      "prerequisites": "Public, non-confidential PDF (.pdf) — never upload private client data to hosted free tiers that may log prompts.",
+      "expected_output": "Page-referenced bullet summary plus 6-slide presentation outline (.md/.txt) with every number verified against source pages.",
+      "bottleneck": {
+        "calculable": false,
+        "shared_pools": [
+          {
+            "pool_id": "google_ai_studio_free_rpd",
+            "steps": [
+              3
+            ],
+            "notes": "Google AI Studio free API/web requests per day vary by model family and are subject to provider rate changes; local AnythingLLM + Ollama has zero external quota."
+          }
+        ],
+        "finished_outputs_per_month": "Unknown for Google AI Studio hosted free tier (dynamic RPD/TPM caps); Unlimited when run locally via AnythingLLM + Ollama.",
+        "unresolved_cost": false,
+        "notes": "Separates local deterministic PDF inspection/formatting (Steps 1–2) from AI summarization (Step 3). For confidential documents, use the local AnythingLLM + Ollama fallback exclusively."
+      },
+      "quality_checks": [
+        "Verify every date, table total, and percentage in the summary against the cited page number.",
+        "Confirm intentionally missing or ambiguous values in the PDF are reported as 'Not stated in document' rather than hallucinated.",
+        "Confirm confidential documents never leave the device (use AnythingLLM + Ollama instead of Google AI Studio)."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Inspect PDF page count and strip unnecessary metadata locally",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — PDF Info & Remove PDF Metadata (deterministic browser pdf-lib, not AI)",
+          "river_route": "/freebies/tools/pdf-info/",
+          "input_formats": [
+            "pdf"
+          ],
+          "output_formats": [
+            "pdf"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Confirm page count and whether text is selectable. If scanned image-only, run Step 2 (Tesseract OCR); otherwise proceed to Step 3.",
+          "fallback_label": "Run local pdfinfo CLI."
+        },
+        {
+          "step": 2,
+          "title": "Run offline OCR if scanned, or fix broken PDF copy line-breaks",
+          "tool_kind": "external_local_oss",
+          "tool_label": "Tesseract OCR (Apache-2.0 local OCR) + River Fix PDF Copy utility",
+          "stable_id": "github:tesseract-ocr/tesseract",
+          "slug": "tesseract-ocr",
+          "river_route": "/freebies/tools/workflows/#pdf-copy-to-paragraphs",
+          "input_formats": [
+            "pdf",
+            "png"
+          ],
+          "output_formats": [
+            "txt",
+            "pdf"
+          ],
+          "allowance_consumed": "0 credits (unlimited local)",
+          "privacy_boundary": "local_desktop_zero_upload",
+          "handoff": "Extract selectable text with page markers (e.g., '--- Page 1 ---') before summarizing.",
+          "fallback_label": "Copy text per page manually and clean hard breaks in /freebies/tools/workflows/#pdf-copy-to-paragraphs."
+        },
+        {
+          "step": 3,
+          "title": "Summarize with mandatory page citations and missing-field check",
+          "tool_kind": "external_local_oss",
+          "tool_label": "AnythingLLM (MIT local RAG desktop app with Ollama) — zero upload",
+          "stable_id": "github:Mintplex-Labs/anything-llm",
+          "slug": "anythingllm",
+          "input_formats": [
+            "pdf",
+            "txt"
+          ],
+          "output_formats": [
+            "md",
+            "txt"
+          ],
+          "allowance_consumed": "0 credits (local 8–16 GB RAM)",
+          "privacy_boundary": "local_desktop_zero_upload",
+          "handoff": "Upload PDF into a local workspace and ask: 'Summarize key facts, table totals, dates, and explicitly list any missing values with exact [Page N] citations.'",
+          "fallback_stable_id": "curated:google-ai-studio",
+          "fallback_slug": "google-ai-studio",
+          "fallback_label": "Google AI Studio (hosted free tier — PUBLIC documents only; review data logging terms before uploading)"
+        },
+        {
+          "step": 4,
+          "title": "Verify citations and format a 6-slide presentation outline",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River AI Lab — Prompt Builder & Local Verification Checklist (deterministic)",
+          "river_route": "/freebies/lab/prompt-builder/",
+          "input_formats": [
+            "md",
+            "txt"
+          ],
+          "output_formats": [
+            "md",
+            "txt"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Cross-check each cited page number and figure against the source PDF before exporting your slide outline to LibreOffice Impress.",
+          "fallback_stable_id": "curated:libreoffice",
+          "fallback_slug": "libreoffice",
+          "fallback_label": "LibreOffice Impress (MPL-2.0 local slide deck creation)"
+        }
+      ]
+    },
+    {
+      "id": "client-brief-to-scoped-proposal-zero-upload",
+      "title": "Client brief to scoped proposal and delivery checklist (zero upload)",
+      "task_family": "Spreadsheets & Freelance",
+      "requires_commercial_use": true,
+      "summary": "Turn messy client notes into a structured action brief, itemized quote, and clean PDF proposal entirely inside your browser and LibreOffice — zero client data ever uploaded to external AI servers.",
+      "prerequisites": "Client brief notes (.txt); browser on phone or laptop; optional LibreOffice or Ollama for local drafting.",
+      "expected_output": "Scoped action brief (.md/.txt), itemized project quote, and clean numbered delivery checklist PDF.",
+      "bottleneck": {
+        "calculable": true,
+        "shared_pools": [],
+        "finished_outputs_per_month": "Unlimited (100% browser-local and local open-source software).",
+        "unresolved_cost": false,
+        "notes": "Solves the confidentiality requirement directly: zero bytes leave the freelancer's device."
+      },
+      "quality_checks": [
+        "Every deliverable has an explicit scope boundary, revision cap, milestone date, and exclusion line.",
+        "Quote math (subtotal, tax/discount, deposit split) matches the itemized scope line-by-line.",
+        "Confirm zero personal identifiers from unrelated clients remain in exported PDF metadata."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Redact sensitive identifiers if creating a reusable template",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — Share text without personal data (deterministic local redactor)",
+          "river_route": "/freebies/tools/workflows/#share-safely",
+          "input_formats": [
+            "txt"
+          ],
+          "output_formats": [
+            "txt"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Keep original notes local; optionally redact emails/phones before archiving anonymized samples.",
+          "fallback_label": "Skip directly to Step 2 when drafting directly for the client."
+        },
+        {
+          "step": 2,
+          "title": "Structure scope, milestones, and risks in Action Brief",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Field Kit — Action Brief (deterministic offline-ready form, not AI)",
+          "river_route": "/freebies/toolkit/action-brief/",
+          "input_formats": [
+            "txt"
+          ],
+          "output_formats": [
+            "md",
+            "txt"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Fill goals, deliverables, out-of-scope boundaries, and acceptance criteria; copy or export Markdown.",
+          "fallback_stable_id": "github:ollama/ollama",
+          "fallback_slug": "ollama",
+          "fallback_label": "Ollama local model (e.g., Qwen/Llama on >=8 GB RAM) for local prose expansion without upload"
+        },
+        {
+          "step": 3,
+          "title": "Generate itemized project quote and payment schedule",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — Project Quote Builder (deterministic local calculator)",
+          "river_route": "/freebies/tools/project-quote-builder/",
+          "input_formats": [
+            "md",
+            "txt"
+          ],
+          "output_formats": [
+            "txt",
+            "md"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Enter line items, currency (PHP/USD), and deposit terms; copy the formatted quote block.",
+          "fallback_stable_id": "curated:libreoffice",
+          "fallback_slug": "libreoffice",
+          "fallback_label": "LibreOffice Calc + Writer template exported directly to PDF"
+        },
+        {
+          "step": 4,
+          "title": "Format final client proposal PDF and strip authoring metadata",
+          "tool_kind": "external_local_oss",
+          "tool_label": "LibreOffice Writer (MPL-2.0) + River Remove PDF Metadata",
+          "stable_id": "curated:libreoffice",
+          "slug": "libreoffice",
+          "river_route": "/freebies/tools/remove-pdf-metadata/",
+          "input_formats": [
+            "md",
+            "txt"
+          ],
+          "output_formats": [
+            "pdf"
+          ],
+          "allowance_consumed": "0 credits (unlimited local)",
+          "privacy_boundary": "local_desktop_zero_upload",
+          "handoff": "Paste scope + quote + delivery checklist into Writer, Export as PDF, then strip metadata in /freebies/tools/remove-pdf-metadata/.",
+          "fallback_label": "Browser Print -> Save as PDF from River Action Brief + Quote Builder."
+        }
+      ]
+    },
+    {
+      "id": "beginner-portfolio-rights-safe-deploy",
+      "title": "Beginner portfolio sample with rights-safe assets and free HTTPS deployment",
+      "task_family": "Portfolio Hosting & Automation",
+      "requires_commercial_use": true,
+      "summary": "Assemble a single-page portfolio sample using rights-checked visuals, clean local metadata/resizing, and deploy to a free HTTPS *.pages.dev URL without buying a custom domain or entering a credit card.",
+      "prerequisites": "Portfolio copy + 2–3 work samples; free Cloudflare or GitHub account (no credit card required for static sites).",
+      "expected_output": "Live HTTPS portfolio URL on *.pages.dev with documented asset attribution list and zero broken links.",
+      "bottleneck": {
+        "calculable": true,
+        "shared_pools": [
+          {
+            "pool_id": "cloudflare_pages_builds_per_month",
+            "steps": [
+              4
+            ],
+            "notes": "Cloudflare Pages Free provides 500 builds/month and unlimited static bandwidth on *.pages.dev."
+          }
+        ],
+        "finished_outputs_per_month": "Up to 500 deploys/month on Cloudflare Pages Free (unlimited visitor bandwidth; commercial portfolio use permitted).",
+        "unresolved_cost": false,
+        "notes": "Explicitly uses Cloudflare Pages instead of GitHub Pages when a freelancer markets paid commercial services (GitHub Pages prohibits commercial transactions/e-commerce)."
+      },
+      "quality_checks": [
+        "Every stock photo or diagram has a recorded license line (original work, Pexels license, or MIT/CC0) in ATTRIBUTION.md.",
+        "All portfolio images are EXIF-stripped and <=1600 px on the long edge.",
+        "Live *.pages.dev page passes mobile 360px layout check with zero console errors."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Create original diagrams or source rights-checked B-roll visuals",
+          "tool_kind": "external_local_oss",
+          "tool_label": "Excalidraw (MIT browser-local diagrams) + Pexels (free commercial photos)",
+          "stable_id": "github:excalidraw/excalidraw",
+          "slug": "excalidraw",
+          "input_formats": [
+            "txt"
+          ],
+          "output_formats": [
+            "svg",
+            "png"
+          ],
+          "allowance_consumed": "0 credits (no signup required on excalidraw.com)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Export clean SVG/PNG workflow diagrams and record source URLs + license for every non-original image.",
+          "fallback_stable_id": "curated:pexels",
+          "fallback_slug": "pexels",
+          "fallback_label": "Pexels stock photos (verify trademark/logo restrictions on commercial client work)"
+        },
+        {
+          "step": 2,
+          "title": "Strip metadata and optimize portfolio images for fast mobile load",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — Prepare photos for sharing (deterministic browser pipeline)",
+          "river_route": "/freebies/tools/workflows/#photos-for-sharing",
+          "input_formats": [
+            "png",
+            "jpg",
+            "webp"
+          ],
+          "output_formats": [
+            "jpg",
+            "png"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Save stripped, resized <=1600 px images into your static site's assets/ folder.",
+          "fallback_label": "Export web-sized images from Photopea or GIMP."
+        },
+        {
+          "step": 3,
+          "title": "Write static HTML/CSS portfolio (optionally assisted locally)",
+          "tool_kind": "external_local_oss",
+          "tool_label": "Continue + Ollama (Apache-2.0/MIT local editor assistant) or plain HTML",
+          "stable_id": "github:continuedev/continue",
+          "slug": "continue-dev",
+          "input_formats": [
+            "svg",
+            "png",
+            "jpg",
+            "txt"
+          ],
+          "output_formats": [
+            "html",
+            "zip"
+          ],
+          "allowance_consumed": "0 credits (local editor/compute)",
+          "privacy_boundary": "local_desktop_zero_upload",
+          "handoff": "Verify index.html opens cleanly offline; bundle with River Tools /freebies/tools/workflows/#bundle-files-zip if using Direct Upload.",
+          "fallback_label": "Edit a clean single-file HTML/CSS template directly without AI."
+        },
+        {
+          "step": 4,
+          "title": "Deploy static bundle to free HTTPS *.pages.dev URL",
+          "tool_kind": "external_hosted",
+          "tool_label": "Cloudflare Pages Free (500 builds/mo, unlimited static bandwidth, no card)",
+          "stable_id": "curated:cloudflare-pages",
+          "slug": "cloudflare-pages",
+          "input_formats": [
+            "html",
+            "zip"
+          ],
+          "output_formats": [
+            "url"
+          ],
+          "allowance_consumed": "1 build of 500/month free pool",
+          "privacy_boundary": "public_host_publish",
+          "handoff": "Upload the static folder via Cloudflare Pages Direct Upload or connect a Git repo; verify your live https://<project>.pages.dev URL.",
+          "fallback_stable_id": "curated:netlify-free-plan",
+          "fallback_slug": "netlify-free-plan",
+          "fallback_label": "Netlify Free (100 GB/mo bandwidth; check commercial terms) or GitHub Pages (personal/non-e-commerce portfolios)"
+        }
+      ]
+    },
+    {
+      "id": "repeatable-spreadsheet-cleanup-reporting",
+      "title": "Repeatable spreadsheet cleanup, formula sanitization, and reporting process",
+      "task_family": "Spreadsheets & Freelance",
+      "requires_commercial_use": true,
+      "summary": "Clean messy exports locally (clustering typos in OpenRefine, neutralizing CSV formula injection, deduplicating rows, and producing a sorted Markdown summary report) with zero cloud uploads.",
+      "prerequisites": "Raw .csv or .xlsx export; browser for River Tools; optional OpenRefine desktop install for large multi-thousand-row clustering.",
+      "expected_output": "Formula-safe cleaned .csv, saved repeatable JSON recipe (if using OpenRefine), and sorted Markdown report table (.md).",
+      "bottleneck": {
+        "calculable": true,
+        "shared_pools": [],
+        "finished_outputs_per_month": "Unlimited local runs (no row caps or SaaS credits).",
+        "unresolved_cost": false,
+        "notes": "100% deterministic local processing — zero LLM hallucination risk on financial totals or counts."
+      },
+      "quality_checks": [
+        "Confirm row count before vs after deduplication matches expected unique keys.",
+        "Confirm any cell starting with =, +, -, or @ was neutralized before opening in Excel/Sheets.",
+        "Verify column sums in LibreOffice Calc or River CSV Column Statistics match the Markdown report."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Cluster messy names, dates, and categories locally with repeatable JSON history",
+          "tool_kind": "external_local_oss",
+          "tool_label": "OpenRefine (BSD-3-Clause local browser UI on 127.0.0.1)",
+          "stable_id": "github:OpenRefine/OpenRefine",
+          "slug": "openrefine",
+          "input_formats": [
+            "csv",
+            "xlsx"
+          ],
+          "output_formats": [
+            "csv",
+            "json"
+          ],
+          "allowance_consumed": "0 credits (unlimited local)",
+          "privacy_boundary": "local_desktop_zero_upload",
+          "handoff": "Run Text Facet -> Cluster & Edit, export the Undo/Redo JSON recipe for next month, and Export -> Comma-separated value (.csv).",
+          "fallback_stable_id": "curated:libreoffice",
+          "fallback_slug": "libreoffice",
+          "fallback_label": "LibreOffice Calc (save as UTF-8 .csv)"
+        },
+        {
+          "step": 2,
+          "title": "Trim whitespace, drop empties/duplicates, and neutralize CSV formula injection",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — Make a CSV safe and tidy (deterministic browser workflow)",
+          "river_route": "/freebies/tools/workflows/#spreadsheet-safe-csv",
+          "input_formats": [
+            "csv"
+          ],
+          "output_formats": [
+            "csv"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Download the sanitized .csv ready for safe client delivery.",
+          "fallback_label": "Run River Tools /freebies/tools/csv-injection-sanitizer/ individually."
+        },
+        {
+          "step": 3,
+          "title": "Generate sorted Markdown summary table and check column statistics",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Tools — CSV to Sorted Markdown Table + Column Statistics",
+          "river_route": "/freebies/tools/workflows/#csv-to-markdown-report",
+          "input_formats": [
+            "csv"
+          ],
+          "output_formats": [
+            "md"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Paste the Markdown report into your client update and double-check numeric totals with /freebies/tools/csv-column-statistics/.",
+          "fallback_stable_id": "curated:libreoffice",
+          "fallback_slug": "libreoffice",
+          "fallback_label": "LibreOffice Calc Pivot Table exported to PDF"
+        }
+      ]
+    },
+    {
+      "id": "free-learning-to-portfolio-output",
+      "title": "Free learning path to a demonstrable portfolio output (separating certificate fees)",
+      "task_family": "Free-Certificate Learning",
+      "requires_commercial_use": false,
+      "summary": "Complete a verified zero-cost course (explicitly separating genuine free certificates from paid upgrade upsells), log structured study takeaways, and publish one concrete capstone artifact proving applied skill.",
+      "prerequisites": "Web browser and free course account; ~10–30 study hours depending on course chosen.",
+      "expected_output": "Verified free completion certificate (Elements of AI / CS50 / UPOU MODeL where offered) PLUS one live public portfolio project showing applied output.",
+      "bottleneck": {
+        "calculable": true,
+        "shared_pools": [],
+        "finished_outputs_per_month": "Unlimited self-paced progress (0 PHP / $0 tuition and $0 certificate on Elements of AI and CS50 free certificate tracks; check individual UPOU MODeL MOOC windows).",
+        "unresolved_cost": false,
+        "notes": "Explicitly separates free Harvard/CS50 and University of Helsinki Elements of AI certificates from edX's optional paid Verified Certificate ($199–$299, never required)."
+      },
+      "quality_checks": [
+        "Confirm certificate claim rules before enrolling (do NOT pay for an optional edX Verified upgrade unless an employer specifically requires ID-proctored verification).",
+        "Publish at least one real artifact (documented prompt system, cleaned dataset, or deployed micro-site) alongside the certificate so hiring managers see proof of work."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Complete a verified zero-cost course with transparent certificate terms",
+          "tool_kind": "external_hosted",
+          "tool_label": "Elements of AI (University of Helsinki + MinnaLearn — free lessons & free certificate)",
+          "stable_id": "curated:elements-of-ai",
+          "slug": "elements-of-ai",
+          "input_formats": [
+            "txt"
+          ],
+          "output_formats": [
+            "pdf",
+            "txt"
+          ],
+          "allowance_consumed": "$0 tuition and $0 certificate upon passing exercises",
+          "privacy_boundary": "external_upload_explicit",
+          "handoff": "Download your completion certificate PDF and save chapter notes locally.",
+          "fallback_stable_id": "curated:upou-model",
+          "fallback_slug": "upou-model",
+          "fallback_label": "UPOU MODeL (UP Open University MOOCs) or CS50's Introduction to AI with Python (free CS50 certificate via Harvard; edX verified is optional paid)"
+        },
+        {
+          "step": 2,
+          "title": "Distill study notes into a concrete capstone brief",
+          "tool_kind": "native_deterministic",
+          "tool_label": "River Field Kit — Study Notes & Action Brief (deterministic local workspace)",
+          "river_route": "/freebies/toolkit/study/",
+          "input_formats": [
+            "txt"
+          ],
+          "output_formats": [
+            "md",
+            "txt"
+          ],
+          "allowance_consumed": "0 credits (unlimited browser-local)",
+          "privacy_boundary": "local_browser_zero_upload",
+          "handoff": "Turn one concept you mastered into a 1-page worked case study with sample input, steps, and verification checklist.",
+          "fallback_label": "Draft the case study in LibreOffice Writer or plain Markdown."
+        },
+        {
+          "step": 3,
+          "title": "Publish your capstone artifact alongside your certificate",
+          "tool_kind": "external_hosted",
+          "tool_label": "Cloudflare Pages Free (*.pages.dev static portfolio)",
+          "stable_id": "curated:cloudflare-pages",
+          "slug": "cloudflare-pages",
+          "input_formats": [
+            "md",
+            "txt",
+            "pdf"
+          ],
+          "output_formats": [
+            "url"
+          ],
+          "allowance_consumed": "1 build of 500/month free pool",
+          "privacy_boundary": "public_host_publish",
+          "handoff": "Publish the worked case study on your free HTTPS portfolio page so clients see real work beyond a badge.",
+          "fallback_stable_id": "curated:github-pages",
+          "fallback_slug": "github-pages",
+          "fallback_label": "GitHub Pages (free for personal learning portfolios and study repos)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "stable_id": "github:OpenRefine/OpenRefine",
+  "slug": "openrefine",
+  "title": "OpenRefine",
+  "summary": "BSD-3-Clause local desktop workbench for cleaning messy spreadsheets, clustering near-duplicate labels, and exporting repeatable CSV/JSON transformations without cloud uploads.",
+  "canonical_url": "https://github.com/OpenRefine/OpenRefine",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "OpenRefine",
+    "url": "https://github.com/OpenRefine"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "earn",
+    "build"
+  ],
+  "categories": [
+    "data-cleaning",
+    "productivity"
+  ],
+  "tags": [
+    "spreadsheets",
+    "csv",
+    "data-cleaning",
+    "offline",
+    "no-upload",
+    "bsd-3-clause"
+  ],
+  "use_cases": [
+    "Clean messy client CSV/Excel exports locally with reproducible JSON operation history",
+    "Deduplicate inconsistent names, currencies, and dates without uploading client sheets"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "freelancers",
+    "va",
+    "analysts",
+    "researchers"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Free local desktop app with no row paywalls or account requirement; bounded only by local RAM.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; runs locally on desktop browser UI via localhost.",
+    "region": "Global (local open-source software)",
+    "free_portion": "Full BSD-3-Clause data cleaning, faceting, clustering, and operation-history replay.",
+    "upsell": null,
+    "evidence_url": "https://github.com/OpenRefine/OpenRefine/blob/master/LICENSE.txt"
+  },
+  "license": {
+    "spdx": "BSD-3-Clause",
+    "code": "BSD-3-Clause",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/OpenRefine/OpenRefine/blob/master/LICENSE.txt"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard laptop/desktop (4–8 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "desktop_installer"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-12-20T05:40:15.000Z",
+    "evidence_urls": [
+      "https://github.com/OpenRefine/OpenRefine",
+      "https://github.com/OpenRefine/OpenRefine/blob/master/LICENSE.txt"
+    ]
+  },
+  "first_discovered_at": "2026-12-20T05:40:15.000Z",
+  "upstream_updated_at": "2026-12-18T19:32:56Z",
+  "first_published_at": "2026-12-20T05:40:15.000Z",
+  "updated_at": "2026-12-20T05:40:15.000Z",
+  "metrics": {
+    "github_stars": 12243,
+    "forks": 2243,
+    "archived": false,
+    "last_push_at": "2026-12-18T19:32:56Z"
+  },
+  "rank": {
+    "score": 88,
+    "reasons": [
+      "Verified BSD-3-Clause license via GitHub API (2026-12-20)",
+      "Local-only repeatable spreadsheet cleanup with no cloud upload",
+      "Reconciled from Exa useful-websites research backlog"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-powered-va-workflow"
+    ],
+    "tracks": [
+      "practical-ai-for-va"
+    ],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

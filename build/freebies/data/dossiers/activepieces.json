@@ -1,0 +1,40 @@
+{
+  "slug": "activepieces",
+  "stable_id": "github:activepieces/activepieces",
+  "task_family": "Portfolio Hosting & Automation",
+  "action_verb": "Download from source",
+  "concrete_output": "Reusable MIT-licensed visual automation template (exported as JSON) running locally via Docker with zero paid connectors required.",
+  "ideal_user": "Freelancers, ops VAs, and small teams building repeatable webhook, RSS, email, or spreadsheet automations for client delivery.",
+  "reason_to_skip": "Skip if you cannot run Docker locally and do not want free-tier hosted cloud limits.",
+  "free_path": "Self-host Activepieces Community Edition via Docker Compose, build a flow using open HTTP/Webhook/RSS/CSV pieces, and export the flow template as portable JSON.",
+  "prerequisites": "Laptop or free-tier Linux host with Docker (~400 MB image).",
+  "first_paid_boundary": "Hosted Activepieces Cloud quotas and Enterprise Edition (ee/) SSO/audit features require paid plans; MIT Community self-hosted stays unlimited.",
+  "meaningful_unknowns": "Third-party connectors (Slack, OpenAI, Notion) follow each external provider's own pricing/quotas.",
+  "steps": [
+    "Start Activepieces Community locally via Docker per github.com/activepieces/activepieces.",
+    "Create a new Flow triggered by Webhook or Schedule (avoiding paid SaaS triggers).",
+    "Add open HTTP Request, Code, or RSS steps to transform incoming data into a clean report.",
+    "Test with a synthetic JSON payload, inspect run logs, and export the template JSON for reuse."
+  ],
+  "sample_input": "Synthetic lead-intake webhook payload ({ name, inquiry_type, budget }) routed to a structured Markdown summary.",
+  "expected_output_format": "Portable Activepieces flow .json template + verified execution log.",
+  "quality_check": "Replay the synthetic payload twice to confirm idempotency and verify zero external paid API keys are referenced.",
+  "failure_modes": [
+    {
+      "mode": "Connector step fails because third-party API requires a paid plan.",
+      "recovery": "Replace with a generic HTTP Request + Webhook or open RSS/IMAP step."
+    },
+    {
+      "mode": "Container loses flows on restart.",
+      "recovery": "Mount a persistent Docker volume for Postgres/Redis state."
+    }
+  ],
+  "competing_alternative_slug": "n8n",
+  "alternative_tradeoff": "n8n has a larger library of community nodes and AI agent templates, but its Sustainable Use License restricts reselling n8n as a hosted client service (Activepieces Community core is MIT).",
+  "rights_and_privacy_note": "MIT Community Edition permits commercial automation delivery. Self-hosted data leaves only to connectors you explicitly configure.",
+  "sources": [
+    "https://github.com/activepieces/activepieces"
+  ],
+  "evidence_date": "2026-12-20",
+  "untested_steps": "Docker container runtime not started in this test run; GitHub repo & license verified 2026-12-20."
+}

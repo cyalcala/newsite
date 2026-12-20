@@ -1,0 +1,41 @@
+{
+  "slug": "excalidraw",
+  "stable_id": "github:excalidraw/excalidraw",
+  "task_family": "Image & Design",
+  "action_verb": "Open provider",
+  "concrete_output": "Clean transparent PNG or scalable SVG workflow diagram, proposal visual, or wireframe created locally in browser with zero signup.",
+  "ideal_user": "Freelancers, VAs, developers, and educators on phones or laptops who need crisp visual explanations in under 5 minutes.",
+  "reason_to_skip": "Skip if you need photo retouching or pixel-level print layouts.",
+  "free_path": "Open excalidraw.com (or self-host the MIT repo), sketch boxes/arrows/labels, and export PNG (with transparent background toggle) or SVG directly.",
+  "prerequisites": "Any modern phone or desktop browser; works offline after load.",
+  "first_paid_boundary": "Optional Excalidraw+ subscription adds cloud team folders and versioned cloud workspaces.",
+  "meaningful_unknowns": "Local browser storage clears if browser site data is wiped — always save the .excalidraw JSON file for reuse.",
+  "steps": [
+    "Open excalidraw.com without creating an account.",
+    "Use rectangle, arrow, and text tools to map your 3–5 step client workflow or architecture.",
+    "Click Menu -> Export image -> toggle Background OFF if you want transparent PNG -> set Scale 2x.",
+    "Download both the .png (for slides/proposals) and .excalidraw file (for future edits)."
+  ],
+  "sample_input": "4-node client onboarding diagram: Inquiry -> Scope Brief -> Milestone 1 -> Final Handoff.",
+  "expected_output_format": "2x high-DPI transparent .png and editable .svg / .excalidraw JSON.",
+  "quality_check": "Open the exported PNG on both light and dark slides to ensure text contrast remains readable and no clipped labels occur.",
+  "failure_modes": [
+    {
+      "mode": "Browser cache clears overnight and loses an unsaved diagram.",
+      "recovery": "Click Save to Disk (.excalidraw) or back up in River Passport after every session."
+    },
+    {
+      "mode": "Transparent export dark text vanishes on dark slide decks.",
+      "recovery": "Toggle Background ON (light paper) or switch stroke color before exporting."
+    }
+  ],
+  "competing_alternative_slug": "inkscape",
+  "alternative_tradeoff": "Inkscape provides precision print typography and CMYK/PDF control on desktop, whereas Excalidraw is instant, zero-install, and works on Android.",
+  "rights_and_privacy_note": "MIT license allows unrestricted commercial client visuals. Diagrams stay local in browser memory unless you intentionally click Live Collaboration.",
+  "sources": [
+    "https://github.com/excalidraw/excalidraw",
+    "https://github.com/excalidraw/excalidraw/blob/master/LICENSE"
+  ],
+  "evidence_date": "2026-12-20",
+  "untested_steps": "Third-party hosted excalidraw.com UI not automated; GitHub MIT license and active status verified 2026-12-20."
+}

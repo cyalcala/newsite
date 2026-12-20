@@ -1,0 +1,41 @@
+{
+  "slug": "shotcut",
+  "stable_id": "github:mltframework/shotcut",
+  "task_family": "Video & Subtitles",
+  "action_verb": "Download from source",
+  "concrete_output": "Watermark-free 1080p/4K MP4 video rendered locally using a portable or installed GPL-3.0 editor.",
+  "ideal_user": "Creators on modest Windows/macOS/Linux machines who want a lightweight portable video editor with zero account or watermark.",
+  "reason_to_skip": "Skip if you need phone editing or collaborative cloud timelines.",
+  "free_path": "Download the portable ZIP or installer from shotcut.org/GitHub, set Video Mode to 1080p30, assemble clips and SRT tracks, and export via H.264 Main Profile.",
+  "prerequisites": "Desktop OS with >=4–8 GB RAM.",
+  "first_paid_boundary": "None (GPL-3.0 open-source desktop software).",
+  "meaningful_unknowns": "Hardware encoder availability varies by laptop chipset; software x264 export is universally reliable though slower.",
+  "steps": [
+    "Launch Shotcut and select Settings -> Video Mode -> HD 1080p 30 fps (or Vertical HD).",
+    "Turn on Settings -> Proxy -> Use Proxy for smooth editing on older laptops.",
+    "Open your video and cleaned audio files and arrange them on the Timeline.",
+    "Add a Subtitle track and import your verified .srt file, or add Simple Text overlays.",
+    "Click Export -> Default (H.264/AAC MP4) -> Export File and inspect playback."
+  ],
+  "sample_input": "30-second product walkthrough clip + cleaned WAV narration + SRT subtitle file.",
+  "expected_output_format": "1920x1080 or 1080x1920 MP4 with AAC stereo/mono audio and no watermark.",
+  "quality_check": "Play exported MP4 end-to-end; verify audio peak is not clipping, resolution is 1920x1080, and zero logo watermark appears.",
+  "failure_modes": [
+    {
+      "mode": "Hardware encoder export fails with codec error.",
+      "recovery": "Uncheck 'Use hardware encoder' in Export settings to fall back to deterministic x264 software encoding."
+    },
+    {
+      "mode": "Audio drifts out of sync on variable-frame-rate phone footage.",
+      "recovery": "Use Shotcut's Properties -> Convert to Edit-friendly constant frame rate before cutting."
+    }
+  ],
+  "competing_alternative_slug": "kdenlive",
+  "alternative_tradeoff": "Kdenlive offers richer keyframing and nested sequences; Shotcut is simpler and runs from a portable folder without admin rights.",
+  "rights_and_privacy_note": "GPL-3.0 open source; exported client videos are fully cleared for commercial use. Zero cloud upload.",
+  "sources": [
+    "https://github.com/mltframework/shotcut"
+  ],
+  "evidence_date": "2026-11-28",
+  "untested_steps": "Desktop GUI export not executed in headless container."
+}

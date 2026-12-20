@@ -1,0 +1,41 @@
+{
+  "slug": "tesseract-ocr",
+  "stable_id": "github:tesseract-ocr/tesseract",
+  "task_family": "PDF & Documents",
+  "action_verb": "Download from source",
+  "concrete_output": "Searchable plain text or searchable PDF extracted locally from scanned documents in English or Tagalog with zero upload.",
+  "ideal_user": "VAs, legal/accounting assistants, and researchers handling confidential scanned PDFs, receipts, or forms on a laptop.",
+  "reason_to_skip": "Skip on smartphones or for messy handwritten cursive notes (Tesseract excels on printed scans, not handwriting).",
+  "free_path": "Install tesseract + eng/tgl traineddata locally, render scanned PDF pages to 300 DPI PNG via pdftoppm, and run tesseract page.png out -l eng+tgl pdf.",
+  "prerequisites": "Linux, macOS, or Windows CLI; poppler-utils (pdftoppm) for multi-page PDFs.",
+  "first_paid_boundary": "None (Apache-2.0 open source).",
+  "meaningful_unknowns": "Complex multi-column tables may require manual column verification after OCR.",
+  "steps": [
+    "Install Tesseract OCR and language data packs (eng and optionally tgl for Tagalog).",
+    "Convert a scanned PDF to 300 DPI PNG pages locally: pdftoppm -png -r 300 scan.pdf page.",
+    "Run OCR offline: tesseract page-1.png page-1-out -l eng+tgl txt (or append 'pdf' for a searchable PDF layer).",
+    "Cross-check every number, date, and table total against the original scan."
+  ],
+  "sample_input": "3-page scanned invoice/brief PDF with a date, summary table, and total amount.",
+  "expected_output_format": "UTF-8 .txt or searchable .pdf file.",
+  "quality_check": "Manually verify every digit ('0' vs 'O', '1' vs 'l'), currency totals, and dates; flag any smudged/missing field explicitly.",
+  "failure_modes": [
+    {
+      "mode": "Garbled characters on low-DPI (<150 DPI) phone scans.",
+      "recovery": "Re-scan or upscale cleanly to 300 DPI high-contrast grayscale before running Tesseract."
+    },
+    {
+      "mode": "Tagalog words misread using English-only dictionary.",
+      "recovery": "Download tgl.traineddata and pass -l eng+tgl."
+    }
+  ],
+  "competing_alternative_slug": "anythingllm",
+  "alternative_tradeoff": "AnythingLLM handles text-based PDFs with local Q&A/summarization via GUI, while Tesseract extracts raw text from image-only scans.",
+  "rights_and_privacy_note": "Apache-2.0 license permits full commercial use. Zero bytes leave your computer.",
+  "sources": [
+    "https://github.com/tesseract-ocr/tesseract",
+    "https://github.com/tesseract-ocr/tesseract/blob/main/LICENSE"
+  ],
+  "evidence_date": "2026-12-20",
+  "untested_steps": "Native tesseract binary not installed in sandbox; pdfinfo/qpdf structural PDF validation was verified hands-on."
+}

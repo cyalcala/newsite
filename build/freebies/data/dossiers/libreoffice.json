@@ -1,0 +1,41 @@
+{
+  "slug": "libreoffice",
+  "stable_id": "curated:libreoffice",
+  "task_family": "Spreadsheets & Freelance",
+  "action_verb": "Download from source",
+  "concrete_output": "Scoped client proposal PDF, cleaned reporting spreadsheet, or presentation deck produced 100% offline with zero watermark.",
+  "ideal_user": "Freelancers, VAs, students, and small teams replacing Microsoft Office 365 without subscriptions or cloud lock-in.",
+  "reason_to_skip": "Skip if you need live multi-user cloud co-editing on mobile.",
+  "free_path": "Install LibreOffice (MPL-2.0), draft proposals in Writer or clean reports in Calc, and click Export Directly as PDF.",
+  "prerequisites": "Linux, macOS, or Windows PC (~340 MB installer).",
+  "first_paid_boundary": "None (MPL-2.0 open-source desktop suite).",
+  "meaningful_unknowns": "Complex Microsoft Word macro (.docm) formatting may shift slightly on import — always inspect exported PDF.",
+  "steps": [
+    "Draft your scoped proposal text locally (e.g., from River Field Kit Brief & Quote Builder).",
+    "Paste into LibreOffice Writer using clean Heading 1/2 styles and a deliverables/milestones table.",
+    "Review dates, PHP/USD totals, and exclusions carefully.",
+    "Export via File -> Export As -> Export as PDF, then strip authoring metadata with River Tools' PDF Remove Metadata."
+  ],
+  "sample_input": "Fictional client brief (website refresh, 3 milestones, 2 revision rounds, 50% deposit).",
+  "expected_output_format": "Clean A4/Letter .pdf with embedded fonts and zero watermark.",
+  "quality_check": "Open the exported PDF and check page breaks, table alignment, arithmetic totals, and absence of stray authoring metadata.",
+  "failure_modes": [
+    {
+      "mode": "Client opens .odt file and cannot read it cleanly.",
+      "recovery": "Deliver final proposals as PDF (or verify .docx compatibility before sending)."
+    },
+    {
+      "mode": "Author name or local file path leaks in PDF metadata.",
+      "recovery": "Run River Tools' PDF Remove Metadata locally before emailing."
+    }
+  ],
+  "competing_alternative_slug": "openrefine",
+  "alternative_tradeoff": "OpenRefine specializes in messy data deduplication recipes; LibreOffice delivers finished PDFs, slides, and spreadsheets.",
+  "rights_and_privacy_note": "MPL-2.0 open source; full commercial client delivery permitted. 100% offline.",
+  "sources": [
+    "https://www.libreoffice.org/",
+    "https://www.libreoffice.org/about-us/licenses/"
+  ],
+  "evidence_date": "2026-11-28",
+  "untested_steps": "LibreOffice GUI not executed in headless container; companion River PDF metadata strip and qpdf/pdfinfo validation tested hands-on."
+}

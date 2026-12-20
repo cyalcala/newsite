@@ -39,7 +39,7 @@
     "registration_required": false,
     "account_required": false,
     "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
-    "region": null,
+    "region": "Global (local open-source software)",
     "free_portion": "Public repository under MIT license.",
     "upsell": null,
     "evidence_url": "https://github.com/ggml-org/llama.cpp/blob/master/LICENSE"
@@ -66,21 +66,21 @@
   "event": null,
   "verification": {
     "level": "editorially_curated",
-    "last_verified_at": "2026-11-28T03:16:35.616Z",
+    "last_verified_at": "2026-12-20T05:40:15.000Z",
     "evidence_urls": [
       "https://github.com/ggml-org/llama.cpp",
       "https://github.com/ggml-org/llama.cpp/blob/master/LICENSE"
     ]
   },
   "first_discovered_at": "2026-11-28T03:16:35.616Z",
-  "upstream_updated_at": "2026-11-28T03:16:30Z",
+  "upstream_updated_at": "2026-12-20T04:25:15Z",
   "first_published_at": "2026-11-28T03:16:35.616Z",
-  "updated_at": "2026-11-28T03:16:35.616Z",
+  "updated_at": "2026-12-20T05:40:15.000Z",
   "metrics": {
-    "github_stars": 136459,
-    "forks": 26190,
+    "github_stars": 139915,
+    "forks": 27460,
     "archived": false,
-    "last_push_at": "2026-11-28T03:16:30Z"
+    "last_push_at": "2026-12-20T04:25:15Z"
   },
   "rank": {
     "score": 95,

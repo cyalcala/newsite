@@ -34,11 +34,11 @@
   ],
   "access": {
     "class": "freemium",
-    "limits": "Free version caps output at 4K 60fps and omits Studio-only neural AI tools; requires download registration.",
+    "limits": "Free desktop version exports up to 4K 60fps with no watermark; DaVinci Resolve Studio (one-time paid) adds Neural Engine AI effects, noise reduction, and 10-bit HDR.",
     "registration_required": true,
     "account_required": false,
     "cost_notes": "Free edition has no watermark or time expiry; DaVinci Resolve Studio is a one-time paid upgrade.",
-    "region": null,
+    "region": "Global (local desktop installer)",
     "free_portion": "Full non-linear editor, Cut, Fusion, Fairlight audio, and primary color grading.",
     "upsell": "DaVinci Resolve Studio ($295 one-time) unlocks multi-GPU, noise reduction, and extra AI effects.",
     "evidence_url": "https://www.blackmagicdesign.com/products/davinciresolve"
@@ -65,7 +65,7 @@
   "event": null,
   "verification": {
     "level": "editorially_curated",
-    "last_verified_at": "2026-11-28T03:16:22.790Z",
+    "last_verified_at": "2026-12-20T05:40:15.000Z",
     "evidence_urls": [
       "https://www.blackmagicdesign.com/products/davinciresolve"
     ]
@@ -73,7 +73,7 @@
   "first_discovered_at": "2026-11-28T03:16:22.790Z",
   "upstream_updated_at": null,
   "first_published_at": "2026-11-28T03:16:22.790Z",
-  "updated_at": "2026-11-28T03:16:22.790Z",
+  "updated_at": "2026-12-20T05:40:15.000Z",
   "metrics": null,
   "rank": {
     "score": 93,

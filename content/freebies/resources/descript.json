@@ -33,7 +33,7 @@
   ],
   "access": {
     "class": "free_tier_limited",
-    "limits": "Free plan includes 1 transcription hour/month and 720p watermarked exports on restricted features.",
+    "limits": "Free ($0/mo): 60 media minutes (1 hr)/month per editor; 720p watermarked exports on restricted features. Paid Hobbyist plan unlocks 10 media hours/month and 1080p watermark-free export.",
     "registration_required": true,
     "account_required": true,
     "cost_notes": "Free tier limited to 1 hr/mo transcription; paid plans unlock 1080p/4K and higher limits.",
@@ -64,7 +64,7 @@
   "event": null,
   "verification": {
     "level": "source_verified",
-    "last_verified_at": "2026-11-29T09:33:31.404Z",
+    "last_verified_at": "2026-12-20T05:40:15.000Z",
     "evidence_urls": [
       "https://www.descript.com/",
       "https://www.descript.com/terms-storyblocks"
@@ -73,7 +73,7 @@
   "first_discovered_at": "2026-11-28T03:16:22.830Z",
   "upstream_updated_at": null,
   "first_published_at": "2026-11-28T03:16:22.830Z",
-  "updated_at": "2026-11-28T03:16:22.830Z",
+  "updated_at": "2026-12-20T05:40:15.000Z",
   "metrics": null,
   "rank": {
     "score": 82,

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-04T08:09:26.672Z",
+  "generated_at": "2026-12-20T05:47:19.133Z",
   "owned_original_materials": {
     "author": "Cyrus Alcala (AI Freebies River Editorial)",
     "authorization_status": "approved",
@@ -24,6 +24,8 @@
         "paths": [
           "/freebies/filipino/",
           "/freebies/start/",
+          "/freebies/guides/",
+          "/freebies/paths/",
           "content/freebies/templates/va-ai-workflow-checklist.md",
           "content/freebies/templates/filipino-va-sample-portfolio-brief.txt",
           "docs/freebies/sharing/river-library/"
@@ -46,10 +48,10 @@
     "relicensing_permitted": false,
     "policy": "Third-party resources remain governed strictly by their original upstream licenses and terms. Unknown or unverified terms remain labeled as \"unknown\".",
     "active_commercial_use_counts": {
-      "allowed": 97,
+      "allowed": 101,
       "noncommercial_only": 21,
       "restricted": 19,
-      "unknown": 140
+      "unknown": 141
     }
   }
 }

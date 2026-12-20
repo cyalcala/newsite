@@ -1,0 +1,235 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-20T05:40:15.000Z",
+  "last_check_scope": {
+    "checked_at": "2026-12-20T05:40:15.000Z",
+    "sources_checked": 13,
+    "records_reverified": 22,
+    "records_added": 5,
+    "candidates_rejected": 1,
+    "upstream_blocked_skipped": 1,
+    "note": "Routine unchanged checks stay in the separate routine_recheck channel and never earn a New badge."
+  },
+  "events": [
+    {
+      "event_id": "evt_dec20_descript_limit",
+      "stable_id": "curated:descript",
+      "slug": "descript",
+      "title": "Descript",
+      "channel": "public_change",
+      "event_type": "new_restriction",
+      "catalog_version": 19,
+      "from_version": 17,
+      "changed_at": "2026-12-20T05:40:15.000Z",
+      "published_on_river_at": "2026-12-20T05:47:19.000Z",
+      "last_checked_at": "2026-12-20T05:40:15.000Z",
+      "manila_day": "2026-12-20",
+      "consequence_severity": "high",
+      "task_impact": "Free plan confirmed capped at 60 media minutes (1 hr)/month with 720p watermarked exports on restricted features; Hobbyist paid plan required for 1080p watermark-free delivery.",
+      "changes": [
+        { "field": "access.limits", "label": "Free limits", "before": "1 transcription hr/mo (v15 summary)", "after": "60 media minutes/month per editor; 720p watermarked exports on restricted features; 1080p watermark-free starts on paid Hobbyist" }
+      ],
+      "source_url": "https://www.descript.com/pricing",
+      "verification_method": "pricing_page_read",
+      "next_action": "Switch to Subtitle Edit + whisper.cpp + Kdenlive for unlimited 1080p watermark-free local captioning."
+    },
+    {
+      "event_id": "evt_dec20_elevenlabs_commercial",
+      "stable_id": "curated:elevenlabs",
+      "slug": "elevenlabs",
+      "title": "ElevenLabs (Free Tier)",
+      "channel": "public_change",
+      "event_type": "new_restriction",
+      "catalog_version": 19,
+      "from_version": 17,
+      "changed_at": "2026-12-20T05:40:15.000Z",
+      "published_on_river_at": "2026-12-20T05:47:19.000Z",
+      "last_checked_at": "2026-12-20T05:40:15.000Z",
+      "manila_day": "2026-12-20",
+      "consequence_severity": "high",
+      "task_impact": "Confirmed Free ($0/mo, 10k credits, 3 Studio projects) excludes commercial license; paid Starter plan ($6/mo standard) is the first tier permitting paying-client voiceovers.",
+      "changes": [
+        { "field": "access.limits", "label": "Commercial boundary", "before": "10,000 characters/month, non-commercial", "after": "10,000 credits/month, 3 Studio projects, non-commercial only; Commercial License starts on Starter ($6/mo)" }
+      ],
+      "source_url": "https://elevenlabs.io/pricing",
+      "verification_method": "pricing_page_read",
+      "next_action": "Use Piper TTS locally for English client drafts or budget Starter+ before commercial voiceover delivery."
+    },
+    {
+      "event_id": "evt_dec20_github_pages_commercial",
+      "stable_id": "curated:github-pages",
+      "slug": "github-pages",
+      "title": "GitHub Pages",
+      "channel": "public_change",
+      "event_type": "fixed",
+      "catalog_version": 19,
+      "from_version": 17,
+      "changed_at": "2026-12-20T05:40:15.000Z",
+      "published_on_river_at": "2026-12-20T05:47:19.000Z",
+      "last_checked_at": "2026-12-20T05:40:15.000Z",
+      "manila_day": "2026-12-20",
+      "consequence_severity": "medium",
+      "task_impact": "Re-verified 100 GB/month soft bandwidth limit and explicit prohibition on e-commerce, commercial transactions, and SaaS hosting.",
+      "changes": [
+        { "field": "access.region", "label": "Region & commercial boundary", "before": null, "after": "Global; personal/docs portfolios allowed, e-commerce/SaaS prohibited" }
+      ],
+      "source_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+      "verification_method": "pricing_page_read",
+      "next_action": "Use Cloudflare Pages (*.pages.dev) when deploying commercial client sites."
+    },
+    {
+      "event_id": "evt_dec20_openrouter_url",
+      "stable_id": "curated:openrouter-free-models",
+      "slug": "openrouter-free-models",
+      "title": "OpenRouter — free model variants (:free)",
+      "channel": "public_change",
+      "event_type": "fixed",
+      "catalog_version": 19,
+      "from_version": 17,
+      "changed_at": "2026-12-20T05:40:15.000Z",
+      "published_on_river_at": "2026-12-20T05:47:19.000Z",
+      "last_checked_at": "2026-12-20T05:40:15.000Z",
+      "manila_day": "2026-12-20",
+      "consequence_severity": "medium",
+      "task_impact": "Updated canonical limits documentation URL after provider path change (/api-reference/limits → /api_reference/limits).",
+      "changes": [
+        { "field": "canonical_url", "label": "Documentation URL", "before": "https://openrouter.ai/docs/api-reference/limits", "after": "https://openrouter.ai/docs/api_reference/limits" }
+      ],
+      "source_url": "https://openrouter.ai/docs/api_reference/limits",
+      "verification_method": "pricing_page_read",
+      "next_action": "Check the live /api/v1/models list before hardcoding a :free model ID."
+    },
+    {
+      "event_id": "evt_dec20_subtitle_edit_added",
+      "stable_id": "github:SubtitleEdit/subtitleedit",
+      "slug": "subtitle-edit",
+      "title": "Subtitle Edit",
+      "channel": "public_change",
+      "event_type": "new_to_river",
+      "catalog_version": 19,
+      "from_version": 17,
+      "changed_at": "2026-12-20T05:40:15.000Z",
+      "published_on_river_at": "2026-12-20T05:47:19.000Z",
+      "last_checked_at": "2026-12-20T05:40:15.000Z",
+      "manila_day": "2026-12-20",
+      "consequence_severity": "medium",
+      "task_impact": "Fills the zero-watermark offline caption editing and Whisper/Vosk SRT generation gap on Windows/Linux laptops.",
+      "changes": [
+        { "field": "access.class", "label": "Added to catalog", "before": null, "after": "osi_open_source (MIT, verified via GitHub API)" }
+      ],
+      "source_url": "https://github.com/SubtitleEdit/subtitleedit/blob/main/LICENSE.txt",
+      "verification_method": "github_api",
+      "next_action": "Pair with River's browser SRT shift/VTT converter for end-to-end caption delivery."
+    },
+    {
+      "event_id": "evt_dec20_tesseract_added",
+      "stable_id": "github:tesseract-ocr/tesseract",
+      "slug": "tesseract-ocr",
+      "title": "Tesseract OCR",
+      "channel": "public_change",
+      "event_type": "new_to_river",
+      "catalog_version": 19,
+      "from_version": 17,
+      "changed_at": "2026-12-20T05:40:15.000Z",
+      "published_on_river_at": "2026-12-20T05:47:19.000Z",
+      "last_checked_at": "2026-12-20T05:40:15.000Z",
+      "manila_day": "2026-12-20",
+      "consequence_severity": "medium",
+      "task_impact": "Adds offline zero-upload scanned PDF/image OCR with English and Tagalog traineddata support.",
+      "changes": [
+        { "field": "access.class", "label": "Added to catalog", "before": null, "after": "osi_open_source (Apache-2.0, zero upload)" }
+      ],
+      "source_url": "https://github.com/tesseract-ocr/tesseract/blob/main/LICENSE",
+      "verification_method": "github_api",
+      "next_action": "Read the Tesseract OCR decision guide for local scanned-PDF extraction steps."
+    },
+    {
+      "event_id": "evt_dec20_excalidraw_added",
+      "stable_id": "github:excalidraw/excalidraw",
+      "slug": "excalidraw",
+      "title": "Excalidraw",
+      "channel": "public_change",
+      "event_type": "new_to_river",
+      "catalog_version": 19,
+      "from_version": 17,
+      "changed_at": "2026-12-20T05:40:15.000Z",
+      "published_on_river_at": "2026-12-20T05:47:19.000Z",
+      "last_checked_at": "2026-12-20T05:40:15.000Z",
+      "manila_day": "2026-12-20",
+      "consequence_severity": "low",
+      "task_impact": "Adds zero-signup browser-local diagramming and transparent PNG/SVG export reconciled from the Exa backlog.",
+      "changes": [
+        { "field": "access.class", "label": "Added to catalog", "before": null, "after": "osi_open_source (MIT, phone-friendly)" }
+      ],
+      "source_url": "https://github.com/excalidraw/excalidraw/blob/master/LICENSE",
+      "verification_method": "github_api",
+      "next_action": "Open in browser for quick zero-upload client workflow visuals."
+    },
+    {
+      "event_id": "evt_dec20_openrefine_added",
+      "stable_id": "github:OpenRefine/OpenRefine",
+      "slug": "openrefine",
+      "title": "OpenRefine",
+      "channel": "public_change",
+      "event_type": "new_to_river",
+      "catalog_version": 19,
+      "from_version": 17,
+      "changed_at": "2026-12-20T05:40:15.000Z",
+      "published_on_river_at": "2026-12-20T05:47:19.000Z",
+      "last_checked_at": "2026-12-20T05:40:15.000Z",
+      "manila_day": "2026-12-20",
+      "consequence_severity": "low",
+      "task_impact": "Adds offline repeatable spreadsheet cleanup and deduplication without cloud uploads or row paywalls.",
+      "changes": [
+        { "field": "access.class", "label": "Added to catalog", "before": null, "after": "osi_open_source (BSD-3-Clause, localhost only)" }
+      ],
+      "source_url": "https://github.com/OpenRefine/OpenRefine/blob/master/LICENSE.txt",
+      "verification_method": "github_api",
+      "next_action": "Pair with River CSV sanitizer & Markdown report workflow."
+    },
+    {
+      "event_id": "evt_dec20_upou_model_added",
+      "stable_id": "curated:upou-model",
+      "slug": "upou-model",
+      "title": "UPOU MODeL (UP Open University MOOCs)",
+      "channel": "public_change",
+      "event_type": "region_added",
+      "catalog_version": 19,
+      "from_version": 17,
+      "changed_at": "2026-12-20T05:40:15.000Z",
+      "published_on_river_at": "2026-12-20T05:47:19.000Z",
+      "last_checked_at": "2026-12-20T05:40:15.000Z",
+      "manila_day": "2026-12-20",
+      "consequence_severity": "low",
+      "task_impact": "Expands Philippine public university Open Educational Resources alongside TESDA Online Program.",
+      "changes": [
+        { "field": "access.region", "label": "Added Philippine MOOC platform", "before": null, "after": "Global (Philippines-hosted by UP Open University)" }
+      ],
+      "source_url": "https://model.upou.edu.ph/",
+      "verification_method": "http_get",
+      "next_action": "Check individual MOOC pages for schedule and e-certificate criteria."
+    },
+    {
+      "event_id": "evt_nov29_pika_retired",
+      "stable_id": "curated:pika-art",
+      "slug": "pika-art",
+      "title": "Pika",
+      "channel": "public_change",
+      "event_type": "retired",
+      "catalog_version": 15,
+      "from_version": 14,
+      "changed_at": "2026-11-29T09:35:23.000Z",
+      "published_on_river_at": "2026-11-29T09:35:25.000Z",
+      "last_checked_at": "2026-11-29T09:35:23.000Z",
+      "manila_day": "2026-11-29",
+      "consequence_severity": "high",
+      "task_impact": "Removed from free discovery because video generation currently requires paid credits.",
+      "changes": [
+        { "field": "access.class", "label": "Access status", "before": "free_credits_expiring", "after": "paid_only (withdrawn)" }
+      ],
+      "source_url": "https://cyrusalcala.com/freebies/r/pika-art/",
+      "verification_method": "pricing_page_read",
+      "next_action": "Use Kdenlive + Pexels stock B-roll or local open video models (Wan 2.1 / LTX-Video on GPU)."
+    }
+  ]
+}

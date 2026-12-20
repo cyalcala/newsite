@@ -1,0 +1,41 @@
+{
+  "slug": "cloudflare-pages",
+  "stable_id": "curated:cloudflare-pages",
+  "task_family": "Portfolio Hosting & Automation",
+  "action_verb": "Open provider",
+  "concrete_output": "Live HTTPS static portfolio website hosted on a free *.pages.dev subdomain with zero domain purchase and 500 builds/month.",
+  "ideal_user": "Beginners, Filipino freelancers, and developers launching a fast commercial or personal portfolio site at $0.",
+  "reason_to_skip": "Skip if you need a server-side relational database or PHP/WordPress runtime.",
+  "free_path": "Create a free Cloudflare account (no credit card), drag-and-drop your build folder (Direct Upload) or connect a GitHub repo, and publish live on <project>.pages.dev.",
+  "prerequisites": "Free Cloudflare account + static HTML/CSS/JS folder.",
+  "first_paid_boundary": "Pro plan ($20/mo) only if you exceed 500 builds/month or need >1 concurrent build; static bandwidth is unlimited free.",
+  "meaningful_unknowns": "Free Pages Functions have separate daily Workers request limits (100,000/day shared across account).",
+  "steps": [
+    "Build a clean static HTML/CSS portfolio folder locally (with index.html and optimized <200 KB WebP/AVIF images).",
+    "Sign in to dash.cloudflare.com -> Workers & Pages -> Create -> Pages -> Upload assets (or connect GitHub).",
+    "Choose a clear project name (your live URL becomes https://<name>.pages.dev) and deploy.",
+    "Open the live HTTPS URL on mobile 360px and verify links, images, and 404 handling."
+  ],
+  "sample_input": "Static 3-page freelance portfolio folder (index.html, styles.css, 2 rights-safe Pexels images, contact form link).",
+  "expected_output_format": "Live HTTPS URL on *.pages.dev with automatic TLS certificate.",
+  "quality_check": "Verify HTTP 200 on /, check mobile layout without horizontal scroll, confirm every image loads cleanly, and confirm zero broken links.",
+  "failure_modes": [
+    {
+      "mode": "Individual video/asset exceeds the 25 MiB per-file limit.",
+      "recovery": "Compress media under 25 MiB or host videos cleanly via compressed MP4/WebM."
+    },
+    {
+      "mode": "Build fails because Node version mismatch in Git integration.",
+      "recovery": "Set NODE_VERSION=22 environment variable or deploy prebuilt static HTML via Direct Upload."
+    }
+  ],
+  "competing_alternative_slug": "github-pages",
+  "alternative_tradeoff": "GitHub Pages requires zero extra account if you already use GitHub, but restricts commercial e-commerce/SaaS sites and enforces a 100 GB/mo soft bandwidth cap.",
+  "rights_and_privacy_note": "Published files are public on the web; never upload secrets or private client data. Commercial freelance portfolio hosting is allowed on Free.",
+  "sources": [
+    "https://developers.cloudflare.com/pages/platform/limits/",
+    "https://www.cloudflare.com/products/pages"
+  ],
+  "evidence_date": "2026-12-20",
+  "untested_steps": "Live Cloudflare account deployment intentionally skipped per zero-remote-mutation policy; limits doc verified 2026-12-20."
+}

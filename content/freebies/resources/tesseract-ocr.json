@@ -1,0 +1,111 @@
+{
+  "stable_id": "github:tesseract-ocr/tesseract",
+  "slug": "tesseract-ocr",
+  "title": "Tesseract OCR",
+  "summary": "Apache-2.0 open-source offline OCR engine supporting 100+ languages (including English and Tagalog traineddata) for local scanned image and PDF text extraction with zero uploads.",
+  "canonical_url": "https://github.com/tesseract-ocr/tesseract",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "tesseract-ocr",
+    "url": "https://github.com/tesseract-ocr"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "build",
+    "earn"
+  ],
+  "categories": [
+    "offline-ai",
+    "document-tools"
+  ],
+  "tags": [
+    "ocr",
+    "pdf",
+    "scanned-pdf",
+    "offline",
+    "no-upload",
+    "apache-2.0",
+    "tagalog"
+  ],
+  "use_cases": [
+    "Extract text from scanned PDFs and receipts locally without uploading confidential client files",
+    "Batch OCR documents offline in English or Tagalog on CPU"
+  ],
+  "skill_level": "intermediate",
+  "audience": [
+    "freelancers",
+    "developers",
+    "researchers",
+    "va"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "No page caps, no account, and no cloud upload; runs locally on CPU.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "No software fee; runs locally on user hardware.",
+    "region": "Global (local open-source software)",
+    "free_portion": "Complete Apache-2.0 OCR engine and open language traineddata packs.",
+    "upsell": null,
+    "evidence_url": "https://github.com/tesseract-ocr/tesseract/blob/main/LICENSE"
+  },
+  "license": {
+    "spdx": "Apache-2.0",
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0 (tessdata language models)",
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/tesseract-ocr/tesseract/blob/main/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Standard CPU laptop/desktop (4 GB RAM)",
+    "gpu_required": false,
+    "phone_friendly": false,
+    "setup": "local_cli"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-12-20T05:40:15.000Z",
+    "evidence_urls": [
+      "https://github.com/tesseract-ocr/tesseract",
+      "https://github.com/tesseract-ocr/tesseract/blob/main/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-12-20T05:40:15.000Z",
+  "upstream_updated_at": "2026-12-19T18:45:04Z",
+  "first_published_at": "2026-12-20T05:40:15.000Z",
+  "updated_at": "2026-12-20T05:40:15.000Z",
+  "metrics": {
+    "github_stars": 77988,
+    "forks": 10963,
+    "archived": false,
+    "last_push_at": "2026-12-19T18:45:04Z"
+  },
+  "rank": {
+    "score": 90,
+    "reasons": [
+      "Verified Apache-2.0 license via GitHub API (2026-12-20)",
+      "Zero-upload offline OCR with CPU support and Tagalog language pack",
+      "Active non-archived repository"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-powered-va-workflow"
+    ],
+    "tracks": [
+      "practical-ai-for-va"
+    ],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

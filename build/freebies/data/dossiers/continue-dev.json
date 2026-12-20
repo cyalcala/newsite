@@ -1,0 +1,40 @@
+{
+  "slug": "continue-dev",
+  "stable_id": "github:continuedev/continue",
+  "task_family": "Coding & Local Models",
+  "action_verb": "Download from source",
+  "concrete_output": "Free VS Code / JetBrains AI tab-autocomplete and inline code chat powered by local Ollama or free-tier APIs with no paid subscription.",
+  "ideal_user": "Developers and students on older laptops replacing GitHub Copilot or Cursor Pro at $0.",
+  "reason_to_skip": "Skip if you code in terminal editors without VS Code/JetBrains (use Aider instead).",
+  "free_path": "Install the Apache-2.0 Continue extension in VS Code, connect local Ollama (qwen2.5-coder:1.5b for fast tab-autocomplete on 8 GB RAM) or an OpenRouter :free key for chat.",
+  "prerequisites": "VS Code or JetBrains IDE + Ollama (local) or free API key.",
+  "first_paid_boundary": "Optional Continue cloud team hub; local extension + local models stay 100% free.",
+  "meaningful_unknowns": "Local 1.5B autocomplete works well for boilerplate; complex multi-file refactors still need careful human review and unit tests.",
+  "steps": [
+    "Install 'Continue' from the VS Code Marketplace.",
+    "Pull a lightweight coder model in Ollama: ollama pull qwen2.5-coder:1.5b.",
+    "Configure config.yaml in Continue to point tabAutocompleteModel and chat to local Ollama.",
+    "Highlight a function, press Ctrl+I to refactor or generate unit tests, and run your test suite to verify."
+  ],
+  "sample_input": "Small JavaScript helper function needing edge-case unit tests (null/empty input).",
+  "expected_output_format": "Inline diff edit + runnable unit test file.",
+  "quality_check": "Always run your linter and unit tests on AI-suggested diffs; never accept untested security/auth code.",
+  "failure_modes": [
+    {
+      "mode": "Autocomplete lags on an old laptop CPU.",
+      "recovery": "Switch to a smaller 0.5B/1.5B quantized model or disable continuous autocomplete and trigger inline chat on demand."
+    },
+    {
+      "mode": "Accidentally sends private repo code to a free cloud provider.",
+      "recovery": "Verify config.yaml lists only provider: ollama on 127.0.0.1 for confidential projects."
+    }
+  ],
+  "competing_alternative_slug": "aider",
+  "alternative_tradeoff": "Aider works natively in the terminal with automatic git commits and lower editor RAM usage; Continue integrates inline into VS Code.",
+  "rights_and_privacy_note": "Apache-2.0 license permits commercial coding. Code remains 100% private when wired to local Ollama.",
+  "sources": [
+    "https://github.com/continuedev/continue"
+  ],
+  "evidence_date": "2026-11-28",
+  "untested_steps": "VS Code IDE extension runtime not launched in headless sandbox."
+}

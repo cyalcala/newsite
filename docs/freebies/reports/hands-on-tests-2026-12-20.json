@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-20",
+  "environment": "Linux x64 headless Chromium (remote VM — NOT physical Android, NOT Philippine ISP)",
+  "total": 10,
+  "passed": 10,
+  "failed": 0,
+  "results": [
+    {
+      "id": "task-01-captions-srt-vtt",
+      "title": "Captions acceptance protocol (English/Tagalog SRT timing repair + VTT conversion)",
+      "protocol": "Section 11 Captions Acceptance Protocol (SRT/VTT scope only; burned MP4 video frame NOT tested in headless sandbox)",
+      "date": "2026-12-20",
+      "platform": "Linux x64 headless Chromium (NOT physical Android, NOT PH ISP)",
+      "browser": "Chromium 159.0.8154.6",
+      "plan": "Free local browser utility ($0)",
+      "sign_in_state": "signed-out",
+      "input_dimensions": "3-cue mixed English/Tagalog SRT (336 bytes) with deliberate 500ms cue overlap",
+      "steps": [
+        "Loaded original mixed English/Tagalog SRT with overlap (00:00:04,500 vs 00:00:04,000)",
+        "Ran River workflow subtitles-delay-to-vtt (shift +1000ms -> fix-overlaps -> renumber -> srt-to-vtt)",
+        "Opened /freebies/tools/subtitle-validator/ in Chromium and ran validation"
+      ],
+      "output_properties": {
+        "has_webvtt_header": true,
+        "cue_count": 3,
+        "timestamps_monotonic_no_overlap": true,
+        "names_and_numbers_preserved": true,
+        "external_bytes_uploaded": 0
+      },
+      "observed_paywalls": "None (0 credits, no card, no signup)",
+      "verdict": "PASS (SRT/VTT verified; MP4 burn-in untested)"
+    },
+    {
+      "id": "task-02-document-pdf-work",
+      "title": "Document work acceptance protocol (3-page synthetic PDF inspect, metadata strip, formatting boundary)",
+      "protocol": "Section 11 Document Work Acceptance Protocol (explicitly distinguishes local deterministic PDF ops from external/local LLM summarization)",
+      "date": "2026-12-20",
+      "platform": "Linux x64 headless Chromium + pdfinfo + qpdf",
+      "browser": "Chromium 159.0.8154.6",
+      "plan": "Free local browser utility ($0)",
+      "sign_in_state": "signed-out",
+      "input_dimensions": "3-page PDF (1809 bytes) with table, date 2026-12-20, total PHP 42,500, deliberate missing SLA",
+      "steps": [
+        "Generated synthetic 3-page PDF via pdf-lib with Private Test Author metadata and missing SLA field",
+        "Ran River pdf.remove-metadata + pdf.page-numbers locally",
+        "Verified output independently with poppler pdfinfo and qpdf --check",
+        "Ran pdf-copy-to-paragraphs formatter confirming missing value stays intact without hallucination"
+      ],
+      "output_properties": {
+        "output_bytes": 3242,
+        "pdfinfo_pages": 3,
+        "author_metadata_stripped": true,
+        "qpdf_structural_check_pass": true,
+        "missing_field_preserved_in_formatter": true,
+        "external_bytes_uploaded": 0,
+        "ai_summarization_boundary": "River local utilities clean/inspect PDFs deterministically without AI summarization; AI page-cited summarization requires local AnythingLLM+Ollama or explicit upload of public PDFs to Google AI Studio (not executed here to keep 0 accounts)."
+      },
+      "observed_paywalls": "None",
+      "verdict": "PASS (local PDF prep verified; LLM summary step documented as external/local-model boundary)"
+    },
+    {
+      "id": "task-03-creator-asset-png",
+      "title": "Creator asset acceptance protocol (transparent RGBA PNG inspection + 1080x1080 poster readiness)",
+      "protocol": "Section 11 Creator Asset Acceptance Protocol (verifies real alpha channel pixel alpha=0, exact 1080x1080 dimensions, zero watermark)",
+      "date": "2026-12-20",
+      "platform": "Linux x64 headless Chromium + sharp RGBA pixel inspection",
+      "browser": "Chromium 159.0.8154.6",
+      "plan": "Free local browser tool ($0)",
+      "sign_in_state": "signed-out",
+      "input_dimensions": "800x800 RGBA PNG (28101 bytes, 4 channels)",
+      "steps": [
+        "Generated synthetic 800x800 RGBA product graphic with transparent alpha edges",
+        "Resized/padded preserving full alpha channel to exact 1080x1080 PNG",
+        "Inspected corner pixel RGBA value (alpha === 0) and dimensions via sharp",
+        "Loaded /freebies/toolkit/poster/ in headless Chromium with 0 external requests"
+      ],
+      "output_properties": {
+        "output_width": 1080,
+        "output_height": 1080,
+        "has_alpha_channel": true,
+        "corner_pixel_alpha_zero": true,
+        "field_kit_poster_canvas_present": true,
+        "watermark_present": false,
+        "external_bytes_uploaded": 0
+      },
+      "observed_paywalls": "None (Photopea external web background-removal not automated to avoid ad-network fetches; local alpha verification + Field Kit poster verified)",
+      "verdict": "PASS"
+    },
+    {
+      "id": "task-04-audio-wav-cleanup",
+      "title": "Voice recording cleanup (silence trim + mono conversion + -1 dBFS normalization)",
+      "protocol": "Path #2 Step 1 local browser DSP verification",
+      "date": "2026-12-20",
+      "platform": "Node 22 + River Tools engine",
+      "browser": "Chromium 159.0.8154.6",
+      "plan": "Free local browser utility ($0)",
+      "sign_in_state": "signed-out",
+      "input_dimensions": "2.4s 16kHz 16-bit stereo WAV (153644 bytes, 0.9s total silence)",
+      "steps": [
+        "Synthesized 2.4s stereo WAV with 450ms leading and trailing silence",
+        "Executed audio.wav-trim-silence -> audio.wav-mono -> audio.wav-normalize (-1 dBFS)",
+        "Verified WAV header channels === 1 and byte size reduction"
+      ],
+      "output_properties": {
+        "input_bytes": 153644,
+        "output_bytes": 51242,
+        "output_channels": 1,
+        "silence_trimmed": true
+      },
+      "observed_paywalls": "None",
+      "verdict": "PASS"
+    },
+    {
+      "id": "task-05-spreadsheet-csv-report",
+      "title": "Spreadsheet cleanup, formula-injection neutralization, and Markdown table report",
+      "protocol": "Path #7 end-to-end deterministic spreadsheet pipeline",
+      "date": "2026-12-20",
+      "platform": "Node 22 + River Tools engine",
+      "browser": "Chromium 159.0.8154.6",
+      "plan": "Free local browser utility ($0)",
+      "sign_in_state": "signed-out",
+      "input_dimensions": "6-line messy CSV with empty row, duplicate row, and 2 formula-injection payloads (=CMD, @SUM)",
+      "steps": [
+        "Ran spreadsheet-safe-csv (trim -> remove-empty -> dedupe -> formula-sanitize)",
+        "Fed sanitized CSV into csv-to-markdown-report (trim -> sort -> csv-to-markdown)",
+        "Verified row deduplication, neutralized formula prefixes, and valid Markdown table syntax"
+      ],
+      "output_properties": {
+        "clean_row_count_incl_header": 4,
+        "formula_injection_neutralized": true,
+        "markdown_table_generated": true
+      },
+      "observed_paywalls": "None",
+      "verdict": "PASS"
+    },
+    {
+      "id": "task-06-flow-and-pdf-merge",
+      "title": "River Flow mobile photo workspace + multi-PDF merge verification",
+      "protocol": "Mobile 390px local workspace + independent pdfinfo verification",
+      "date": "2026-12-20",
+      "platform": "Linux x64 headless Chromium (390x844 mobile viewport) + pdfinfo",
+      "browser": "Chromium 159.0.8154.6",
+      "plan": "Free local browser utility ($0)",
+      "sign_in_state": "signed-out",
+      "input_dimensions": "2x synthetic 3-page PDFs + River Flow mobile workspace",
+      "steps": [
+        "Loaded /freebies/flow/ at 390x844 with zero external requests and zero horizontal overflow",
+        "Verified local file input present",
+        "Merged two 3-page synthetic PDFs with River pdf.merge and verified 6 pages via pdfinfo"
+      ],
+      "output_properties": {
+        "flow_h1": "Prepare photos for submission",
+        "file_input_present": true,
+        "mobile_overflow": false,
+        "merged_pdf_pages": 6,
+        "external_requests": 0
+      },
+      "observed_paywalls": "None",
+      "verdict": "PASS"
+    },
+    {
+      "id": "task-07-client-brief-quote",
+      "title": "Client brief + itemized quote builder (Path #5 zero-upload freelance workflow)",
+      "protocol": "Browser execution + zero-upload verification",
+      "date": "2026-12-20",
+      "platform": "Linux x64 headless Chromium",
+      "browser": "Chromium 159.0.8154.6",
+      "plan": "Free local browser utility ($0)",
+      "sign_in_state": "signed-out",
+      "input_dimensions": "Fictional 2-line PHP freelance quote",
+      "steps": [
+        "Opened /freebies/toolkit/action-brief/ in Chromium",
+        "Opened /freebies/tools/project-quote-builder/ in Chromium",
+        "Executed project-quote-builder contract locally with 0 external network requests"
+      ],
+      "output_properties": {
+        "brief_heading": "Action brief",
+        "quote_heading": "Project quote builder",
+        "quote_contract_registered": true,
+        "quote_engine_ok": true,
+        "external_requests": 0
+      },
+      "observed_paywalls": "None",
+      "verdict": "PASS"
+    },
+    {
+      "id": "task-08-ai-lab-utilities",
+      "title": "AI Lab Prompt Builder & Caption Validator offline workflow",
+      "protocol": "Browser execution verifying 0 API keys and 0 external requests",
+      "date": "2026-12-20",
+      "platform": "Linux x64 headless Chromium",
+      "browser": "Chromium 159.0.8154.6",
+      "plan": "Free local browser utility ($0)",
+      "sign_in_state": "signed-out",
+      "input_dimensions": "Browser-local UI forms",
+      "steps": [
+        "Opened /freebies/lab/prompt-builder/ signed-out",
+        "Opened /freebies/lab/caption-validator/ signed-out",
+        "Verified zero external network calls and accessible H1 landmarks"
+      ],
+      "output_properties": {
+        "prompt_builder_h1": "Structured Prompt Builder",
+        "caption_validator_h1": "Caption / SRT Validator & Formatter",
+        "external_requests": 0
+      },
+      "observed_paywalls": "None",
+      "verdict": "PASS"
+    },
+    {
+      "id": "task-09-passport-integrity",
+      "title": "Local Passport SHA-256 export/import round-trip & 1-file tamper rejection",
+      "protocol": "Cryptographic integrity check without cloud sync",
+      "date": "2026-12-20",
+      "platform": "Node 22 WebCrypto SHA-256",
+      "browser": "Chromium 159.0.8154.6",
+      "plan": "Free local browser utility ($0)",
+      "sign_in_state": "signed-out",
+      "input_dimensions": "1 favorite tool + 1 SRT workspace file with SHA-256 digest",
+      "steps": [
+        "Exported Passport JSON via passport.mjs with SHA-256 digest",
+        "Parsed and verified unmodified bundle via parsePassport() + verifyFiles() -> 0 bad files",
+        "Altered 1 file payload without updating SHA-256 -> verifyFiles() flagged captions.srt"
+      ],
+      "output_properties": {
+        "valid_roundtrip_bad_files": [],
+        "tampered_flagged_files": [
+          "captions.srt"
+        ]
+      },
+      "observed_paywalls": "None",
+      "verdict": "PASS"
+    },
+    {
+      "id": "task-10-signature-returning-freelancer",
+      "title": "Signature Returning-Freelancer Journey (360px mobile: Descript restriction -> Signal -> Compass -> Subtitle Edit dossier -> SRT check)",
+      "protocol": "Section 17 End-to-End Signature Journey on 360x800 mobile viewport",
+      "date": "2026-12-20",
+      "platform": "Linux x64 headless Chromium (360x800 mobile viewport — NOT physical Android, NOT PH ISP)",
+      "browser": "Chromium 159.0.8154.6",
+      "plan": "Free ($0 spend, 0 accounts)",
+      "sign_in_state": "signed-out",
+      "input_dimensions": "Pre-seeded v15 returning cursor + saved bookmark curated:descript",
+      "steps": [
+        "Opened /freebies/ at 360px -> verified returning banner (v15 -> v19) and Saved tool alert for Descript",
+        "Reloaded page -> confirmed cursor did NOT auto-advance without explicit acknowledgement",
+        "Opened /freebies/signal/#saved-impact -> confirmed Descript 60 min / 720p watermark consequence shown",
+        "Queried /freebies/compass/?q=subtitles+no+watermark+commercial -> verified Subtitle Edit/whisper.cpp/Kdenlive recommended and Descript excluded",
+        "Opened /freebies/r/subtitle-edit/ decision guide -> verified 7-part dossier rendered with zero mobile overflow and saved bookmark preserved"
+      ],
+      "output_properties": {
+        "saw_descript_alert_on_home": true,
+        "cursor_survived_unacknowledged_reload": true,
+        "signal_explained_consequence": true,
+        "compass_recommended_oss_alternative": true,
+        "compass_excluded_watermarked_descript": true,
+        "dossier_heading": "Practical Decision Guide: Subtitle Edit",
+        "dossier_mobile_overflow": false,
+        "saved_bookmarks_preserved": true,
+        "scripted_journey_ms": 3863,
+        "external_requests": 0
+      },
+      "observed_paywalls": "None ($0 spent)",
+      "verdict": "PASS"
+    }
+  ]
+}
