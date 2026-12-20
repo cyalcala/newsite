@@ -1,0 +1,509 @@
+{
+  "assumption_disclaimer": "SIMULATION ONLY: models queue dynamics under stated capacity, request budget, and injected faults. Ongoing hosted operation remains unverified until real scheduled runs are observed.",
+  "config": {
+    "startIso": "2026-12-20T06:00:00.000Z",
+    "durationDays": 35,
+    "dailyReviewCapacity": 10,
+    "requestCapPerRun": 40,
+    "faults": {
+      "outageStartDay": 6,
+      "outageDurationDays": 3,
+      "rateLimit429Days": [
+        11,
+        22
+      ],
+      "permissionChangeDay": 14,
+      "permissionChangeSourceId": "mcstumble",
+      "stuckReviewDay": 4,
+      "missedReleaseDay": 18
+    }
+  },
+  "summary": {
+    "total_resources": 277,
+    "max_overdue_count": 0,
+    "max_overdue_day": null,
+    "end_overdue_count": 0,
+    "recovery_days_after_outage": 0,
+    "recovery_days_after_wave": null,
+    "total_reviews_completed": 98,
+    "total_requests_used": 260,
+    "tightest_bottleneck": "editorial_daily_review_capacity (10/day; saturated on 4 days)",
+    "approved_waiting_release_peak": 0,
+    "missed_release_detected": true
+  },
+  "days": [
+    {
+      "day": 0,
+      "date": "2026-12-20",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 10,
+      "held_by_permission": 0,
+      "stuck_reviews": 0,
+      "requests_used": 22,
+      "release_published": true,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 1,
+      "date": "2026-12-21",
+      "due_total": 9,
+      "overdue_count": 0,
+      "completed_reviews": 10,
+      "held_by_permission": 0,
+      "stuck_reviews": 0,
+      "requests_used": 22,
+      "release_published": true,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 2,
+      "date": "2026-12-22",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 10,
+      "held_by_permission": 0,
+      "stuck_reviews": 0,
+      "requests_used": 22,
+      "release_published": true,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 3,
+      "date": "2026-12-23",
+      "due_total": 4,
+      "overdue_count": 0,
+      "completed_reviews": 10,
+      "held_by_permission": 0,
+      "stuck_reviews": 0,
+      "requests_used": 22,
+      "release_published": true,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 4,
+      "date": "2026-12-24",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 4,
+      "held_by_permission": 0,
+      "stuck_reviews": 1,
+      "requests_used": 10,
+      "release_published": true,
+      "approved_waiting_release": 0,
+      "events": [
+        "stuck_review_injected:github:calcom/cal.diy(4d)"
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2026-12-25",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 5,
+      "held_by_permission": 0,
+      "stuck_reviews": 1,
+      "requests_used": 12,
+      "release_published": true,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 6,
+      "date": "2026-12-26",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 0,
+      "stuck_reviews": 1,
+      "requests_used": 0,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": [
+        "outage_active_zero_fetches"
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2026-12-27",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 0,
+      "stuck_reviews": 1,
+      "requests_used": 0,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": [
+        "outage_active_zero_fetches"
+      ]
+    },
+    {
+      "day": 8,
+      "date": "2026-12-28",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 0,
+      "stuck_reviews": 0,
+      "requests_used": 0,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": [
+        "outage_active_zero_fetches"
+      ]
+    },
+    {
+      "day": 9,
+      "date": "2026-12-29",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 0,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": [
+        "outage_recovered"
+      ]
+    },
+    {
+      "day": 10,
+      "date": "2026-12-30",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 0,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 11,
+      "date": "2026-12-31",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 0,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": [
+        "http_429_backoff_half_budget"
+      ]
+    },
+    {
+      "day": 12,
+      "date": "2027-01-01",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 0,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 13,
+      "date": "2027-01-02",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 0,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 14,
+      "date": "2027-01-03",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": [
+        "permission_change_held:mcstumble(77)"
+      ]
+    },
+    {
+      "day": 15,
+      "date": "2027-01-04",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 16,
+      "date": "2027-01-05",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 17,
+      "date": "2027-01-06",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 18,
+      "date": "2027-01-07",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": [
+        "missed_release_detected_by_parity_monitor"
+      ]
+    },
+    {
+      "day": 19,
+      "date": "2027-01-08",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 20,
+      "date": "2027-01-09",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 10,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 22,
+      "release_published": true,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 21,
+      "date": "2027-01-10",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 10,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 22,
+      "release_published": true,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 22,
+      "date": "2027-01-11",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 10,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 22,
+      "release_published": true,
+      "approved_waiting_release": 0,
+      "events": [
+        "http_429_backoff_half_budget"
+      ]
+    },
+    {
+      "day": 23,
+      "date": "2027-01-12",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 10,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 22,
+      "release_published": true,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 24,
+      "date": "2027-01-13",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 4,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 10,
+      "release_published": true,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 25,
+      "date": "2027-01-14",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 5,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 12,
+      "release_published": true,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 26,
+      "date": "2027-01-15",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 27,
+      "date": "2027-01-16",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 28,
+      "date": "2027-01-17",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 29,
+      "date": "2027-01-18",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 30,
+      "date": "2027-01-19",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 31,
+      "date": "2027-01-20",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 32,
+      "date": "2027-01-21",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 33,
+      "date": "2027-01-22",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": []
+    },
+    {
+      "day": 34,
+      "date": "2027-01-23",
+      "due_total": 0,
+      "overdue_count": 0,
+      "completed_reviews": 0,
+      "held_by_permission": 77,
+      "stuck_reviews": 0,
+      "requests_used": 2,
+      "release_published": false,
+      "approved_waiting_release": 0,
+      "events": []
+    }
+  ]
+}

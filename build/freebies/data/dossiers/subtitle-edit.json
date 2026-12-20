@@ -1,0 +1,43 @@
+{
+  "slug": "subtitle-edit",
+  "stable_id": "github:SubtitleEdit/subtitleedit",
+  "task_family": "Video & Subtitles",
+  "action_verb": "Download from source",
+  "concrete_output": "Synced, watermark-free SRT or WebVTT caption file ready for vertical Reels, TikTok, or YouTube.",
+  "ideal_user": "Filipino creators and video editors on a Windows or Linux laptop who need accurate English/Taglish subtitles without monthly subscription traps.",
+  "reason_to_skip": "Skip if you only have a smartphone (desktop-only) or need one-click animated social templates on mobile.",
+  "free_path": "Download the MIT-licensed desktop release from GitHub, open your MP4/WAV, download the offline Whisper or Vosk model once inside Video -> Audio to text, edit mistakes on the waveform, and save .srt.",
+  "prerequisites": "Windows or Linux PC with 4–8 GB RAM and ~500 MB free disk for Whisper small model.",
+  "first_paid_boundary": "None (100% open source; no paid tier or export watermark).",
+  "meaningful_unknowns": "Actual Whisper Tagalog word-error rate varies with heavy background music or fast code-switching; always run a manual pass on names and numbers.",
+  "steps": [
+    "Download the latest Subtitle Edit release zip/installer from github.com/SubtitleEdit/subtitleedit/releases.",
+    "Open File -> Open video file and load your short clip (e.g., 20-second mixed English/Tagalog sample).",
+    "Click Video -> Audio to text (Whisper), select the multilingual 'small' model, and choose language Auto or Tagalog.",
+    "Review each cue against the waveform; fix proper nouns, Peso/USD numbers, and break lines at <=42 characters.",
+    "Run Tools -> Fix common errors (overlapping timestamps and too-short durations).",
+    "Save as SubRip (.srt) or WebVTT (.vtt), then optionally inspect timing in River's Subtitle Validator."
+  ],
+  "sample_input": "18-second spoken brief: 'Magandang araw! Our Q1 launch targets 1,250 signups before March 15 — zero paid ads, pure organic video.'",
+  "expected_output_format": "UTF-8 .srt or .vtt file with monotonic timestamps (HH:MM:SS,mmm --> HH:MM:SS,mmm) and <=2 lines per cue.",
+  "quality_check": "Verify timestamps increase monotonically, zero overlapping cues exist, names/numbers ('1,250', 'March 15') match the audio, and the final cue ends before total video duration.",
+  "failure_modes": [
+    {
+      "mode": "Whisper hallucinates English words over Tagalog syllables or background music.",
+      "recovery": "Pre-clean voice with Audacity or River's WAV Voice Cleanup workflow first, switch to the multilingual 'small' or 'medium' model, and edit flagged lines on the waveform."
+    },
+    {
+      "mode": "Captions drift late by 0.5–1.0s after re-encoding the video.",
+      "recovery": "Use Subtitle Edit's Synchronization -> Adjust all times or River Tools' Subtitle Shift (+/− ms) to realign without re-transcribing."
+    }
+  ],
+  "competing_alternative_slug": "whisper-cpp",
+  "alternative_tradeoff": "whisper.cpp runs natively on macOS/Linux/Windows CLI with lower RAM overhead, but lacks Subtitle Edit's visual waveform editor.",
+  "rights_and_privacy_note": "MIT license allows unlimited commercial client caption delivery. All audio stays locally on your machine when using local Whisper/Vosk engines.",
+  "sources": [
+    "https://github.com/SubtitleEdit/subtitleedit",
+    "https://github.com/SubtitleEdit/subtitleedit/blob/main/LICENSE.txt"
+  ],
+  "evidence_date": "2026-12-20",
+  "untested_steps": "Windows GUI installer launch not executed inside this Linux sandbox; SRT shifting, overlap repair, and VTT validation were tested hands-on via River Tools."
+}

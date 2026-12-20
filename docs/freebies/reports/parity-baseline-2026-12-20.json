@@ -1,0 +1,829 @@
+{
+  "schema_version": "1.0.0",
+  "environment": {
+    "observed_at": "2026-12-20T05:37:30.094Z",
+    "git_branch": "main",
+    "git_sha": "8412656ac8494da4e235d9b9193800c0992d3b82",
+    "dirty_files": [
+      "?? scripts/river-parity.mjs"
+    ],
+    "node_version": "v22.23.5"
+  },
+  "editorial": {
+    "resource_file_count": 278,
+    "active_file_count": 277,
+    "withdrawn_file_count": 1,
+    "expired_file_count": 0,
+    "registry_source_count": 59,
+    "eligible": {
+      "count": 277,
+      "digest": "7c5ffdafcff40b0be923fc850f1822fc021314063b6377b71fe8f75a1b073fe4"
+    },
+    "default_visible_count": 277,
+    "withdrawn_ids": [
+      "curated:pika-art"
+    ]
+  },
+  "snapshot": {
+    "present": true,
+    "catalog_version": 17,
+    "version_json_catalog_version": 17,
+    "version_json_matches_snapshot": true,
+    "generated_at": "2026-12-04T08:09:26.672Z",
+    "last_success_at": "2026-12-04T08:09:26.094Z",
+    "pipeline_status": "ok",
+    "declared_active": 277,
+    "eligible": {
+      "count": 277,
+      "digest": "7c5ffdafcff40b0be923fc850f1822fc021314063b6377b71fe8f75a1b073fe4"
+    },
+    "unavailable_count": 1,
+    "changes_count": 505,
+    "newest_meaningful_event": {
+      "stable_id": "curated:invoice-generator",
+      "action": "published",
+      "at": "2026-12-04T08:09:26.094Z",
+      "catalog_version": 17
+    },
+    "analytics": {
+      "total": 277,
+      "by_resource_type": {
+        "tool": 166,
+        "public_course": 25,
+        "repo": 24,
+        "free_guide": 14,
+        "free_community": 11,
+        "model": 10,
+        "public_creator_resource": 8,
+        "tutorial": 6,
+        "free_certification_opportunity": 5,
+        "workflow": 4,
+        "professional_pathway": 2,
+        "prompt": 1,
+        "template": 1
+      },
+      "by_verification_level": {
+        "source_verified": 210,
+        "editorially_curated": 67
+      },
+      "by_access_class": {
+        "free_hosted_no_expiry": 112,
+        "osi_open_source": 93,
+        "free_tier_limited": 24,
+        "free_public_with_optional_paid": 16,
+        "genuinely_free_membership": 10,
+        "source_available": 10,
+        "freemium": 7,
+        "personal_noncommercial": 3,
+        "application_gated_free": 1,
+        "free_credits_expiring": 1
+      },
+      "region": {
+        "null_count": 271,
+        "populated_count": 6
+      },
+      "commercial_use_unknown": 140,
+      "channel_concentration": {
+        "distinct_sources": 59,
+        "top_channels": [
+          {
+            "source_id": "github_api",
+            "count": 103,
+            "share_pct": 37.2
+          },
+          {
+            "source_id": "mcstumble",
+            "count": 77,
+            "share_pct": 27.8
+          },
+          {
+            "source_id": "curated_creative_web",
+            "count": 15,
+            "share_pct": 5.4
+          },
+          {
+            "source_id": "curated_earn_web",
+            "count": 11,
+            "share_pct": 4
+          },
+          {
+            "source_id": "curated_communities_web",
+            "count": 4,
+            "share_pct": 1.4
+          },
+          {
+            "source_id": "google_ai",
+            "count": 4,
+            "share_pct": 1.4
+          },
+          {
+            "source_id": "google_developers",
+            "count": 4,
+            "share_pct": 1.4
+          },
+          {
+            "source_id": "anthropic_learn",
+            "count": 3,
+            "share_pct": 1.1
+          },
+          {
+            "source_id": "huggingface",
+            "count": 3,
+            "share_pct": 1.1
+          },
+          {
+            "source_id": "cloudflare_workers_ai",
+            "count": 2,
+            "share_pct": 0.7
+          }
+        ]
+      },
+      "publisher_concentration": {
+        "distinct_publishers": 174,
+        "top_publishers": [
+          {
+            "contributor": "Matty McTech / McStumble",
+            "count": 77,
+            "share_pct": 27.8
+          },
+          {
+            "contributor": "microsoft",
+            "count": 4,
+            "share_pct": 1.4
+          },
+          {
+            "contributor": "modelcontextprotocol",
+            "count": 4,
+            "share_pct": 1.4
+          },
+          {
+            "contributor": "Anthropic",
+            "count": 3,
+            "share_pct": 1.1
+          },
+          {
+            "contributor": "Cloudflare",
+            "count": 3,
+            "share_pct": 1.1
+          },
+          {
+            "contributor": "DataTalksClub",
+            "count": 3,
+            "share_pct": 1.1
+          },
+          {
+            "contributor": "Google",
+            "count": 3,
+            "share_pct": 1.1
+          },
+          {
+            "contributor": "Google for Developers",
+            "count": 3,
+            "share_pct": 1.1
+          },
+          {
+            "contributor": "huggingface",
+            "count": 3,
+            "share_pct": 1.1
+          },
+          {
+            "contributor": "NirDiamant",
+            "count": 3,
+            "share_pct": 1.1
+          }
+        ]
+      },
+      "last_verified_utc_dates": {
+        "2026-11-28": 238,
+        "2026-11-29": 24,
+        "2026-12-04": 15
+      },
+      "review_schedule": {
+        "as_of": "2026-12-20T05:37:30.094Z",
+        "cohort_30_day_count": 49,
+        "cohort_90_day_count": 228,
+        "due_by_utc_date": {
+          "2026-12-28": 30,
+          "2026-12-29": 14,
+          "2027-01-03": 5,
+          "2027-02-26": 208,
+          "2027-02-27": 10,
+          "2027-03-04": 10
+        },
+        "overdue_count": 0,
+        "due_within_7d": 0,
+        "due_within_14d": 44,
+        "due_within_30d": 49,
+        "overdue_sample": []
+      }
+    }
+  },
+  "build": {
+    "present": true,
+    "catalog_version": 17,
+    "generated_at": "2026-12-04T08:09:26.672Z",
+    "last_success_at": "2026-12-04T08:09:26.094Z",
+    "pipeline_status": "ok",
+    "catalog_json": {
+      "count": 277,
+      "digest": "7c5ffdafcff40b0be923fc850f1822fc021314063b6377b71fe8f75a1b073fe4"
+    },
+    "separate_unit_inventory": {
+      "catalog_resources": 277,
+      "native_browser_tools": 233,
+      "native_workflows": 14,
+      "note": "Catalog records, native browser tools, and workflows are distinct units and are never summed."
+    },
+    "home_visible_resource_count": 277,
+    "latest_lead_entry": {
+      "datetime": "2026-12-04",
+      "date_label": "Dec 4, 2026",
+      "snapshot_version": 17,
+      "href": "/freebies/r/invoice-generator/",
+      "title": "Invoice Generator"
+    },
+    "feed_lead_item": {
+      "title": "Invoice Generator",
+      "pubDate": "Fri, 04 Dec 2026 08:09:26 GMT"
+    },
+    "headers_overlapping_version_cache_control": true,
+    "inspected_at": "2026-12-20T05:37:30.094Z"
+  },
+  "preview": {
+    "status": "unknown",
+    "reason": "no_preview_url_provided"
+  },
+  "public": {
+    "base_url": "https://cyrusalcala.com",
+    "reachable": true,
+    "version_json": {
+      "catalog_version": 15,
+      "generated_at": "2026-11-29T09:35:25.307Z",
+      "last_success_at": "2026-11-29T09:35:23.507Z",
+      "pipeline_status": "ok"
+    },
+    "eligible": {
+      "count": 262,
+      "digest": "28cd4deba16012dea5ac7c96089ba4ffdabae68075137aa6d23cfe43b9a2dcd8"
+    },
+    "home_visible_resource_count": 262,
+    "home_lead_excerpt": "Free tools, open models, and practical guides. Try five free tools →",
+    "latest_lead_entries": [
+      {
+        "datetime": "2026-11-29",
+        "date_label": "Nov 29, 2026",
+        "snapshot_version": 15,
+        "href": "/freebies/r/pexels/",
+        "title": "Pexels · free stock photos and video"
+      },
+      {
+        "datetime": "2026-11-29",
+        "date_label": "Nov 29, 2026",
+        "snapshot_version": 15,
+        "href": "/freebies/r/kdenlive/",
+        "title": "Kdenlive"
+      },
+      {
+        "datetime": "2026-11-29",
+        "date_label": "Nov 29, 2026",
+        "snapshot_version": 15,
+        "href": "/freebies/r/luma-dream-machine/",
+        "title": "Luma Dream Machine"
+      },
+      {
+        "datetime": "2026-11-29",
+        "date_label": "Nov 29, 2026",
+        "snapshot_version": 15,
+        "href": "/freebies/r/huggingface-spaces/",
+        "title": "Hugging Face Spaces"
+      },
+      {
+        "datetime": "2026-11-29",
+        "date_label": "Nov 29, 2026",
+        "snapshot_version": 15,
+        "href": "/freebies/r/deeplearning-ai-courses/",
+        "title": "DeepLearning.AI Short Courses"
+      }
+    ],
+    "feed_lead_item": {
+      "title": "Pexels · free stock photos and video",
+      "pubDate": "Sun, 29 Nov 2026 09:35:23 GMT"
+    },
+    "visible_native_tools_count": 0,
+    "river_next_routes_live": {
+      "tools": 404,
+      "compass": 404,
+      "signal": 404,
+      "flow": 404
+    },
+    "probes": [
+      {
+        "path": "/freebies/data/version.json",
+        "url": "https://cyrusalcala.com/freebies/data/version.json",
+        "final_url": "https://cyrusalcala.com/freebies/data/version.json",
+        "redirected": false,
+        "status": 200,
+        "content_type": "application/json",
+        "cache_control": "public, max-age=300, must-revalidate, public, max-age=60, must-revalidate",
+        "etag": "W/\"a07909e824bfafc02cbdbdb9abc2cb6e\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc4ba539e9fd9e-SIN",
+        "server": "cloudflare",
+        "bytes": 150,
+        "title": null,
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/data/catalog.json",
+        "url": "https://cyrusalcala.com/freebies/data/catalog.json",
+        "final_url": "https://cyrusalcala.com/freebies/data/catalog.json",
+        "redirected": false,
+        "status": 200,
+        "content_type": "application/json",
+        "cache_control": "public, max-age=300, must-revalidate",
+        "etag": "W/\"a0cd4f7e97e088f4fbc88fed6e306de3\"",
+        "cf_cache_status": "MISS",
+        "cf_ray": "a6cc4ba59ac4fd9e-SIN",
+        "server": "cloudflare",
+        "bytes": 628901,
+        "title": null,
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/feed.xml",
+        "url": "https://cyrusalcala.com/freebies/feed.xml",
+        "final_url": "https://cyrusalcala.com/freebies/feed.xml",
+        "redirected": false,
+        "status": 200,
+        "content_type": "application/rss+xml; charset=utf-8",
+        "cache_control": "public, max-age=300",
+        "etag": "W/\"b1aa9dfd7b3dc173cacc4d9f9bf4c8a1\"",
+        "cf_cache_status": "MISS",
+        "cf_ray": "a6cc4ba9bb11fd9e-SIN",
+        "server": "cloudflare",
+        "bytes": 27533,
+        "title": null,
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/latest/",
+        "url": "https://cyrusalcala.com/freebies/latest/",
+        "final_url": "https://cyrusalcala.com/freebies/latest/",
+        "redirected": false,
+        "status": 200,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"63ed2f35460621c4d4625cadaa378a5f\"",
+        "cf_cache_status": "MISS",
+        "cf_ray": "a6cc4babf8c2fd9e-SIN",
+        "server": "cloudflare",
+        "bytes": 224619,
+        "title": "Latest Discoveries &amp; Release Radar — AI Freebies River",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/recap/",
+        "url": "https://cyrusalcala.com/freebies/recap/",
+        "final_url": "https://cyrusalcala.com/freebies/recap/",
+        "redirected": false,
+        "status": 200,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"439476ed0e2a9d4969a10a436ccee150\"",
+        "cf_cache_status": "MISS",
+        "cf_ray": "a6cc4bae6e67fd9e-SIN",
+        "server": "cloudflare",
+        "bytes": 7366,
+        "title": "Weekly River Recap — AI Freebies River",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/",
+        "url": "https://cyrusalcala.com/freebies/",
+        "final_url": "https://cyrusalcala.com/freebies/",
+        "redirected": false,
+        "status": 200,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"12fc22fb68aa9f1f827c8229085e6748\"",
+        "cf_cache_status": "MISS",
+        "cf_ray": "a6cc4bb08b2dfd9e-SIN",
+        "server": "cloudflare",
+        "bytes": 25355,
+        "title": "AI Freebies River — Free AI Tools, Courses &amp; Open Workflows",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/r/comfyui/",
+        "url": "https://cyrusalcala.com/freebies/r/comfyui/",
+        "final_url": "https://cyrusalcala.com/freebies/r/comfyui/",
+        "redirected": false,
+        "status": 200,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"4c6d878b895777dbbdafdc6ae689ab5c\"",
+        "cf_cache_status": "MISS",
+        "cf_ray": "a6cc4bb1dea6fd9e-SIN",
+        "server": "cloudflare",
+        "bytes": 15019,
+        "title": "ComfyUI — AI Freebies River",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/r/pexels/",
+        "url": "https://cyrusalcala.com/freebies/r/pexels/",
+        "final_url": "https://cyrusalcala.com/freebies/r/pexels/",
+        "redirected": false,
+        "status": 200,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"f5d7d2572f08fd646136b37942f2e56e\"",
+        "cf_cache_status": "MISS",
+        "cf_ray": "a6cc4bb3db43fd9e-SIN",
+        "server": "cloudflare",
+        "bytes": 14998,
+        "title": "Pexels · free stock photos and video — AI Freebies River",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/tools/",
+        "url": "https://cyrusalcala.com/freebies/tools/",
+        "final_url": "https://cyrusalcala.com/freebies/tools/",
+        "redirected": false,
+        "status": 404,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"a05a401c164662f1e4671eafae59e891\"",
+        "cf_cache_status": "MISS",
+        "cf_ray": "a6cc4bb68968fd9e-SIN",
+        "server": "cloudflare",
+        "bytes": 298,
+        "title": "Page not found – AI Freebies River",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/tools/manifest.json",
+        "url": "https://cyrusalcala.com/freebies/tools/manifest.json",
+        "final_url": "https://cyrusalcala.com/freebies/tools/manifest.json",
+        "redirected": false,
+        "status": 404,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"a05a401c164662f1e4671eafae59e891\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc4bb85d7cfd9e-SIN",
+        "server": "cloudflare",
+        "bytes": 298,
+        "title": null,
+        "html_fallback_pretending_json": true,
+        "json_parse_error": "Unexpected token '<', \"<!doctype \"... is not valid JSON"
+      },
+      {
+        "path": "/freebies/compass/",
+        "url": "https://cyrusalcala.com/freebies/compass/",
+        "final_url": "https://cyrusalcala.com/freebies/compass/",
+        "redirected": false,
+        "status": 404,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"a05a401c164662f1e4671eafae59e891\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc4bb87dd7fd9e-SIN",
+        "server": "cloudflare",
+        "bytes": 298,
+        "title": "Page not found – AI Freebies River",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/signal/",
+        "url": "https://cyrusalcala.com/freebies/signal/",
+        "final_url": "https://cyrusalcala.com/freebies/signal/",
+        "redirected": false,
+        "status": 404,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"a05a401c164662f1e4671eafae59e891\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc4bb8be7bfd9e-SIN",
+        "server": "cloudflare",
+        "bytes": 298,
+        "title": "Page not found – AI Freebies River",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/flow/",
+        "url": "https://cyrusalcala.com/freebies/flow/",
+        "final_url": "https://cyrusalcala.com/freebies/flow/",
+        "redirected": false,
+        "status": 404,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"a05a401c164662f1e4671eafae59e891\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc4bb8ff04fd9e-SIN",
+        "server": "cloudflare",
+        "bytes": 298,
+        "title": "Page not found – AI Freebies River",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/about/",
+        "url": "https://cyrusalcala.com/freebies/about/",
+        "final_url": "https://cyrusalcala.com/freebies/about/",
+        "redirected": false,
+        "status": 200,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"b7fb05f4a08e8790ff71ee6a8c355d72\"",
+        "cf_cache_status": "MISS",
+        "cf_ray": "a6cc4bb91f3bfd9e-SIN",
+        "server": "cloudflare",
+        "bytes": 12297,
+        "title": "Methodology, Verification &amp; Privacy — AI Freebies River",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/nonexistent-parity-check-404/",
+        "url": "https://cyrusalcala.com/freebies/nonexistent-parity-check-404/",
+        "final_url": "https://cyrusalcala.com/freebies/nonexistent-parity-check-404/",
+        "redirected": false,
+        "status": 404,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"a05a401c164662f1e4671eafae59e891\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc4bbb4c68fd9e-SIN",
+        "server": "cloudflare",
+        "bytes": 298,
+        "title": null,
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/",
+        "url": "https://cyrusalcala.com/",
+        "final_url": "https://cyrusalcala.com/",
+        "redirected": false,
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": null,
+        "cf_cache_status": "DYNAMIC",
+        "cf_ray": "a6cc4bbb8cfafd9e-SIN",
+        "server": "cloudflare",
+        "bytes": 19884,
+        "title": "Cinematic Product Films &amp; Campaign Creative — FRAME / FORM",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/work/",
+        "url": "https://cyrusalcala.com/work/",
+        "final_url": "https://cyrusalcala.com/work/",
+        "redirected": false,
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": null,
+        "cf_cache_status": "DYNAMIC",
+        "cf_ray": "a6cc4bbbfddbfd9e-SIN",
+        "server": "cloudflare",
+        "bytes": 9447,
+        "title": "Selected Films — FRAME / FORM",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/work/ai-freebies-river/",
+        "url": "https://cyrusalcala.com/work/ai-freebies-river/",
+        "final_url": "https://cyrusalcala.com/work/ai-freebies-river/",
+        "redirected": false,
+        "status": 200,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": null,
+        "cf_cache_status": "MISS",
+        "cf_ray": "a6cc4bbc6ea0fd9e-SIN",
+        "server": "cloudflare",
+        "bytes": 15608,
+        "title": "AI Freebies River — Cyrus Alcala",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      }
+    ]
+  },
+  "live_vs_candidate": {
+    "live_count": 262,
+    "candidate_count": 277,
+    "net_delta": 15,
+    "added_count": 15,
+    "removed_count": 0,
+    "edited_count": 0,
+    "unchanged_count": 262,
+    "added": [
+      {
+        "stable_id": "curated:anthropic-building-effective-agents",
+        "slug": "anthropic-building-effective-agents",
+        "title": "Anthropic: Building Effective Agents",
+        "resource_type": "free_guide",
+        "source_id": "anthropic_learn",
+        "last_verified_at": "2026-12-04T08:03:53.000Z"
+      },
+      {
+        "stable_id": "curated:buffer-free-plan",
+        "slug": "buffer-free-plan",
+        "title": "Buffer (Free Plan)",
+        "resource_type": "tool",
+        "source_id": "buffer",
+        "last_verified_at": "2026-12-04T08:04:05.000Z"
+      },
+      {
+        "stable_id": "curated:cloudflare-workers-free-plan",
+        "slug": "cloudflare-workers-free-plan",
+        "title": "Cloudflare Workers (Free Plan)",
+        "resource_type": "tool",
+        "source_id": "cloudflare_workers_ai",
+        "last_verified_at": "2026-12-04T08:03:57.000Z"
+      },
+      {
+        "stable_id": "curated:diataxis",
+        "slug": "diataxis",
+        "title": "Diátaxis Documentation Framework",
+        "resource_type": "free_guide",
+        "source_id": "diataxis",
+        "last_verified_at": "2026-12-04T08:03:50.000Z"
+      },
+      {
+        "stable_id": "curated:freelancers-union-contract-creator",
+        "slug": "freelancers-union-contract-creator",
+        "title": "Freelancers Union Contract Creator",
+        "resource_type": "template",
+        "source_id": "freelancers_union",
+        "last_verified_at": "2026-12-04T08:05:57.000Z"
+      },
+      {
+        "stable_id": "curated:google-developer-documentation-style-guide",
+        "slug": "google-developer-documentation-style-guide",
+        "title": "Google Developer Documentation Style Guide",
+        "resource_type": "free_guide",
+        "source_id": "google_developers",
+        "last_verified_at": "2026-12-04T08:03:43.000Z"
+      },
+      {
+        "stable_id": "curated:google-machine-learning-crash-course",
+        "slug": "google-machine-learning-crash-course",
+        "title": "Google Machine Learning Crash Course",
+        "resource_type": "public_course",
+        "source_id": "google_developers",
+        "last_verified_at": "2026-12-04T08:03:45.000Z"
+      },
+      {
+        "stable_id": "curated:google-seo-starter-guide",
+        "slug": "google-seo-starter-guide",
+        "title": "Google Search Central SEO Starter Guide",
+        "resource_type": "free_guide",
+        "source_id": "google_developers",
+        "last_verified_at": "2026-12-04T08:03:48.000Z"
+      },
+      {
+        "stable_id": "curated:google-technical-writing-courses",
+        "slug": "google-technical-writing-courses",
+        "title": "Google Technical Writing Courses",
+        "resource_type": "public_course",
+        "source_id": "google_developers",
+        "last_verified_at": "2026-12-04T08:03:42.000Z"
+      },
+      {
+        "stable_id": "curated:invoice-generator",
+        "slug": "invoice-generator",
+        "title": "Invoice Generator",
+        "resource_type": "tool",
+        "source_id": "invoice_generator",
+        "last_verified_at": "2026-12-04T08:04:08.000Z"
+      },
+      {
+        "stable_id": "curated:microsoft-writing-style-guide",
+        "slug": "microsoft-writing-style-guide",
+        "title": "Microsoft Writing Style Guide",
+        "resource_type": "free_guide",
+        "source_id": "microsoft_learn",
+        "last_verified_at": "2026-12-04T08:03:51.000Z"
+      },
+      {
+        "stable_id": "curated:netlify-free-plan",
+        "slug": "netlify-free-plan",
+        "title": "Netlify (Free Plan)",
+        "resource_type": "tool",
+        "source_id": "netlify",
+        "last_verified_at": "2026-12-04T08:03:54.000Z"
+      },
+      {
+        "stable_id": "curated:runway-academy",
+        "slug": "runway-academy",
+        "title": "Runway Academy",
+        "resource_type": "public_course",
+        "source_id": "curated_creative_web",
+        "last_verified_at": "2026-12-04T08:04:10.000Z"
+      },
+      {
+        "stable_id": "curated:vercel-hobby-plan",
+        "slug": "vercel-hobby-plan",
+        "title": "Vercel (Hobby Plan)",
+        "resource_type": "tool",
+        "source_id": "vercel",
+        "last_verified_at": "2026-12-04T08:03:56.000Z"
+      },
+      {
+        "stable_id": "curated:write-the-docs-guide",
+        "slug": "write-the-docs-guide",
+        "title": "Write the Docs Documentation Guide",
+        "resource_type": "free_guide",
+        "source_id": "writethedocs",
+        "last_verified_at": "2026-12-04T08:03:49.000Z"
+      }
+    ],
+    "removed": [],
+    "edited": []
+  },
+  "routing": {
+    "portfolio_pages_project": "cyrusalcala (serves /, /work/, /services/, /about/, /hire/, /lab/, /work/* except /work/ai-freebies-river/*)",
+    "scoped_river_worker": {
+      "name": "ai-freebies-river-static",
+      "routes": [
+        "cyrusalcala.com/freebies",
+        "cyrusalcala.com/freebies/*",
+        "cyrusalcala.com/work/ai-freebies-river",
+        "cyrusalcala.com/work/ai-freebies-river/*"
+      ],
+      "artifact_source": "scripts/prepare-river-route.cjs copies build/freebies and build/work/ai-freebies-river into a temp Wrangler Static Assets bundle",
+      "last_recorded_live_version": "f9ae1cce-7c07-43a6-9590-bd1b4a52d7df",
+      "last_recorded_live_commit": "d0efad4",
+      "last_recorded_rollback_target": "d884c0d3-69d0-4e71-9158-713ce9bd8d77"
+    },
+    "cron_worker": {
+      "name": "ai-freebies-river-cron",
+      "publish_enabled_in_repo": "false",
+      "lake_binding_in_repo": false,
+      "note": "river/worker/wrangler.toml uses placeholder D1 ID and RIVER_PUBLISH_ENABLED=\"false\"; it does not deploy static assets."
+    }
+  },
+  "browser_fresh_vs_cached": {
+    "status": "observed",
+    "fresh": {
+      "http_status": 200,
+      "title": "AI Freebies River — Free AI Tools, Courses & Open Workflows",
+      "kicker": "262 source-checked resources",
+      "updateSlot": "15",
+      "lastSeen": "{\"catalog_version\":15,\"seen_at\":\"2026-12-20T05:37:36.026Z\"}",
+      "swRegistrations": []
+    },
+    "cached_returning": {
+      "http_status": 200,
+      "title": "AI Freebies River — Free AI Tools, Courses & Open Workflows",
+      "kicker": "262 source-checked resources",
+      "updateSlot": "15",
+      "returningSlotText": "What changed since your last visit (v14 → v15)Dismiss",
+      "lastSeen": "{\"catalog_version\":15,\"seen_at\":\"2026-12-20T05:37:37.078Z\"}",
+      "swRegistrations": []
+    }
+  },
+  "discrepancies": [
+    {
+      "id": "D1",
+      "discrepancy": "Overlapping _headers rules emit duplicate Cache-Control on /freebies/data/version.json (max-age=300 + max-age=60)",
+      "likely_cause": "build/_headers matches both /freebies/data/version.json and /freebies/data/*.json without detaching (! Cache-Control).",
+      "disconfirming_evidence": "Confirmed directly on live HTTP response header: cache-control: public, max-age=300, must-revalidate, public, max-age=60, must-revalidate.",
+      "minimal_fix": "Place /freebies/data/*.json before /freebies/data/version.json and use \"! Cache-Control\" override in scripts/build-site.cjs.",
+      "repeatable_check": "curl -sI https://cyrusalcala.com/freebies/data/version.json | grep -i cache-control"
+    },
+    {
+      "id": "D2",
+      "discrepancy": "Live public River serves catalog v15 (262 resources) while repo main is v17 (277 resources); River Next routes (/tools/, /compass/, /signal/, /flow/) return 404 live.",
+      "likely_cause": "Manual release hold: PR #5 merged to main on 2026-12-12, but scoped Worker \"ai-freebies-river-static\" was last manually deployed on 2026-11-29 (version f9ae1cce-7c07-43a6-9590-bd1b4a52d7df, commit d0efad4). GitHub Actions CI only validates and does not deploy Cloudflare Workers; cron Worker has RIVER_PUBLISH_ENABLED=\"false\".",
+      "disconfirming_evidence": "Not a cache mismatch or route-precedence bug: cf-cache-status=MISS returned exact v15 bytes, /freebies/tools/ returns Worker 404 (not Pages fallback), and portfolio Pages / serves independently.",
+      "minimal_fix": "Complete candidate verification, obtain explicit owner Cloudflare deployment approval, then deploy scoped Worker via scripts/prepare-river-route.cjs (never full Pages overwrite).",
+      "repeatable_check": "node scripts/river-parity.mjs"
+    },
+    {
+      "id": "D3",
+      "discrepancy": "Synchronized review wave approaching: 49 resources on 30-day TTL (due 2026-12-28, 2026-12-29, 2027-01-03); 271/277 records have access.region=null; 0/277 marked hands_on_tested.",
+      "likely_cause": "Bulk November 28–29 ingestion without a durable due-work queue, offer evidence layer, or hands-on test ledger.",
+      "disconfirming_evidence": "Recomputed directly from reviewDueAt() in river/shared/eligibility.cjs on checked-in snapshot.",
+      "minimal_fix": "Add due-work planner, staggered daily review queue, evidence-backed offer layer, and hands-on test verification.",
+      "repeatable_check": "node river/cli.ts plan-reviews --local"
+    }
+  ]
+}

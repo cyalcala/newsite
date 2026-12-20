@@ -41,7 +41,7 @@
     "registration_required": false,
     "account_required": false,
     "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
-    "region": null,
+    "region": "Global (local open-source software)",
     "free_portion": "Public repository under MIT license.",
     "upsell": null,
     "evidence_url": "https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE"
@@ -68,21 +68,21 @@
   "event": null,
   "verification": {
     "level": "editorially_curated",
-    "last_verified_at": "2026-11-28T03:16:28.460Z",
+    "last_verified_at": "2026-12-20T05:40:15.000Z",
     "evidence_urls": [
       "https://github.com/SYSTRAN/faster-whisper",
       "https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE"
     ]
   },
   "first_discovered_at": "2026-11-28T03:16:28.460Z",
-  "upstream_updated_at": "2026-11-25T18:03:50Z",
+  "upstream_updated_at": "2026-12-19T18:49:45Z",
   "first_published_at": "2026-11-28T03:16:28.460Z",
-  "updated_at": "2026-11-28T03:16:28.460Z",
+  "updated_at": "2026-12-20T05:40:15.000Z",
   "metrics": {
-    "github_stars": 27074,
-    "forks": 2310,
+    "github_stars": 27632,
+    "forks": 2426,
     "archived": false,
-    "last_push_at": "2026-11-25T18:03:50Z"
+    "last_push_at": "2026-12-19T18:49:45Z"
   },
   "rank": {
     "score": 90,

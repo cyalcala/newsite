@@ -15,6 +15,9 @@ import { openCatalogDb, type CatalogDb, type D1DatabaseLike } from './publish/ca
 import { GATEWAY_AUTHORITY, publishResources } from './publish/gateway.ts';
 import { migrateCatalogDb } from './publish/migrator.ts';
 import { createResourceSchemaCheck, exportCatalogSnapshot } from './publish/snapshot-export.ts';
+import { executeAccountableRun } from './ops/pipeline-run.ts';
+import { buildReviewQueue, renderHumanReviewQueueMarkdown, saveReviewQueueAtomic, type ResourceLike } from './ops/review-queue.ts';
+import { runCadenceSimulation } from './ops/cadence-sim.ts';
 
 export interface ParsedCliArgs {
   command: string;
@@ -29,6 +32,14 @@ export interface ParsedCliArgs {
   d1Config: string | null;
   remoteD1: boolean;
   contentDir: string | null;
+  clock: string | null;
+  budget: number;
+  sources: string[] | null;
+  maxItems: number;
+  resumeToken: string | null;
+  queuePath: string | null;
+  days: number;
+  dailyCapacity: number;
 }
 
 export function parseCliArgs(argv: readonly string[]): ParsedCliArgs {
@@ -45,7 +56,15 @@ export function parseCliArgs(argv: readonly string[]): ParsedCliArgs {
     catalogPath: null,
     d1Config: null,
     remoteD1: false,
-    contentDir: null
+    contentDir: null,
+    clock: null,
+    budget: 40,
+    sources: null,
+    maxItems: 50,
+    resumeToken: null,
+    queuePath: null,
+    days: 35,
+    dailyCapacity: 10
   };
 
   for (let i = 1; i < argv.length; i += 1) {
@@ -59,8 +78,7 @@ export function parseCliArgs(argv: readonly string[]): ParsedCliArgs {
     else if (arg === '--d1-config' && argv[i + 1]) {
       out.d1Config = argv[i + 1];
       i += 1;
-    }
-    else if (arg === '--out-dir' && argv[i + 1]) {
+    } else if ((arg === '--out-dir' || arg === '--out') && argv[i + 1]) {
       out.outDir = argv[i + 1];
       i += 1;
     } else if (arg === '--lake-db' && argv[i + 1]) {
@@ -71,6 +89,30 @@ export function parseCliArgs(argv: readonly string[]): ParsedCliArgs {
       i += 1;
     } else if (arg === '--content-dir' && argv[i + 1]) {
       out.contentDir = argv[i + 1];
+      i += 1;
+    } else if (arg === '--clock' && argv[i + 1]) {
+      out.clock = argv[i + 1];
+      i += 1;
+    } else if (arg === '--budget' && argv[i + 1]) {
+      out.budget = Math.max(1, Number(argv[i + 1]) || 40);
+      i += 1;
+    } else if (arg === '--sources' && argv[i + 1]) {
+      out.sources = argv[i + 1].split(',').map((s) => s.trim()).filter(Boolean);
+      i += 1;
+    } else if (arg === '--max-items' && argv[i + 1]) {
+      out.maxItems = Math.max(1, Number(argv[i + 1]) || 50);
+      i += 1;
+    } else if (arg === '--resume-token' && argv[i + 1]) {
+      out.resumeToken = argv[i + 1];
+      i += 1;
+    } else if (arg === '--queue-path' && argv[i + 1]) {
+      out.queuePath = argv[i + 1];
+      i += 1;
+    } else if (arg === '--days' && argv[i + 1]) {
+      out.days = Math.max(1, Number(argv[i + 1]) || 35);
+      i += 1;
+    } else if (arg === '--daily-capacity' && argv[i + 1]) {
+      out.dailyCapacity = Math.max(1, Number(argv[i + 1]) || 10);
       i += 1;
     }
   }
@@ -157,7 +199,84 @@ export async function runRiverCli(argv: readonly string[]): Promise<{ ok: boolea
   const cfg = getRiverConfig({
     contentDir: args.contentDir ?? undefined
   });
-  const nowIso = new Date().toISOString();
+  const nowIso = args.clock ? new Date(args.clock).toISOString() : new Date().toISOString();
+
+  if (args.command === 'dry-run' || args.command === 'replay') {
+    const outDir = args.outDir
+      ? path.resolve(args.outDir)
+      : path.join(cfg.rootDir, '.river-local', 'runs', `${args.command}-${nowIso.slice(0, 10)}`);
+    const queuePath = args.queuePath
+      ? path.resolve(args.queuePath)
+      : path.join(outDir, 'review-queue.json');
+    const summary = executeAccountableRun({
+      mode: args.command,
+      rootDir: cfg.rootDir,
+      clock: nowIso,
+      budget: args.budget,
+      sourcesFilter: args.sources,
+      maxItems: args.maxItems,
+      outDir,
+      resumeToken: args.resumeToken,
+      queuePath
+    });
+    return { ok: summary.status !== 'failed', data: summary };
+  }
+
+  if (args.command === 'plan-reviews') {
+    const snap = JSON.parse(
+      fs.readFileSync(path.join(cfg.rootDir, 'data', 'freebies', 'catalog.snapshot.json'), 'utf8')
+    ) as { resources: ResourceLike[] };
+    const queue = buildReviewQueue(snap.resources, { now: nowIso });
+    const outDir = args.outDir ? path.resolve(args.outDir) : path.join(cfg.rootDir, '.river-local', 'ops');
+    const queuePath = args.queuePath ? path.resolve(args.queuePath) : path.join(outDir, 'review-queue.json');
+    saveReviewQueueAtomic(queuePath, queue);
+    const mdPath = path.join(outDir, 'review-queue.md');
+    fs.writeFileSync(mdPath, renderHumanReviewQueueMarkdown(queue, 80), 'utf8');
+    return {
+      ok: true,
+      data: {
+        clock_iso: queue.clock_iso,
+        cohorts: queue.cohorts,
+        daily_capacity_required: queue.daily_capacity_required,
+        queue_json: queuePath,
+        queue_md: mdPath,
+        top_10: queue.packets.slice(0, 10).map((p) => ({
+          stable_id: p.stable_id,
+          planned_day: p.planned_review_day,
+          formal_due: p.formal_review_due_at,
+          score: p.consequence_score,
+          reasons: p.reason_codes
+        }))
+      }
+    };
+  }
+
+  if (args.command === 'simulate-cadence') {
+    const snap = JSON.parse(
+      fs.readFileSync(path.join(cfg.rootDir, 'data', 'freebies', 'catalog.snapshot.json'), 'utf8')
+    ) as { resources: Array<{ stable_id: string; source_id: string; access: { class: string }; verification: { last_verified_at: string } }> };
+    const report = runCadenceSimulation(snap.resources, {
+      startIso: nowIso,
+      durationDays: args.days,
+      dailyReviewCapacity: args.dailyCapacity,
+      requestCapPerRun: args.budget,
+      faults: {
+        outageStartDay: 6,
+        outageDurationDays: 3,
+        rateLimit429Days: [11, 22],
+        permissionChangeDay: 14,
+        permissionChangeSourceId: 'mcstumble',
+        stuckReviewDay: 4,
+        missedReleaseDay: 18
+      }
+    });
+    if (args.outDir) {
+      const outDir = path.resolve(args.outDir);
+      fs.mkdirSync(outDir, { recursive: true });
+      fs.writeFileSync(path.join(outDir, `cadence-sim-${args.days}d.json`), `${JSON.stringify(report, null, 2)}\n`);
+    }
+    return { ok: true, data: report.summary };
+  }
 
   let lakeDb: LakeDb | null = null;
   let catalogDb: CatalogDb | null = null;

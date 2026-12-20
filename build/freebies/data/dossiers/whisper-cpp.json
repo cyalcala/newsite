@@ -1,0 +1,42 @@
+{
+  "slug": "whisper-cpp",
+  "stable_id": "github:ggml-org/whisper.cpp",
+  "task_family": "Video & Subtitles",
+  "action_verb": "Download from source",
+  "concrete_output": "Timestamped SRT, VTT, or plain-text transcript from a 1-hour+ recording on CPU with zero uploads.",
+  "ideal_user": "Freelancers, developers, and VAs transcribing confidential client meetings on modest 4–8 GB RAM laptops.",
+  "reason_to_skip": "Skip if you dislike command-line flags or only have an Android phone.",
+  "free_path": "Download or build whisper-cli, fetch a multilingual GGUF model (ggml-small.bin), convert audio to 16 kHz mono WAV via FFmpeg or River Tools, and run whisper-cli -m ggml-small.bin -f meeting.wav -osrt.",
+  "prerequisites": "Linux, macOS, or Windows laptop with 4–8 GB RAM; FFmpeg or River Audio-to-WAV converter.",
+  "first_paid_boundary": "None (MIT open-source CLI; user provides local compute only).",
+  "meaningful_unknowns": "Does not perform speaker diarization out of the box without separate tooling.",
+  "steps": [
+    "Convert your MP3/M4A meeting recording into 16 kHz mono WAV (using FFmpeg or River Tools' Clean up a voice recording workflow).",
+    "Download ggml-base.bin (~148 MB) or ggml-small.bin (~488 MB, better for Taglish) from Hugging Face ggerganov/whisper.cpp.",
+    "Run: whisper-cli -m ggml-small.bin -f meeting.wav -l auto -osrt -of meeting-captions.",
+    "Open meeting-captions.srt and verify names, numbers, and synchronization near the end of the file.",
+    "Pass the .srt file into River Tools' Fix subtitle timing and convert to WebVTT if publishing on the web."
+  ],
+  "sample_input": "60-second mono 16 kHz WAV client standup clip naming two deliverables, two dates, and a PHP 18,500 budget.",
+  "expected_output_format": "Valid UTF-8 .srt and .txt transcript files saved alongside the audio.",
+  "quality_check": "Confirm first and last cue timestamps stay within audio length, check currency/date accuracy ('PHP 18,500'), and ensure zero skipped 5-minute silent stretches.",
+  "failure_modes": [
+    {
+      "mode": "whisper-cli rejects stereo MP3/M4A directly.",
+      "recovery": "Convert to 16 kHz 16-bit mono WAV first with FFmpeg (-ar 16000 -ac 1) or River Tools WAV converter."
+    },
+    {
+      "mode": "Repeated phrase loop during long silence.",
+      "recovery": "Trim leading/trailing silence first or pass --no-speech-thold / VAD flag."
+    }
+  ],
+  "competing_alternative_slug": "subtitle-edit",
+  "alternative_tradeoff": "Subtitle Edit provides a graphical waveform timeline on Windows/Linux, while whisper.cpp runs faster via CLI on macOS/Linux/Windows.",
+  "rights_and_privacy_note": "MIT license for both code and Whisper weights; commercial client transcription permitted. Zero bytes leave your device.",
+  "sources": [
+    "https://github.com/ggml-org/whisper.cpp",
+    "https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE"
+  ],
+  "evidence_date": "2026-12-20",
+  "untested_steps": "GGUF model download and native CLI compilation not run in this sandbox; downstream SRT validation and WAV mono prep tested hands-on."
+}

@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0.0",
+  "created_at": "2026-12-20T06:26:00Z",
+  "release_status": "local_candidate_verified_not_deployed",
+  "git_base_sha": "8412656ac8494da4e235d9b9193800c0992d3b82",
+  "live_production_observed": {
+    "domain": "https://cyrusalcala.com",
+    "worker_name": "ai-freebies-river-static",
+    "live_worker_version": "f9ae1cce-7c07-43a6-9590-bd1b4a52d7df",
+    "prior_rollback_worker_version": "d884c0d3-69d0-4e71-9158-713ce9bd8d77",
+    "live_catalog_version": 15,
+    "live_active_resources": 262,
+    "live_sorted_id_digest_prefix": "28cd4deba160",
+    "portfolio_pages_project": "cyrusalcala (FRAME / FORM — independent, untouched)"
+  },
+  "candidate_release": {
+    "catalog_version": 19,
+    "generated_at": "2026-12-20T05:47:19.133Z",
+    "last_success_at": "2026-12-20T05:47:17.549Z",
+    "pipeline_status": "ok",
+    "sorted_id_digest_prefix": "07b93bc67608",
+    "separate_inventory_counts": {
+      "active_catalog_resources": 282,
+      "unavailable_withdrawn_records": 1,
+      "registered_sources": 60,
+      "structured_offer_profiles": 41,
+      "decision_ready_dossiers": 27,
+      "curated_end_to_end_paths": 8,
+      "substantive_change_events": 10,
+      "native_browser_utilities_non_ai": 233,
+      "built_in_local_workflows_non_ai": 14,
+      "field_kit_offline_apps": 5,
+      "ai_lab_deterministic_tools": 6
+    },
+    "delta_vs_live_v15": {
+      "added_resources": 20,
+      "removed_resources": 0,
+      "edited_resources": 22,
+      "unchanged_resources": 240,
+      "new_routes": [
+        "/freebies/tools/",
+        "/freebies/compass/",
+        "/freebies/signal/",
+        "/freebies/flow/",
+        "/freebies/guides/",
+        "/freebies/paths/"
+      ]
+    },
+    "artifact_sha256": {
+      "data/freebies/catalog.snapshot.json": "0517a630a05dfeb259732b53ed38a332850ce571164f64d193e9f5ce8a5252b7",
+      "data/freebies/version.json": "6515e68d0a39db7b6fb417a46cfcb5645ff0a73c28b3da3ec8cceee9211d9ebf",
+      "build/freebies/index.html": "ada79aa60fcdfff9b91cc37917a1e5ecfbed674d69573bdca44e15f2096fda91",
+      "build/freebies/river.css": "8fdc5753bc8b5aa44199a9b3581e87c848a0cb4a2e1ff3369911505318ec8949",
+      "build/freebies/home.css": "ab9f34d4c5aefce4bcfab149095399d589ea8e5d80ec020130519cecfae15bf1",
+      "build/freebies/river.js": "f372e9b0c135f4f7bf0999bde22d493b00d6aaf26d1477d42bfb77543691f6cf",
+      "build/freebies/data/version.json": "6515e68d0a39db7b6fb417a46cfcb5645ff0a73c28b3da3ec8cceee9211d9ebf",
+      "build/freebies/data/catalog.json": "cbf87c8f2854ac1a0daa85dd777e8e58cb659d6618ad8d8a4d38f0840c1be366",
+      "build/freebies/data/changes.json": "8de2eaf7d9c8d3f104fef13faff4d12c4810b82154ea826b814411d0a9d6e1e5",
+      "build/freebies/data/paths.json": "0ec929ec7996d57c8208582405ee2db5ef16c1f2d67b51eb12c3c8037e566a1c",
+      "build/freebies/data/dependencies.json": "bc0e2bfb5ecbed834b2238d1d61703bca9ad0f9086af9720707ee930ff673d14",
+      "build/freebies/data/compass.json": "47cc5b06aac0d66ca378003afa2a161be066e59505a790e65466524140eb0fb7",
+      "build/freebies/feed.xml": "89f2646e14fcc94ac53831283e83e24c42b9172a93f1d780e78686cbc8986105",
+      "build/_headers": "4907564f867a45e54e21a0d905550102653d051b46afd61ad11a2c5d704b1e6a"
+    },
+    "primary_portfolio_non_regression": "15/15 primary portfolio routes byte-identical to main baseline (verified by visual-preservation.test.cjs)"
+  },
+  "deployment_controls": {
+    "scoped_worker_script": "scripts/prepare-river-route.cjs",
+    "routes": [
+      "cyrusalcala.com/freebies",
+      "cyrusalcala.com/freebies/*",
+      "cyrusalcala.com/work/ai-freebies-river",
+      "cyrusalcala.com/work/ai-freebies-river/*"
+    ],
+    "rollback_guard": "Before rolling back to v15 (f9ae1cce-7c07-43a6-9590-bd1b4a52d7df), verify no emergency takedown or newly expired offer would be resurrected; if any exists, use forward-revert with suppression ledger intact.",
+    "unattended_cron_publish_enabled": false,
+    "owner_approval_required_for_live_deploy": true
+  }
+}

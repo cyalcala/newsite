@@ -192,7 +192,7 @@
           "slug": "davinci-resolve-free",
           "tradeoffs": {
             "access": "Freemium (Core Free)",
-            "limits": "Free version caps output at 4K 60fps and omits Studio-only neural AI tools; requires download registration.",
+            "limits": "Free desktop version exports up to 4K 60fps with no watermark; DaVinci Resolve Studio (one-time paid) adds Neural Engine AI effects, noise reduction, and 10-bit HDR.",
             "upsell": "DaVinci Resolve Studio ($295 one-time) unlocks multi-GPU, noise reduction, and extra AI effects.",
             "signup": "Sign-up or account required",
             "setup": "desktop installer",
@@ -1074,7 +1074,7 @@
           "slug": "descript",
           "tradeoffs": {
             "access": "Free Tier (Limited)",
-            "limits": "Free plan includes 1 transcription hour/month and 720p watermarked exports on restricted features.",
+            "limits": "Free ($0/mo): 60 media minutes (1 hr)/month per editor; 720p watermarked exports on restricted features. Paid Hobbyist plan unlocks 10 media hours/month and 1080p watermark-free export.",
             "upsell": "Hobbyist and Creator paid plans.",
             "signup": "Sign-up or account required",
             "setup": "web browser",
@@ -1367,7 +1367,7 @@
           "slug": "cloudflare-pages",
           "tradeoffs": {
             "access": "Free Tier (Limited)",
-            "limits": "Free plan includes unlimited static requests/bandwidth, 500 builds/month, and 1 concurrent build.",
+            "limits": "Free tier includes 500 builds/month, 1 concurrent build, 20-minute build timeout, unlimited static requests, and up to 100 custom domains per project.",
             "upsell": "Workers Paid / Pages Pro for higher build concurrency and server Functions.",
             "signup": "Sign-up or account required",
             "setup": "web browser",
@@ -1383,7 +1383,7 @@
           "slug": "github-pages",
           "tradeoffs": {
             "access": "Free Tier (Limited)",
-            "limits": "Free GitHub account and public repository required on the free plan. Published sites are capped at 1 GB, with a 100 GB/month soft bandwidth limit.",
+            "limits": "Free for public repositories: 1 GB published site limit, 100 GB/month soft bandwidth limit, 10 builds/hour. Not permitted for e-commerce, commercial transactions, or SaaS hosting.",
             "upsell": "GitHub Pro for private repository GitHub Pages.",
             "signup": "Sign-up or account required",
             "setup": "web browser",

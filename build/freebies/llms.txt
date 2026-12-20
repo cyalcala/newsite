@@ -3,15 +3,20 @@
 > Static-first, evidence-backed directory of verified free AI tools, open-source repositories, courses, workflows, and alternatives at https://cyrusalcala.com/freebies/ (curated by Cyrus Alcala). No mandatory sign-in, no tracking pixels, no paid placement.
 
 ## Snapshot status
-- Catalog version: 17
-- Active eligible resources: 277 (default visible excluding opt-in trials: 277)
+- Catalog version: 19
+- Active eligible resources: 282 (default visible excluding opt-in trials: 282)
+- Decision-ready guides: 27 (partitioned at /freebies/data/dossiers/<slug>.json)
+- Curated end-to-end paths: 8
 - Pipeline status: ok
-- Last verified success: 2026-12-04T08:09:26.094Z
+- Last verified success: 2026-12-20T05:47:17.549Z
 
 ## Machine-readable JSON & RSS endpoints
 - Agent discovery index: https://cyrusalcala.com/freebies/data/agent-index.json
 - Version & freshness check (poll first): https://cyrusalcala.com/freebies/data/version.json
 - Full catalog index (stable IDs, access, limits, license, effort, rank): https://cyrusalcala.com/freebies/data/catalog.json
+- Substantive change evidence ledger: https://cyrusalcala.com/freebies/data/changes.json
+- Curated end-to-end paths: https://cyrusalcala.com/freebies/data/paths.json
+- Offer-to-workflow dependency map: https://cyrusalcala.com/freebies/data/dependencies.json
 - Effort modes (with unclassified_ids): https://cyrusalcala.com/freebies/data/effort.json
 - Quick-win collections: https://cyrusalcala.com/freebies/data/quick-wins.json
 - Paid-tool free alternatives & tradeoffs: https://cyrusalcala.com/freebies/data/alternatives.json
@@ -22,6 +27,10 @@
 
 ## Key human routes
 - Home: https://cyrusalcala.com/freebies/
+- Compass outcome search & compare: https://cyrusalcala.com/freebies/compass/
+- Decision-ready guides: https://cyrusalcala.com/freebies/guides/
+- End-to-end paths: https://cyrusalcala.com/freebies/paths/
+- Freshness signal & saved-tool impacts: https://cyrusalcala.com/freebies/signal/
 - River Flow local workspace: https://cyrusalcala.com/freebies/flow/
 - Photo preparation contracts: https://cyrusalcala.com/freebies/flow/engine/capabilities.json
 - Search & filter catalog: https://cyrusalcala.com/freebies/catalog/

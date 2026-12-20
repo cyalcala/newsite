@@ -1,0 +1,1574 @@
+{
+  "schema_version": "1.0.0",
+  "environment": {
+    "observed_at": "2026-12-20T06:21:15.066Z",
+    "git_branch": "main",
+    "git_sha": "8412656ac8494da4e235d9b9193800c0992d3b82",
+    "dirty_files": [
+      "M build/_headers",
+      " M build/freebies/about/index.html",
+      " M build/freebies/alternatives/adobe-premiere-pro/index.html",
+      " M build/freebies/alternatives/otter-transcription/index.html",
+      " M build/freebies/alternatives/paid-static-hosting/index.html",
+      " M build/freebies/catalog/index.html",
+      " M build/freebies/compass/index.html",
+      " M build/freebies/create/index.html",
+      " M build/freebies/data/agent-index.json",
+      " M build/freebies/data/alternatives.json",
+      " M build/freebies/data/catalog.json",
+      " M build/freebies/data/compass.json",
+      " M build/freebies/data/effort.json",
+      " M build/freebies/data/licensing.json",
+      " M build/freebies/data/quick-wins.json",
+      " M build/freebies/data/signal.json",
+      " M build/freebies/data/usefulness.json",
+      " M build/freebies/data/version.json",
+      " M build/freebies/earn/index.html",
+      " M build/freebies/effort/five-minute/index.html",
+      " M build/freebies/effort/hour/index.html",
+      " M build/freebies/effort/index.html",
+      " M build/freebies/effort/instant/index.html",
+      " M build/freebies/effort/project-agent/index.html",
+      " M build/freebies/effort/weekend/index.html",
+      " M build/freebies/feed.xml",
+      " M build/freebies/filipino/index.html",
+      " M build/freebies/flow/directory.json",
+      " M build/freebies/flow/offline-cache.json",
+      " M build/freebies/flow/sw.js",
+      " M build/freebies/home.css",
+      " M build/freebies/index.html",
+      " M build/freebies/latest/index.html",
+      " M build/freebies/llms.txt",
+      " M build/freebies/og/home.png",
+      " M build/freebies/quick-wins/ai-video-filmmaking/index.html",
+      " M build/freebies/quick-wins/build-first-ai-agent/index.html",
+      " M build/freebies/quick-wins/commercial-use-allowed/index.html",
+      " M build/freebies/quick-wins/free-no-expiry/index.html",
+      " M build/freebies/quick-wins/index.html",
+      " M build/freebies/quick-wins/learn-ai-from-zero/index.html",
+      " M build/freebies/quick-wins/no-signup/index.html",
+      " M build/freebies/quick-wins/phone-no-signup/index.html",
+      " M build/freebies/quick-wins/run-ai-locally/index.html",
+      " M build/freebies/quick-wins/subtitles-and-audio/index.html",
+      " M build/freebies/quick-wins/under-5-minutes/index.html",
+      " M build/freebies/quick-wins/works-on-a-phone/index.html",
+      " M build/freebies/r/activepieces/index.html",
+      " M build/freebies/r/adobe-podcast-enhance/index.html",
+      " M build/freebies/r/agno/index.html",
+      " M build/freebies/r/ai-automation-agency-hub/index.html",
+      " M build/freebies/r/ai-engineering-from-scratch/index.html",
+      " M build/freebies/r/ai-stack-exchange/index.html",
+      " M build/freebies/r/aider/index.html",
+      " M build/freebies/r/airtable-free/index.html",
+      " M build/freebies/r/anthropic-building-effective-agents/index.html",
+      " M build/freebies/r/anthropic-courses/index.html",
+      " M build/freebies/r/anthropic-prompt-tutorial/index.html",
+      " M build/freebies/r/anythingllm/index.html",
+      " M build/freebies/r/audacity/index.html",
+      " M build/freebies/r/autogpt/index.html",
+      " M build/freebies/r/bens-bites/index.html",
+      " M build/freebies/r/blender/index.html",
+      " M build/freebies/r/boboto-va-community/index.html",
+      " M build/freebies/r/brevo-free/index.html",
+      " M build/freebies/r/browser-use/index.html",
+      " M build/freebies/r/buffer-free-plan/index.html",
+      " M build/freebies/r/cal-com-open/index.html",
+      " M build/freebies/r/capcut-web/index.html",
+      " M build/freebies/r/chainner/index.html",
+      " M build/freebies/r/chroma/index.html",
+      " M build/freebies/r/claude-developer-docs/index.html",
+      " M build/freebies/r/cline/index.html",
+      " M build/freebies/r/clockify-free/index.html",
+      " M build/freebies/r/cloudflare-pages/index.html",
+      " M build/freebies/r/cloudflare-workers-ai-free-tier/index.html",
+      " M build/freebies/r/cloudflare-workers-free-plan/index.html",
+      " M build/freebies/r/cogvideo/index.html",
+      " M build/freebies/r/comfyui-docs/index.html",
+      " M build/freebies/r/comfyui-official-forum/index.html",
+      " M build/freebies/r/comfyui/index.html",
+      " M build/freebies/r/continue-dev/index.html",
+      " M build/freebies/r/coqui-tts/index.html",
+      " M build/freebies/r/crewai/index.html",
+      " M build/freebies/r/cs50-ai/index.html",
+      " M build/freebies/r/curious-refuge/index.html",
+      " M build/freebies/r/dan-koe-letters/index.html",
+      " M build/freebies/r/datatalks-data-engineering-zoomcamp/index.html",
+      " M build/freebies/r/datatalks-llm-zoomcamp/index.html",
+      " M build/freebies/r/datatalks-ml-zoomcamp/index.html",
+      " M build/freebies/r/davinci-resolve-free/index.html",
+      " M build/freebies/r/deeplearning-ai-courses/index.html",
+      " M build/freebies/r/descript/index.html",
+      " M build/freebies/r/diataxis/index.html",
+      " M build/freebies/r/dify/index.html",
+      " M build/freebies/r/docuseal/index.html",
+      " M build/freebies/r/drawio/index.html",
+      " M build/freebies/r/elements-of-ai/index.html",
+      " M build/freebies/r/eleutherai-community/index.html",
+      " M build/freebies/r/elevenlabs/index.html",
+      " M build/freebies/r/fabric-ai/index.html",
+      " M build/freebies/r/fast-ai-course/index.html",
+      " M build/freebies/r/fastai-course22-notebooks/index.html",
+      " M build/freebies/r/faster-whisper/index.html",
+      " M build/freebies/r/ffmpeg/index.html",
+      " M build/freebies/r/firecrawl/index.html",
+      " M build/freebies/r/fish-speech/index.html",
+      " M build/freebies/r/flux-black-forest-labs/index.html",
+      " M build/freebies/r/fooocus/index.html",
+      " M build/freebies/r/formbricks/index.html",
+      " M build/freebies/r/freelancers-union-contract-creator/index.html",
+      " M build/freebies/r/freesound/index.html",
+      " M build/freebies/r/fullstack-deep-learning/index.html",
+      " M build/freebies/r/gemini-api-free-tier/index.html",
+      " M build/freebies/r/gimp/index.html",
+      " M build/freebies/r/github-pages/index.html",
+      " M build/freebies/r/google-ai-studio/index.html",
+      " M build/freebies/r/google-colab/index.html",
+      " M build/freebies/r/google-developer-documentation-style-guide/index.html",
+      " M build/freebies/r/google-gemini-cookbook/index.html",
+      " M build/freebies/r/google-machine-learning-crash-course/index.html",
+      " M build/freebies/r/google-seo-starter-guide/index.html",
+      " M build/freebies/r/google-skills/index.html",
+      " M build/freebies/r/google-technical-writing-courses/index.html",
+      " M build/freebies/r/gradio/index.html",
+      " M build/freebies/r/grammarly-free/index.html",
+      " M build/freebies/r/grow-with-google-ai/index.html",
+      " M build/freebies/r/handbrake/index.html",
+      " M build/freebies/r/hubspot-academy/index.html",
+      " M build/freebies/r/huggingface-diffusers/index.html",
+      " M build/freebies/r/huggingface-discussions/index.html",
+      " M build/freebies/r/huggingface-learn/index.html",
+      " M build/freebies/r/huggingface-smol-course/index.html",
+      " M build/freebies/r/huggingface-spaces/index.html",
+      " M build/freebies/r/huggingface-transformers/index.html",
+      " M build/freebies/r/hunyuan-video/index.html",
+      " M build/freebies/r/ibm-skillsbuild/index.html",
+      " M build/freebies/r/inkscape/index.html",
+      " M build/freebies/r/invoice-generator/index.html",
+      " M build/freebies/r/invoice-ninja/index.html",
+      " M build/freebies/r/invokeai/index.html",
+      " M build/freebies/r/jan-ai/index.html",
+      " M build/freebies/r/kaggle-discussions/index.html",
+      " M build/freebies/r/kaggle-learn/index.html",
+      " M build/freebies/r/kdenlive/index.html",
+      " M build/freebies/r/kling-ai/index.html",
+      " M build/freebies/r/kokoro-tts/index.html",
+      " M build/freebies/r/krea-ai/index.html",
+      " M build/freebies/r/krita/index.html",
+      " M build/freebies/r/langflow/index.html",
+      " M build/freebies/r/langgraph/index.html",
+      " M build/freebies/r/languagetool/index.html",
+      " M build/freebies/r/learn-prompting/index.html",
+      " M build/freebies/r/letta/index.html",
+      " M build/freebies/r/libreoffice/index.html",
+      " M build/freebies/r/litellm/index.html",
+      " M build/freebies/r/liveportrait/index.html",
+      " M build/freebies/r/llama-cpp/index.html",
+      " M build/freebies/r/llamaindex/index.html",
+      " M build/freebies/r/llms-from-scratch/index.html",
+      " M build/freebies/r/lm-studio-cli/index.html",
+      " M build/freebies/r/lm-studio/index.html",
+      " M build/freebies/r/loom-free/index.html",
+      " M build/freebies/r/ltx-video/index.html",
+      " M build/freebies/r/luma-dream-machine/index.html",
+      " M build/freebies/r/mcp-python-sdk/index.html",
+      " M build/freebies/r/mcp-servers/index.html",
+      " M build/freebies/r/mcp-specification/index.html",
+      " M build/freebies/r/mcp-typescript-sdk/index.html",
+      " M build/freebies/r/mcstumble-ascii-art/index.html",
+      " M build/freebies/r/mcstumble-aspect-ratio-calculator/index.html",
+      " M build/freebies/r/mcstumble-audio-trimmer/index.html",
+      " M build/freebies/r/mcstumble-background-remover/index.html",
+      " M build/freebies/r/mcstumble-barcode-generator/index.html",
+      " M build/freebies/r/mcstumble-base64-tool/index.html",
+      " M build/freebies/r/mcstumble-bulk-image-resizer/index.html",
+      " M build/freebies/r/mcstumble-color-palette-generator/index.html",
+      " M build/freebies/r/mcstumble-color-picker/index.html",
+      " M build/freebies/r/mcstumble-contrast-checker/index.html",
+      " M build/freebies/r/mcstumble-countdown-timer/index.html",
+      " M build/freebies/r/mcstumble-cron-explainer/index.html",
+      " M build/freebies/r/mcstumble-css-html-minifier/index.html",
+      " M build/freebies/r/mcstumble-csv-to-json/index.html",
+      " M build/freebies/r/mcstumble-date-calculator/index.html",
+      " M build/freebies/r/mcstumble-diff-checker/index.html",
+      " M build/freebies/r/mcstumble-exif-reader/index.html",
+      " M build/freebies/r/mcstumble-fake-os-loading/index.html",
+      " M build/freebies/r/mcstumble-fake-text-message/index.html",
+      " M build/freebies/r/mcstumble-file-corrupter/index.html",
+      " M build/freebies/r/mcstumble-file-type-checker/index.html",
+      " M build/freebies/r/mcstumble-find-replace/index.html",
+      " M build/freebies/r/mcstumble-gif-frame-extractor/index.html",
+      " M build/freebies/r/mcstumble-gif-mp4-converter/index.html",
+      " M build/freebies/r/mcstumble-hash-generator/index.html",
+      " M build/freebies/r/mcstumble-heic-to-jpg/index.html",
+      " M build/freebies/r/mcstumble-html-to-markdown/index.html",
+      " M build/freebies/r/mcstumble-ico-generator/index.html",
+      " M build/freebies/r/mcstumble-image-blur/index.html",
+      " M build/freebies/r/mcstumble-image-color-picker/index.html",
+      " M build/freebies/r/mcstumble-image-compressor/index.html",
+      " M build/freebies/r/mcstumble-image-resizer/index.html",
+      " M build/freebies/r/mcstumble-image-to-base64/index.html",
+      " M build/freebies/r/mcstumble-image-watermark/index.html",
+      " M build/freebies/r/mcstumble-jpg-to-png/index.html",
+      " M build/freebies/r/mcstumble-json-formatter/index.html",
+      " M build/freebies/r/mcstumble-json-to-csv/index.html",
+      " M build/freebies/r/mcstumble-jwt-decoder/index.html",
+      " M build/freebies/r/mcstumble-kanban-board/index.html",
+      " M build/freebies/r/mcstumble-keep-screen-awake/index.html",
+      " M build/freebies/r/mcstumble-l-i-tester/index.html",
+      " M build/freebies/r/mcstumble-lorem-ipsum/index.html",
+      " M build/freebies/r/mcstumble-markdown-notes/index.html",
+      " M build/freebies/r/mcstumble-markdown-to-html/index.html",
+      " M build/freebies/r/mcstumble-meme-generator/index.html",
+      " M build/freebies/r/mcstumble-metadata-remover/index.html",
+      " M build/freebies/r/mcstumble-og-image-generator/index.html",
+      " M build/freebies/r/mcstumble-password-generator/index.html",
+      " M build/freebies/r/mcstumble-pdf-compress/index.html",
+      " M build/freebies/r/mcstumble-pdf-extract/index.html",
+      " M build/freebies/r/mcstumble-pdf-images-to-pdf/index.html",
+      " M build/freebies/r/mcstumble-pdf-merge/index.html",
+      " M build/freebies/r/mcstumble-pdf-split/index.html",
+      " M build/freebies/r/mcstumble-pdf-text-to-pdf/index.html",
+      " M build/freebies/r/mcstumble-pdf-to-images/index.html",
+      " M build/freebies/r/mcstumble-pdf-unlock/index.html",
+      " M build/freebies/r/mcstumble-png-to-jpg/index.html",
+      " M build/freebies/r/mcstumble-pomodoro-timer/index.html",
+      " M build/freebies/r/mcstumble-qr-generator/index.html",
+      " M build/freebies/r/mcstumble-qr-scanner/index.html",
+      " M build/freebies/r/mcstumble-random-picker/index.html",
+      " M build/freebies/r/mcstumble-regex-tester/index.html",
+      " M build/freebies/r/mcstumble-social-crop-preview/index.html",
+      " M build/freebies/r/mcstumble-stopwatch/index.html",
+      " M build/freebies/r/mcstumble-svg-optimizer/index.html",
+      " M build/freebies/r/mcstumble-svg-to-png/index.html",
+      " M build/freebies/r/mcstumble-text-case-converter/index.html",
+      " M build/freebies/r/mcstumble-text-encryptor/index.html",
+      " M build/freebies/r/mcstumble-time-zone-converter/index.html",
+      " M build/freebies/r/mcstumble-typing-test/index.html",
+      " M build/freebies/r/mcstumble-unit-converter/index.html",
+      " M build/freebies/r/mcstumble-url-encoder/index.html",
+      " M build/freebies/r/mcstumble-utm-url-builder/index.html",
+      " M build/freebies/r/mcstumble-video-silence-remover/index.html",
+      " M build/freebies/r/mcstumble-video-trimmer/index.html",
+      " M build/freebies/r/mcstumble-webp-converter/index.html",
+      " M build/freebies/r/mcstumble-word-counter/index.html",
+      " M build/freebies/r/mem0/index.html",
+      " M build/freebies/r/microsoft-ai-agents-for-beginners/index.html",
+      " M build/freebies/r/microsoft-ai-for-beginners/index.html",
+      " M build/freebies/r/microsoft-clipchamp/index.html",
+      " M build/freebies/r/microsoft-generative-ai-for-beginners/index.html",
+      " M build/freebies/r/microsoft-learn-ai/index.html",
+      " M build/freebies/r/microsoft-ml-for-beginners/index.html",
+      " M build/freebies/r/microsoft-writing-style-guide/index.html",
+      " M build/freebies/r/mit-6-s191/index.html",
+      " M build/freebies/r/mit-ocw/index.html",
+      " M build/freebies/r/mixkit/index.html",
+      " M build/freebies/r/mlabonne-llm-course/index.html",
+      " M build/freebies/r/mochi-1/index.html",
+      " M build/freebies/r/moviepy/index.html",
+      " M build/freebies/r/n8n-community-forum/index.html",
+      " M build/freebies/r/n8n-self-hosted-ai-starter-kit/index.html",
+      " M build/freebies/r/n8n/index.html",
+      " M build/freebies/r/nate-herk-ai-automation-society/index.html",
+      " M build/freebies/r/netlify-free-plan/index.html",
+      " M build/freebies/r/nirdiamant-genai-agents/index.html",
+      " M build/freebies/r/nirdiamant-prompt-engineering/index.html",
+      " M build/freebies/r/nirdiamant-rag-techniques/index.html",
+      " M build/freebies/r/nn-zero-to-hero/index.html",
+      " M build/freebies/r/nocodb/index.html",
+      " M build/freebies/r/notion-free/index.html",
+      " M build/freebies/r/obs-studio/index.html",
+      " M build/freebies/r/obsidian/index.html",
+      " M build/freebies/r/ollama/index.html",
+      " M build/freebies/r/open-webui/index.html",
+      " M build/freebies/r/openai-academy/index.html",
+      " M build/freebies/r/openai-developer-community/index.html",
+      " M build/freebies/r/openai-developers/index.html",
+      " M build/freebies/r/openai-whisper/index.html",
+      " M build/freebies/r/opencode/index.html",
+      " M build/freebies/r/openhands/index.html",
+      " M build/freebies/r/openrouter-free-models/index.html",
+      " M build/freebies/r/pexels/index.html",
+      " M build/freebies/r/pgvector/index.html",
+      " M build/freebies/r/photopea/index.html",
+      " M build/freebies/r/piper-tts/index.html",
+      " M build/freebies/r/prompt-engineering-guide/index.html",
+      " M build/freebies/r/promptfoo/index.html",
+      " M build/freebies/r/prompts-chat/index.html",
+      " M build/freebies/r/pydantic-ai/index.html",
+      " M build/freebies/r/pytorch-discuss/index.html",
+      " M build/freebies/r/qdrant/index.html",
+      " M build/freebies/r/real-esrgan/index.html",
+      " M build/freebies/r/remotion/index.html",
+      " M build/freebies/r/runway-academy/index.html",
+      " M build/freebies/r/runway/index.html",
+      " M build/freebies/r/sadtalker/index.html",
+      " M build/freebies/r/shotcut/index.html",
+      " M build/freebies/r/sifu-yik-substack/index.html",
+      " M build/freebies/r/stable-diffusion-webui-forge/index.html",
+      " M build/freebies/r/stable-diffusion-webui/index.html",
+      " M build/freebies/r/stanford-cs229/index.html",
+      " M build/freebies/r/streamlit/index.html",
+      " M build/freebies/r/suno/index.html",
+      " M build/freebies/r/supabase/index.html",
+      " M build/freebies/r/tesda-ph/index.html",
+      " M build/freebies/r/the-rundown-ai-guides/index.html",
+      " M build/freebies/r/trello-free/index.html",
+      " M build/freebies/r/twenty-crm/index.html",
+      " M build/freebies/r/unsloth/index.html",
+      " M build/freebies/r/upscayl/index.html",
+      " M build/freebies/r/va-freelance-hub/index.html",
+      " M build/freebies/r/vercel-ai-sdk/index.html",
+      " M build/freebies/r/vercel-hobby-plan/index.html",
+      " M build/freebies/r/vibe-coders-ph/index.html",
+      " M build/freebies/r/vlc/index.html",
+      " M build/freebies/r/vllm/index.html",
+      " M build/freebies/r/wan-2-1/index.html",
+      " M build/freebies/r/wan-2-2/index.html",
+      " M build/freebies/r/whisper-cpp/index.html",
+      " M build/freebies/r/windmill/index.html",
+      " M build/freebies/r/write-the-docs-guide/index.html",
+      " M build/freebies/r/zapier-free/index.html",
+      " M build/freebies/r/zotero/index.html",
+      " M build/freebies/recap/index.html",
+      " M build/freebies/river.css",
+      " M build/freebies/river.js",
+      " M build/freebies/saved/index.html",
+      " M build/freebies/signal/index.html",
+      " M build/freebies/start/index.html",
+      " M build/freebies/tools/app.mjs",
+      " M build/freebies/tools/offline-cache.json",
+      " M build/freebies/tools/sw.js",
+      " M build/freebies/tools/tools.css",
+      " M build/llms.txt",
+      " M build/sitemap.xml",
+      " M content/freebies/resources/activepieces.json",
+      " M content/freebies/resources/anthropic-prompt-tutorial.json",
+      " M content/freebies/resources/audacity.json",
+      " M content/freebies/resources/cloudflare-pages.json",
+      " M content/freebies/resources/cloudflare-workers-ai-free-tier.json",
+      " M content/freebies/resources/comfyui.json",
+      " M content/freebies/resources/cs50-ai.json",
+      " M content/freebies/resources/davinci-resolve-free.json",
+      " M content/freebies/resources/descript.json",
+      " M content/freebies/resources/elements-of-ai.json",
+      " M content/freebies/resources/elevenlabs.json",
+      " M content/freebies/resources/faster-whisper.json",
+      " M content/freebies/resources/gemini-api-free-tier.json",
+      " M content/freebies/resources/github-pages.json",
+      " M content/freebies/resources/kdenlive.json",
+      " M content/freebies/resources/llama-cpp.json",
+      " M content/freebies/resources/n8n.json",
+      " M content/freebies/resources/ollama.json",
+      " M content/freebies/resources/openrouter-free-models.json",
+      " M content/freebies/resources/photopea.json",
+      " M content/freebies/resources/whisper-cpp.json",
+      " M content/freebies/resources/zotero.json",
+      " M content/freebies/sources.registry.json",
+      " M data/freebies/catalog.snapshot.json",
+      " M data/freebies/version.json",
+      " M docs/overhaul/qa/static-validation.json",
+      " M package.json",
+      " M river/cli.ts",
+      " M scripts/build-site.cjs",
+      " M scripts/compass-data.mjs",
+      " M src/freebies/assets.cjs",
+      " M src/freebies/data.cjs",
+      " M src/freebies/home.css",
+      " M src/freebies/pages.cjs",
+      " M src/freebies/river.css",
+      " M src/freebies/river.js",
+      " M src/freebies/templates/detail.cjs",
+      " M src/freebies/templates/editorial.cjs",
+      " M src/freebies/templates/home.cjs",
+      " M src/freebies/tools/compass.cjs",
+      " M src/freebies/tools/public/app.mjs",
+      " M src/freebies/tools/public/tools.css",
+      " M tests/unit/freebies/visual-preservation.test.cjs",
+      "?? .github/workflows/freebies-cadence.yml",
+      "?? build/freebies/data/changes.json",
+      "?? build/freebies/data/dependencies.json",
+      "?? build/freebies/data/dossiers/",
+      "?? build/freebies/data/paths.json",
+      "?? build/freebies/guides/",
+      "?? build/freebies/paths/",
+      "?? build/freebies/r/excalidraw/",
+      "?? build/freebies/r/openrefine/",
+      "?? build/freebies/r/subtitle-edit/",
+      "?? build/freebies/r/tesseract-ocr/",
+      "?? build/freebies/r/upou-model/",
+      "?? build/freebies/tools/outcome-search.mjs",
+      "?? content/freebies/change-events.json",
+      "?? content/freebies/dossiers.json",
+      "?? content/freebies/offers.json",
+      "?? content/freebies/paths.json",
+      "?? content/freebies/resources/excalidraw.json",
+      "?? content/freebies/resources/openrefine.json",
+      "?? content/freebies/resources/subtitle-edit.json",
+      "?? content/freebies/resources/tesseract-ocr.json",
+      "?? content/freebies/resources/upou-model.json",
+      "?? docs/freebies/reports/",
+      "?? docs/freebies/schemas/offers.schema.json",
+      "?? river/adapters/channels.ts",
+      "?? river/ops/",
+      "?? scripts/apply-dec20-reviews.mjs",
+      "?? scripts/audit-sources-and-exa.mjs",
+      "?? scripts/benchmark-competitors.mjs",
+      "?? scripts/eval-search-benchmark.mjs",
+      "?? scripts/river-parity.mjs",
+      "?? scripts/run-hands-on-tests.mjs",
+      "?? src/freebies/dependency-map.cjs",
+      "?? src/freebies/offers.cjs",
+      "?? src/freebies/templates/guides-paths.cjs",
+      "?? src/freebies/tools/public/outcome-search.mjs",
+      "?? tests/e2e/returning-freelancer.spec.mjs",
+      "?? tests/fixtures/offer-decisions.json",
+      "?? tests/fixtures/search-benchmark-64.json",
+      "?? tests/unit/river/offer-decisions.test.mts",
+      "?? tests/unit/river/paths-and-dossiers.test.mts",
+      "?? tests/unit/river/safety-regressions-a-t.test.mts",
+      "?? tests/unit/tools/outcome-search.test.mjs"
+    ],
+    "node_version": "v22.23.5"
+  },
+  "editorial": {
+    "resource_file_count": 283,
+    "active_file_count": 282,
+    "withdrawn_file_count": 1,
+    "expired_file_count": 0,
+    "registry_source_count": 60,
+    "eligible": {
+      "count": 282,
+      "digest": "07b93bc67608be5aa2ad78e589fc7017eb26e604c25004b3bc61dd95b13e75a1"
+    },
+    "default_visible_count": 282,
+    "withdrawn_ids": [
+      "curated:pika-art"
+    ]
+  },
+  "snapshot": {
+    "present": true,
+    "catalog_version": 19,
+    "version_json_catalog_version": 19,
+    "version_json_matches_snapshot": true,
+    "generated_at": "2026-12-20T05:47:19.133Z",
+    "last_success_at": "2026-12-20T05:47:17.549Z",
+    "pipeline_status": "ok",
+    "declared_active": 282,
+    "eligible": {
+      "count": 282,
+      "digest": "07b93bc67608be5aa2ad78e589fc7017eb26e604c25004b3bc61dd95b13e75a1"
+    },
+    "unavailable_count": 1,
+    "changes_count": 532,
+    "newest_meaningful_event": {
+      "stable_id": "github:excalidraw/excalidraw",
+      "action": "published",
+      "at": "2026-12-20T05:47:17.549Z",
+      "catalog_version": 19
+    },
+    "analytics": {
+      "total": 282,
+      "by_resource_type": {
+        "tool": 170,
+        "public_course": 26,
+        "repo": 24,
+        "free_guide": 14,
+        "free_community": 11,
+        "model": 10,
+        "public_creator_resource": 8,
+        "tutorial": 6,
+        "free_certification_opportunity": 5,
+        "workflow": 4,
+        "professional_pathway": 2,
+        "prompt": 1,
+        "template": 1
+      },
+      "by_verification_level": {
+        "source_verified": 215,
+        "editorially_curated": 67
+      },
+      "by_access_class": {
+        "free_hosted_no_expiry": 113,
+        "osi_open_source": 97,
+        "free_tier_limited": 24,
+        "free_public_with_optional_paid": 16,
+        "genuinely_free_membership": 10,
+        "source_available": 10,
+        "freemium": 7,
+        "personal_noncommercial": 3,
+        "application_gated_free": 1,
+        "free_credits_expiring": 1
+      },
+      "region": {
+        "null_count": 253,
+        "populated_count": 29
+      },
+      "commercial_use_unknown": 141,
+      "channel_concentration": {
+        "distinct_sources": 60,
+        "top_channels": [
+          {
+            "source_id": "github_api",
+            "count": 107,
+            "share_pct": 37.9
+          },
+          {
+            "source_id": "mcstumble",
+            "count": 77,
+            "share_pct": 27.3
+          },
+          {
+            "source_id": "curated_creative_web",
+            "count": 15,
+            "share_pct": 5.3
+          },
+          {
+            "source_id": "curated_earn_web",
+            "count": 11,
+            "share_pct": 3.9
+          },
+          {
+            "source_id": "curated_communities_web",
+            "count": 4,
+            "share_pct": 1.4
+          },
+          {
+            "source_id": "google_ai",
+            "count": 4,
+            "share_pct": 1.4
+          },
+          {
+            "source_id": "google_developers",
+            "count": 4,
+            "share_pct": 1.4
+          },
+          {
+            "source_id": "anthropic_learn",
+            "count": 3,
+            "share_pct": 1.1
+          },
+          {
+            "source_id": "huggingface",
+            "count": 3,
+            "share_pct": 1.1
+          },
+          {
+            "source_id": "cloudflare_workers_ai",
+            "count": 2,
+            "share_pct": 0.7
+          }
+        ]
+      },
+      "publisher_concentration": {
+        "distinct_publishers": 179,
+        "top_publishers": [
+          {
+            "contributor": "Matty McTech / McStumble",
+            "count": 77,
+            "share_pct": 27.3
+          },
+          {
+            "contributor": "microsoft",
+            "count": 4,
+            "share_pct": 1.4
+          },
+          {
+            "contributor": "modelcontextprotocol",
+            "count": 4,
+            "share_pct": 1.4
+          },
+          {
+            "contributor": "Anthropic",
+            "count": 3,
+            "share_pct": 1.1
+          },
+          {
+            "contributor": "Cloudflare",
+            "count": 3,
+            "share_pct": 1.1
+          },
+          {
+            "contributor": "DataTalksClub",
+            "count": 3,
+            "share_pct": 1.1
+          },
+          {
+            "contributor": "Google",
+            "count": 3,
+            "share_pct": 1.1
+          },
+          {
+            "contributor": "Google for Developers",
+            "count": 3,
+            "share_pct": 1.1
+          },
+          {
+            "contributor": "huggingface",
+            "count": 3,
+            "share_pct": 1.1
+          },
+          {
+            "contributor": "NirDiamant",
+            "count": 3,
+            "share_pct": 1.1
+          }
+        ]
+      },
+      "last_verified_utc_dates": {
+        "2026-11-28": 221,
+        "2026-11-29": 19,
+        "2026-12-04": 15,
+        "2026-12-20": 27
+      },
+      "review_schedule": {
+        "as_of": "2026-12-20T06:21:15.066Z",
+        "cohort_30_day_count": 49,
+        "cohort_90_day_count": 233,
+        "due_by_utc_date": {
+          "2026-12-28": 22,
+          "2026-12-29": 9,
+          "2027-01-03": 5,
+          "2027-01-19": 13,
+          "2027-02-26": 199,
+          "2027-02-27": 10,
+          "2027-03-04": 10,
+          "2027-03-20": 14
+        },
+        "overdue_count": 0,
+        "due_within_7d": 0,
+        "due_within_14d": 31,
+        "due_within_30d": 49,
+        "overdue_sample": []
+      }
+    }
+  },
+  "build": {
+    "present": true,
+    "catalog_version": 19,
+    "generated_at": "2026-12-20T05:47:19.133Z",
+    "last_success_at": "2026-12-20T05:47:17.549Z",
+    "pipeline_status": "ok",
+    "catalog_json": {
+      "count": 282,
+      "digest": "07b93bc67608be5aa2ad78e589fc7017eb26e604c25004b3bc61dd95b13e75a1"
+    },
+    "separate_unit_inventory": {
+      "catalog_resources": 282,
+      "native_browser_tools": 233,
+      "native_workflows": 14,
+      "note": "Catalog records, native browser tools, and workflows are distinct units and are never summed."
+    },
+    "home_visible_resource_count": 282,
+    "latest_lead_entry": {
+      "datetime": "2026-12-20",
+      "date_label": "Dec 20, 2026",
+      "snapshot_version": 19,
+      "href": "/freebies/r/excalidraw/",
+      "title": "Excalidraw"
+    },
+    "feed_lead_item": {
+      "title": "Excalidraw",
+      "pubDate": "Sun, 20 Dec 2026 05:47:17 GMT"
+    },
+    "headers_overlapping_version_cache_control": false,
+    "inspected_at": "2026-12-20T06:21:15.066Z"
+  },
+  "preview": {
+    "status": "unknown",
+    "reason": "no_preview_url_provided"
+  },
+  "public": {
+    "base_url": "https://cyrusalcala.com",
+    "reachable": true,
+    "version_json": {
+      "catalog_version": 15,
+      "generated_at": "2026-11-29T09:35:25.307Z",
+      "last_success_at": "2026-11-29T09:35:23.507Z",
+      "pipeline_status": "ok"
+    },
+    "eligible": {
+      "count": 262,
+      "digest": "28cd4deba16012dea5ac7c96089ba4ffdabae68075137aa6d23cfe43b9a2dcd8"
+    },
+    "home_visible_resource_count": 262,
+    "home_lead_excerpt": "Free tools, open models, and practical guides. Try five free tools →",
+    "latest_lead_entries": [
+      {
+        "datetime": "2026-11-29",
+        "date_label": "Nov 29, 2026",
+        "snapshot_version": 15,
+        "href": "/freebies/r/pexels/",
+        "title": "Pexels · free stock photos and video"
+      },
+      {
+        "datetime": "2026-11-29",
+        "date_label": "Nov 29, 2026",
+        "snapshot_version": 15,
+        "href": "/freebies/r/kdenlive/",
+        "title": "Kdenlive"
+      },
+      {
+        "datetime": "2026-11-29",
+        "date_label": "Nov 29, 2026",
+        "snapshot_version": 15,
+        "href": "/freebies/r/luma-dream-machine/",
+        "title": "Luma Dream Machine"
+      },
+      {
+        "datetime": "2026-11-29",
+        "date_label": "Nov 29, 2026",
+        "snapshot_version": 15,
+        "href": "/freebies/r/huggingface-spaces/",
+        "title": "Hugging Face Spaces"
+      },
+      {
+        "datetime": "2026-11-29",
+        "date_label": "Nov 29, 2026",
+        "snapshot_version": 15,
+        "href": "/freebies/r/deeplearning-ai-courses/",
+        "title": "DeepLearning.AI Short Courses"
+      }
+    ],
+    "feed_lead_item": {
+      "title": "Pexels · free stock photos and video",
+      "pubDate": "Sun, 29 Nov 2026 09:35:23 GMT"
+    },
+    "visible_native_tools_count": 0,
+    "river_next_routes_live": {
+      "tools": 404,
+      "compass": 404,
+      "signal": 404,
+      "flow": 404
+    },
+    "probes": [
+      {
+        "path": "/freebies/data/version.json",
+        "url": "https://cyrusalcala.com/freebies/data/version.json",
+        "final_url": "https://cyrusalcala.com/freebies/data/version.json",
+        "redirected": false,
+        "status": 200,
+        "content_type": "application/json",
+        "cache_control": "public, max-age=300, must-revalidate, public, max-age=60, must-revalidate",
+        "etag": "W/\"a07909e824bfafc02cbdbdb9abc2cb6e\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc8bbc0eebc9f8-SIN",
+        "server": "cloudflare",
+        "bytes": 150,
+        "title": null,
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/data/catalog.json",
+        "url": "https://cyrusalcala.com/freebies/data/catalog.json",
+        "final_url": "https://cyrusalcala.com/freebies/data/catalog.json",
+        "redirected": false,
+        "status": 200,
+        "content_type": "application/json",
+        "cache_control": "public, max-age=300, must-revalidate",
+        "etag": "W/\"a0cd4f7e97e088f4fbc88fed6e306de3\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc8bbc890dc9f8-SIN",
+        "server": "cloudflare",
+        "bytes": 628901,
+        "title": null,
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/feed.xml",
+        "url": "https://cyrusalcala.com/freebies/feed.xml",
+        "final_url": "https://cyrusalcala.com/freebies/feed.xml",
+        "redirected": false,
+        "status": 200,
+        "content_type": "application/rss+xml; charset=utf-8",
+        "cache_control": "public, max-age=300",
+        "etag": "W/\"b1aa9dfd7b3dc173cacc4d9f9bf4c8a1\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc8bbd4bc9c9f8-SIN",
+        "server": "cloudflare",
+        "bytes": 27533,
+        "title": null,
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/latest/",
+        "url": "https://cyrusalcala.com/freebies/latest/",
+        "final_url": "https://cyrusalcala.com/freebies/latest/",
+        "redirected": false,
+        "status": 200,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"63ed2f35460621c4d4625cadaa378a5f\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc8bbd9cdcc9f8-SIN",
+        "server": "cloudflare",
+        "bytes": 224619,
+        "title": "Latest Discoveries &amp; Release Radar — AI Freebies River",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/recap/",
+        "url": "https://cyrusalcala.com/freebies/recap/",
+        "final_url": "https://cyrusalcala.com/freebies/recap/",
+        "redirected": false,
+        "status": 200,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"439476ed0e2a9d4969a10a436ccee150\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc8bbdcd9ac9f8-SIN",
+        "server": "cloudflare",
+        "bytes": 7366,
+        "title": "Weekly River Recap — AI Freebies River",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/",
+        "url": "https://cyrusalcala.com/freebies/",
+        "final_url": "https://cyrusalcala.com/freebies/",
+        "redirected": false,
+        "status": 200,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"12fc22fb68aa9f1f827c8229085e6748\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc8bbe3f30c9f8-SIN",
+        "server": "cloudflare",
+        "bytes": 25355,
+        "title": "AI Freebies River — Free AI Tools, Courses &amp; Open Workflows",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/r/comfyui/",
+        "url": "https://cyrusalcala.com/freebies/r/comfyui/",
+        "final_url": "https://cyrusalcala.com/freebies/r/comfyui/",
+        "redirected": false,
+        "status": 200,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"4c6d878b895777dbbdafdc6ae689ab5c\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc8bbe888bc9f8-SIN",
+        "server": "cloudflare",
+        "bytes": 15019,
+        "title": "ComfyUI — AI Freebies River",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/r/pexels/",
+        "url": "https://cyrusalcala.com/freebies/r/pexels/",
+        "final_url": "https://cyrusalcala.com/freebies/r/pexels/",
+        "redirected": false,
+        "status": 200,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"f5d7d2572f08fd646136b37942f2e56e\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc8bbed99cc9f8-SIN",
+        "server": "cloudflare",
+        "bytes": 14998,
+        "title": "Pexels · free stock photos and video — AI Freebies River",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/tools/",
+        "url": "https://cyrusalcala.com/freebies/tools/",
+        "final_url": "https://cyrusalcala.com/freebies/tools/",
+        "redirected": false,
+        "status": 404,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"a05a401c164662f1e4671eafae59e891\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc8bbefa28c9f8-SIN",
+        "server": "cloudflare",
+        "bytes": 298,
+        "title": "Page not found – AI Freebies River",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/tools/manifest.json",
+        "url": "https://cyrusalcala.com/freebies/tools/manifest.json",
+        "final_url": "https://cyrusalcala.com/freebies/tools/manifest.json",
+        "redirected": false,
+        "status": 404,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"a05a401c164662f1e4671eafae59e891\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc8bbf4b52c9f8-SIN",
+        "server": "cloudflare",
+        "bytes": 298,
+        "title": null,
+        "html_fallback_pretending_json": true,
+        "json_parse_error": "Unexpected token '<', \"<!doctype \"... is not valid JSON"
+      },
+      {
+        "path": "/freebies/compass/",
+        "url": "https://cyrusalcala.com/freebies/compass/",
+        "final_url": "https://cyrusalcala.com/freebies/compass/",
+        "redirected": false,
+        "status": 404,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"a05a401c164662f1e4671eafae59e891\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc8bbf7becc9f8-SIN",
+        "server": "cloudflare",
+        "bytes": 298,
+        "title": "Page not found – AI Freebies River",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/signal/",
+        "url": "https://cyrusalcala.com/freebies/signal/",
+        "final_url": "https://cyrusalcala.com/freebies/signal/",
+        "redirected": false,
+        "status": 404,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"a05a401c164662f1e4671eafae59e891\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc8bbfed63c9f8-SIN",
+        "server": "cloudflare",
+        "bytes": 298,
+        "title": "Page not found – AI Freebies River",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/flow/",
+        "url": "https://cyrusalcala.com/freebies/flow/",
+        "final_url": "https://cyrusalcala.com/freebies/flow/",
+        "redirected": false,
+        "status": 404,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"a05a401c164662f1e4671eafae59e891\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc8bc00dc9c9f8-SIN",
+        "server": "cloudflare",
+        "bytes": 298,
+        "title": "Page not found – AI Freebies River",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/about/",
+        "url": "https://cyrusalcala.com/freebies/about/",
+        "final_url": "https://cyrusalcala.com/freebies/about/",
+        "redirected": false,
+        "status": 200,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"b7fb05f4a08e8790ff71ee6a8c355d72\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc8bc03e58c9f8-SIN",
+        "server": "cloudflare",
+        "bytes": 12297,
+        "title": "Methodology, Verification &amp; Privacy — AI Freebies River",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/freebies/nonexistent-parity-check-404/",
+        "url": "https://cyrusalcala.com/freebies/nonexistent-parity-check-404/",
+        "final_url": "https://cyrusalcala.com/freebies/nonexistent-parity-check-404/",
+        "redirected": false,
+        "status": 404,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": "W/\"a05a401c164662f1e4671eafae59e891\"",
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc8bc09fd7c9f8-SIN",
+        "server": "cloudflare",
+        "bytes": 298,
+        "title": null,
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/",
+        "url": "https://cyrusalcala.com/",
+        "final_url": "https://cyrusalcala.com/",
+        "redirected": false,
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": null,
+        "cf_cache_status": "DYNAMIC",
+        "cf_ray": "a6cc8bc0c88bc9f8-SIN",
+        "server": "cloudflare",
+        "bytes": 19884,
+        "title": "Cinematic Product Films &amp; Campaign Creative — FRAME / FORM",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/work/",
+        "url": "https://cyrusalcala.com/work/",
+        "final_url": "https://cyrusalcala.com/work/",
+        "redirected": false,
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": null,
+        "cf_cache_status": "DYNAMIC",
+        "cf_ray": "a6cc8bc16ad2c9f8-SIN",
+        "server": "cloudflare",
+        "bytes": 9447,
+        "title": "Selected Films — FRAME / FORM",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      },
+      {
+        "path": "/work/ai-freebies-river/",
+        "url": "https://cyrusalcala.com/work/ai-freebies-river/",
+        "final_url": "https://cyrusalcala.com/work/ai-freebies-river/",
+        "redirected": false,
+        "status": 200,
+        "content_type": "text/html",
+        "cache_control": "public, max-age=0, must-revalidate",
+        "etag": null,
+        "cf_cache_status": "HIT",
+        "cf_ray": "a6cc8bc1fcddc9f8-SIN",
+        "server": "cloudflare",
+        "bytes": 15608,
+        "title": "AI Freebies River — Cyrus Alcala",
+        "html_fallback_pretending_json": false,
+        "json_parse_error": null
+      }
+    ]
+  },
+  "live_vs_candidate": {
+    "live_count": 262,
+    "candidate_count": 282,
+    "net_delta": 20,
+    "added_count": 20,
+    "removed_count": 0,
+    "edited_count": 22,
+    "unchanged_count": 240,
+    "added": [
+      {
+        "stable_id": "curated:anthropic-building-effective-agents",
+        "slug": "anthropic-building-effective-agents",
+        "title": "Anthropic: Building Effective Agents",
+        "resource_type": "free_guide",
+        "source_id": "anthropic_learn",
+        "last_verified_at": "2026-12-04T08:03:53.000Z"
+      },
+      {
+        "stable_id": "curated:buffer-free-plan",
+        "slug": "buffer-free-plan",
+        "title": "Buffer (Free Plan)",
+        "resource_type": "tool",
+        "source_id": "buffer",
+        "last_verified_at": "2026-12-04T08:04:05.000Z"
+      },
+      {
+        "stable_id": "curated:cloudflare-workers-free-plan",
+        "slug": "cloudflare-workers-free-plan",
+        "title": "Cloudflare Workers (Free Plan)",
+        "resource_type": "tool",
+        "source_id": "cloudflare_workers_ai",
+        "last_verified_at": "2026-12-04T08:03:57.000Z"
+      },
+      {
+        "stable_id": "curated:diataxis",
+        "slug": "diataxis",
+        "title": "Diátaxis Documentation Framework",
+        "resource_type": "free_guide",
+        "source_id": "diataxis",
+        "last_verified_at": "2026-12-04T08:03:50.000Z"
+      },
+      {
+        "stable_id": "curated:freelancers-union-contract-creator",
+        "slug": "freelancers-union-contract-creator",
+        "title": "Freelancers Union Contract Creator",
+        "resource_type": "template",
+        "source_id": "freelancers_union",
+        "last_verified_at": "2026-12-04T08:05:57.000Z"
+      },
+      {
+        "stable_id": "curated:google-developer-documentation-style-guide",
+        "slug": "google-developer-documentation-style-guide",
+        "title": "Google Developer Documentation Style Guide",
+        "resource_type": "free_guide",
+        "source_id": "google_developers",
+        "last_verified_at": "2026-12-04T08:03:43.000Z"
+      },
+      {
+        "stable_id": "curated:google-machine-learning-crash-course",
+        "slug": "google-machine-learning-crash-course",
+        "title": "Google Machine Learning Crash Course",
+        "resource_type": "public_course",
+        "source_id": "google_developers",
+        "last_verified_at": "2026-12-04T08:03:45.000Z"
+      },
+      {
+        "stable_id": "curated:google-seo-starter-guide",
+        "slug": "google-seo-starter-guide",
+        "title": "Google Search Central SEO Starter Guide",
+        "resource_type": "free_guide",
+        "source_id": "google_developers",
+        "last_verified_at": "2026-12-04T08:03:48.000Z"
+      },
+      {
+        "stable_id": "curated:google-technical-writing-courses",
+        "slug": "google-technical-writing-courses",
+        "title": "Google Technical Writing Courses",
+        "resource_type": "public_course",
+        "source_id": "google_developers",
+        "last_verified_at": "2026-12-04T08:03:42.000Z"
+      },
+      {
+        "stable_id": "curated:invoice-generator",
+        "slug": "invoice-generator",
+        "title": "Invoice Generator",
+        "resource_type": "tool",
+        "source_id": "invoice_generator",
+        "last_verified_at": "2026-12-04T08:04:08.000Z"
+      },
+      {
+        "stable_id": "curated:microsoft-writing-style-guide",
+        "slug": "microsoft-writing-style-guide",
+        "title": "Microsoft Writing Style Guide",
+        "resource_type": "free_guide",
+        "source_id": "microsoft_learn",
+        "last_verified_at": "2026-12-04T08:03:51.000Z"
+      },
+      {
+        "stable_id": "curated:netlify-free-plan",
+        "slug": "netlify-free-plan",
+        "title": "Netlify (Free Plan)",
+        "resource_type": "tool",
+        "source_id": "netlify",
+        "last_verified_at": "2026-12-04T08:03:54.000Z"
+      },
+      {
+        "stable_id": "curated:runway-academy",
+        "slug": "runway-academy",
+        "title": "Runway Academy",
+        "resource_type": "public_course",
+        "source_id": "curated_creative_web",
+        "last_verified_at": "2026-12-04T08:04:10.000Z"
+      },
+      {
+        "stable_id": "curated:upou-model",
+        "slug": "upou-model",
+        "title": "UPOU MODeL (UP Open University MOOCs)",
+        "resource_type": "public_course",
+        "source_id": "upou_model",
+        "last_verified_at": "2026-12-20T05:40:15.000Z"
+      },
+      {
+        "stable_id": "curated:vercel-hobby-plan",
+        "slug": "vercel-hobby-plan",
+        "title": "Vercel (Hobby Plan)",
+        "resource_type": "tool",
+        "source_id": "vercel",
+        "last_verified_at": "2026-12-04T08:03:56.000Z"
+      },
+      {
+        "stable_id": "curated:write-the-docs-guide",
+        "slug": "write-the-docs-guide",
+        "title": "Write the Docs Documentation Guide",
+        "resource_type": "free_guide",
+        "source_id": "writethedocs",
+        "last_verified_at": "2026-12-04T08:03:49.000Z"
+      },
+      {
+        "stable_id": "github:excalidraw/excalidraw",
+        "slug": "excalidraw",
+        "title": "Excalidraw",
+        "resource_type": "tool",
+        "source_id": "github_api",
+        "last_verified_at": "2026-12-20T05:40:15.000Z"
+      },
+      {
+        "stable_id": "github:OpenRefine/OpenRefine",
+        "slug": "openrefine",
+        "title": "OpenRefine",
+        "resource_type": "tool",
+        "source_id": "github_api",
+        "last_verified_at": "2026-12-20T05:40:15.000Z"
+      },
+      {
+        "stable_id": "github:SubtitleEdit/subtitleedit",
+        "slug": "subtitle-edit",
+        "title": "Subtitle Edit",
+        "resource_type": "tool",
+        "source_id": "github_api",
+        "last_verified_at": "2026-12-20T05:40:15.000Z"
+      },
+      {
+        "stable_id": "github:tesseract-ocr/tesseract",
+        "slug": "tesseract-ocr",
+        "title": "Tesseract OCR",
+        "resource_type": "tool",
+        "source_id": "github_api",
+        "last_verified_at": "2026-12-20T05:40:15.000Z"
+      }
+    ],
+    "removed": [],
+    "edited": [
+      {
+        "stable_id": "curated:cloudflare-pages",
+        "slug": "cloudflare-pages",
+        "title": "Cloudflare Pages",
+        "diffs": [
+          {
+            "field": "access_limits",
+            "live": "Free plan includes unlimited static requests/bandwidth, 500 builds/month, and 1 concurrent build.",
+            "candidate": "Free tier includes 500 builds/month, 1 concurrent build, 20-minute build timeout, unlimited static requests, and up to 100 custom domains per project."
+          },
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-28T03:16:28.160Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "curated:cloudflare-workers-ai-free-tier",
+        "slug": "cloudflare-workers-ai-free-tier",
+        "title": "Cloudflare Workers AI — 10,000 free Neurons per day",
+        "diffs": [
+          {
+            "field": "access_limits",
+            "live": "Free allocation of 10,000 Neurons per day; usage beyond that requires the Workers Paid plan, and further operations fail with an error when a limit is hit. A Cloudflare account is needed.",
+            "candidate": "10,000 Neurons/day at no charge, resetting daily at 00:00 UTC. Requires a Cloudflare account. Exceeding the daily allocation fails until reset unless upgraded."
+          },
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-29T06:30:00.000Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "curated:cs50-ai",
+        "slug": "cs50-ai",
+        "title": "CS50's Introduction to Artificial Intelligence with Python",
+        "diffs": [
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-28T03:16:24.778Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "curated:davinci-resolve-free",
+        "slug": "davinci-resolve-free",
+        "title": "DaVinci Resolve (Free Edition)",
+        "diffs": [
+          {
+            "field": "access_limits",
+            "live": "Free version caps output at 4K 60fps and omits Studio-only neural AI tools; requires download registration.",
+            "candidate": "Free desktop version exports up to 4K 60fps with no watermark; DaVinci Resolve Studio (one-time paid) adds Neural Engine AI effects, noise reduction, and 10-bit HDR."
+          },
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-28T03:16:22.790Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "curated:descript",
+        "slug": "descript",
+        "title": "Descript",
+        "diffs": [
+          {
+            "field": "access_limits",
+            "live": "Free plan includes 1 transcription hour/month and 720p watermarked exports on restricted features.",
+            "candidate": "Free ($0/mo): 60 media minutes (1 hr)/month per editor; 720p watermarked exports on restricted features. Paid Hobbyist plan unlocks 10 media hours/month and 1080p watermark-free export."
+          },
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-29T09:33:31.404Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "curated:elements-of-ai",
+        "slug": "elements-of-ai",
+        "title": "Elements of AI",
+        "diffs": [
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-28T03:16:25.133Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "curated:elevenlabs",
+        "slug": "elevenlabs",
+        "title": "ElevenLabs (Free Tier)",
+        "diffs": [
+          {
+            "field": "access_limits",
+            "live": "Free tier caps usage at 10,000 characters/month and requires attribution with no commercial license.",
+            "candidate": "Free ($0/mo): 10,000 credits/month, 3 Studio projects, attribution required, NO commercial license. Commercial license begins on paid Starter plan ($6/mo standard)."
+          },
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-29T09:31:15.183Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "curated:gemini-api-free-tier",
+        "slug": "gemini-api-free-tier",
+        "title": "Gemini Developer API — free tier pricing and limits",
+        "diffs": [
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-29T06:30:00.000Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "curated:github-pages",
+        "slug": "github-pages",
+        "title": "GitHub Pages",
+        "diffs": [
+          {
+            "field": "access_limits",
+            "live": "Free GitHub account and public repository required on the free plan. Published sites are capped at 1 GB, with a 100 GB/month soft bandwidth limit.",
+            "candidate": "Free for public repositories: 1 GB published site limit, 100 GB/month soft bandwidth limit, 10 builds/hour. Not permitted for e-commerce, commercial transactions, or SaaS hosting."
+          },
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-28T03:16:28.176Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "curated:openrouter-free-models",
+        "slug": "openrouter-free-models",
+        "title": "OpenRouter — free model variants (:free)",
+        "diffs": [
+          {
+            "field": "canonical_url",
+            "live": "https://openrouter.ai/docs/api-reference/limits",
+            "candidate": "https://openrouter.ai/docs/api_reference/limits"
+          },
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-29T06:30:00.000Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "curated:photopea",
+        "slug": "photopea",
+        "title": "Photopea",
+        "diffs": [
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-28T03:16:22.803Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "curated:zotero",
+        "slug": "zotero",
+        "title": "Zotero",
+        "diffs": [
+          {
+            "field": "access_limits",
+            "live": "Free desktop software. Install on your own computer; processing uses your hardware. Optional online file storage has separate limits.",
+            "candidate": "Unlimited local library storage; 300 MB free Zotero online sync storage. Paid sync tiers: 2 GB ($20/yr), 6 GB ($60/yr), Unlimited ($120/yr)."
+          },
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-28T14:28:20.596Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "github:activepieces/activepieces",
+        "slug": "activepieces",
+        "title": "Activepieces",
+        "diffs": [
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-28T03:16:39.458Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "github:anthropics/prompt-eng-interactive-tutorial",
+        "slug": "anthropic-prompt-tutorial",
+        "title": "Anthropic Prompt Engineering Interactive Tutorial",
+        "diffs": [
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-28T03:16:46.476Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "github:audacity/audacity",
+        "slug": "audacity",
+        "title": "Audacity",
+        "diffs": [
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-28T03:16:33.431Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "github:Comfy-Org/ComfyUI",
+        "slug": "comfyui",
+        "title": "ComfyUI",
+        "diffs": [
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-28T03:16:25.673Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "github:ggml-org/llama.cpp",
+        "slug": "llama-cpp",
+        "title": "llama.cpp",
+        "diffs": [
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-28T03:16:35.616Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "github:ggml-org/whisper.cpp",
+        "slug": "whisper-cpp",
+        "title": "whisper.cpp",
+        "diffs": [
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-28T03:16:37.431Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "github:KDE/kdenlive",
+        "slug": "kdenlive",
+        "title": "Kdenlive",
+        "diffs": [
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-28T03:16:31.072Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "github:n8n-io/n8n",
+        "slug": "n8n",
+        "title": "n8n",
+        "diffs": [
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-28T03:16:40.191Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "github:ollama/ollama",
+        "slug": "ollama",
+        "title": "Ollama",
+        "diffs": [
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-28T03:16:35.711Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      },
+      {
+        "stable_id": "github:SYSTRAN/faster-whisper",
+        "slug": "faster-whisper",
+        "title": "Faster-Whisper",
+        "diffs": [
+          {
+            "field": "last_verified_at",
+            "live": "2026-11-28T03:16:28.460Z",
+            "candidate": "2026-12-20T05:40:15.000Z"
+          }
+        ]
+      }
+    ]
+  },
+  "routing": {
+    "portfolio_pages_project": "cyrusalcala (serves /, /work/, /services/, /about/, /hire/, /lab/, /work/* except /work/ai-freebies-river/*)",
+    "scoped_river_worker": {
+      "name": "ai-freebies-river-static",
+      "routes": [
+        "cyrusalcala.com/freebies",
+        "cyrusalcala.com/freebies/*",
+        "cyrusalcala.com/work/ai-freebies-river",
+        "cyrusalcala.com/work/ai-freebies-river/*"
+      ],
+      "artifact_source": "scripts/prepare-river-route.cjs copies build/freebies and build/work/ai-freebies-river into a temp Wrangler Static Assets bundle",
+      "last_recorded_live_version": "f9ae1cce-7c07-43a6-9590-bd1b4a52d7df",
+      "last_recorded_live_commit": "d0efad4",
+      "last_recorded_rollback_target": "d884c0d3-69d0-4e71-9158-713ce9bd8d77"
+    },
+    "cron_worker": {
+      "name": "ai-freebies-river-cron",
+      "publish_enabled_in_repo": "false",
+      "lake_binding_in_repo": false,
+      "note": "river/worker/wrangler.toml uses placeholder D1 ID and RIVER_PUBLISH_ENABLED=\"false\"; it does not deploy static assets."
+    }
+  },
+  "browser_fresh_vs_cached": {
+    "status": "not_run",
+    "reason": "pass --browser to run Playwright fresh-vs-cached check"
+  },
+  "discrepancies": [
+    {
+      "id": "D1",
+      "discrepancy": "Live public River serves catalog v15 (262 resources) while repo main is v19 (282 resources); River Next routes (/tools/, /compass/, /signal/, /flow/) return 404 live.",
+      "likely_cause": "Manual release hold: PR #5 merged to main on 2026-12-12, but scoped Worker \"ai-freebies-river-static\" was last manually deployed on 2026-11-29 (version f9ae1cce-7c07-43a6-9590-bd1b4a52d7df, commit d0efad4). GitHub Actions CI only validates and does not deploy Cloudflare Workers; cron Worker has RIVER_PUBLISH_ENABLED=\"false\".",
+      "disconfirming_evidence": "Not a cache mismatch or route-precedence bug: cf-cache-status=MISS returned exact v15 bytes, /freebies/tools/ returns Worker 404 (not Pages fallback), and portfolio Pages / serves independently.",
+      "minimal_fix": "Complete candidate verification, obtain explicit owner Cloudflare deployment approval, then deploy scoped Worker via scripts/prepare-river-route.cjs (never full Pages overwrite).",
+      "repeatable_check": "node scripts/river-parity.mjs"
+    },
+    {
+      "id": "D2",
+      "discrepancy": "Synchronized review wave approaching: 49 resources on 30-day TTL (due 2026-12-28, 2026-12-29, 2027-01-03); 253/282 records have access.region=null; 0/282 marked hands_on_tested.",
+      "likely_cause": "Bulk November 28–29 ingestion without a durable due-work queue, offer evidence layer, or hands-on test ledger.",
+      "disconfirming_evidence": "Recomputed directly from reviewDueAt() in river/shared/eligibility.cjs on checked-in snapshot.",
+      "minimal_fix": "Add due-work planner, staggered daily review queue, evidence-backed offer layer, and hands-on test verification.",
+      "repeatable_check": "node river/cli.ts plan-reviews --local"
+    }
+  ]
+}

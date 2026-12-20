@@ -1,0 +1,42 @@
+{
+  "slug": "openrefine",
+  "stable_id": "github:OpenRefine/OpenRefine",
+  "task_family": "Spreadsheets & Freelance",
+  "action_verb": "Download from source",
+  "concrete_output": "Cleaned, deduplicated client CSV/Excel dataset plus a reusable JSON cleaning recipe executed 100% offline.",
+  "ideal_user": "VAs, data analysts, and freelancers cleaning messy recurring client spreadsheets without uploading confidential sheets to cloud tools.",
+  "reason_to_skip": "Skip on smartphones or for 10-row quick trims (use River Tools' Make a CSV safe and tidy workflow in browser for fast cleanups).",
+  "free_path": "Download OpenRefine (BSD-3-Clause), open locally at 127.0.0.1:3333, import messy CSV/XLSX, run Text Facet + Cluster & Edit, extract the Undo/Redo JSON history, and export clean CSV.",
+  "prerequisites": "Windows, macOS, or Linux laptop (4–8 GB RAM).",
+  "first_paid_boundary": "None (BSD-3-Clause open-source desktop software).",
+  "meaningful_unknowns": "Very large files (>500k rows) require increasing Java heap memory in openrefine.ini.",
+  "steps": [
+    "Launch OpenRefine locally (opens in browser at http://127.0.0.1:3333 with zero internet upload).",
+    "Create Project from your messy CSV/XLSX export.",
+    "Trim whitespace across columns, run Facet -> Text Facet -> Cluster to merge typos ('Manila', 'manila ', 'MANILA').",
+    "Click Undo/Redo -> Extract to save the cleaning steps as a reusable JSON recipe for next month's report.",
+    "Export clean CSV, then pass through River Tools' CSV Formula Sanitize before sharing."
+  ],
+  "sample_input": "50-row messy client sales CSV with inconsistent casing, trailing spaces, duplicate invoice rows, and formula-injection strings (=SUM...).",
+  "expected_output_format": "Tidy UTF-8 .csv/.xlsx + replayable .json operation recipe.",
+  "quality_check": "Compare input vs output row count, confirm zero blank rows/duplicates remain, and confirm leading =/+/-/@ formula cells are neutralized.",
+  "failure_modes": [
+    {
+      "mode": "Dates parse in US MM/DD instead of PH/ISO YYYY-MM-DD.",
+      "recovery": "Normalize dates explicitly with GREL toDate() and format to ISO YYYY-MM-DD."
+    },
+    {
+      "mode": "Excel interprets leading '=' in a text column as a live formula.",
+      "recovery": "Run River Tools' Make a CSV safe and tidy workflow (csv-formula-sanitize) before sending to clients."
+    }
+  ],
+  "competing_alternative_slug": "libreoffice",
+  "alternative_tradeoff": "LibreOffice Calc builds formatted client charts and formulas directly, while OpenRefine dominates fuzzy clustering and replayable cleaning scripts.",
+  "rights_and_privacy_note": "BSD-3-Clause open source; commercial client deliverables fully permitted. Runs strictly on localhost with zero upload.",
+  "sources": [
+    "https://github.com/OpenRefine/OpenRefine",
+    "https://github.com/OpenRefine/OpenRefine/blob/master/LICENSE.txt"
+  ],
+  "evidence_date": "2026-12-20",
+  "untested_steps": "OpenRefine desktop binary not launched in sandbox; companion River CSV tidy/sanitize/Markdown workflow was tested hands-on."
+}

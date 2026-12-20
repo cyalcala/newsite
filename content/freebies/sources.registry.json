@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-04T08:06:47.000Z",
+  "updated_at": "2026-12-20T05:40:15.000Z",
   "sources": [
     {
       "source_id": "github_api",
@@ -1692,6 +1692,34 @@
       "cadence": "weekly",
       "kill_switch": false,
       "lease_expires_at": "2027-05-27T00:00:00Z"
+    },
+    {
+      "source_id": "upou_model",
+      "name": "UPOU MODeL (UP Open University Massive Open Distance eLearning)",
+      "kind": "university_course",
+      "allowed_hosts": [
+        "model.upou.edu.ph"
+      ],
+      "terms_evidence": {
+        "url": "https://model.upou.edu.ph/",
+        "sha256": "cdb7720fda0076cc37cea115191142c1ccf5e456244e73bc1f707f164df081ea",
+        "captured_at": "2026-12-20T05:40:15.000Z",
+        "robots_checked": true,
+        "notes": "Official MOOC platform of University of the Philippines Open University; robots.txt returned 404 (no disallow); metadata-only link-out."
+      },
+      "collection_allowed": true,
+      "publication_allowed": true,
+      "compliance_state": "allowed",
+      "operational_state": "active",
+      "content_scope": "metadata_only",
+      "rate_budget": {
+        "requests_per_hour": 10,
+        "requests_per_run": 5,
+        "min_interval_seconds": 2
+      },
+      "cadence": "weekly",
+      "kill_switch": false,
+      "lease_expires_at": "2027-06-18T00:00:00Z"
     }
   ]
 }

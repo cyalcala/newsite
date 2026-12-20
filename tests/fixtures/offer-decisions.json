@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "Isolated synthetic fixtures for Section 08 offer-decision verification. Never merged into production catalog.",
+  "fixtures": [
+    {
+      "id": "S08-1-one-time-credits",
+      "description": "Service grants 20 credits once; export costs 6 credits per clip -> max 3 clips total, NEVER 3/month.",
+      "pool": { "totalCredits": 20, "costPerOutput": 6, "resetPeriod": "one_time" },
+      "expected": { "max_outputs": 3, "is_recurring": false }
+    },
+    {
+      "id": "S08-2-free-download-gpu-model",
+      "description": "Downloadable with no fee but requires GPU -> fits local workstation, fails phone-only.",
+      "offer": {
+        "offer_id": "synth:gpu-model",
+        "stable_id": "synth:gpu-model",
+        "start_gates": { "no_account": true, "no_card": true, "no_phone_verification": true, "no_api_key": true, "no_application": true, "no_institutional_email": true },
+        "allowance": { "recurring_free": true },
+        "export": { "no_watermark": true, "free_export": true, "formats": ["png"] },
+        "localization": { "works_in_ph": true, "ui_english": true, "filipino_taglish_processing": null },
+        "device": { "works_on_android": false, "works_on_low_ram_pc": false, "works_offline": true, "works_without_gpu": false },
+        "privacy": { "leaves_device": false },
+        "rights": { "client_use_allowed": true },
+        "assertions": []
+      }
+    },
+    {
+      "id": "S08-3-free-preview-paid-srt",
+      "description": "Free transcription preview sells SRT download -> fails 'export SRT for free'.",
+      "offer": {
+        "offer_id": "synth:paid-srt",
+        "stable_id": "synth:paid-srt",
+        "start_gates": { "no_account": true, "no_card": true, "no_phone_verification": true, "no_api_key": true, "no_application": true, "no_institutional_email": true },
+        "allowance": { "recurring_free": true },
+        "export": { "no_watermark": true, "free_export": false, "formats": ["srt"] },
+        "localization": { "works_in_ph": true, "ui_english": true, "filipino_taglish_processing": true },
+        "device": { "works_on_android": true, "works_on_low_ram_pc": true, "works_offline": false, "works_without_gpu": true },
+        "privacy": { "leaves_device": true },
+        "rights": { "client_use_allowed": true },
+        "assertions": []
+      }
+    },
+    {
+      "id": "S08-4-free-png-personal-only",
+      "description": "Free PNG export for personal use -> fails explicit client-use requirement.",
+      "offer": {
+        "offer_id": "synth:personal-png",
+        "stable_id": "synth:personal-png",
+        "start_gates": { "no_account": true, "no_card": true, "no_phone_verification": true, "no_api_key": true, "no_application": true, "no_institutional_email": true },
+        "allowance": { "recurring_free": true },
+        "export": { "no_watermark": true, "free_export": true, "formats": ["png"] },
+        "localization": { "works_in_ph": true, "ui_english": true, "filipino_taglish_processing": null },
+        "device": { "works_on_android": true, "works_on_low_ram_pc": true, "works_offline": false, "works_without_gpu": true },
+        "privacy": { "leaves_device": false },
+        "rights": { "client_use_allowed": false },
+        "assertions": []
+      }
+    },
+    {
+      "id": "S08-5-plan-drop-10-to-3",
+      "description": "Plan drops from 10 monthly exports to 3 -> surfaces both values, effective date, affected workflows, fallback.",
+      "change": {
+        "stable_id": "synth:video-host",
+        "change_type": "limit_reduced",
+        "before": { "exports_per_month": 10 },
+        "after": { "exports_per_month": 3 },
+        "effective_at": "2026-12-19T00:00:00Z"
+      }
+    },
+    {
+      "id": "S08-6-conflicting-user-report-card",
+      "description": "User reports new card requirement conflicting with old docs -> suspends no_card recommendation while investigating without stating unverified report as fact.",
+      "offer": {
+        "offer_id": "synth:card-conflict",
+        "stable_id": "synth:card-conflict",
+        "start_gates": { "no_account": false, "no_card": true, "no_phone_verification": true, "no_api_key": true, "no_application": true, "no_institutional_email": true },
+        "allowance": { "recurring_free": true },
+        "export": { "no_watermark": true, "free_export": true, "formats": ["png"] },
+        "localization": { "works_in_ph": true, "ui_english": true, "filipino_taglish_processing": null },
+        "device": { "works_on_android": true, "works_on_low_ram_pc": true, "works_offline": false, "works_without_gpu": true },
+        "privacy": { "leaves_device": true },
+        "rights": { "client_use_allowed": true },
+        "assertions": [
+          {
+            "claim": "no_card",
+            "value": true,
+            "scope": "Old pricing page claimed no credit card",
+            "evidence_url": "https://example.invalid/pricing",
+            "observed_at": "2026-11-28T00:00:00Z",
+            "method": "pricing_page_read",
+            "reviewer": "river-editor",
+            "next_review_at": "2026-12-28T00:00:00Z",
+            "conflict_status": "investigating"
+          }
+        ]
+      }
+    }
+  ]
+}

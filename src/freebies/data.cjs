@@ -460,6 +460,35 @@ function loadFreebiesData(options = {}) {
     buildCatalogIndexEntry(r, isDefaultCatalogVisible(r, evalNow), m2.effort.perResource.get(r.stable_id) || [])
   );
 
+  const offersDoc = readJsonIfExists(path.join(contentDir, 'offers.json'), { offers: [] });
+  const offersList = Array.isArray(offersDoc && offersDoc.offers) ? offersDoc.offers : [];
+  const offersById = new Map(offersList.map((o) => [o.stable_id, o]));
+
+  const dossiersDoc = readJsonIfExists(path.join(contentDir, 'dossiers.json'), { dossiers: [] });
+  const dossiersList = Array.isArray(dossiersDoc && dossiersDoc.dossiers) ? dossiersDoc.dossiers : [];
+  const dossiersBySlug = new Map(dossiersList.map((d) => [d.slug, d]));
+
+  const pathsDoc = readJsonIfExists(path.join(contentDir, 'paths.json'), { paths: [] });
+  const pathsList = Array.isArray(pathsDoc && pathsDoc.paths) ? pathsDoc.paths : [];
+
+  const changeEventsDoc = readJsonIfExists(path.join(contentDir, 'change-events.json'), {
+    schema_version: '1.0.0',
+    updated_at: snapshot.generated_at,
+    last_check_scope: null,
+    events: []
+  });
+
+  const { buildDependencyMap } = require('./dependency-map.cjs');
+  const dependencyMap = buildDependencyMap({
+    activeResources,
+    kits,
+    tracks,
+    alternatives: Array.isArray(m2?.alternatives?.entries) ? m2.alternatives.entries : [],
+    dossiers: dossiersList,
+    paths: pathsList,
+    offers: offersList
+  });
+
   const facets = {
     types: Array.from(new Set(activeResources.map((r) => r.resource_type))).sort(),
     accessClasses: Array.from(new Set(activeResources.map((r) => r.access.class))).sort(),
@@ -492,7 +521,17 @@ function loadFreebiesData(options = {}) {
     synonyms,
     catalogIndex,
     facets,
-    m2
+    m2,
+    offersDoc,
+    offersList,
+    offersById,
+    dossiersDoc,
+    dossiersList,
+    dossiersBySlug,
+    pathsDoc,
+    pathsList,
+    changeEventsDoc,
+    dependencyMap
   };
 }
 

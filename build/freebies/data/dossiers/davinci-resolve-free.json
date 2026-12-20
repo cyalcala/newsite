@@ -1,0 +1,41 @@
+{
+  "slug": "davinci-resolve-free",
+  "stable_id": "curated:davinci-resolve-free",
+  "task_family": "Video & Subtitles",
+  "action_verb": "Download from source",
+  "concrete_output": "Broadcast-grade color-graded 1080p or 4K 60fps MP4/MOV video with zero watermark.",
+  "ideal_user": "Video editors with a GPU-equipped workstation (>=16 GB RAM) who need industry-standard color grading and Fairlight audio for free.",
+  "reason_to_skip": "Skip on old 8 GB RAM laptops without a dedicated GPU, or if you need free AI auto-transcription / Voice Isolation (those require paid Studio).",
+  "free_path": "Download the Free edition from blackmagicdesign.com (registration form required, no card), edit in Cut/Edit/Color/Fairlight pages, and deliver H.264/H.265 up to 3840x2160 60fps.",
+  "prerequisites": "Windows, macOS, or Linux workstation with dedicated GPU and >=16 GB RAM; ~4 GB installer.",
+  "first_paid_boundary": "DaVinci Resolve Studio ($295 one-time) required for Neural Engine AI effects (Magic Mask, Voice Isolation, AI transcription, noise reduction) and >60fps/10-bit H.264 on Windows.",
+  "meaningful_unknowns": "Blackmagic EULA commercial clause is proprietary and not separately archived in River; inspect the EULA during install for enterprise compliance.",
+  "steps": [
+    "Download DaVinci Resolve (Free, NOT Studio) from blackmagicdesign.com/products/davinciresolve.",
+    "Create a 1080p or 4K timeline and import footage plus any externally generated SRT from Subtitle Edit.",
+    "Avoid clicking Studio-badged effects (which show a watermark banner until removed).",
+    "Balance audio loudness in Fairlight and color-correct in the Color page.",
+    "Open Deliver -> H.264 Master -> Add to Render Queue -> Render All."
+  ],
+  "sample_input": "60-second client promo footage + externally generated .srt captions.",
+  "expected_output_format": "Watermark-free 1080p/4K MP4 or MOV.",
+  "quality_check": "Verify zero 'Studio' upgrade watermark banners appear on any clip and check exported file resolution/audio loudness.",
+  "failure_modes": [
+    {
+      "mode": "Export shows a 'DaVinci Resolve Studio' watermark overlay.",
+      "recovery": "Remove any Studio-only OpenFX plugin (like Noise Reduction or Film Grain) from the Color/Edit nodes and re-render."
+    },
+    {
+      "mode": "App refuses to launch with GPU initialization error on older laptop.",
+      "recovery": "Switch immediately to Kdenlive or Shotcut, which run cleanly without a dedicated GPU."
+    }
+  ],
+  "competing_alternative_slug": "kdenlive",
+  "alternative_tradeoff": "Kdenlive runs on 8 GB non-GPU laptops with zero registration and open-source GPL license, whereas DaVinci Resolve Free leads in cinema color grading.",
+  "rights_and_privacy_note": "Local desktop software (files stay on machine). Review Blackmagic EULA before enterprise contracts.",
+  "sources": [
+    "https://www.blackmagicdesign.com/products/davinciresolve"
+  ],
+  "evidence_date": "2026-12-20",
+  "untested_steps": "4 GB desktop installer and GPU render not executed in this headless container."
+}

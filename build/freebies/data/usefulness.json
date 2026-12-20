@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04T08:09:26.672Z",
+  "as_of": "2026-12-20T05:47:19.133Z",
   "maximum": 20,
   "method": "Documented evidence in ten dimensions; ties ordered by slug.",
   "resources": [
@@ -284,7 +284,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:39.458Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -402,7 +402,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:33.431Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -638,7 +638,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:31.072Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -874,7 +874,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:40.191Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -933,7 +933,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:35.711Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -1169,7 +1169,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:25.673Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -2260,7 +2260,7 @@
         {
           "label": "Actual cost",
           "value": 1,
-          "evidence": "Free browser usage with ads; optional paid Premium removes ads."
+          "evidence": "Free ad-supported browser editor processing files locally on device; optional Premium removes ads and adds cloud storage."
         },
         {
           "label": "Accessibility",
@@ -2290,7 +2290,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:22.803Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -2526,7 +2526,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:22.790Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -3780,6 +3780,65 @@
       ]
     },
     {
+      "title": "Excalidraw",
+      "slug": "excalidraw",
+      "source": "https://github.com/excalidraw/excalidraw",
+      "access": "osi_open_source",
+      "score": 10,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Sketch system architectures, client workflows, and slide visuals locally in the browser"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Free in browser or self-hosted under MIT; paid Excalidraw+ adds cloud teams/folders."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 2,
+          "evidence": "allowed"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-20T05:40:15.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Practical Deep Learning for Coders (fast.ai)",
       "slug": "fast-ai-course",
       "source": "https://course.fast.ai/",
@@ -4429,6 +4488,65 @@
       ]
     },
     {
+      "title": "UPOU MODeL (UP Open University MOOCs)",
+      "slug": "upou-model",
+      "source": "https://model.upou.edu.ph/",
+      "access": "free_hosted_no_expiry",
+      "score": 10,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Complete free self-paced Philippine public university courses in digital literacy and media production"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "Free self-paced MOOC enrollment using Open Educational Resources; confirm per-course e-certificate criteria on the course page."
+        },
+        {
+          "label": "Accessibility",
+          "value": 2,
+          "evidence": "Phone access documented."
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 0,
+          "evidence": "unknown"
+        },
+        {
+          "label": "Learning value",
+          "value": 1,
+          "evidence": "Learning material listed."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 1,
+          "evidence": "Publisher learning material linked."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-20T05:40:15.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Write the Docs Documentation Guide",
       "slug": "write-the-docs-guide",
       "source": "https://www.writethedocs.org/guide",
@@ -4709,7 +4827,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:46.476Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -5092,7 +5210,7 @@
         {
           "label": "Actual cost",
           "value": 1,
-          "evidence": "Free via OpenCourseWare (CC BY-NC-SA 4.0); optional paid edX verified certificate."
+          "evidence": "Free OpenCourseWare lessons and free CS50 certificate path; optional edX Verified Certificate is paid."
         },
         {
           "label": "Accessibility",
@@ -5122,7 +5240,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:24.778Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -5299,7 +5417,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:25.133Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -5417,7 +5535,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:28.460Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -6479,7 +6597,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:35.616Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -7143,6 +7261,65 @@
       ]
     },
     {
+      "title": "OpenRefine",
+      "slug": "openrefine",
+      "source": "https://github.com/OpenRefine/OpenRefine",
+      "access": "osi_open_source",
+      "score": 9,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Clean messy client CSV/Excel exports locally with reproducible JSON operation history"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "No software fee; runs locally on desktop browser UI via localhost."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "desktop_installer"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 2,
+          "evidence": "allowed"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-20T05:40:15.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "pgvector",
       "slug": "pgvector",
       "source": "https://github.com/pgvector/pgvector",
@@ -7556,6 +7733,65 @@
       ]
     },
     {
+      "title": "Subtitle Edit",
+      "slug": "subtitle-edit",
+      "source": "https://github.com/SubtitleEdit/subtitleedit",
+      "access": "osi_open_source",
+      "score": 9,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Generate and sync SRT/VTT captions offline without watermarks"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "No software fee; runs on local PC hardware (CPU supported, GPU optional for faster Whisper inference)."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "desktop_installer"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 2,
+          "evidence": "allowed"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-20T05:40:15.000Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
       "title": "Supabase",
       "slug": "supabase",
       "source": "https://github.com/supabase/supabase",
@@ -7601,6 +7837,65 @@
           "label": "Recency",
           "value": 2,
           "evidence": "2026-11-28T03:16:41.345Z"
+        },
+        {
+          "label": "Reproducibility",
+          "value": 0,
+          "evidence": "Independent result unconfirmed."
+        },
+        {
+          "label": "Advantage over a paid alternative",
+          "value": 0,
+          "evidence": "No controlled comparison for this individual resource."
+        }
+      ]
+    },
+    {
+      "title": "Tesseract OCR",
+      "slug": "tesseract-ocr",
+      "source": "https://github.com/tesseract-ocr/tesseract",
+      "access": "osi_open_source",
+      "score": 9,
+      "factors": [
+        {
+          "label": "Practical usefulness",
+          "value": 1,
+          "evidence": "Extract text from scanned PDFs and receipts locally without uploading confidential client files"
+        },
+        {
+          "label": "Actual cost",
+          "value": 2,
+          "evidence": "No software fee; runs locally on user hardware."
+        },
+        {
+          "label": "Accessibility",
+          "value": 1,
+          "evidence": "local_cli"
+        },
+        {
+          "label": "Reliability",
+          "value": 1,
+          "evidence": "Source evidence on record. See verification history."
+        },
+        {
+          "label": "Commercial applicability",
+          "value": 2,
+          "evidence": "allowed"
+        },
+        {
+          "label": "Learning value",
+          "value": 0,
+          "evidence": "No worked lesson evidenced here."
+        },
+        {
+          "label": "Documentation quality",
+          "value": 0,
+          "evidence": "Instructions unassessed."
+        },
+        {
+          "label": "Recency",
+          "value": 2,
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -7836,7 +8131,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:37.431Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -9311,7 +9606,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T14:28:20.596Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -9783,7 +10078,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-29T09:33:31.404Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -9930,7 +10225,7 @@
         {
           "label": "Actual cost",
           "value": 1,
-          "evidence": "Free tier non-commercial only with attribution; Starter+ plans add commercial license."
+          "evidence": "Free tier is strictly non-commercial with attribution; commercial voiceovers require Starter+ paid subscription."
         },
         {
           "label": "Accessibility",
@@ -9960,7 +10255,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-29T09:31:15.183Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -10137,7 +10432,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:28.176Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -15742,7 +16037,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-28T03:16:28.160Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -15771,7 +16066,7 @@
         {
           "label": "Actual cost",
           "value": 1,
-          "evidence": "Free up to 10,000 Neurons/day; $0.011 per 1,000 Neurons on Paid."
+          "evidence": "Free up to 10,000 Neurons/day; Paid Workers AI billed at $0.011 per 1,000 Neurons."
         },
         {
           "label": "Accessibility",
@@ -15801,7 +16096,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-29T06:30:00.000Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -16096,7 +16391,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-29T06:30:00.000Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",
@@ -16172,7 +16467,7 @@
     {
       "title": "OpenRouter — free model variants (:free)",
       "slug": "openrouter-free-models",
-      "source": "https://openrouter.ai/docs/api-reference/limits",
+      "source": "https://openrouter.ai/docs/api_reference/limits",
       "access": "free_tier_limited",
       "score": 6,
       "factors": [
@@ -16214,7 +16509,7 @@
         {
           "label": "Recency",
           "value": 2,
-          "evidence": "2026-11-29T06:30:00.000Z"
+          "evidence": "2026-12-20T05:40:15.000Z"
         },
         {
           "label": "Reproducibility",

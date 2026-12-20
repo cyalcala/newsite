@@ -1,0 +1,114 @@
+{
+  "stable_id": "github:excalidraw/excalidraw",
+  "slug": "excalidraw",
+  "title": "Excalidraw",
+  "summary": "MIT-licensed browser-local hand-drawn diagram and wireframe whiteboard with zero signup, no watermark, and direct PNG/SVG export.",
+  "canonical_url": "https://github.com/excalidraw/excalidraw",
+  "source_id": "github_api",
+  "contributor": {
+    "name": "excalidraw",
+    "url": "https://github.com/excalidraw"
+  },
+  "resource_type": "tool",
+  "journeys": [
+    "create",
+    "build",
+    "earn"
+  ],
+  "categories": [
+    "design",
+    "productivity"
+  ],
+  "tags": [
+    "diagrams",
+    "whiteboard",
+    "wireframes",
+    "svg",
+    "png",
+    "no-signup",
+    "mit",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Sketch system architectures, client workflows, and slide visuals locally in the browser",
+    "Export clean transparent PNG or SVG diagrams without watermarks or sign-in"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "creators",
+    "developers",
+    "freelancers",
+    "students"
+  ],
+  "access": {
+    "class": "osi_open_source",
+    "limits": "Core open-source browser whiteboard at excalidraw.com is free with no account; optional hosted Excalidraw+ workspace is paid.",
+    "registration_required": false,
+    "account_required": false,
+    "cost_notes": "Free in browser or self-hosted under MIT; paid Excalidraw+ adds cloud teams/folders.",
+    "region": "Global (browser-local and open-source)",
+    "free_portion": "Unlimited local canvas editing and PNG/SVG/.excalidraw export without login.",
+    "upsell": "Optional Excalidraw+ hosted cloud workspace.",
+    "evidence_url": "https://github.com/excalidraw/excalidraw/blob/master/LICENSE"
+  },
+  "license": {
+    "spdx": "MIT",
+    "code": "MIT",
+    "weights": null,
+    "content": null,
+    "commercial_use": "allowed",
+    "evidence_url": "https://github.com/excalidraw/excalidraw/blob/master/LICENSE"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios",
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "hardware": "Any modern phone or laptop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-12-20T05:40:15.000Z",
+    "evidence_urls": [
+      "https://github.com/excalidraw/excalidraw",
+      "https://github.com/excalidraw/excalidraw/blob/master/LICENSE"
+    ]
+  },
+  "first_discovered_at": "2026-12-20T05:40:15.000Z",
+  "upstream_updated_at": "2026-12-19T14:43:49Z",
+  "first_published_at": "2026-12-20T05:40:15.000Z",
+  "updated_at": "2026-12-20T05:40:15.000Z",
+  "metrics": {
+    "github_stars": 137698,
+    "forks": 16682,
+    "archived": false,
+    "last_push_at": "2026-12-19T14:43:49Z"
+  },
+  "rank": {
+    "score": 90,
+    "reasons": [
+      "Verified MIT license via GitHub API (2026-12-20)",
+      "Browser-local diagramming with zero signup and clean PNG/SVG export",
+      "Reconciled from Exa useful-websites research backlog"
+    ]
+  },
+  "related": {
+    "kits": [
+      "ai-powered-va-workflow"
+    ],
+    "tracks": [],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

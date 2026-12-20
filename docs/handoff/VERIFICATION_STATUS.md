@@ -156,3 +156,22 @@ Reconciled on `feat/river-next` (PR #5 → `main`, `Refs #2`) after resolving th
 ## Release candidate · December 12, 2026
 
 After integrating the Firefox fixes from 6ffda78, 522 repository tests passed locally with zero skips, including independent Poppler checks. Both Firefox projects passed the eight focused tests covering Compass and Passport. See [release verification](ASTRA_FINALIZATION.md#release-candidate-update) for the CI distinction.
+
+
+## Candidate v19 Full Verification Matrix · December 20, 2026
+
+Verified on Linux x64 Ubuntu 24.04 (`Node v22.23.5`, `npm 12.2.2`, `poppler-utils` + `qpdf`, Playwright browsers at `/opt/ms-playwright`). Full 10-gate report in [release-acceptance-2026-12-20.md](../freebies/reports/release-acceptance-2026-12-20.md).
+
+| Check | Command | Result | Observed Details |
+|---|---|---|---|
+| Clean install & audit | `npm ci && npm audit --omit=dev` | **PASS** | 438 packages, **0 vulnerabilities** |
+| Build & static validate | `npm run build && npm run validate` | **PASS** | `ok: true`, 10 schemas, `282` active, `0` review overdue, `0` issues |
+| Scoped CSS lint | `npm run lint:css` | **PASS** | 0 errors, 0 warnings |
+| Unit / contract / integration | `npm test` | **PASS** | **556/556 passed, 0 failed, 0 skipped** (incl. `qpdf`/`pdfinfo`, 20 safety regressions A–T, 6 offer decision fixtures, 27 dossiers + 8 path format compatibility, 15/15 primary portfolio byte-identity) |
+| Jev offline transport | `npm run test:jev:offline` | **PASS** | **8/8 passed** (0 external API calls) |
+| Search benchmark (64 queries) | `node scripts/eval-search-benchmark.mjs` | **PASS** | Holdout: **17/18 (94.4%)** top-3, **3/3 (100%)** abstention, **0** hard-constraint violations; 1× p95 `8.05 ms`, 10× p95 `49.8 ms` |
+| 10 real hands-on tasks | `PLAYWRIGHT_BROWSERS_PATH=/opt/ms-playwright node scripts/run-hands-on-tests.mjs` | **PASS** | **10/10 passed** (incl. SRT/VTT, 3-page PDF + `qpdf`/`pdfinfo`, RGBA 1080px PNG, WAV DSP, CSV sanitization, Passport SHA-256 tamper rejection, 360px returning-freelancer journey) |
+| Competitor / usability benchmark | `PLAYWRIGHT_BROWSERS_PATH=/opt/ms-playwright node scripts/benchmark-competitors.mjs` | **PASS (Lab)** | River: **9/9** answerable ≤60s (`1,020 ms` median), **1/1** abstention; Future Tools reachable; Toolify/TAAFT/OpenAlternative `BLOCKED` (HTTP 403) |
+| Playwright 6-browser matrix | `PLAYWRIGHT_BROWSERS_PATH=/opt/ms-playwright npx playwright test ...` | **PASS** | **336/336 passed** across all 6 browsers (`chromium`, `firefox`, `webkit` × desktop + mobile) on modified-surface specs (6 expected SW skips) + **329/329** across all 19 specs on Chromium desktop/mobile after Signal stat fix |
+| Lighthouse CI (idle CPU) | `CHROME_PATH=/opt/ms-playwright/chromium-1255/chrome-linux64/chrome npm run lighthouse` | **PASS** | **30/30 runs passed** across 10 routes; Perf `0.98–1.00`, A11y `1.00`, BP `1.00`, SEO `1.00`, LCP `910–2,424 ms`, CLS `0.0000–0.0768`, `fetched_dossiers: false` |
+| Formal proofs (Lean 4 / TLC) | `formal/check-lean.sh`, `formal/check-tla.sh` | **NOT RUN** | `lean`/`lake`/`tlc` not installed on VM; `compass-score.mjs` & publish gateway contracts unchanged |

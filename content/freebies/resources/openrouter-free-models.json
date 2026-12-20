@@ -3,7 +3,7 @@
   "slug": "openrouter-free-models",
   "title": "OpenRouter — free model variants (:free)",
   "summary": "OpenRouter lists models whose ID ends in ':free'. Docs state 20 requests per minute and 50 or 1,000 requests per day depending on credits ever purchased. On 2026-11-29 the public models API listed 10 ':free' IDs, while the pricing page said '25+ free models'; check the live list.",
-  "canonical_url": "https://openrouter.ai/docs/api-reference/limits",
+  "canonical_url": "https://openrouter.ai/docs/api_reference/limits",
   "source_id": "openrouter",
   "contributor": {
     "name": "OpenRouter",
@@ -42,7 +42,7 @@
     "region": null,
     "free_portion": "Models whose ID ends in :free.",
     "upsell": "Paid models and higher limits by purchasing credits.",
-    "evidence_url": "https://openrouter.ai/docs/api-reference/limits"
+    "evidence_url": "https://openrouter.ai/docs/api_reference/limits"
   },
   "license": {
     "spdx": null,
@@ -64,9 +64,9 @@
   "event": null,
   "verification": {
     "level": "source_verified",
-    "last_verified_at": "2026-11-29T06:30:00.000Z",
+    "last_verified_at": "2026-12-20T05:40:15.000Z",
     "evidence_urls": [
-      "https://openrouter.ai/docs/api-reference/limits",
+      "https://openrouter.ai/docs/api_reference/limits",
       "https://openrouter.ai/pricing",
       "https://openrouter.ai/api/v1/models"
     ]
@@ -74,7 +74,7 @@
   "first_discovered_at": "2026-11-29T06:30:00.000Z",
   "upstream_updated_at": null,
   "first_published_at": "2026-11-29T06:30:00.000Z",
-  "updated_at": "2026-11-29T06:30:00.000Z",
+  "updated_at": "2026-12-20T05:40:15.000Z",
   "metrics": null,
   "rank": {
     "score": 83,

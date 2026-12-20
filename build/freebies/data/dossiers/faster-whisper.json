@@ -1,0 +1,41 @@
+{
+  "slug": "faster-whisper",
+  "stable_id": "github:SYSTRAN/faster-whisper",
+  "task_family": "Video & Subtitles",
+  "action_verb": "Download from source",
+  "concrete_output": "Batch-transcribed SRT captions and JSON word timestamps via Python CTranslate2 up to 4x faster than vanilla Whisper.",
+  "ideal_user": "Technical VAs, podcasters, and automation builders processing multiple long interviews offline on CPU or modest GPUs.",
+  "reason_to_skip": "Skip if you do not want to install Python 3.9+ and pip packages.",
+  "free_path": "Run pip install faster-whisper, load WhisperModel('small', device='cpu', compute_type='int8'), enable vad_filter=True, and write segments directly to .srt.",
+  "prerequisites": "Python 3.9+, ~600 MB disk for int8 CTranslate2 model.",
+  "first_paid_boundary": "None (MIT open-source Python library).",
+  "meaningful_unknowns": "Exact real-time factor depends on laptop CPU generation (AVX2 support speeds up int8 significantly).",
+  "steps": [
+    "Create a Python virtual environment and run pip install faster-whisper.",
+    "Initialize WhisperModel('small', device='cpu', compute_type='int8').",
+    "Call model.transcribe('meeting.wav', vad_filter=True, beam_size=5).",
+    "Format each returned segment's start, end, and text into standard SRT blocks.",
+    "Verify timestamps and line lengths with River's Caption Validator before sending to your client."
+  ],
+  "sample_input": "45-minute podcast episode WAV with intro music and two speakers.",
+  "expected_output_format": "Standard .srt file or JSON array of segment timestamps.",
+  "quality_check": "Check that vad_filter=True prevented phantom captions during intro music and spot-check 3 timestamps (start, middle, end).",
+  "failure_modes": [
+    {
+      "mode": "Out-of-memory error when loading large-v3 on an 8 GB RAM laptop.",
+      "recovery": "Switch to compute_type='int8' with the 'small' or 'medium' model."
+    },
+    {
+      "mode": "Missing cuDNN/CUDA libraries when GPU auto-detect triggers.",
+      "recovery": "Explicitly set device='cpu' and compute_type='int8' to bypass CUDA dependencies."
+    }
+  ],
+  "competing_alternative_slug": "whisper-cpp",
+  "alternative_tradeoff": "whisper.cpp needs zero Python runtime, whereas faster-whisper offers built-in Silero VAD filtering and easy Python batch scripting.",
+  "rights_and_privacy_note": "MIT license permits commercial use. After initial model download, all client audio stays offline on device.",
+  "sources": [
+    "https://github.com/SYSTRAN/faster-whisper"
+  ],
+  "evidence_date": "2026-12-20",
+  "untested_steps": "Python pip install and CTranslate2 model download not executed in sandbox; GitHub metadata verified 2026-12-20."
+}

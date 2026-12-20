@@ -71,3 +71,11 @@ PR #5 now targets `main` directly (including PR #3) with all local formal, 6-bro
 ## Release candidate · December 12, 2026
 
 The merge authorization applies only after successful mandatory checks on #5. The scoped production Worker, Pages deployment and scheduled publication controls are outside that authorization. A source rollback after a merge uses git revert -m 1 on the recorded merge SHA followed by normal validation and review.
+
+
+## Candidate v19 · December 20, 2026 (Local Verified — Not Yet Deployed Live)
+
+- **Live Production (unchanged):** `https://cyrusalcala.com/freebies/` still serves Worker `ai-freebies-river-static` version `f9ae1cce-7c07-43a6-9590-bd1b4a52d7df` (**catalog v15**, **262 active**, commit `d0efad4`). All River Next and v19 routes (`/tools/`, `/compass/`, `/signal/`, `/flow/`, `/guides/`, `/paths/`) return HTTP `404` live. FRAME / FORM (`cyrusalcala` Pages) remains independent and untouched.
+- **Local Candidate v19 Ready:** Verified locally with `scripts/prepare-river-route.cjs` dry rehearsal (4 scoped route patterns only, `_headers` fixed with `! Cache-Control` detach so `/freebies/data/version.json` sends a single `public, max-age=60, must-revalidate` header).
+- **Exact Manifest & Rollback Runbook:** Recorded in [release-manifest-2026-12-20.json](../freebies/release-manifest-2026-12-20.json) and [operating-routine.md](../freebies/operating-routine.md). Rollback target is `f9ae1cce-7c07-43a6-9590-bd1b4a52d7df` (subject to Scenario M expiry/takedown guard before rolling back).
+- **Unattended Production Cron:** Remains **disabled** (`RIVER_PUBLISH_ENABLED="false"`, `.github/workflows/freebies-cadence.yml` defaults to manual `workflow_dispatch` + `draft_review` mode) until explicitly authorized and observed in production.

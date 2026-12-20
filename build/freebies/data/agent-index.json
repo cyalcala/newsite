@@ -2,12 +2,14 @@
   "schema_version": "1.0.0",
   "platform": "AI Freebies River",
   "base_url": "https://cyrusalcala.com/freebies/",
-  "catalog_version": 17,
-  "generated_at": "2026-12-04T08:09:26.672Z",
-  "last_success_at": "2026-12-04T08:09:26.094Z",
+  "catalog_version": 19,
+  "generated_at": "2026-12-20T05:47:19.133Z",
+  "last_success_at": "2026-12-20T05:47:17.549Z",
   "pipeline_status": "ok",
-  "active_count": 277,
-  "default_visible_count": 277,
+  "active_count": 282,
+  "default_visible_count": 282,
+  "decision_guides_count": 27,
+  "end_to_end_paths_count": 8,
   "endpoints": [
     {
       "path": "/freebies/llms.txt",
@@ -30,6 +32,21 @@
       "format": "application/json",
       "schema": "docs/freebies/schemas/catalog.snapshot.schema.json",
       "purpose": "Full active resource index with stable_ids, access, limits, license, effort bands, and rank"
+    },
+    {
+      "path": "/freebies/data/changes.json",
+      "format": "application/json",
+      "purpose": "Substantive free-tier restrictions, additions, fixes, and retirements with source evidence"
+    },
+    {
+      "path": "/freebies/data/paths.json",
+      "format": "application/json",
+      "purpose": "Curated end-to-end free workflows with formats, privacy transitions, and fallbacks"
+    },
+    {
+      "path": "/freebies/data/dependencies.json",
+      "format": "application/json",
+      "purpose": "Dependency map linking offers to tasks, kits, tracks, dossiers, paths, and fallbacks"
     },
     {
       "path": "/freebies/data/effort.json",

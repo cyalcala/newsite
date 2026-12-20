@@ -62,6 +62,7 @@
               <span class="river-badge river-badge-free">Open Source (OSI)</span>
               <span class="river-badge river-badge-neutral">Repository</span>
               <span class="river-badge river-badge-ver">Editorially curated</span>
+              <span class="river-badge river-badge-info">Download from source</span>
             </div>
             <h1 id="river-detail-heading">llama.cpp</h1>
             <p class="river-detail-contrib">Original contributor: <a href="https://github.com/ggml-org" target="_blank" rel="noopener noreferrer">ggml-org ↗</a></p>
@@ -74,9 +75,11 @@
 
         <div class="river-detail-actions">
           <a class="river-btn river-btn-primary" href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
+          <a class="river-btn river-btn-secondary" href="#river-dossier-heading">Read guide</a>
           <button type="button" class="river-btn river-btn-secondary" data-save-id="github:ggml-org/llama.cpp" data-save-slug="llama-cpp" data-save-title="llama.cpp" aria-pressed="false">Save</button>
           <button type="button" class="river-btn river-btn-secondary" data-copy-text="https://github.com/ggml-org/llama.cpp" data-copy-label="Upstream address copied to clipboard.">Copy upstream address</button>
           <button type="button" class="river-btn river-btn-secondary" data-share-url="https://cyrusalcala.com/freebies/r/llama-cpp/" data-share-title="llama.cpp">Share</button>
+          <a class="river-btn river-btn-ghost" href="/freebies/about/?item=llama-cpp&amp;reason=paywall#corrections">Report issue</a>
           <span class="river-share-status" data-river-share-status aria-live="polite"></span>
         </div>
 
@@ -90,8 +93,8 @@
             <div><dt>Limits</dt><dd>Free source code; local or cloud compute costs apply.</dd></div>
             <div><dt>Cost notes</dt><dd>No software fee; user provides local hardware or cloud runtime.</dd></div>
             <div><dt>Upsell / paid tier</dt><dd>Unknown</dd></div>
-            <div><dt>Region</dt><dd>Unknown</dd></div>
-            <div><dt>Last verified</dt><dd><time datetime="2026-11-28">Nov 28, 2026</time></dd></div>
+            <div><dt>Region</dt><dd>Global (local open-source software)</dd></div>
+            <div><dt>Last verified</dt><dd><time datetime="2026-12-20">Dec 20, 2026</time></dd></div>
           </dl>
         </div>
 
@@ -99,6 +102,107 @@
       </div>
     </div>
   </section>
+
+  <section class="river-offer-section" aria-label="Structured offer evidence">
+    <div class="river-container">
+      <div class="river-detail-panel river-offer-panel">
+        <h3>Structured Free-Tier &amp; Offer Evidence</h3>
+        <p class="river-muted-text">Tri-state scoped claims (verified / negated / unknown). Unknown cells are never guessed or inferred.</p>
+        <div class="river-table-scroll">
+          <table class="river-offer-table">
+            <thead>
+              <tr>
+                <th scope="col">Plan &amp; Region</th>
+                <th scope="col">Allowance</th>
+                <th scope="col">No watermark</th>
+                <th scope="col">No card</th>
+                <th scope="col">Commercial client use</th>
+                <th scope="col">Offline / local</th>
+                <th scope="col">Data stays local</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Open Source Local Engine (MIT)</strong><br><small>Region: Global</small></td>
+                <td>Unlimited local (hardware-bound)</td>
+                <td><span>Verified watermark-free</span></td>
+                <td><span>No card required</span></td>
+                <td><span>Allowed</span></td>
+                <td><span>Offline capable</span></td>
+                <td><span>0 bytes uploaded</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="river-offer-paywall"><strong>Zero-payment output:</strong> Lightweight C/C++ GGUF LLM runtime with low memory overhead for running 3B–7B models on 8 GB RAM CPUs without a GPU.</p>
+        <p class="river-offer-paywall"><strong>First paid boundary:</strong> None documented on this free offer</p>
+        <details class="river-offer-assertions"><summary>Dated claim assertions (1)</summary><ul><li><strong>works_without_gpu:</strong> true (CPU GGUF inference on 8 GB RAM) — checked <time datetime="2026-12-20">Dec 20, 2026</time> via github_api · <a href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noopener noreferrer">Source ↗</a></li></ul></details>
+      </div>
+    </div>
+  </section>
+<section class="river-detail-dossier" aria-labelledby="river-dossier-heading">
+      <div class="river-container">
+        <p class="river-kicker">Decision-Ready Guide · Coding &amp; Local Models</p>
+        <h2 id="river-dossier-heading">Practical Decision Guide: llama.cpp</h2>
+        <div class="river-detail-two-col">
+          <div class="river-detail-panel">
+            <h3>1. Fit, Output &amp; When to Skip</h3>
+            <dl class="river-dl-grid">
+              <div><dt>Concrete output</dt><dd>Ultra-lean C++ local LLM CLI or localhost web server running GGUF models on older 8 GB RAM CPUs without a GPU.</dd></div>
+              <div><dt>Ideal user</dt><dd>Developers and tinkerers squeezing maximum speed and memory efficiency out of older laptops.</dd></div>
+              <div><dt>Reason to skip</dt><dd>Skip if you want one-command model management (use Ollama instead).</dd></div>
+              <div><dt>Recommended action</dt><dd>Download from source</dd></div>
+            </dl>
+          </div>
+          <div class="river-detail-panel">
+            <h3>2. Free Path, Limits &amp; Unknowns</h3>
+            <dl class="river-dl-grid">
+              <div><dt>Exact free path</dt><dd>Download a prebuilt release binary from github.com/ggml-org/llama.cpp/releases, grab a Q4_K_M GGUF model, and start llama-server -m model.gguf --ctx-size 4096.</dd></div>
+              <div><dt>Prerequisites</dt><dd>Linux, macOS, or Windows with 8 GB RAM.</dd></div>
+              <div><dt>First paid boundary</dt><dd>None (MIT open-source engine).</dd></div>
+              <div><dt>Meaningful unknowns</dt><dd>Tokens/sec depends strongly on laptop RAM bandwidth and AVX2/NEON instructions.</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="river-detail-two-col river-dossier-spacer">
+          <div class="river-detail-panel">
+            <h3>3. Step-by-Step Workflow &amp; Sample Input</h3>
+            <p class="river-dossier-sample"><strong>Public sample input:</strong> Short structured brief requesting a 5-bullet checklist from local notes.</p>
+            <ol class="river-dossier-steps"><li>Download the prebuilt release archive matching your OS/CPU from github.com/ggml-org/llama.cpp/releases.</li><li>Download a 3B Q4_K_M Apache-2.0 GGUF file (~2 GB).</li><li>Launch llama-server -m model.gguf --host 127.0.0.1 --port 8080 --ctx-size 4096.</li><li>Open http://127.0.0.1:8080 in your browser for local zero-upload prompting.</li></ol>
+          </div>
+          <div class="river-detail-panel">
+            <h3>4. Expected Output &amp; Verification Check</h3>
+            <dl class="river-dl-grid">
+              <div><dt>Expected output format</dt><dd>Local web UI chat or JSON API output.</dd></div>
+              <div><dt>Quality check</dt><dd>Confirm server binds strictly to 127.0.0.1 (never 0.0.0.0 on public Wi-Fi) and verify output accuracy.</dd></div>
+            </dl>
+            <h3>5. Likely Failure Modes &amp; Recovery</h3>
+            <ul class="river-dossier-failures"><li><strong>High context length (--ctx-size 32768) exhausts 8 GB RAM.</strong><br><span>Recovery: Cap --ctx-size at 4096 or 8192 and use Q4_K_M quantization.</span></li><li><strong>Old repository link github.com/ggerganov/llama.cpp bookmarked.</strong><br><span>Recovery: Use the current official canonical org github.com/ggml-org/llama.cpp (history preserved in River).</span></li></ul>
+          </div>
+        </div>
+
+        <div class="river-detail-two-col river-dossier-spacer">
+          <div class="river-detail-panel">
+            <h3>6. Rights, Privacy &amp; Dated Evidence</h3>
+            <p>MIT license; 100% offline. Bind only to 127.0.0.1.</p>
+            <p class="river-muted-text"><strong>Evidence checked:</strong> <time datetime="2026-12-20">2026-12-20</time></p>
+            <p class="river-muted-text"><strong>Untested boundaries:</strong> GGUF inference benchmark not executed in sandbox; GitHub metadata verified 2026-12-20.</p>
+            <ul><li><a href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noopener noreferrer">https://github.com/ggml-org/llama.cpp ↗</a></li></ul>
+          </div>
+          <div class="river-detail-panel">
+            <h3>7. Next Actions &amp; Competing Alternative</h3>
+            <p><strong>Competing alternative:</strong> <a href="/freebies/r/ollama/">Ollama</a> — Ollama simplifies model pulling and desktop UX; llama.cpp gives lower memory overhead and direct GGUF control.</p>
+
+            <div class="river-detail-actions">
+              <a class="river-btn river-btn-secondary" href="/freebies/compass/">Compare in Compass</a>
+              <a class="river-btn river-btn-secondary" href="/freebies/paths/">End-to-End Paths</a>
+              <a class="river-btn river-btn-ghost" href="/freebies/about/?item=llama-cpp&amp;reason=paywall#corrections">Report paywall or issue</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
   <section class="river-detail-explore" aria-labelledby="river-explore-level-heading">
     <div class="river-container">
@@ -117,7 +221,7 @@
           <ul><li>Run quantized LLMs on CPU-only machines</li><li>Embed lightweight local inference servers</li></ul>
           <details><summary>Usefulness evidence · 9/20 points documented</summary>
           <p>Each factor earns up to two points for documented evidence. A zero means an advantage has yet to be established. This is an editorial evidence score.</p>
-          <dl><dt>Practical usefulness · 1/2</dt><dd>Run quantized LLMs on CPU-only machines</dd><dt>Actual cost · 2/2</dt><dd>No software fee; user provides local hardware or cloud runtime.</dd><dt>Accessibility · 1/2</dt><dd>local_cli</dd><dt>Reliability · 1/2</dt><dd>Source evidence on record. See verification history.</dd><dt>Commercial applicability · 2/2</dt><dd>allowed</dd><dt>Learning value · 0/2</dt><dd>No worked lesson evidenced here.</dd><dt>Documentation quality · 0/2</dt><dd>Instructions unassessed.</dd><dt>Recency · 2/2</dt><dd>2026-11-28T03:16:35.616Z</dd><dt>Reproducibility · 0/2</dt><dd>Independent result unconfirmed.</dd><dt>Advantage over a paid alternative · 0/2</dt><dd>No controlled comparison for this individual resource.</dd></dl></details>
+          <dl><dt>Practical usefulness · 1/2</dt><dd>Run quantized LLMs on CPU-only machines</dd><dt>Actual cost · 2/2</dt><dd>No software fee; user provides local hardware or cloud runtime.</dd><dt>Accessibility · 1/2</dt><dd>local_cli</dd><dt>Reliability · 1/2</dt><dd>Source evidence on record. See verification history.</dd><dt>Commercial applicability · 2/2</dt><dd>allowed</dd><dt>Learning value · 0/2</dt><dd>No worked lesson evidenced here.</dd><dt>Documentation quality · 0/2</dt><dd>Instructions unassessed.</dd><dt>Recency · 2/2</dt><dd>2026-12-20T05:40:15.000Z</dd><dt>Reproducibility · 0/2</dt><dd>Independent result unconfirmed.</dd><dt>Advantage over a paid alternative · 0/2</dt><dd>No controlled comparison for this individual resource.</dd></dl></details>
         </div>
 
         <div class="river-detail-panel">
@@ -131,10 +235,10 @@
           </dl>
           <h3>Repository &amp; maintenance</h3>
           <dl class="river-dl-grid">
-  <div><dt>GitHub stars</dt><dd>136,459</dd></div>
-  <div><dt>Forks</dt><dd>26,190</dd></div>
+  <div><dt>GitHub stars</dt><dd>139,915</dd></div>
+  <div><dt>Forks</dt><dd>27,460</dd></div>
   <div><dt>Archived</dt><dd>No</dd></div>
-  <div><dt>Last push</dt><dd><time datetime="2026-11-28">Nov 28, 2026</time></dd></div>
+  <div><dt>Last push</dt><dd><time datetime="2026-12-20">Dec 20, 2026</time></dd></div>
 
 </dl>
         </div>
@@ -168,9 +272,9 @@
           <dl class="river-dl-grid">
             <div><dt>Verification level</dt><dd>Editorially curated</dd></div>
             <div><dt>First discovered</dt><dd><time datetime="2026-11-28">Nov 28, 2026</time></dd></div>
-            <div><dt>Upstream updated</dt><dd><time datetime="2026-11-28">Nov 28, 2026</time></dd></div>
+            <div><dt>Upstream updated</dt><dd><time datetime="2026-12-20">Dec 20, 2026</time></dd></div>
             <div><dt>First published</dt><dd><time datetime="2026-11-28">Nov 28, 2026</time></dd></div>
-            <div><dt>Record updated</dt><dd><time datetime="2026-11-28">Nov 28, 2026</time></dd></div>
+            <div><dt>Record updated</dt><dd><time datetime="2026-12-20">Dec 20, 2026</time></dd></div>
             <div><dt>Stable ID</dt><dd><code>github:ggml-org/llama.cpp</code></dd></div>
           </dl>
           <h4>Verification evidence</h4>

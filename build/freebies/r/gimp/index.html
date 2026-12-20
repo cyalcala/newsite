@@ -62,6 +62,7 @@
               <span class="river-badge river-badge-free">Open Source (OSI)</span>
               <span class="river-badge river-badge-neutral">Tool</span>
               <span class="river-badge river-badge-ver">Source verified</span>
+              <span class="river-badge river-badge-info">Download from source</span>
             </div>
             <h1 id="river-detail-heading">GIMP</h1>
             <p class="river-detail-contrib">Original contributor: <a href="https://www.gimp.org/" target="_blank" rel="noopener noreferrer">The GIMP Team ↗</a></p>
@@ -74,9 +75,11 @@
 
         <div class="river-detail-actions">
           <a class="river-btn river-btn-primary" href="https://www.gimp.org/" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
+          <a class="river-btn river-btn-secondary" href="#river-dossier-heading">Read guide</a>
           <button type="button" class="river-btn river-btn-secondary" data-save-id="curated:gimp" data-save-slug="gimp" data-save-title="GIMP" aria-pressed="false">Save</button>
           <button type="button" class="river-btn river-btn-secondary" data-copy-text="https://www.gimp.org/" data-copy-label="Upstream address copied to clipboard.">Copy upstream address</button>
           <button type="button" class="river-btn river-btn-secondary" data-share-url="https://cyrusalcala.com/freebies/r/gimp/" data-share-title="GIMP">Share</button>
+          <a class="river-btn river-btn-ghost" href="/freebies/about/?item=gimp&amp;reason=paywall#corrections">Report issue</a>
           <span class="river-share-status" data-river-share-status aria-live="polite"></span>
         </div>
 
@@ -99,6 +102,107 @@
       </div>
     </div>
   </section>
+
+  <section class="river-offer-section" aria-label="Structured offer evidence">
+    <div class="river-container">
+      <div class="river-detail-panel river-offer-panel">
+        <h3>Structured Free-Tier &amp; Offer Evidence</h3>
+        <p class="river-muted-text">Tri-state scoped claims (verified / negated / unknown). Unknown cells are never guessed or inferred.</p>
+        <div class="river-table-scroll">
+          <table class="river-offer-table">
+            <thead>
+              <tr>
+                <th scope="col">Plan &amp; Region</th>
+                <th scope="col">Allowance</th>
+                <th scope="col">No watermark</th>
+                <th scope="col">No card</th>
+                <th scope="col">Commercial client use</th>
+                <th scope="col">Offline / local</th>
+                <th scope="col">Data stays local</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Open Source Desktop (GPL-3.0)</strong><br><small>Region: Global</small></td>
+                <td>Unlimited local (hardware-bound)</td>
+                <td><span>Verified watermark-free</span></td>
+                <td><span>No card required</span></td>
+                <td><span>Allowed</span></td>
+                <td><span>Offline capable</span></td>
+                <td><span>0 bytes uploaded</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="river-offer-paywall"><strong>Zero-payment output:</strong> Retouch product photos, cut out transparent PNG backgrounds locally, and build social posters offline with zero watermark.</p>
+        <p class="river-offer-paywall"><strong>First paid boundary:</strong> None documented on this free offer</p>
+        <details class="river-offer-assertions"><summary>Dated claim assertions (1)</summary><ul><li><strong>no_watermark:</strong> true (Local transparent PNG export) — checked <time datetime="2026-11-28">Nov 28, 2026</time> via license_file_read · <a href="https://www.gimp.org/about/COPYING" target="_blank" rel="noopener noreferrer">Source ↗</a></li></ul></details>
+      </div>
+    </div>
+  </section>
+<section class="river-detail-dossier" aria-labelledby="river-dossier-heading">
+      <div class="river-container">
+        <p class="river-kicker">Decision-Ready Guide · Image &amp; Design</p>
+        <h2 id="river-dossier-heading">Practical Decision Guide: GIMP</h2>
+        <div class="river-detail-two-col">
+          <div class="river-detail-panel">
+            <h3>1. Fit, Output &amp; When to Skip</h3>
+            <dl class="river-dl-grid">
+              <div><dt>Concrete output</dt><dd>Retouched product photo with clean alpha-channel transparent PNG background exported completely offline.</dd></div>
+              <div><dt>Ideal user</dt><dd>E-commerce sellers and freelancers on laptops who refuse to upload client product photos to cloud background removers.</dd></div>
+              <div><dt>Reason to skip</dt><dd>Skip if you need mobile browser editing (use Photopea) or one-click AI masking.</dd></div>
+              <div><dt>Recommended action</dt><dd>Download from source</dd></div>
+            </dl>
+          </div>
+          <div class="river-detail-panel">
+            <h3>2. Free Path, Limits &amp; Unknowns</h3>
+            <dl class="river-dl-grid">
+              <div><dt>Exact free path</dt><dd>Install GIMP (GPL-3.0), add an alpha channel to your product layer, isolate the foreground with Foreground Select or Paths tool, invert &amp; clear background, and Export As PNG.</dd></div>
+              <div><dt>Prerequisites</dt><dd>Linux, macOS, or Windows PC (~300 MB installer).</dd></div>
+              <div><dt>First paid boundary</dt><dd>None (GPL-3.0 open-source desktop software).</dd></div>
+              <div><dt>Meaningful unknowns</dt><dd>Manual masking takes 3–8 minutes per complex fine-edge photo compared to AI cutout tools.</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="river-detail-two-col river-dossier-spacer">
+          <div class="river-detail-panel">
+            <h3>3. Step-by-Step Workflow &amp; Sample Input</h3>
+            <p class="river-dossier-sample"><strong>Public sample input:</strong> High-resolution product photo (1600x1600) with plain desk background.</p>
+            <ol class="river-dossier-steps"><li>Open your product photo and click Layer -&gt; Transparency -&gt; Add Alpha Channel.</li><li>Use Fuzzy Select (uniform background) or Foreground Select / Paths tool (complex edges) to trace the product.</li><li>Apply Select -&gt; Feather (1–2 px), then Select -&gt; Invert and press Delete to reveal checkerboard transparency.</li><li>Crop to content (Image -&gt; Crop to Content) and resize if needed.</li><li>Click File -&gt; Export As -&gt; product-cutout.png and verify alpha transparency.</li></ol>
+          </div>
+          <div class="river-detail-panel">
+            <h3>4. Expected Output &amp; Verification Check</h3>
+            <dl class="river-dl-grid">
+              <div><dt>Expected output format</dt><dd>RGBA .png with true alpha channel and zero watermark.</dd></div>
+              <div><dt>Quality check</dt><dd>Inspect alpha channel and edge halo on a contrasting dark canvas, and verify final pixel dimensions.</dd></div>
+            </dl>
+            <h3>5. Likely Failure Modes &amp; Recovery</h3>
+            <ul class="river-dossier-failures"><li><strong>Deleting background fills with white instead of transparent.</strong><br><span>Recovery: Click Layer -&gt; Transparency -&gt; Add Alpha Channel BEFORE pressing Delete.</span></li><li><strong>Saving creates .xcf instead of .png.</strong><br><span>Recovery: Use File -&gt; Export As (Ctrl+Shift+E) for PNG/JPG; Save is for layered .xcf projects.</span></li></ul>
+          </div>
+        </div>
+
+        <div class="river-detail-two-col river-dossier-spacer">
+          <div class="river-detail-panel">
+            <h3>6. Rights, Privacy &amp; Dated Evidence</h3>
+            <p>GPL-3.0 offline editor; client commercial delivery permitted with zero upload.</p>
+            <p class="river-muted-text"><strong>Evidence checked:</strong> <time datetime="2026-11-28">2026-11-28</time></p>
+            <p class="river-muted-text"><strong>Untested boundaries:</strong> Desktop GUI not run in headless sandbox.</p>
+            <ul><li><a href="https://www.gimp.org/" target="_blank" rel="noopener noreferrer">https://www.gimp.org/ ↗</a></li><li><a href="https://www.gimp.org/about/COPYING" target="_blank" rel="noopener noreferrer">https://www.gimp.org/about/COPYING ↗</a></li></ul>
+          </div>
+          <div class="river-detail-panel">
+            <h3>7. Next Actions &amp; Competing Alternative</h3>
+            <p><strong>Competing alternative:</strong> <a href="/freebies/r/photopea/">Photopea</a> — Photopea works in-browser on Android with one-click Remove BG, while GIMP is 100% offline with confirmed commercial ownership and zero ads.</p>
+
+            <div class="river-detail-actions">
+              <a class="river-btn river-btn-secondary" href="/freebies/compass/">Compare in Compass</a>
+              <a class="river-btn river-btn-secondary" href="/freebies/paths/">End-to-End Paths</a>
+              <a class="river-btn river-btn-ghost" href="/freebies/about/?item=gimp&amp;reason=paywall#corrections">Report paywall or issue</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
   <section class="river-detail-explore" aria-labelledby="river-explore-level-heading">
     <div class="river-container">

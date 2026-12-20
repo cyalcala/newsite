@@ -39,8 +39,8 @@
     "limits": "OpenCourseWare lectures, notes, and problem sets are completely free; edX verified certificate is optional and paid.",
     "registration_required": false,
     "account_required": false,
-    "cost_notes": "Free via OpenCourseWare (CC BY-NC-SA 4.0); optional paid edX verified certificate.",
-    "region": null,
+    "cost_notes": "Free OpenCourseWare lessons and free CS50 certificate path; optional edX Verified Certificate is paid.",
+    "region": "Global (Harvard OpenCourseWare)",
     "free_portion": "Full 7-week video lectures, slides, source code, and assignments.",
     "upsell": "Optional paid edX verified certificate.",
     "evidence_url": "https://cs50.harvard.edu/ai/"
@@ -67,7 +67,7 @@
   "event": null,
   "verification": {
     "level": "editorially_curated",
-    "last_verified_at": "2026-11-28T03:16:24.778Z",
+    "last_verified_at": "2026-12-20T05:40:15.000Z",
     "evidence_urls": [
       "https://cs50.harvard.edu/ai/"
     ]
@@ -75,7 +75,7 @@
   "first_discovered_at": "2026-11-28T03:16:24.778Z",
   "upstream_updated_at": null,
   "first_published_at": "2026-11-28T03:16:24.778Z",
-  "updated_at": "2026-11-28T03:16:24.778Z",
+  "updated_at": "2026-12-20T05:40:15.000Z",
   "metrics": null,
   "rank": {
     "score": 96,

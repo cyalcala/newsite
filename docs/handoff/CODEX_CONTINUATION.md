@@ -74,3 +74,15 @@ Resume from feat/river-next-workspace and read the review ledger before editing.
 ## Release candidate · December 12, 2026
 
 Use [PR #5](https://github.com/cyalcala/newsite/pull/5) and its final checks as the source of merge status. PR #3 is fully contained in #5. Its earlier verification findings are historical.
+
+
+## Candidate v19 Checkpoint · December 20, 2026
+
+- **Resume from:** Working tree on `main` (base `8412656ac8494da4e235d9b9193800c0992d3b82`), catalog **v19** (`282` active, `27` decision guides, `41` offer profiles, `8` end-to-end paths, `10` substantive change events).
+- **Daily/Weekly/Emergency commands & release/rollback runbook:** See [docs/freebies/operating-routine.md](../freebies/operating-routine.md), [release-manifest-2026-12-20.json](../freebies/release-manifest-2026-12-20.json), and [release-acceptance-2026-12-20.md](../freebies/reports/release-acceptance-2026-12-20.md).
+- **Quick verification command:**
+  ```sh
+  npm run build && npm run validate && npm run lint:css && npm test && npm run test:jev:offline
+  git checkout -- docs/overhaul/qa/static-validation.json
+  ```
+- **Next owner-gated step:** Review candidate diff and release acceptance report; if approved for live release, run `CONFIG_PATH=$(node scripts/prepare-river-route.cjs) && npx wrangler deploy --config "$CONFIG_PATH"` with owner Cloudflare credentials, then verify with `npm run river:parity`.

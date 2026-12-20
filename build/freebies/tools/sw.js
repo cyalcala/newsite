@@ -4,7 +4,7 @@
 // never caches or reads user files (user data never travels through fetch at all).
 const scope = new URL(self.registration.scope);
 const prefix = 'river-tools-offline-v1-';
-const buildVersion = '04b8dc5979a39191421df5f78cf75593a62aeaf246f218d574ad66d58bca62fa';
+const buildVersion = 'b1f3f79461d2c3ac0040aa10a5cdcf44e70ceddfcc885afb2c5fd6d1d0211412';
 const cacheName = prefix + buildVersion;
 const fileManifest = new URL('offline-cache.json', scope).href;
 const MAX_FILES = 600;

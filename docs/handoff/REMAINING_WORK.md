@@ -98,3 +98,14 @@ Only owner-gated and post-PR #5 items remain:
 ## Release candidate · December 12, 2026
 
 The [PR #5 checks](https://github.com/cyalcala/newsite/pull/5/checks) govern the merge. Retain physical low-cost handset coverage and historical Signal comparisons as future work. Production release and unattended publication require separate approval.
+
+
+## Candidate v19 Remaining Actions · December 20, 2026
+
+Only owner-authorized external operations and physical/field checks remain:
+1. **Owner-approved scoped Worker deploy (`ai-freebies-river-static`):** Push/merge candidate v19, run `CONFIG_PATH=$(node scripts/prepare-river-route.cjs) && npx wrangler deploy --config "$CONFIG_PATH"`, and run `npm run river:parity` to close the live v15 → v19 gap.
+2. **Scheduled cadence activation & first observed run:** Enable the cron trigger in `.github/workflows/freebies-cadence.yml` (starting in `draft_review` mode) and observe at least one real scheduled run before marking Gate 10 production continuity verified.
+3. **Catalog metadata coverage gaps (reported honestly, never guessed):** `141/282` records remain `commercial_use: unknown` and `253/282` remain `access.region: null`. Continue clearing high-traffic entries via the 10-minute daily review routine before the Dec 28–29 (31-item) and Feb 26 (199-item) waves.
+4. **Physical device, Philippine ISP & human usability testing:** Validate on physical low-cost Android hardware over Philippine mobile networks, test burned-in MP4 video export outside the headless Linux sandbox, collect independent human task timings (beyond single-evaluator scripted timings), and re-test bot-blocked competitor directories manually (`Toolify`, `TAAFT`, `OpenAlternative`).
+5. **Formal toolchain rerun in CI:** Run `formal/check-lean.sh` and `formal/check-tla.sh` in an environment with Lean 4 + TLC installed (`compass-score.mjs` and publish gateway contracts were not altered in v19).
+6. **Optional `tesda-ph` manual browser re-check:** Automated HTTP fetch returned CloudFront HTTP 403; verify manually on a standard browser before updating its `last_verified_at`.

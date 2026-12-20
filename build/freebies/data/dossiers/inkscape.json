@@ -1,0 +1,41 @@
+{
+  "slug": "inkscape",
+  "stable_id": "curated:inkscape",
+  "task_family": "Image & Design",
+  "action_verb": "Download from source",
+  "concrete_output": "Print-ready vector poster, logo, or 1080x1080 transparent PNG exported offline with zero subscription or watermark.",
+  "ideal_user": "Designers and small-business creators on laptops who want full Adobe Illustrator-class vector ownership for paying clients.",
+  "reason_to_skip": "Skip on smartphones (desktop-only) or for pixel-heavy photo retouching.",
+  "free_path": "Install Inkscape (GPL-2.0+), design on an exact pixel or A4 artboard, and export SVG, PDF, or 300 DPI PNG.",
+  "prerequisites": "Linux, macOS, or Windows PC (~100 MB installer).",
+  "first_paid_boundary": "None (100% open source).",
+  "meaningful_unknowns": "CMYK press output requires verifying printer ICC profile conversion.",
+  "steps": [
+    "Create a document set to 1080x1080 px (social) or A4 (print) via File -> Document Properties.",
+    "Import your transparent product PNG and pair it with open-licensed Google Fonts.",
+    "Align headline, price/offer, and CTA using Object -> Align and Distribute.",
+    "Export PNG via File -> Export -> Page at 96 DPI (web) or 300 DPI (print), or Save As PDF."
+  ],
+  "sample_input": "1080x1080 product promo layout with transparent product photo, price tag, and shop handle.",
+  "expected_output_format": "Editable .svg plus crisp 1080x1080 .png or print .pdf.",
+  "quality_check": "Check exported PNG pixel dimensions match 1080x1080 exactly and confirm text converted to paths if sending PDFs to print shops.",
+  "failure_modes": [
+    {
+      "mode": "Print shop substitutes missing fonts in exported PDF.",
+      "recovery": "Check 'Convert text to paths' in the PDF export dialog (keep original SVG editable)."
+    },
+    {
+      "mode": "Exported PNG includes elements outside the artboard.",
+      "recovery": "Select 'Page' (not 'Drawing') in the Export panel."
+    }
+  ],
+  "competing_alternative_slug": "photopea",
+  "alternative_tradeoff": "Photopea runs in a phone/laptop browser with zero install, while Inkscape provides offline vector precision and confirmed GPL commercial rights.",
+  "rights_and_privacy_note": "100% offline. User owns all commercial rights to exported designs (confirm licenses of any imported stock photos/fonts separately).",
+  "sources": [
+    "https://inkscape.org/",
+    "https://inkscape.org/about/license/"
+  ],
+  "evidence_date": "2026-11-28",
+  "untested_steps": "Desktop GUI export not run in headless container."
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "ffmpeg",
+  "stable_id": "github:FFmpeg/FFmpeg",
+  "task_family": "Video & Subtitles",
+  "action_verb": "Download from source",
+  "concrete_output": "Deterministic batch media conversion, 16 kHz mono WAV extraction, loudness normalization, or hard-burned SRT MP4 with zero watermark.",
+  "ideal_user": "Technical creators, developers, and automation pipelines converting audio/video reliably offline.",
+  "reason_to_skip": "Skip if you prefer visual timelines instead of terminal commands.",
+  "free_path": "Install FFmpeg via OS package manager or official builds and run single-line commands for WAV prep, audio loudnorm, or subtitle burn-in.",
+  "prerequisites": "Linux, macOS, or Windows command line.",
+  "first_paid_boundary": "None (open-source LGPL/GPL CLI).",
+  "meaningful_unknowns": "Exact patent/codec distribution builds vary (LGPL vs GPL x264 builds); commercial use as an end-user production tool is standard.",
+  "steps": [
+    "Extract 16 kHz mono WAV for Whisper: ffmpeg -i input.mp4 -vn -ac 1 -ar 16000 speech.wav.",
+    "Normalize podcast loudness: ffmpeg -i speech.wav -af loudnorm=I=-16:TP=-1.5:LRA=11 clean.wav.",
+    "Burn verified SRT into 1080p MP4: ffmpeg -i input.mp4 -vf subtitles=captions.srt -c:a copy captioned.mp4.",
+    "Inspect output streams with ffprobe to verify dimensions, bitrate, and duration."
+  ],
+  "sample_input": "30-second MP4 phone recording + verified UTF-8 captions.srt.",
+  "expected_output_format": "16 kHz WAV or H.264 MP4 with hard-burned captions.",
+  "quality_check": "Verify stream metadata (width/height, duration, audio channels) and visually inspect 2 frames for font clipping.",
+  "failure_modes": [
+    {
+      "mode": "Windows path backslashes break the subtitles= filter.",
+      "recovery": "Run FFmpeg inside the folder containing captions.srt so you pass relative subtitles=captions.srt."
+    },
+    {
+      "mode": "Burned captions lack Tagalog diacritics or render boxes.",
+      "recovery": "Save the .srt explicitly as UTF-8 (no weird Windows-1252 encoding) and specify a system Unicode font."
+    }
+  ],
+  "competing_alternative_slug": "kdenlive",
+  "alternative_tradeoff": "Kdenlive gives visual framing and drag-and-drop editing; FFmpeg excels at zero-overhead repeatable scripts.",
+  "rights_and_privacy_note": "100% offline local processing. Commercial production outputs belong fully to the user.",
+  "sources": [
+    "https://github.com/FFmpeg/FFmpeg"
+  ],
+  "evidence_date": "2026-11-28",
+  "untested_steps": "External FFmpeg binary invocation not required when using River Tools browser WAV pipeline; license verified."
+}

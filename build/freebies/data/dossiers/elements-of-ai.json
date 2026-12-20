@@ -1,0 +1,40 @@
+{
+  "slug": "elements-of-ai",
+  "stable_id": "curated:elements-of-ai",
+  "task_family": "Free-Certificate Learning",
+  "action_verb": "Read guide",
+  "concrete_output": "Completed AI fundamentals curriculum + verifiable free University of Helsinki & MinnaLearn completion certificate + original portfolio summary.",
+  "ideal_user": "Complete beginners, Filipino students, and VAs on phones or laptops wanting genuine AI literacy and a truly free certificate with zero credit card.",
+  "reason_to_skip": "Skip if you want hands-on Python/PyTorch deep-learning coding labs (take CS50 AI or fast.ai instead).",
+  "free_path": "Register free at elementsofai.com (no card), complete all 6 chapters of Introduction to AI (90% exercise completion, >=50% accuracy), and download the free certificate link/PDF.",
+  "prerequisites": "Any phone or laptop browser; no coding or math degree needed.",
+  "first_paid_boundary": "None for Introduction to AI lessons or its completion certificate.",
+  "meaningful_unknowns": "Official university ECTS credit transfer is limited to specific partner universities; the completion certificate itself is free globally.",
+  "steps": [
+    "Create a free account at elementsofai.com and start Chapter 1 ('What is AI?').",
+    "Complete 1 chapter per week (~4–5 hrs/week) including the peer-reviewed short-answer exercises.",
+    "Download your free certificate once >=90% of exercises are completed and >=50% answered correctly.",
+    "Turn your Chapter 6 notes into a concrete portfolio artifact (e.g., an honest AI workflow risk checklist published on Cloudflare Pages)."
+  ],
+  "sample_input": "Beginner study plan: 45 minutes/day on Android phone over 4 weeks.",
+  "expected_output_format": "Verifiable free completion certificate URL/PDF + original written AI-literacy case note for your portfolio.",
+  "quality_check": "Confirm your certificate verification URL opens signed-out and pair it with an original applied work sample (certificates alone rarely land freelance clients).",
+  "failure_modes": [
+    {
+      "mode": "Peer-reviewed essay exercises wait for reviews before certificate unlocks.",
+      "recovery": "Complete at least 3 peer reviews of other learners' answers promptly to unlock grading."
+    },
+    {
+      "mode": "Relying only on the certificate without portfolio proof.",
+      "recovery": "Follow River's Free Learning to Portfolio Output path to publish a tangible work sample alongside the badge."
+    }
+  ],
+  "competing_alternative_slug": "cs50-ai",
+  "alternative_tradeoff": "CS50 AI teaches real Python search/ML algorithms with 12 graded coding projects (harder, laptop needed), whereas Elements of AI is conceptual, non-coding, and phone-friendly.",
+  "rights_and_privacy_note": "Course text is non-commercial (CC BY-NC-SA); do not republish course chapters. Your own original portfolio reflections belong to you.",
+  "sources": [
+    "https://www.elementsofai.com/"
+  ],
+  "evidence_date": "2026-12-20",
+  "untested_steps": "Authenticated course enrollment not performed per zero-account policy; public homepage verified 2026-12-20."
+}

@@ -89,13 +89,47 @@ function renderLatestDiscoveries(data) {
     : '<p class="river-discoveries-quiet">Discoveries will appear here after the next verified publication.</p>';
 }
 
-function renderTodaysFlow(items) {
-  if (!items.length) return '<p class="river-reference-quiet">Quiet river today. Check the catalog for verified resources.</p>';
-  return `<ul class="river-reference-feed">${items.map((item) => `<li>
+const TASK_SHORTCUTS = [
+  ['Make subtitles', '/freebies/compass/?q=subtitles+no+watermark'],
+  ['Clean audio', '/freebies/paths/#spoken-recording-cleanup-and-transcript'],
+  ['Summarize PDF', '/freebies/paths/#public-document-to-checked-summary-outline'],
+  ['Free portfolio', '/freebies/paths/#beginner-portfolio-rights-safe-deploy'],
+  ['See what changed', '/freebies/latest/']
+];
+
+function renderTodaysFlow(items, changeEventsDoc) {
+  const scope = changeEventsDoc && changeEventsDoc.last_check_scope;
+  const events = Array.isArray(changeEventsDoc && changeEventsDoc.events) ? changeEventsDoc.events : [];
+  const topEvents = events.filter((e) => e.channel === 'public_change' && e.event_type !== 'retired').slice(0, 3);
+
+  const windowControls = `<div class="river-window-tabs" role="group" aria-label="Filter recent changes window" data-change-window-group data-last-checked="${escapeAttr(scope?.checked_at || '')}">
+    <button type="button" class="river-window-btn" data-change-window="24h" aria-pressed="false">24h</button>
+    <button type="button" class="river-window-btn" data-change-window="7d" aria-pressed="false">7d</button>
+    <button type="button" class="river-window-btn" data-change-window="30d" aria-pressed="true">30d</button>
+  </div>`;
+
+  const scopeLine = scope && scope.checked_at
+    ? `<p class="river-reference-checked">Last checked: ${renderDate(scope.checked_at)} · ${escapeHtml(String(scope.records_reverified ?? 0))} re-checked, ${escapeHtml(String(scope.records_added ?? 0))} added</p>`
+    : '';
+
+  if (topEvents.length > 0) {
+    const typeLabel = (t) => (t === 'new_restriction' ? 'Restriction' : (t === 'new_to_river' ? 'New' : (t === 'fixed' ? 'Updated' : 'Change')));
+    const listHtml = `<ul class="river-reference-feed" data-change-feed-list>${topEvents.map((ev) => `<li data-changed-at="${escapeAttr(ev.changed_at || ev.published_on_river_at || '')}">
+      <span class="river-reference-feed-icon">${renderIcon(ev.event_type === 'new_restriction' ? 'layers' : 'cube')}</span>
+      <div><h3><a href="/freebies/r/${encodeURIComponent(ev.slug)}/">${escapeHtml(ev.title)}</a></h3><p>${escapeHtml(typeLabel(ev.event_type))}: ${escapeHtml(ev.task_impact)}</p></div>
+      ${renderDate(ev.changed_at || ev.published_on_river_at, true)}
+    </li>`).join('')}</ul>
+    <p class="river-reference-quiet" data-change-empty-msg hidden>No confirmed changes in this window.</p>`;
+    return `${windowControls}${scopeLine}${listHtml}`;
+  }
+
+  if (!items.length) return `${windowControls}${scopeLine}<p class="river-reference-quiet">Quiet window — no confirmed changes since the last completed check. Browse verified tools in the catalog.</p>`;
+  return `${windowControls}${scopeLine}<ul class="river-reference-feed" data-change-feed-list>${items.map((item) => `<li data-changed-at="${escapeAttr(item.at || '')}">
     <span class="river-reference-feed-icon">${renderIcon(item.resource.resource_type === 'repo' ? 'layers' : 'cube')}</span>
     <div><h3><a href="${escapeAttr(item.href)}">${escapeHtml(item.title)}</a></h3><p>${escapeHtml(item.summary)}</p></div>
     ${renderDate(item.at, true)}
-  </li>`).join('')}</ul>`;
+  </li>`).join('')}</ul>
+  <p class="river-reference-quiet" data-change-empty-msg hidden>No confirmed changes in this window.</p>`;
 }
 
 function renderFeaturedCollection(data) {
@@ -113,6 +147,7 @@ function renderFeaturedCollection(data) {
 function renderHomePage(data) {
   const snap = data.snapshot;
   const chipsHtml = HERO_CHIPS.map(([label, glyph, query]) => `<a href="${escapeAttr(catalog + query)}">${renderIcon(glyph)}${escapeHtml(label)}</a>`).join('');
+  const taskShortcutsHtml = TASK_SHORTCUTS.map(([label, href]) => `<a href="${escapeAttr(href)}">${escapeHtml(label)}</a>`).join('');
   const pathwaysHtml = PATHWAYS.map(([glyph, label, summary, href]) => `<li><a class="river-reference-path" href="${escapeAttr(href)}">
     <span class="river-reference-path-icon" aria-hidden="true">${glyph}</span>
     <span class="river-reference-path-name">${escapeHtml(label)}</span>
@@ -133,9 +168,9 @@ function renderHomePage(data) {
           <img class="river-hero-water" src="/freebies/assets/hero-water-layer.svg" alt="" width="1440" height="810" decoding="async">
         </div>
         <div class="river-reference-intro">
-          <p class="river-reference-kicker"><strong>${escapeHtml(String(data.activeResources.length))}</strong> source-checked resources</p>
+          <p class="river-reference-kicker"><strong>${escapeHtml(String(data.activeResources.length))}</strong> source-checked resources · ${escapeHtml(String((data.dossiersList || []).length))} guides · ${escapeHtml(String((data.pathsList || []).length))} paths</p>
           <h1 id="river-hero-heading">AI Freebies <em>River</em></h1>
-          <p class="river-reference-lead">Free tools, open models, and practical guides.<br> <a class="river-pocket-link" href="/freebies/toolkit/">Try five free tools →</a></p>
+          <p class="river-reference-lead">Free tools, open models, and practical guides with checked limits.<br> <a class="river-pocket-link" href="/freebies/compass/">Search by task in Compass →</a> · <a class="river-pocket-link" href="/freebies/toolkit/">Field Kit →</a></p>
           <form class="river-reference-search" role="search" action="${catalog}" method="get">
             <label class="river-sr-only" for="river-hero-search">Search free AI tools, courses, prompts, and guides</label>
             <span class="river-reference-search-icon">${renderIcon('search')}</span>
@@ -143,6 +178,7 @@ function renderHomePage(data) {
             <button type="submit" aria-label="Search"><span aria-hidden="true">✦</span></button>
           </form>
           <nav class="river-reference-chips" aria-label="Quick catalog filters">${chipsHtml}</nav>
+          <nav class="river-task-shortcuts" aria-label="Start by task">${taskShortcutsHtml}</nav>
           ${renderPipelineStatusBanner(snap)}
           ${renderFreshnessSlots(snap, { returning: true })}
         </div>
@@ -159,7 +195,7 @@ function renderHomePage(data) {
         ${renderLatestDiscoveries(data)}
         <nav class="river-reference-explore" aria-label="Explore the River">
           <span>Explore the River</span>
-          <a href="/freebies/library/">Free tools &amp; kits</a><a href="${catalog}">Full Catalog</a><a href="/freebies/collections/">Collections</a>
+          <a href="/freebies/compass/">Compass Search</a><a href="/freebies/guides/">Decision Guides</a><a href="/freebies/paths/">End-to-End Paths</a><a href="/freebies/signal/">Freshness Signal</a><a href="/freebies/library/">Free tools &amp; kits</a><a href="${catalog}">Full Catalog</a><a href="/freebies/collections/">Collections</a>
           <a href="/freebies/latest/">Latest</a><a href="/freebies/lab/">AI Lab</a><a href="/freebies/lab/prompt-builder/pocket-guide/">AI Pocket Guide</a>
           <a href="/freebies/earn/">Earn</a><a href="/freebies/connect/">Connect</a>
         </nav>
@@ -168,8 +204,8 @@ function renderHomePage(data) {
     <aside class="river-reference-rail" aria-label="Recent updates and featured collection">
       <section class="river-reference-panel" aria-labelledby="river-flow-heading">
         <h2 id="river-flow-heading"><span class="river-reference-flow-dot" aria-hidden="true"></span>Today’s Flow</h2>
-        <p class="river-reference-published">Last catalog publish: ${renderDate(snap.last_success_at)}</p>
-        ${renderTodaysFlow(data.todaysFlowItems)}
+        <p class="river-reference-published">Last catalog publish: ${renderDate(snap.last_success_at)} (v${escapeHtml(String(snap.catalog_version ?? 0))})</p>
+        ${renderTodaysFlow(data.todaysFlowItems, data.changeEventsDoc)}
         <a class="river-reference-all" href="/freebies/latest/">See all updates ${renderIcon('arrow')}</a>
       </section>
       <section class="river-reference-panel river-reference-featured" aria-labelledby="river-featured-heading">

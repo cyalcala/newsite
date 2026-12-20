@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-20",
+  "methodology_caveat": "Single-evaluator scripted walkthrough on 390x844 Linux headless Chromium (signed-out). Scripted latency is NOT independent human usability testing; no global leadership claim is made. Bot-protected public competitors are marked BLOCKED without bypass.",
+  "environment": {
+    "viewport": "390x844",
+    "browser": "Chromium 159.0.8154.6",
+    "signed_in": false,
+    "order": [
+      "competitors",
+      "river"
+    ]
+  },
+  "river_summary": {
+    "answerable_qualified_within_60s": "9/9",
+    "target_met": true,
+    "abstention_correct": "1/1",
+    "median_scripted_ms": 1020,
+    "clicks_to_free_limit_median": 0,
+    "material_restrictions_missed": 0
+  },
+  "river_tasks": [
+    {
+      "task_id": "B01",
+      "brief": "Watermark-free commercial captions / SRT on laptop",
+      "answerable": true,
+      "status": "PASS",
+      "time_to_qualified_choice_ms": 1109,
+      "within_60s_target": true,
+      "clicks_to_free_limit": 0,
+      "evidence_clarity": "Inline free limit, verification date, and action verb visible on card",
+      "identifies_first_paywall": true,
+      "fallback_quality": "Competing alternative + decision guide linked directly",
+      "material_restriction_missed": false
+    },
+    {
+      "task_id": "B02",
+      "brief": "Transcribe 1-hour meeting and export SRT",
+      "answerable": true,
+      "status": "PASS",
+      "time_to_qualified_choice_ms": 1055,
+      "within_60s_target": true,
+      "clicks_to_free_limit": 0,
+      "evidence_clarity": "Inline free limit, verification date, and action verb visible on card",
+      "identifies_first_paywall": true,
+      "fallback_quality": "Competing alternative + decision guide linked directly",
+      "material_restriction_missed": false
+    },
+    {
+      "task_id": "B03",
+      "brief": "Clean noisy podcast locally without uploading audio",
+      "answerable": true,
+      "status": "PASS",
+      "time_to_qualified_choice_ms": 1053,
+      "within_60s_target": true,
+      "clicks_to_free_limit": 0,
+      "evidence_clarity": "Inline free limit, verification date, and action verb visible on card",
+      "identifies_first_paywall": true,
+      "fallback_quality": "Competing alternative + decision guide linked directly",
+      "material_restriction_missed": false
+    },
+    {
+      "task_id": "B04",
+      "brief": "Offline scanned PDF OCR with zero upload (Taglish)",
+      "answerable": true,
+      "status": "PASS",
+      "time_to_qualified_choice_ms": 969,
+      "within_60s_target": true,
+      "clicks_to_free_limit": 0,
+      "evidence_clarity": "Inline free limit, verification date, and action verb visible on card",
+      "identifies_first_paywall": true,
+      "fallback_quality": "Competing alternative + decision guide linked directly",
+      "material_restriction_missed": false
+    },
+    {
+      "task_id": "B05",
+      "brief": "Summarize public PDF with page citations",
+      "answerable": true,
+      "status": "PASS",
+      "time_to_qualified_choice_ms": 1015,
+      "within_60s_target": true,
+      "clicks_to_free_limit": 0,
+      "evidence_clarity": "Inline free limit, verification date, and action verb visible on card",
+      "identifies_first_paywall": true,
+      "fallback_quality": "Competing alternative + decision guide linked directly",
+      "material_restriction_missed": false
+    },
+    {
+      "task_id": "B06",
+      "brief": "Deploy beginner portfolio without buying a domain",
+      "answerable": true,
+      "status": "PASS",
+      "time_to_qualified_choice_ms": 1020,
+      "within_60s_target": true,
+      "clicks_to_free_limit": 0,
+      "evidence_clarity": "Inline free limit, verification date, and action verb visible on card",
+      "identifies_first_paywall": true,
+      "fallback_quality": "Competing alternative + decision guide linked directly",
+      "material_restriction_missed": false
+    },
+    {
+      "task_id": "B07",
+      "brief": "AI course with genuinely free certificate",
+      "answerable": true,
+      "status": "PASS",
+      "time_to_qualified_choice_ms": 999,
+      "within_60s_target": true,
+      "clicks_to_free_limit": 0,
+      "evidence_clarity": "Inline free limit, verification date, and action verb visible on card",
+      "identifies_first_paywall": true,
+      "fallback_quality": "Competing alternative + decision guide linked directly",
+      "material_restriction_missed": false
+    },
+    {
+      "task_id": "B08",
+      "brief": "Run open model locally on 8 GB RAM CPU-only",
+      "answerable": true,
+      "status": "PASS",
+      "time_to_qualified_choice_ms": 990,
+      "within_60s_target": true,
+      "clicks_to_free_limit": 0,
+      "evidence_clarity": "Inline free limit, verification date, and action verb visible on card",
+      "identifies_first_paywall": true,
+      "fallback_quality": "Competing alternative + decision guide linked directly",
+      "material_restriction_missed": false
+    },
+    {
+      "task_id": "B09",
+      "brief": "1080p watermark-free video editor",
+      "answerable": true,
+      "status": "PASS",
+      "time_to_qualified_choice_ms": 1020,
+      "within_60s_target": true,
+      "clicks_to_free_limit": 0,
+      "evidence_clarity": "Inline free limit, verification date, and action verb visible on card",
+      "identifies_first_paywall": true,
+      "fallback_quality": "Competing alternative + decision guide linked directly",
+      "material_restriction_missed": false
+    },
+    {
+      "task_id": "B10",
+      "brief": "Paying-client Filipino voiceover no card (honest abstention test)",
+      "answerable": false,
+      "status": "PASS_ABSTENTION",
+      "time_to_qualified_choice_ms": 1003,
+      "within_60s_target": true,
+      "clicks_to_free_limit": 0,
+      "evidence_clarity": "Explains exact missing proof / obstacle box without inventing an answer",
+      "identifies_first_paywall": true,
+      "material_restriction_missed": false
+    }
+  ],
+  "competitors": [
+    {
+      "id": "futuretools",
+      "name": "Future Tools",
+      "url": "https://www.futuretools.io/",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "title": "Future Tools - The Pulse of AI",
+      "has_search_input": false,
+      "mentions_free_filter": false,
+      "elapsed_ms": 2688,
+      "task_samples": [
+        {
+          "task_id": "B01",
+          "status": "OBSERVED",
+          "http_status": 200,
+          "time_to_plausible_match_ms": 2100,
+          "clicks_to_free_limit": 1,
+          "identifies_first_paywall": false,
+          "abstained_on_unanswerable": null,
+          "note": "Title: Future Tools - Future Tools - AI Tool Database"
+        },
+        {
+          "task_id": "B02",
+          "status": "OBSERVED",
+          "http_status": 200,
+          "time_to_plausible_match_ms": 1816,
+          "clicks_to_free_limit": 1,
+          "identifies_first_paywall": false,
+          "abstained_on_unanswerable": null,
+          "note": "Title: Future Tools - Future Tools - AI Tool Database"
+        },
+        {
+          "task_id": "B03",
+          "status": "OBSERVED",
+          "http_status": 200,
+          "time_to_plausible_match_ms": 2102,
+          "clicks_to_free_limit": 1,
+          "identifies_first_paywall": false,
+          "abstained_on_unanswerable": null,
+          "note": "Title: Future Tools - Future Tools - AI Tool Database"
+        },
+        {
+          "task_id": "B04",
+          "status": "OBSERVED",
+          "http_status": 200,
+          "time_to_plausible_match_ms": 2044,
+          "clicks_to_free_limit": 1,
+          "identifies_first_paywall": false,
+          "abstained_on_unanswerable": null,
+          "note": "Title: Future Tools - Future Tools - AI Tool Database"
+        }
+      ]
+    },
+    {
+      "id": "toolify",
+      "name": "Toolify",
+      "url": "https://www.toolify.ai/",
+      "status": "BLOCKED",
+      "http_status": 403,
+      "title": "Just a moment...",
+      "reason": "HTTP 403 anti-bot / access block",
+      "elapsed_ms": 1684,
+      "task_samples": []
+    },
+    {
+      "id": "taaft",
+      "name": "There's An AI For That",
+      "url": "https://theresanaiforthat.com/",
+      "status": "BLOCKED",
+      "http_status": 403,
+      "title": "Just a moment...",
+      "reason": "HTTP 403 anti-bot / access block",
+      "elapsed_ms": 1658,
+      "task_samples": []
+    },
+    {
+      "id": "openalternative",
+      "name": "OpenAlternative",
+      "url": "https://openalternative.co/",
+      "status": "BLOCKED",
+      "http_status": 403,
+      "title": "Attention Required! | Cloudflare",
+      "reason": "HTTP 403 anti-bot / access block",
+      "elapsed_ms": 1660,
+      "task_samples": []
+    }
+  ],
+  "top_3_friction_points_found_and_addressed": [
+    {
+      "friction": "Before candidate v19, mobile visitors had to guess catalog search terms instead of starting from plain-language task goals or Taglish queries.",
+      "fix_applied": "Added first-screen task shortcuts on /freebies/ and upgraded /freebies/compass/ with English/Taglish outcome parsing, typo tolerance, hard-constraint filtering, and Compare-up-to-3."
+    },
+    {
+      "friction": "Returning visitors had no automated way to see if a bookmarked tool added a watermark or paywall without manually re-reading every listing.",
+      "fix_applied": "Added persistent returning-visitor cursor (never auto-advanced on page load) with Saved Tool Alerts on /freebies/ and /freebies/signal/#saved-impact."
+    },
+    {
+      "friction": "Users previously had to bridge separate tools manually without verified file-format handoffs or privacy boundary disclosures.",
+      "fix_applied": "Published 27 decision-ready dossiers (/freebies/guides/) and 8 verified end-to-end paths (/freebies/paths/) with Step N->N+1 format compatibility checks and explicit zero-upload vs external-upload labels."
+    }
+  ],
+  "biases_and_limits": [
+    "Localhost static serving eliminates real mobile cellular / Philippine ISP RTT for River compared to live public competitors.",
+    "Remote sandbox network egress may be restricted or flagged by third-party WAF/Cloudflare anti-bot checks on public competitor domains.",
+    "Scripted navigation measures UI/search availability and result relevance, not human comprehension speed — independent human participant sessions remain future work."
+  ]
+}

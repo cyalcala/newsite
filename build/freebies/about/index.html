@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Methodology, Verification &amp; Privacy — AI Freebies River</title>
-  <meta name="description" content="Open methodology, four verification levels, access classification rules, corrections/takedown procedure, and zero-tracking privacy policy.">
+  <meta name="description" content="Open methodology, four verification levels, access classification rules, known coverage gaps, corrections/takedown procedure, and zero-tracking privacy policy.">
   <link rel="canonical" href="https://cyrusalcala.com/freebies/about/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Methodology, Verification &amp; Privacy — AI Freebies River">
-  <meta property="og:description" content="Open methodology, four verification levels, access classification rules, corrections/takedown procedure, and zero-tracking privacy policy.">
+  <meta property="og:description" content="Open methodology, four verification levels, access classification rules, known coverage gaps, corrections/takedown procedure, and zero-tracking privacy policy.">
   <meta property="og:url" content="https://cyrusalcala.com/freebies/about/">
   <meta property="og:image" content="https://cyrusalcala.com/freebies/og/home.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -56,6 +56,20 @@
   </div>
 </section>
 
+<section class="river-section" aria-labelledby="river-status-transparency-heading">
+  <div class="river-container">
+    <div class="river-detail-panel">
+      <h2 id="river-status-transparency-heading">Live Snapshot &amp; Known Coverage Gaps</h2>
+      <dl class="river-dl-grid">
+        <div><dt>Built snapshot version</dt><dd>v19 (282 active resources, separate from 233 native browser utilities and 14 built-in workflows)</dd></div>
+        <div><dt>Last completed check</dt><dd><time datetime="2026-12-20">Dec 20, 2026</time> (22 re-checked, 5 added)</dd></div>
+        <div><dt>Known commercial-use gaps</dt><dd>141 of 282 records remain labeled <code>unknown</code> until upstream commercial terms are explicitly verified.</dd></div>
+        <div><dt>Known region-scope gaps</dt><dd>253 of 282 records remain labeled <code>null / Unknown</code> because audience tags never prove country availability.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
 <section class="river-section" aria-labelledby="river-verification-heading">
   <div class="river-container">
     <h2 id="river-verification-heading">Verification Levels (Honest Depth)</h2>
@@ -95,7 +109,33 @@
 
     <div class="river-detail-panel" id="corrections">
       <h2>Corrections &amp; Takedown Procedure</h2>
-      <p>Maintainers, educators, and visitors can request a correction, license update, or immediate removal at any time:</p>
+      <p>Maintainers, educators, and visitors can report a new paywall, broken link, license change, or takedown request at any time:</p>
+      <form class="river-correction-form" data-river-correction-form>
+        <div class="river-field-row">
+          <label for="corr-item">Resource slug or ID</label>
+          <input id="corr-item" name="item" type="text" placeholder="e.g. descript or curated:descript">
+        </div>
+        <div class="river-field-row">
+          <label for="corr-reason">Reason</label>
+          <select id="corr-reason" name="reason">
+            <option value="paywall">Free tier changed or now requires payment / card</option>
+            <option value="watermark">Unexpected watermark or export restriction</option>
+            <option value="license">Commercial license or SPDX correction</option>
+            <option value="broken">Broken link or discontinued product</option>
+            <option value="region_device">Region lock or device requirement mismatch</option>
+            <option value="takedown">Maintainer takedown / opt-out request</option>
+          </select>
+        </div>
+        <div class="river-field-row">
+          <label for="corr-note">What did you observe? (optional URL or quote)</label>
+          <textarea id="corr-note" name="note" rows="2" placeholder="Paste pricing page URL or observed limit..."></textarea>
+        </div>
+        <div class="river-detail-actions">
+          <button type="button" class="river-btn river-btn-secondary" data-river-copy-correction>Copy correction report</button>
+          <a class="river-btn river-btn-primary" href="/about/#contact">Send via contact form</a>
+        </div>
+        <p class="river-share-status" data-river-correction-status aria-live="polite"></p>
+      </form>
       <ol>
         <li>Use the <a href="/about/#contact">portfolio contact form</a> and include the resource URL or slug plus the requested change.</li>
         <li>Verified takedown or opt-out requests are recorded in the suppression ledger so automated refreshes cannot re-activate the listing.</li>
@@ -114,6 +154,7 @@
         <li><a href="/freebies/llms.txt"><code>/freebies/llms.txt</code></a> — Plain-text orientation and endpoint map.</li>
         <li><a href="/freebies/data/agent-index.json"><code>/freebies/data/agent-index.json</code></a> — Endpoint inventory, query params, verification states, and MCP evaluation.</li>
         <li><a href="/freebies/data/catalog.json"><code>/freebies/data/catalog.json</code></a> — Full active catalog with stable IDs, access terms, limits, licenses, and rank.</li>
+        <li><a href="/freebies/data/changes.json"><code>/freebies/data/changes.json</code></a> — Evidence-backed substantive changes with old/new values and sources.</li>
         <li><a href="/freebies/data/version.json"><code>/freebies/data/version.json</code></a> — Poll first with <code>If-None-Match</code> before re-fetching the catalog.</li>
       </ul>
     </div>

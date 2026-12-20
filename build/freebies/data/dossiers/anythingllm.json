@@ -1,0 +1,41 @@
+{
+  "slug": "anythingllm",
+  "stable_id": "github:Mintplex-Labs/anything-llm",
+  "task_family": "PDF & Documents",
+  "action_verb": "Download from source",
+  "concrete_output": "Local, citation-linked summary or client proposal draft generated from private PDFs/notes without uploading files to external servers.",
+  "ideal_user": "Freelancers, VAs, and students working with confidential client briefs or research PDFs on an 8–16 GB laptop.",
+  "reason_to_skip": "Skip on smartphones or 4 GB RAM computers; use Google AI Studio only for strictly public PDFs.",
+  "free_path": "Install AnythingLLM Desktop (MIT), select local built-in LLM or local Ollama + local embedder, create a workspace, drop in PDFs/notes, and ask for cited bullet summaries.",
+  "prerequisites": "Linux, macOS, or Windows laptop with >=8 GB RAM; ~2–4 GB for local quantized model.",
+  "first_paid_boundary": "None for local Desktop edition (MIT license).",
+  "meaningful_unknowns": "Small local 3B–4B models can still miss subtle arithmetic or fabricate citations — manual fact-checking is mandatory.",
+  "steps": [
+    "Install AnythingLLM Desktop and choose Local/Ollama LLM + Built-in Local Embedder during setup (confirm zero cloud API keys).",
+    "Create a workspace and upload your synthetic/client brief PDF locally (stored only on disk).",
+    "Ask: 'Summarize this document in 5 bullets with exact page numbers. Explicitly write MISSING if any figure is not stated.'",
+    "Inspect every citation chunk shown in the drawer against the original PDF.",
+    "Use River Tools' Text Redact / PDF metadata strip before sharing outputs externally."
+  ],
+  "sample_input": "Synthetic 3-page project brief PDF containing a deliverables table, date (2026-04-15), budget total (PHP 45,000), and one deliberately missing launch date.",
+  "expected_output_format": "Markdown summary with page citations and explicit 'MISSING' callout for unstated fields.",
+  "quality_check": "Verify every date, table value, and total matches the PDF verbatim; reject any invented value for the missing field; verify network monitor shows zero document upload.",
+  "failure_modes": [
+    {
+      "mode": "Model hallucinates a missing figure instead of reporting unknown.",
+      "recovery": "Inspect the cited source snippets directly and enforce explicit 'say MISSING if absent' prompt framing."
+    },
+    {
+      "mode": "Slow response on 8 GB RAM CPU laptop.",
+      "recovery": "Switch Ollama to a lighter 3B Q4_K_M model (e.g., qwen2.5:3b) and reduce chunk size."
+    }
+  ],
+  "competing_alternative_slug": "google-ai-studio",
+  "alternative_tradeoff": "Google AI Studio reads 80-page public PDFs faster with stronger long-context accuracy, but uploads files to Google servers and may review free-tier inputs.",
+  "rights_and_privacy_note": "MIT license. 100% local when paired with local LLM + local embedder; verify model weights license for commercial outputs.",
+  "sources": [
+    "https://github.com/Mintplex-Labs/anything-llm"
+  ],
+  "evidence_date": "2026-11-28",
+  "untested_steps": "Desktop binary and local RAG inference not executed in sandbox; companion River PDF prep & verification pipeline tested hands-on."
+}

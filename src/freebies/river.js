@@ -1187,21 +1187,60 @@
     const currentVersion = Number.parseInt(rawVer || '0', 10);
 
     if (returningSlot) {
-      const diff = computeReturningDiff(readStorage(LAST_SEEN_KEY), currentVersion);
+      const rawLastSeen = readStorage(LAST_SEEN_KEY);
+      const diff = computeReturningDiff(rawLastSeen, currentVersion);
       if (diff.changed) {
-        const notice = makeEl('div', 'river-live-notice');
+        const notice = makeEl('div', 'river-live-notice river-returning-notice');
         const msgLink = makeEl('a', 'river-text-link', 'What changed since your last visit (v' + diff.fromVersion + ' → v' + diff.toVersion + ')');
         msgLink.href = '/freebies/latest/';
         notice.appendChild(msgLink);
-        const dismissBtn = makeEl('button', 'river-btn river-btn-ghost', 'Dismiss');
-        dismissBtn.type = 'button';
-        dismissBtn.addEventListener('click', function () {
+
+        const savedImpactEl = makeEl('span', 'river-saved-impact-hint', '');
+        notice.appendChild(savedImpactEl);
+
+        const ackBtn = makeEl('button', 'river-btn river-btn-secondary', 'Mark changes seen');
+        ackBtn.type = 'button';
+        ackBtn.addEventListener('click', function () {
+          if (Number.isInteger(currentVersion)) {
+            writeStorage(LAST_SEEN_KEY, JSON.stringify({ catalog_version: currentVersion, seen_at: new Date().toISOString() }));
+          }
           returningSlot.textContent = '';
         });
-        notice.appendChild(dismissBtn);
+        notice.appendChild(ackBtn);
+
+        const resetBtn = makeEl('button', 'river-btn river-btn-ghost', 'Reset cursor');
+        resetBtn.type = 'button';
+        resetBtn.addEventListener('click', function () {
+          removeStorage(LAST_SEEN_KEY);
+          returningSlot.textContent = '';
+        });
+        notice.appendChild(resetBtn);
+
         returningSlot.appendChild(notice);
-      }
-      if (Number.isInteger(currentVersion)) {
+
+        const savedBookmarks = getSavedBookmarks();
+        if (savedBookmarks.length > 0 && typeof window.fetch === 'function') {
+          const savedIds = new Set(savedBookmarks.map(function (b) { return b.id; }));
+          const savedSlugs = new Set(savedBookmarks.map(function (b) { return b.slug; }));
+          window.fetch('/freebies/data/changes.json', { signal: AbortSignal.timeout(8000) })
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (doc) {
+              if (!doc || !Array.isArray(doc.events)) return;
+              const hits = doc.events.filter(function (ev) {
+                const verOk = !Number.isInteger(ev.catalog_version) || ev.catalog_version > diff.fromVersion;
+                return verOk && (savedIds.has(ev.stable_id) || savedSlugs.has(ev.slug));
+              });
+              if (hits.length > 0) {
+                const titles = hits.map(function (h) { return h.title; }).join(', ');
+                savedImpactEl.textContent = '';
+                const impactLink = makeEl('a', 'river-text-link river-impact-alert', 'Saved tool alert (' + hits.length + '): ' + titles + ' changed — review impact');
+                impactLink.href = '/freebies/signal/#saved-impact';
+                savedImpactEl.appendChild(impactLink);
+              }
+            })
+            .catch(function () { /* keep cursor untouched on failed fetch */ });
+        }
+      } else if (!rawLastSeen && Number.isInteger(currentVersion) && currentVersion > 0) {
         writeStorage(LAST_SEEN_KEY, JSON.stringify({ catalog_version: currentVersion, seen_at: new Date().toISOString() }));
       }
     }
@@ -1494,6 +1533,98 @@
     input.addEventListener('input', apply);
   }
 
+  function initChangeWindowTabs() {
+    const groups = document.querySelectorAll('[data-change-window-group]');
+    for (let g = 0; g < groups.length; g += 1) {
+      const group = groups[g];
+      const section = group.closest('section') || group.parentElement;
+      if (!section) continue;
+      const list = section.querySelector('[data-change-feed-list]');
+      const emptyMsg = section.querySelector('[data-change-empty-msg]');
+      if (!list) continue;
+      const items = Array.prototype.slice.call(list.querySelectorAll('[data-changed-at]'));
+      const buttons = Array.prototype.slice.call(group.querySelectorAll('[data-change-window]'));
+      const lastCheckedIso = group.getAttribute('data-last-checked') || '';
+      const lastCheckedMs = Date.parse(lastCheckedIso);
+
+      function applyWindow(win) {
+        const nowMs = Date.now();
+        const horizonMs = win === '24h' ? 86400000 : (win === '7d' ? 7 * 86400000 : (win === '30d' ? 30 * 86400000 : Infinity));
+        let shown = 0;
+        for (let i = 0; i < items.length; i += 1) {
+          const ts = Date.parse(items[i].getAttribute('data-changed-at') || '');
+          const match = horizonMs === Infinity || (Number.isFinite(ts) && (nowMs - ts) <= horizonMs);
+          items[i].hidden = !match;
+          if (match) shown += 1;
+        }
+        for (let b = 0; b < buttons.length; b += 1) {
+          buttons[b].setAttribute('aria-pressed', buttons[b].getAttribute('data-change-window') === win ? 'true' : 'false');
+        }
+        if (emptyMsg) {
+          emptyMsg.hidden = shown > 0;
+          if (shown === 0) {
+            const checkAgeMs = Number.isFinite(lastCheckedMs) ? nowMs - lastCheckedMs : Infinity;
+            if (win === '24h' && checkAgeMs > 86400000 && lastCheckedIso) {
+              emptyMsg.textContent = 'Last completed check: ' + lastCheckedIso.slice(0, 10) + ' UTC. Switch to 30d to see the most recent verified changes.';
+            } else {
+              emptyMsg.textContent = 'No confirmed substantive changes in the last ' + win + '. Routine unchanged checks stay separate.';
+            }
+          }
+        }
+      }
+
+      for (let b = 0; b < buttons.length; b += 1) {
+        buttons[b].addEventListener('click', function () {
+          applyWindow(this.getAttribute('data-change-window') || '30d');
+        });
+      }
+    }
+  }
+
+  function initCorrectionForm() {
+    const form = document.querySelector('[data-river-correction-form]');
+    if (!form) return;
+    const itemInput = form.querySelector('#corr-item');
+    const reasonSelect = form.querySelector('#corr-reason');
+    const noteInput = form.querySelector('#corr-note');
+    const copyBtn = form.querySelector('[data-river-copy-correction]');
+    const statusEl = form.querySelector('[data-river-correction-status]');
+
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const qItem = (params.get('item') || '').trim().slice(0, 120);
+      const qReason = (params.get('reason') || '').trim().slice(0, 40);
+      if (qItem && itemInput) itemInput.value = qItem;
+      if (qReason && reasonSelect) {
+        for (let i = 0; i < reasonSelect.options.length; i += 1) {
+          if (reasonSelect.options[i].value === qReason) {
+            reasonSelect.value = qReason;
+            break;
+          }
+        }
+      }
+    } catch (_) { /* ignore malformed URL params */ }
+
+    if (copyBtn) {
+      copyBtn.addEventListener('click', function () {
+        const report = [
+          'AI Freebies River — Correction Report',
+          'Resource: ' + ((itemInput && itemInput.value.trim()) || '(unspecified)'),
+          'Reason: ' + ((reasonSelect && reasonSelect.options[reasonSelect.selectedIndex]?.text) || ''),
+          'Observation: ' + ((noteInput && noteInput.value.trim()) || '(none added)'),
+          'Reported at: ' + new Date().toISOString()
+        ].join('\n');
+        copyTextToClipboard(report).then(function (ok) {
+          if (statusEl) {
+            statusEl.textContent = ok
+              ? 'Correction report copied. Paste it into the contact form to submit.'
+              : 'Could not access clipboard. Copy manually: ' + report;
+          }
+        });
+      });
+    }
+  }
+
   let initialized = false;
   function initRiver() {
     if (initialized || typeof document === 'undefined' || typeof window === 'undefined') return;
@@ -1516,6 +1647,8 @@
       }
     }
     initAlternativesSearch();
+    initChangeWindowTabs();
+    initCorrectionForm();
     initDelegatedInteractions();
     syncSaveButtons();
     renderSavedListPage();

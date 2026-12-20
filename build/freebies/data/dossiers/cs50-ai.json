@@ -1,0 +1,40 @@
+{
+  "slug": "cs50-ai",
+  "stable_id": "curated:cs50-ai",
+  "task_family": "Free-Certificate Learning",
+  "action_verb": "Read guide",
+  "concrete_output": "12 completed Python AI portfolio repositories (search, logic, Bayes, neural nets, NLP) + free Harvard CS50 completion certificate.",
+  "ideal_user": "Aspiring developers and technical freelancers with basic Python who want rigorous project-based AI proof at $0.",
+  "reason_to_skip": "Skip if you have zero Python experience or only a smartphone.",
+  "free_path": "Follow lectures and projects at cs50.harvard.edu/ai/, submit all 12 projects via submit50 using a free GitHub account, score >=70% on each, and claim the free CS50 certificate (ignore edX paid Verified upsell unless you specifically need ID-verified edX branding).",
+  "prerequisites": "Basic Python familiarity + laptop (or free CS50 browser Codespace) + GitHub account.",
+  "first_paid_boundary": "Optional edX Verified Certificate is paid (~$299); Harvard's own CS50 certificate and all course materials are 100% free.",
+  "meaningful_unknowns": "edX pricing can fluctuate; always check cs50.harvard.edu/ai/faqs for current free CS50 certificate instructions.",
+  "steps": [
+    "Bookmark cs50.harvard.edu/ai/ (OpenCourseWare) and review Week 0 Search.",
+    "Set up local Python 3 or free CS50 GitHub Codespace and solve Degrees & Tic-Tac-Toe.",
+    "Test each project against the official check50 specifications before submitting.",
+    "Complete all 7 weeks (12 projects) and claim your free CS50 certificate link — never publish graded solution code publicly (honor academic honesty), instead build an original derivative project for your portfolio."
+  ],
+  "sample_input": "Week 0 Tic-Tac-Toe Minimax AI specification run locally in Python.",
+  "expected_output_format": "Passing check50 test runs + free CS50 certificate URL + original non-solution portfolio demo.",
+  "quality_check": "Confirm check50 passes 100% of test cases and confirm your public GitHub portfolio showcases an original extension rather than CS50 solution code.",
+  "failure_modes": [
+    {
+      "mode": "Paying for edX Verified Certificate thinking it is required to earn any certificate.",
+      "recovery": "Read the CS50 AI FAQ: the free CS50 certificate is included at $0 without paying edX."
+    },
+    {
+      "mode": "Publishing raw CS50 homework solutions violates academic honesty policy.",
+      "recovery": "Keep course submissions private and build one original applied project using the learned algorithm for your public portfolio."
+    }
+  ],
+  "competing_alternative_slug": "elements-of-ai",
+  "alternative_tradeoff": "Elements of AI needs zero coding and works on Android; CS50 AI builds real Python engineering skills.",
+  "rights_and_privacy_note": "Course materials are CC BY-NC-SA 4.0 (non-commercial). Honor CS50 academic honesty rules on submissions.",
+  "sources": [
+    "https://cs50.harvard.edu/ai/"
+  ],
+  "evidence_date": "2026-12-20",
+  "untested_steps": "Authenticated edX/submit50 submission not executed per zero-account policy; public OCW page verified 2026-12-20."
+}

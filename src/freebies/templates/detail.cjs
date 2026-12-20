@@ -20,6 +20,7 @@ const {
   getAccessToneClass
 } = require('./layout.cjs');
 const { isDefaultCatalogVisible } = require('../../../river/shared/eligibility.cjs');
+const { actionVerbForResource, renderDossierSection } = require('./guides-paths.cjs');
 
 function renderTimeValue(iso) {
   const isoDate = formatDateIso(iso);
@@ -50,6 +51,9 @@ function renderActiveDetailPage(resource, data) {
   const metrics = resource.metrics || null;
   const assessment = require('../library/usefulness.cjs').assessUsefulness(resource, data.evalNow, data.kits);
   const points = assessment.reduce((sum, item) => sum + item.value, 0);
+  const dossier = data.dossiersBySlug && data.dossiersBySlug.get(resource.slug);
+  const actionVerb = actionVerbForResource(resource, dossier);
+  const dossierSectionHtml = renderDossierSection(resource, data);
 
   const relatedKits = (resource.related && Array.isArray(resource.related.kits) ? resource.related.kits : [])
     .map((slug) => {
@@ -130,6 +134,7 @@ function renderActiveDetailPage(resource, data) {
               <span class="river-badge ${escapeAttr(accessTone)}">${escapeHtml(accessLabel)}</span>
               <span class="river-badge river-badge-neutral">${escapeHtml(typeLabel)}</span>
               <span class="river-badge river-badge-ver">${escapeHtml(verLabel)}</span>
+              <span class="river-badge river-badge-info">${escapeHtml(actionVerb)}</span>
             </div>
             <h1 id="river-detail-heading">${escapeHtml(resource.title)}</h1>
             <p class="river-detail-contrib">Original contributor: <a href="${escapeAttr(contribHref)}" target="_blank" rel="noopener noreferrer">${escapeHtml(resource.contributor.name)} ↗</a></p>
@@ -142,9 +147,11 @@ function renderActiveDetailPage(resource, data) {
 
         <div class="river-detail-actions">
           <a class="river-btn river-btn-primary" href="${escapeAttr(originalHref)}" target="_blank" rel="noopener noreferrer">Open original <span aria-hidden="true">↗</span></a>
+          ${dossier ? '<a class="river-btn river-btn-secondary" href="#river-dossier-heading">Read guide</a>' : ''}
           <button type="button" class="river-btn river-btn-secondary" data-save-id="${escapeAttr(resource.stable_id)}" data-save-slug="${escapeAttr(resource.slug)}" data-save-title="${escapeAttr(resource.title)}" aria-pressed="false">Save</button>
           <button type="button" class="river-btn river-btn-secondary" data-copy-text="${escapeAttr(originalHref !== '#' ? originalHref : shareUrl)}" data-copy-label="Upstream address copied to clipboard.">Copy upstream address</button>
           <button type="button" class="river-btn river-btn-secondary" data-share-url="${escapeAttr(shareUrl)}" data-share-title="${escapeAttr(resource.title)}">Share</button>
+          <a class="river-btn river-btn-ghost" href="/freebies/about/?item=${safeSlug}&amp;reason=paywall#corrections">Report issue</a>
           <span class="river-share-status" data-river-share-status aria-live="polite"></span>
         </div>
 
@@ -167,6 +174,8 @@ function renderActiveDetailPage(resource, data) {
       </div>
     </div>
   </section>
+
+  ${dossierSectionHtml}
 
   <section class="river-detail-explore" aria-labelledby="river-explore-level-heading">
     <div class="river-container">

@@ -41,7 +41,7 @@
     "registration_required": false,
     "account_required": false,
     "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
-    "region": null,
+    "region": "Global (local open-source software)",
     "free_portion": "All 9 lesson notebooks and exercises are public and free to read.",
     "upsell": "Running live API cells requires an Anthropic API key (paid usage); reading/adapting concepts is free.",
     "evidence_url": "https://github.com/anthropics/prompt-eng-interactive-tutorial/blob/master/README.md"
@@ -68,21 +68,21 @@
   "event": null,
   "verification": {
     "level": "editorially_curated",
-    "last_verified_at": "2026-11-28T03:16:46.476Z",
+    "last_verified_at": "2026-12-20T05:40:15.000Z",
     "evidence_urls": [
       "https://github.com/anthropics/prompt-eng-interactive-tutorial",
       "https://github.com/anthropics/prompt-eng-interactive-tutorial/blob/master/README.md"
     ]
   },
   "first_discovered_at": "2026-11-28T03:16:46.476Z",
-  "upstream_updated_at": "2026-08-28T05:31:39Z",
+  "upstream_updated_at": "2026-12-15T05:06:36Z",
   "first_published_at": "2026-11-28T03:16:46.476Z",
-  "updated_at": "2026-11-28T03:16:46.476Z",
+  "updated_at": "2026-12-20T05:40:15.000Z",
   "metrics": {
-    "github_stars": 39930,
-    "forks": 4463,
+    "github_stars": 40862,
+    "forks": 4594,
     "archived": false,
-    "last_push_at": "2026-08-28T05:31:39Z"
+    "last_push_at": "2026-12-15T05:06:36Z"
   },
   "rank": {
     "score": 90,

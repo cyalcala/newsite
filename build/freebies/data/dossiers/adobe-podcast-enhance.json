@@ -1,0 +1,41 @@
+{
+  "slug": "adobe-podcast-enhance",
+  "stable_id": "curated:adobe-podcast-enhance",
+  "task_family": "Audio & Podcast",
+  "action_verb": "Open provider",
+  "concrete_output": "Cloud AI-denoised speech WAV file turning echoey phone recordings into studio-like clarity.",
+  "ideal_user": "Creators recording non-confidential speech on a phone in noisy environments who accept uploading audio and a free Adobe login.",
+  "reason_to_skip": "Skip for confidential client audio (uploads to Adobe servers), bulk batches, or if you need a strength slider (paid Express Premium).",
+  "free_path": "Sign in with a free Adobe account (no card), upload one MP3/WAV speech file under the daily duration cap, preview the enhanced output, and download WAV.",
+  "prerequisites": "Free Adobe account + browser + stable internet upload.",
+  "first_paid_boundary": "Adobe Express Premium required for bulk file uploads, video track upload, strength slider, and extended daily duration caps.",
+  "meaningful_unknowns": "Exact daily free duration cap and commercial terms can change without notice; region availability in PH is not formally published.",
+  "steps": [
+    "Open podcast.adobe.com/en/enhance and sign in with a free Adobe account.",
+    "Confirm the audio contains NO confidential client PII before uploading.",
+    "Upload a short voice recording (<30 min, <500 MB) and wait for cloud processing.",
+    "Toggle the Enhance preview to inspect for hallucinated consonant artifacts.",
+    "Download the enhanced WAV and verify levels in River Tools' WAV Normalize if needed."
+  ],
+  "sample_input": "25-second public tutorial voice memo recorded on a phone in a reverberant room.",
+  "expected_output_format": "Enhanced .wav audio file.",
+  "quality_check": "Listen closely to Tagalog/Filipino words and technical acronyms — aggressive neural enhancement occasionally slurs unfamiliar non-English syllables.",
+  "failure_modes": [
+    {
+      "mode": "AI slurs or garbles Filipino words or quiet whispers.",
+      "recovery": "Switch to local Audacity Noise Reduction so you control exact dB attenuation."
+    },
+    {
+      "mode": "Daily free cap reached mid-project.",
+      "recovery": "Finish remaining clips offline in Audacity + River Tools WAV cleanup."
+    }
+  ],
+  "competing_alternative_slug": "audacity",
+  "alternative_tradeoff": "Audacity keeps audio 100% private offline with zero daily limits, though it requires manual noise-profile cleanup.",
+  "rights_and_privacy_note": "Audio leaves your device and uploads to Adobe cloud servers. Commercial delivery rights are unverified in River — verify Adobe General Terms.",
+  "sources": [
+    "https://podcast.adobe.com/en/enhance"
+  ],
+  "evidence_date": "2026-11-28",
+  "untested_steps": "Authenticated Adobe account upload intentionally not performed per zero-account-creation policy."
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "kdenlive",
+  "stable_id": "github:KDE/kdenlive",
+  "task_family": "Video & Subtitles",
+  "action_verb": "Download from source",
+  "concrete_output": "1080p or 4K MP4 video (16:9 or 9:16 vertical) with burned-in SRT subtitles and zero software watermark.",
+  "ideal_user": "Budget filmmakers, freelancers, and YouTubers on Windows, Linux, or macOS who need reliable multi-track editing without subscription lock-in.",
+  "reason_to_skip": "Skip if you only edit on a phone or need DaVinci Resolve's advanced cinema color-grading nodes.",
+  "free_path": "Install Kdenlive, create a 1080x1920 or 1920x1080 profile, enable Proxy Clips on modest laptops, import your SRT via Project -> Subtitles -> Import Subtitle File, and render H.264 MP4.",
+  "prerequisites": "Linux, Windows, or macOS laptop with >=8 GB RAM (no discrete GPU required).",
+  "first_paid_boundary": "None (GPL-3.0 open-source desktop editor; unlimited 1080p/4K exports).",
+  "meaningful_unknowns": "Complex multi-layer 4K effects can stutter on 8 GB laptops without enabling proxy clips.",
+  "steps": [
+    "Open Kdenlive and choose Project -> Project Settings -> Custom/Vertical HD 1080p 30fps (1080x1920 for Reels/Shorts).",
+    "Enable Proxy Clips in Project Settings so 8 GB RAM laptops scrub smoothly.",
+    "Drag Pexels/original clips and cleaned WAV voiceover onto V1 and A1.",
+    "Import your verified .srt file via Project -> Subtitles -> Import Subtitle File and style font size/safe margins.",
+    "Click Project -> Render -> MP4-H264/AAC, inspect the exported frame for zero watermark and clean caption margins."
+  ],
+  "sample_input": "Two 10-second 1080p vertical B-roll clips + 18-second voiceover WAV + verified UTF-8 .srt caption file.",
+  "expected_output_format": "1080x1920 H.264/AAC .mp4 file with burned-in or embedded subtitles and zero logo overlay.",
+  "quality_check": "Inspect first, middle, and final frames at 100% zoom: confirm no corner watermark, no clipped bottom captions on 9:16 safe area, and synced audio at the end.",
+  "failure_modes": [
+    {
+      "mode": "Timeline preview stutters on older laptops.",
+      "recovery": "Enable Proxy Clips (720p) and lower Project Monitor preview resolution to 540p."
+    },
+    {
+      "mode": "Subtitles crop near bottom on TikTok/Reels UI.",
+      "recovery": "Raise subtitle bottom margin in the Subtitle Editor style panel by 15% of frame height."
+    }
+  ],
+  "competing_alternative_slug": "shotcut",
+  "alternative_tradeoff": "Shotcut offers a portable no-install ZIP option and lighter UI, while Kdenlive has stronger multi-track subtitle and proxy workflows.",
+  "rights_and_privacy_note": "GPL-3.0 covers Kdenlive's source code, not your rendered videos — client commercial delivery is 100% allowed. Media never leaves your computer.",
+  "sources": [
+    "https://github.com/KDE/kdenlive",
+    "https://github.com/KDE/kdenlive/blob/master/COPYING"
+  ],
+  "evidence_date": "2026-12-20",
+  "untested_steps": "Desktop GUI rendering not executed in headless Linux container; license and active repo verified via GitHub API on 2026-12-20."
+}

@@ -1,0 +1,105 @@
+{
+  "stable_id": "curated:upou-model",
+  "slug": "upou-model",
+  "title": "UPOU MODeL (UP Open University MOOCs)",
+  "summary": "Official Massive Open Online Course platform of the University of the Philippines Open University offering free, self-paced Open Educational Resources courses in educational media, technology, and digital skills.",
+  "canonical_url": "https://model.upou.edu.ph/",
+  "source_id": "upou_model",
+  "contributor": {
+    "name": "University of the Philippines Open University",
+    "url": "https://model.upou.edu.ph/"
+  },
+  "resource_type": "public_course",
+  "journeys": [
+    "learn",
+    "earn"
+  ],
+  "categories": [
+    "filipino-learning",
+    "education"
+  ],
+  "tags": [
+    "philippines",
+    "upou",
+    "mooc",
+    "free-course",
+    "oer",
+    "certificate",
+    "phone-friendly"
+  ],
+  "use_cases": [
+    "Complete free self-paced Philippine public university courses in digital literacy and media production",
+    "Earn verifiable UPOU MODeL MOOC e-certificates where offered on eligible courses"
+  ],
+  "skill_level": "beginner",
+  "audience": [
+    "filipino-learners",
+    "students",
+    "educators",
+    "freelancers"
+  ],
+  "access": {
+    "class": "free_hosted_no_expiry",
+    "limits": "Free account registration required to enroll in MOOCs; individual course schedules and certificate eligibility vary by offering.",
+    "registration_required": true,
+    "account_required": true,
+    "cost_notes": "Free self-paced MOOC enrollment using Open Educational Resources; confirm per-course e-certificate criteria on the course page.",
+    "region": "Global (Philippines-hosted by UP Open University)",
+    "free_portion": "Open self-paced MOOC lessons and OER materials on UPOU MODeL.",
+    "upsell": null,
+    "evidence_url": "https://model.upou.edu.ph/"
+  },
+  "license": {
+    "spdx": null,
+    "code": null,
+    "weights": null,
+    "content": "UPOU MOOCs use Open Educational Resources (OERs); individual course reuse licenses vary per course page.",
+    "commercial_use": "unknown",
+    "evidence_url": "https://model.upou.edu.ph/"
+  },
+  "requirements": {
+    "os": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "hardware": "Any modern phone or laptop browser",
+    "gpu_required": false,
+    "phone_friendly": true,
+    "setup": "web_browser"
+  },
+  "event": null,
+  "verification": {
+    "level": "source_verified",
+    "last_verified_at": "2026-12-20T05:40:15.000Z",
+    "evidence_urls": [
+      "https://model.upou.edu.ph/"
+    ]
+  },
+  "first_discovered_at": "2026-12-20T05:40:15.000Z",
+  "upstream_updated_at": null,
+  "first_published_at": "2026-12-20T05:40:15.000Z",
+  "updated_at": "2026-12-20T05:40:15.000Z",
+  "metrics": null,
+  "rank": {
+    "score": 86,
+    "reasons": [
+      "Verified HTTP 200 official UP Open University MOOC platform (2026-12-20)",
+      "Directly serves Filipino learners and VAs with public university OERs",
+      "Clear disclosure of account registration requirement"
+    ]
+  },
+  "related": {
+    "kits": [
+      "filipino-starter-path"
+    ],
+    "tracks": [
+      "practical-ai-for-va"
+    ],
+    "lab": []
+  },
+  "status": "active",
+  "suppressed": false,
+  "content_version": 1,
+  "safety_flags": []
+}

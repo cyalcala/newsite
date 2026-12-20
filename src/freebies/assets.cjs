@@ -37,6 +37,9 @@ function toRfc822Date(iso) {
 
 function buildRssXml(data) {
   const lastBuild = toRfc822Date(data.snapshot.generated_at);
+  const curatedById = new Map(
+    ((data.changeEventsDoc && data.changeEventsDoc.events) || []).map((e) => [e.stable_id, e])
+  );
   const itemsXml = data.rssItems
     .slice(0, 50)
     .map((item) => {
@@ -44,7 +47,9 @@ function buildRssXml(data) {
       const link = `https://cyrusalcala.com/freebies/r/${encodeURIComponent(res.slug)}/`;
       const pubDate = toRfc822Date(item.at);
       const safeOriginal = safeHref(res.canonical_url);
-      const description = `${res.summary} (Access: ${res.access.class}; Contributor: ${res.contributor.name}; Source: ${safeOriginal})`;
+      const curated = curatedById.get(res.stable_id);
+      const changeNote = curated ? ` [${curated.event_type}: ${curated.task_impact}]` : '';
+      const description = `${res.summary}${changeNote} (Access: ${res.access.class}; Contributor: ${res.contributor.name}; Source: ${safeOriginal})`;
       return `    <item>
       <title>${escapeXml(res.title)}</title>
       <link>${escapeXml(link)}</link>
@@ -102,6 +107,8 @@ function buildLicensingPayload(data) {
           paths: [
             '/freebies/filipino/',
             '/freebies/start/',
+            '/freebies/guides/',
+            '/freebies/paths/',
             'content/freebies/templates/va-ai-workflow-checklist.md',
             'content/freebies/templates/filipino-va-sample-portfolio-brief.txt',
             'docs/freebies/sharing/river-library/'
@@ -140,11 +147,16 @@ function buildAgentIndexPayload(data) {
     pipeline_status: ver.pipeline_status,
     active_count: data.activeResources.length,
     default_visible_count: data.defaultVisibleResources.length,
+    decision_guides_count: (data.dossiersList || []).length,
+    end_to_end_paths_count: (data.pathsList || []).length,
     endpoints: [
       { path: '/freebies/llms.txt', format: 'text/plain', purpose: 'Concise machine-readable entry guide for LLMs and agents' },
       { path: '/freebies/data/version.json', format: 'application/json', schema: 'docs/freebies/schemas/version.schema.json', purpose: 'Lightweight freshness & pipeline status check (ETag supported)' },
       { path: '/freebies/flow/engine/capabilities.json', format: 'application/json', purpose: 'Local photo preparation operations, input limits and permissions' },
       { path: '/freebies/data/catalog.json', format: 'application/json', schema: 'docs/freebies/schemas/catalog.snapshot.schema.json', purpose: 'Full active resource index with stable_ids, access, limits, license, effort bands, and rank' },
+      { path: '/freebies/data/changes.json', format: 'application/json', purpose: 'Substantive free-tier restrictions, additions, fixes, and retirements with source evidence' },
+      { path: '/freebies/data/paths.json', format: 'application/json', purpose: 'Curated end-to-end free workflows with formats, privacy transitions, and fallbacks' },
+      { path: '/freebies/data/dependencies.json', format: 'application/json', purpose: 'Dependency map linking offers to tasks, kits, tracks, dossiers, paths, and fallbacks' },
       { path: '/freebies/data/effort.json', format: 'application/json', schema: 'docs/freebies/schemas/effort-modes.schema.json', purpose: 'Effort band rules, counts, unclassified IDs, and matching stable_ids' },
       { path: '/freebies/data/quick-wins.json', format: 'application/json', schema: 'docs/freebies/schemas/quick-wins.schema.json', purpose: 'Quick-win collection rules, caveats, counts, and matching stable_ids' },
       { path: '/freebies/data/alternatives.json', format: 'application/json', schema: 'docs/freebies/schemas/alternatives.schema.json', purpose: 'Paid tool -> free catalog options with copied tradeoffs' },
@@ -182,6 +194,8 @@ function buildLlmsTxt(data) {
 ## Snapshot status
 - Catalog version: ${ver.catalog_version}
 - Active eligible resources: ${data.activeResources.length} (default visible excluding opt-in trials: ${data.defaultVisibleResources.length})
+- Decision-ready guides: ${(data.dossiersList || []).length} (partitioned at /freebies/data/dossiers/<slug>.json)
+- Curated end-to-end paths: ${(data.pathsList || []).length}
 - Pipeline status: ${ver.pipeline_status}
 - Last verified success: ${ver.last_success_at || 'Unknown'}
 
@@ -189,6 +203,9 @@ function buildLlmsTxt(data) {
 - Agent discovery index: https://cyrusalcala.com/freebies/data/agent-index.json
 - Version & freshness check (poll first): https://cyrusalcala.com/freebies/data/version.json
 - Full catalog index (stable IDs, access, limits, license, effort, rank): https://cyrusalcala.com/freebies/data/catalog.json
+- Substantive change evidence ledger: https://cyrusalcala.com/freebies/data/changes.json
+- Curated end-to-end paths: https://cyrusalcala.com/freebies/data/paths.json
+- Offer-to-workflow dependency map: https://cyrusalcala.com/freebies/data/dependencies.json
 - Effort modes (with unclassified_ids): https://cyrusalcala.com/freebies/data/effort.json
 - Quick-win collections: https://cyrusalcala.com/freebies/data/quick-wins.json
 - Paid-tool free alternatives & tradeoffs: https://cyrusalcala.com/freebies/data/alternatives.json
@@ -199,6 +216,10 @@ function buildLlmsTxt(data) {
 
 ## Key human routes
 - Home: https://cyrusalcala.com/freebies/
+- Compass outcome search & compare: https://cyrusalcala.com/freebies/compass/
+- Decision-ready guides: https://cyrusalcala.com/freebies/guides/
+- End-to-end paths: https://cyrusalcala.com/freebies/paths/
+- Freshness signal & saved-tool impacts: https://cyrusalcala.com/freebies/signal/
 - River Flow local workspace: https://cyrusalcala.com/freebies/flow/
 - Photo preparation contracts: https://cyrusalcala.com/freebies/flow/engine/capabilities.json
 - Search & filter catalog: https://cyrusalcala.com/freebies/catalog/
@@ -220,9 +241,11 @@ function emitStaticArtifacts(rootDir = process.cwd(), options = {}) {
   const data = options.data || loadFreebiesData({ rootDir, ...options });
   const outFreebiesDir = options.outFreebiesDir || path.join(rootDir, 'build', 'freebies');
   const dataDir = path.join(outFreebiesDir, 'data');
+  const dossiersDir = path.join(dataDir, 'dossiers');
   const ogDir = path.join(outFreebiesDir, 'og');
 
   fs.mkdirSync(dataDir, { recursive: true });
+  fs.mkdirSync(dossiersDir, { recursive: true });
 
   const flowDirectory = path.join(outFreebiesDir, 'flow');
   const flowPage = require('./flow/page.cjs');
@@ -240,6 +263,14 @@ function emitStaticArtifacts(rootDir = process.cwd(), options = {}) {
   fs.writeFileSync(path.join(dataDir, 'catalog.json'), JSON.stringify(catalogPayload, null, 2) + '\n');
   fs.writeFileSync(path.join(dataDir, 'licensing.json'), JSON.stringify(licensingPayload, null, 2) + '\n');
   fs.writeFileSync(path.join(dataDir, 'agent-index.json'), JSON.stringify(agentIndexPayload, null, 2) + '\n');
+  fs.writeFileSync(path.join(dataDir, 'changes.json'), JSON.stringify(data.changeEventsDoc || { events: [] }, null, 2) + '\n');
+  fs.writeFileSync(path.join(dataDir, 'paths.json'), JSON.stringify(data.pathsDoc || { paths: [] }, null, 2) + '\n');
+  fs.writeFileSync(path.join(dataDir, 'dependencies.json'), JSON.stringify(data.dependencyMap || { nodes: {} }, null, 2) + '\n');
+  for (const dossier of data.dossiersList || []) {
+    if (dossier && typeof dossier.slug === 'string') {
+      fs.writeFileSync(path.join(dossiersDir, `${dossier.slug}.json`), JSON.stringify(dossier, null, 2) + '\n');
+    }
+  }
   fs.writeFileSync(path.join(outFreebiesDir, 'llms.txt'), llmsTxt);
   fs.writeFileSync(path.join(outFreebiesDir, 'feed.xml'), rssXml);
   const { assessUsefulness } = require('./library/usefulness.cjs');

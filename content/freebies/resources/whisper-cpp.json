@@ -40,7 +40,7 @@
     "registration_required": false,
     "account_required": false,
     "cost_notes": "No software fee; user provides local hardware or cloud runtime.",
-    "region": null,
+    "region": "Global (local open-source software)",
     "free_portion": "Public repository under MIT license.",
     "upsell": null,
     "evidence_url": "https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE"
@@ -67,21 +67,21 @@
   "event": null,
   "verification": {
     "level": "source_verified",
-    "last_verified_at": "2026-11-28T03:16:37.431Z",
+    "last_verified_at": "2026-12-20T05:40:15.000Z",
     "evidence_urls": [
       "https://github.com/ggml-org/whisper.cpp",
       "https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE"
     ]
   },
   "first_discovered_at": "2026-11-28T03:16:37.431Z",
-  "upstream_updated_at": "2026-11-26T10:14:53Z",
+  "upstream_updated_at": "2026-12-11T11:43:49Z",
   "first_published_at": "2026-11-28T03:16:37.431Z",
-  "updated_at": "2026-11-28T03:16:37.431Z",
+  "updated_at": "2026-12-20T05:40:15.000Z",
   "metrics": {
-    "github_stars": 55591,
-    "forks": 6363,
+    "github_stars": 56276,
+    "forks": 6430,
     "archived": false,
-    "last_push_at": "2026-11-26T10:14:53Z"
+    "last_push_at": "2026-12-11T11:43:49Z"
   },
   "rank": {
     "score": 91,
