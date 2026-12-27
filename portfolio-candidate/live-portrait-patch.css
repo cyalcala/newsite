@@ -1,0 +1,34 @@
+/*
+ * Scoped portrait hotfix for the currently live FRAME / FORM markup on
+ * https://cyrusalcala.com/ and https://cyrusalcala.com/about/.
+ *
+ * Current live cinema.css rules (observed 2026-12-27):
+ *   .cinema-founder img { width: 100%; max-height: 570px; aspect-ratio: 4 / 4.4;
+ *                         object-fit: cover; object-position: center 34%; }
+ *   @media (max-width: 760px) { .cinema-founder img { max-height: 460px; } }
+ *
+ * For the 768 x 1365 source photo (/assets/frame/cyrus-black-sweater.webp),
+ * the live rules clip ~177 source px off the top (-6.38% headroom).
+ * This scoped patch switches only the founder portrait to 4:5 at 50% 12% and
+ * removes the conflicting max-height clamps, restoring ~7.75% headroom without
+ * affecting film posters, Lab artwork, or any other image.
+ */
+.cinema-founder img,
+.cinema-founder figure > img,
+.profile-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 12%;
+  transform: none;
+}
+
+@media (width <= 760px) {
+  .cinema-founder img,
+  .cinema-founder figure > img {
+    max-height: none;
+  }
+}
