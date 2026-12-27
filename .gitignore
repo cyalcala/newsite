@@ -17,3 +17,6 @@ river/worker/wrangler.owner.toml
 formal/lean/.lake/
 formal/tla/states/
 formal/tla/*.bin
+
+# Isolated portfolio candidate preview output (rebuilt via scripts/build-portfolio-candidate.cjs)
+build-portfolio-candidate/
